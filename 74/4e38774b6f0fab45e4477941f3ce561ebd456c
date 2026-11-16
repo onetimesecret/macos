@@ -1,0 +1,77 @@
+shell/Sources/OnetimePad/ActivationRoute.swift
+  s_1e0013c6395cf4::t_ecd595514742b6 53,59,65,68,74,76
+  s_1e0013c6395cf4::t_5ed2dfba0f8fd5 63
+  s_1e0013c6395cf4::t_6082af355a8ef5 19-20
+  s_1e0013c6395cf4::t_bdd52147e44978 69
+shell/Tests/CompanionKitTests/CoreContractTests.swift
+  s_1e0013c6395cf4::t_5ee5e75f035772 244-247,252,254,257,261,269,274
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_1e0013c6395cf4::t_02d06c0b2f3305 560
+shell/Tests/OnetimePadTests/BackdropAltitudeKeeperTests.swift
+  s_1e0013c6395cf4::t_fec93318e30aea 179
+shell/Tests/OnetimePadTests/ApplicationLifecycleTests.swift
+  s_1e0013c6395cf4::t_692a76c0aaff22 149
+shell/Tests/OnetimePadTests/EditorOwnershipSequenceTests.swift
+  s_1e0013c6395cf4::t_c6c6a250cd9917 57-58
+  s_1e0013c6395cf4::t_c610e34b36239d 88,280
+  s_1e0013c6395cf4::t_6939c51256471f 157-158
+  s_1e0013c6395cf4::t_b4c5f6b13549e7 124,128
+  s_1e0013c6395cf4::t_aa093ee4cb0af3 192-193
+shell/Sources/CompanionKit/PageModel.swift
+  s_1e0013c6395cf4::t_54db74093f73cf 516
+  s_1e0013c6395cf4::t_69cd501d149de3 3640
+  s_1e0013c6395cf4::t_c94409edb41035 524
+  s_1e0013c6395cf4::t_d6dd2c700d4ca2 280,282
+shell/Sources/OnetimePad/BackdropApp.swift
+  s_1e0013c6395cf4::t_5319cd4e98d42f 39
+  s_1e0013c6395cf4::t_765d6a1fbf4a91 431-432
+  s_1e0013c6395cf4::t_50fb4081dbb5cb 460-462,465-466,472-473,479
+shell/Tests/CompanionKitTests/CompanionClientTests.swift
+  s_1e0013c6395cf4::t_80f25796a8424e 50
+shell/Tests/OnetimePadTests/BackdropModelTests.swift
+  s_1e0013c6395cf4::t_fc1054383009dd 954
+  s_1e0013c6395cf4::t_f9ed44bff8f9c3 136,179,221,439,456,505,513,544,565,572,595,640,720,855,889,908,923,944,1072,1102
+  s_1e0013c6395cf4::t_9cc4a027628576 466,470-472,474,476-477
+shell/Tests/OnetimePadTests/CloseMenuItemTests.swift
+  s_1e0013c6395cf4::t_a297dc3b2c37d1 21,29
+shell/Tests/OnetimePadTests/SideTabControllerTests.swift
+  s_1e0013c6395cf4::t_be66bf7f3028be 284-285
+  s_1e0013c6395cf4::t_cb1c404a7c79c0 306
+shell/Sources/OnetimePad/BackdropModel.swift
+  s_1e0013c6395cf4::t_c0051b1643bba8 276
+  s_1e0013c6395cf4::t_73b56894cd3f6c 520
+  s_1e0013c6395cf4::t_61f1a21b912fc0 288-289
+  s_1e0013c6395cf4::t_b12e3cdb577bca 248
+shell/Tests/OnetimePadTests/LaunchStanceTests.swift
+  s_1e0013c6395cf4::t_0c6cfed09d2bd4 18,20,23,27-28,31-32,38
+  s_1e0013c6395cf4::t_e13b26513c7093 51,54
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_1e0013c6395cf4::t_100a1060f0fa6c 87-89
+shell/Tests/OnetimePadTests/ActivationRouteTests.swift
+  s_1e0013c6395cf4::t_4785b1399c6715 274-275,279
+  s_1e0013c6395cf4::t_4b701a668f0b17 287-288
+  s_1e0013c6395cf4::t_aca3cba3bcfad5 80
+  s_1e0013c6395cf4::t_1638a253e90145 130
+  s_1e0013c6395cf4::t_6eacb619770af6 50-51,58
+  s_1e0013c6395cf4::t_2f6f8d0092c3ff 91
+  s_1e0013c6395cf4::t_ac630b596b3913 99,131,147,163,189,257,267,293,303
+  s_1e0013c6395cf4::t_4cd51c845c4da5 172-173
+  s_1e0013c6395cf4::t_f038c3488fd186 140,156
+  s_1e0013c6395cf4::t_4862cf12aaa448 109,112-113
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "744e38774b6f0fab45e4477941f3ce561ebd456c",
+  "prompts": {},
+  "sessions": {
+    "s_1e0013c6395cf4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "777903ae-cbec-4540-b7ed-9d0acd6a8989",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
