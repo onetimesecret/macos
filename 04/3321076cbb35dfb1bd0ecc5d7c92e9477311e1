@@ -1,0 +1,28 @@
+crates/core/Cargo.toml
+  s_1e0013c6395cf4::t_44c4894004b1d1 3
+CHANGELOG.md
+  s_1e0013c6395cf4::t_a06f761bf8e334 67
+  s_1e0013c6395cf4::t_d271049de8d20c 66,68-78
+shell/OnetimePad-Info.plist
+  s_1e0013c6395cf4::t_f63827da4aabf1 108
+crates/ffi/Cargo.toml
+  s_1e0013c6395cf4::t_7702affab73616 3
+Cargo.lock
+  s_1e0013c6395cf4::t_1c865f3f52084b 153,182
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "043321076cbb35dfb1bd0ecc5d7c92e9477311e1",
+  "prompts": {},
+  "sessions": {
+    "s_1e0013c6395cf4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "777903ae-cbec-4540-b7ed-9d0acd6a8989",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
