@@ -1,0 +1,145 @@
+shell/Tests/CompanionKitTests/KeymapEventTests.swift
+  s_1e0013c6395cf4::t_5c43399ac0e2c4 14
+shell/Tests/CompanionKitTests/KeymapDispatchTests.swift
+  s_1e0013c6395cf4::t_8c91a10a59f8c3 134
+  s_1e0013c6395cf4::t_5f1cd7b6d2c3d3 66,73
+shell/Sources/OnetimePad/OutsidePress.swift
+  s_1e0013c6395cf4::t_fb9f6a00d5ad23 12
+shell/Tests/CompanionKitTests/SyncCeremonyTests.swift
+  s_1e0013c6395cf4::t_78a15d5894a21c 58
+  s_1e0013c6395cf4::t_6b1e62bd5e91bd 138
+  s_1e0013c6395cf4::t_00e9c7379b66c2 288
+  s_1e0013c6395cf4::t_605cc7e6788982 126
+  s_1e0013c6395cf4::t_903a8b89e43299 134
+  s_1e0013c6395cf4::t_efadf99acfa781 118
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_1e0013c6395cf4::t_1d4640c505a05c 4952
+shell/Tests/OnetimePadTests/BackdropAltitudeTests.swift
+  s_1e0013c6395cf4::t_7d27888939203e 128
+shell/Sources/CompanionKit/PageModel.swift
+  s_1e0013c6395cf4::t_4dee6845465535 5654
+  s_1e0013c6395cf4::t_27ceb7673b780c 5761
+  s_1e0013c6395cf4::t_3f769ddce96eae 2267
+  s_1e0013c6395cf4::t_c3e805f9101506 2008
+  s_1e0013c6395cf4::t_e3c2772d95afb1 2353-2354
+  s_1e0013c6395cf4::t_a39c6fe49b5217 5505
+  s_1e0013c6395cf4::t_c2ef5ddfa8d6dd 5650
+  s_1e0013c6395cf4::t_69a1f990ae94d1 2020
+  s_1e0013c6395cf4::t_2a1b882cae0ea0 5096-5097
+  s_1e0013c6395cf4::t_5a0d15993e8013 1159,1161-1162,1177-1178,4544,5544,5568
+  s_1e0013c6395cf4::t_b9db946e08bf39 1980
+  s_1e0013c6395cf4::t_e696fa79bccb0c 2324
+  s_1e0013c6395cf4::t_122a5603cea0f4 2365
+  s_1e0013c6395cf4::t_1446f42aa70e4a 5854-5855
+  s_1e0013c6395cf4::t_c0a231b9b04b04 1168
+  s_1e0013c6395cf4::t_0e55beed115b40 2027
+shell/Sources/CompanionKit/Resources/default-keymap.json
+  s_1e0013c6395cf4::t_1a349d2ca7d1aa 57
+  s_1e0013c6395cf4::t_c45d9ae4f0eac1 124
+  s_1e0013c6395cf4::t_630dc9a3b9df5e 65
+shell/Tests/CompanionKitTests/BundleDeclarationTests.swift
+  s_1e0013c6395cf4::t_dfded57266afcd 117
+shell/Sources/CompanionKit/ProjectWorkspaceView.swift
+  s_1e0013c6395cf4::t_e2e59b34a1dace 4-83
+shell/Tests/CompanionKitTests/FileSurfaceTests.swift
+  s_1e0013c6395cf4::t_287056f4234688 428
+shell/Sources/CompanionKit/PreviewComposer.swift
+  s_1e0013c6395cf4::t_7a382beb454f64 70
+shell/Sources/CompanionKit/PageSurface.swift
+  s_1e0013c6395cf4::t_eac0a9333e257d 169
+shell/Tests/CompanionKitTests/SealedDragTests.swift
+  s_1e0013c6395cf4::t_ca44cc38328ad2 641
+  s_1e0013c6395cf4::t_73ca587d0f88a6 657
+  s_1e0013c6395cf4::t_698309865531db 652-653
+shell/Sources/OnetimePad/Views/BackdropRootView.swift
+  s_1e0013c6395cf4::t_a7ca801e49a4f7 188-189
+  s_1e0013c6395cf4::t_0d642491d84476 196
+shell/Tests/CompanionKitTests/BundledKeymapTests.swift
+  s_1e0013c6395cf4::t_77839b0221abe9 147
+  s_1e0013c6395cf4::t_fddb421825c6c3 32
+shell/Tests/CompanionKitTests/SyncSurfaceTests.swift
+  s_1e0013c6395cf4::t_bf601d9f2c34f0 48
+  s_1e0013c6395cf4::t_7b067016e1cf1f 333
+  s_1e0013c6395cf4::t_69d28f20ddd948 349
+shell/Sources/CompanionKit/ProjectInspectorView.swift
+  s_1e0013c6395cf4::t_f631b94e32ca3f 134,141
+  s_1e0013c6395cf4::t_b28f9d4c196394 18
+shell/Tests/CompanionKitTests/FileDocumentTests.swift
+  s_1e0013c6395cf4::t_4ddf8003030993 749
+  s_1e0013c6395cf4::t_5de0b68067666f 2741
+  s_1e0013c6395cf4::t_40a21da35ed17c 1438
+  s_1e0013c6395cf4::t_d0c92803e0f9ee 1422,1425-1426
+shell/Sources/OnetimePad/BackdropWindowController.swift
+  s_1e0013c6395cf4::t_102636ffb282c8 769
+  s_1e0013c6395cf4::t_56b027b166cb98 657
+shell/Sources/CompanionKit/Keymap/KeystrokeBridge.swift
+  s_1e0013c6395cf4::t_e25082f3a61e6b 111
+shell/Sources/CompanionKit/SyncController.swift
+  s_1e0013c6395cf4::t_6421fb8c39ae35 786,788
+  s_1e0013c6395cf4::t_b43581befeae6a 792
+  s_1e0013c6395cf4::t_b3d95159b0f8af 838
+  s_1e0013c6395cf4::t_84137478359fcc 325
+  s_1e0013c6395cf4::t_8c3a9ddcba60bf 853
+shell/Tests/CompanionKitTests/StateLicenceTests.swift
+  s_1e0013c6395cf4::t_6633bc2adc99de 418
+  s_1e0013c6395cf4::t_1bb1292d226e5a 395
+shell/Tests/OnetimePadTests/OutsidePressTests.swift
+  s_1e0013c6395cf4::t_d3075e1c1e7e77 29
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_1e0013c6395cf4::t_71d718da91bae2 1965
+  s_1e0013c6395cf4::t_f1f6a9fc24d2f1 816
+  s_1e0013c6395cf4::t_f25ddd2ab2b0b9 455-456
+  s_1e0013c6395cf4::t_179e438f28b621 2127
+shell/Sources/OnetimePad/BackdropApp.swift
+  s_1e0013c6395cf4::t_6d7c50ca1e7076 575
+  s_1e0013c6395cf4::t_b53fb7f2dd58fa 792
+shell/Tests/CompanionKitTests/ProjectListTests.swift
+  s_1e0013c6395cf4::t_cf1c48d109bd93 52
+shell/Tests/CompanionKitTests/TabLifetimeTests.swift
+  s_1e0013c6395cf4::t_873fbdcf46b076 274
+  s_1e0013c6395cf4::t_63b522e4624d67 319
+shell/Tests/CompanionKitTests/ProjectModelTests.swift
+  s_1e0013c6395cf4::t_754feb79af2f69 391,396,399,462
+  s_1e0013c6395cf4::t_d9c5cb6c2be531 392,395,397,400,463
+shell/Sources/CompanionKit/TabStripView.swift
+  s_1e0013c6395cf4::t_cbf1d5c1bf23db 46
+  s_1e0013c6395cf4::t_17c79189e2f6b6 642
+  s_1e0013c6395cf4::t_7760ead1b8f8ac 61
+  s_1e0013c6395cf4::t_9e8b54db84ccf8 636
+shell/Sources/CompanionKit/CompanionLocalization.swift
+  s_1e0013c6395cf4::t_9608aa7aa0db65 20
+shell/Sources/OnetimePad/PrimaryEditorWindowController.swift
+  s_1e0013c6395cf4::t_114f422162c696 360
+  s_1e0013c6395cf4::t_33415cb9ee8009 356
+shell/Sources/CompanionKit/ProjectSwitcherView.swift
+  s_1e0013c6395cf4::t_92db113d3a7786 112-113,124
+  s_1e0013c6395cf4::t_eee18f33fe5f9b 39,41,44,46
+  s_1e0013c6395cf4::t_b9100cbc9e88b5 61
+  s_1e0013c6395cf4::t_37a5ff65f4eef7 13,34,138,142-143
+shell/Sources/CompanionKit/FormFactor.swift
+  s_1e0013c6395cf4::t_7d61edcbf79a55 87
+  s_1e0013c6395cf4::t_2a8a9303fb8eb5 130
+shell/Tests/CompanionKitTests/ProjectWorkspaceTests.swift
+  s_1e0013c6395cf4::t_372c55dee3f502 119
+  s_1e0013c6395cf4::t_87d64382ae1c30 59
+  s_1e0013c6395cf4::t_f3541c3358d675 25
+  s_1e0013c6395cf4::t_ec0585ed57bf36 8,104-117,128,169
+  s_1e0013c6395cf4::t_4ffdea61a95284 134
+  s_1e0013c6395cf4::t_054fc2004b2ee5 141,174
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "940e47637b98b9b164d373422d201471cc06e619",
+  "prompts": {},
+  "sessions": {
+    "s_1e0013c6395cf4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "777903ae-cbec-4540-b7ed-9d0acd6a8989",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
