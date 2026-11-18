@@ -1,0 +1,19 @@
+docs/mockups/operational-notebook/working-page.html
+  s_3a6dcaf10a712a::t_e044e2e074f8ea 173-175,702-705,710,783,785,790-791,797,802,1070-1072,1231,1236-1244,1262-1286
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "686fc44141afa686ea6bc7bd189acfa4c470cbc2",
+  "prompts": {},
+  "sessions": {
+    "s_3a6dcaf10a712a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f0a8-d589-7b43-bda7-987c1c970c70",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
