@@ -1,0 +1,26 @@
+docs/mockups/operational-notebook/working-page.html
+  s_3a6dcaf10a712a::t_9062f81f0681c4 104-105,692-695,700,1253-1263
+  s_3a6dcaf10a712a::t_07140540ea6607 744,1056-1058
+  s_3a6dcaf10a712a::t_3585241f0b38d1 102-103,368-370,652,696,701-707,732-734,741,784-789,988-1002,1007-1018,1037-1041,1050-1055,1059-1062,1086-1087,1123-1135,1144,1146,1225-1228,1237-1244,1247-1252,1275-1276
+  s_3a6dcaf10a712a::t_8acc2ac4d76f93 1003-1006
+  s_3a6dcaf10a712a::t_f967baea740cc1 1042-1049
+docs/mockups/operational-notebook/README.md
+  s_3a6dcaf10a712a::t_75b0a96ac225a1 151-162
+  s_3a6dcaf10a712a::t_07140540ea6607 83-90,103,179-185
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a4955b89950fde378c4a07df1c1f842dac585c85",
+  "prompts": {},
+  "sessions": {
+    "s_3a6dcaf10a712a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f0a8-d589-7b43-bda7-987c1c970c70",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
