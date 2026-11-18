@@ -1,0 +1,59 @@
+shell/Sources/CompanionKit/PageModel.swift
+  s_1e0013c6395cf4::t_5e887ddffe4051 5155-5156
+  s_1e0013c6395cf4::t_3f3a919daa1da2 3600,3602,3605,3607-3608,3614,3620-3621
+  s_1e0013c6395cf4::t_dc262c659ab75d 991
+  s_1e0013c6395cf4::t_a791bebeaf18e3 275-276,280-281
+  s_1e0013c6395cf4::t_d129efd6b4721d 5581,5583,5586-5587
+  s_1e0013c6395cf4::t_609263a76d49e1 3259
+shell/Sources/OnetimePad/BackdropModel.swift
+  s_1e0013c6395cf4::t_6feddac9cbcf11 6-7,10-16
+shell/Sources/CompanionKit/SettingsSections.swift
+  s_1e0013c6395cf4::t_3f1309fdcedab4 221,223-225
+shell/Tests/CompanionKitTests/CommandPaletteTests.swift
+  s_1e0013c6395cf4::t_0a92add6dbb2be 34
+  s_1e0013c6395cf4::t_f2229f0012f9cf 25
+shell/Tests/CompanionKitTests/FileSurfaceTests.swift
+  s_1e0013c6395cf4::t_6a84917a936904 428-429
+shell/Sources/OnetimePad/Views/BackdropRootView.swift
+  s_1e0013c6395cf4::t_79b730fef3116b 188,193,196
+shell/Tests/OnetimePadTests/ApplicationLifecycleTests.swift
+  s_1e0013c6395cf4::t_194f3602bd9c24 234
+  s_1e0013c6395cf4::t_e59f2905f9ebfb 132,206,256,320
+  s_1e0013c6395cf4::t_e6b91c99be7f1b 203,254
+shell/Sources/CompanionKit/CommandPalette.swift
+  s_1e0013c6395cf4::t_abc1df580334a6 46
+shell/Sources/OnetimePad/PrimaryEditorWindowController.swift
+  s_1e0013c6395cf4::t_c0c0b96cff09a2 361
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  s_1e0013c6395cf4::t_f64d768bdfac2e 422
+shell/Sources/CompanionKit/PadCatalog.swift
+  s_1e0013c6395cf4::t_a2bccfa8571f20 78
+  s_1e0013c6395cf4::t_e10dd418a117fc 314-315,320-322
+shell/Tests/CompanionKitTests/PadCatalogTests.swift
+  s_1e0013c6395cf4::t_3354a15690ecb7 293,301
+  s_1e0013c6395cf4::t_2a312a05b3a0b5 119
+shell/Tests/CompanionKitTests/ClosedPageTests.swift
+  s_1e0013c6395cf4::t_21d4b98885d0ca 84-85
+shell/Sources/OnetimePad/BackdropApp.swift
+  s_1e0013c6395cf4::t_cef820c65463b2 427
+  s_1e0013c6395cf4::t_03b17dab5aa9c9 577
+  s_1e0013c6395cf4::t_76910fc6523e12 431
+shell/Tests/CompanionKitTests/PadModelTests.swift
+  s_1e0013c6395cf4::t_babf6c92f4f3f5 499
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3c8645387af1e6ccde939e403fc3914413cdeef6",
+  "prompts": {},
+  "sessions": {
+    "s_1e0013c6395cf4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "777903ae-cbec-4540-b7ed-9d0acd6a8989",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

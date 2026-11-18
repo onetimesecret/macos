@@ -1,0 +1,21 @@
+shell/Sources/OnetimePad/BackdropStance.swift
+  s_de5b1a0f619231::t_cdeddd5f5e48d4 142-143
+shell/Sources/OnetimePad/PrimaryEditorWindowController.swift
+  s_de5b1a0f619231::t_cdeddd5f5e48d4 92-93
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6092066550f058c34f96f2726cb75aa13a0db23c",
+  "prompts": {},
+  "sessions": {
+    "s_de5b1a0f619231": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e873-5062-78d3-b870-03ccf4cc86ae",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

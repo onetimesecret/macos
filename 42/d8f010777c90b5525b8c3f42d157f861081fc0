@@ -1,0 +1,42 @@
+shell/Tests/CompanionKitTests/CommandPaletteMatchTests.swift
+  s_de5b1a0f619231::t_f4b619861b73ca 43-49
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  s_de5b1a0f619231::t_9d5b2635c0b6bb 345,618,650-655,659,684-685,699,701-702,710-725,734-742,766-813,815
+  s_de5b1a0f619231::t_1a4cee1a1c5314 608-614,744-746,748
+  s_de5b1a0f619231::t_b6850f62a95c3a 823
+  s_de5b1a0f619231::t_a0b636dcb813b3 99-100,102-111
+  s_de5b1a0f619231::t_54324d4d900721 342-344
+  s_de5b1a0f619231::t_6b0a8f71241e7b 615-617
+  s_de5b1a0f619231::t_756473e7511ee1 619
+  s_de5b1a0f619231::t_4cf3d6a89a754b 814
+  s_de5b1a0f619231::t_37d9db85ea9280 822
+  s_e8b0354f32eb63::t_255a666db61df0 190,751,759-760,832
+shell/Sources/CompanionKit/CommandPaletteMatch.swift
+  s_de5b1a0f619231::t_140b4d52fc74f2 15-17,19-22,24-40,42-45
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_de5b1a0f619231::t_9c04ff248e99c5 1511-1569
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "42d8f010777c90b5525b8c3f42d157f861081fc0",
+  "prompts": {},
+  "sessions": {
+    "s_de5b1a0f619231": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e873-5062-78d3-b870-03ccf4cc86ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_e8b0354f32eb63": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed10-0a31-76a3-b14d-71d6bdb3e669",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

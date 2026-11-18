@@ -1,0 +1,24 @@
+docs/README.md
+  s_1e0013c6395cf4::t_5d965055ba49b3 78-82
+docs/plans/operational-notebook.md
+  s_1e0013c6395cf4::t_c1215f9f3c3375 62-68
+  s_1e0013c6395cf4::t_e7a97cc6a4faa7 77-80
+docs/spec/design/operational-notebook/README.md
+  s_1e0013c6395cf4::t_f5761d9b55c583 176-180
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "11eb901642f559bdfa87c79ecb7260dd51f33e20",
+  "prompts": {},
+  "sessions": {
+    "s_1e0013c6395cf4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "777903ae-cbec-4540-b7ed-9d0acd6a8989",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

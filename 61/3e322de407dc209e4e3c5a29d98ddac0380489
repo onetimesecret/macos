@@ -1,0 +1,26 @@
+shell/Sources/CompanionKit/CommandPaletteDocument.swift
+  s_de5b1a0f619231::t_0b551baf9e5d4a 5,16-19,59-61,64
+  s_de5b1a0f619231::t_e26fae5b7e39b2 97-98
+  s_de5b1a0f619231::t_c5014924471388 6,38,48,65,69,106-108,111
+  s_de5b1a0f619231::t_6ba7c547ebc6dd 1-4,7-15,20-37,39-47,49-58,62-63,66-68,70-96,99-105,109-110,112-115
+shell/Tests/CompanionKitTests/CommandPaletteDocumentTests.swift
+  s_de5b1a0f619231::t_821a5538c01d98 34-36,45,88,94
+  s_de5b1a0f619231::t_5f0a6cc28cfac3 1-24,29-33,37,41-43,60-82,86,89-93,95-106,108-113,129-144
+  s_de5b1a0f619231::t_81c673e127867f 25-28,38-40,44,46-59,83-85,87,107,114-128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "613e322de407dc209e4e3c5a29d98ddac0380489",
+  "prompts": {},
+  "sessions": {
+    "s_de5b1a0f619231": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e873-5062-78d3-b870-03ccf4cc86ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

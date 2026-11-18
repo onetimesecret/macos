@@ -1,0 +1,30 @@
+shell/Sources/CompanionKit/EditStamps.swift
+  s_806e64271705a9::t_74dfe52aac7b85 108,112-119
+  s_806e64271705a9::t_35c9adfedde492 199,202,206
+  s_806e64271705a9::t_7fa4902d7b5345 216
+  s_806e64271705a9::t_0067f5dd8fc601 149
+  s_806e64271705a9::t_4da657e09e8d52 183
+  s_806e64271705a9::t_40306ebf0359e9 239
+  s_806e64271705a9::t_488c9a94f430da 226
+shell/Tests/CompanionKitTests/EditStampTests.swift
+  s_806e64271705a9::t_94ff679305c4ad 7
+  s_806e64271705a9::t_1120da0a3f4da3 118-120,130,136-138,144
+shell/Tests/CompanionKitTests/DocumentOpsTests.swift
+  s_806e64271705a9::t_b983dc06129469 200,205,209-210,213,215,217-218,222-226,229,231
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7af6f16c25620153df3504abbffc7605c9f95140",
+  "prompts": {},
+  "sessions": {
+    "s_806e64271705a9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8184f8f8-0688-4554-ad17-489816914099",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
