@@ -1,0 +1,34 @@
+shell/Tests/CompanionKitTests/NotebookP3Tests.swift
+  s_539575b4d79690::t_f8e4bcf4135e23 31-34,38-39
+  s_539575b4d79690::t_e80cf50dde8581 9-30,35-37,40-49,658
+shell/Sources/CompanionKit/MarkdownPreviewView.swift
+  s_539575b4d79690::t_324aaaa81338b5 135,141-142,181-182,212,227,247,267,418,423,428,508,512,523,535,600,670,714-717,762,773
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_539575b4d79690::t_f8e4bcf4135e23 2708-2712
+  s_539575b4d79690::t_1d2f3992cc8028 2703-2707,2714,3483-3489,5220,5349,6273,6477,6493
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_539575b4d79690::t_f8e4bcf4135e23 328
+  s_539575b4d79690::t_1b97edb0fdcc8c 288
+shell/Sources/CompanionKit/PageModel.swift
+  s_539575b4d79690::t_7abd3b50a86117 1283-1299
+shell/Sources/CompanionKit/WorkbookReference.swift
+  s_539575b4d79690::t_017cc598be66e7 18-27
+shell/Sources/CompanionKit/WorkbookReferenceControls.swift
+  s_539575b4d79690::t_5a830038b6a12e 367,372
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "cab684fbdf144f7193c2079d775a05ba0db35de9",
+  "prompts": {},
+  "sessions": {
+    "s_539575b4d79690": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f5be-176d-7972-9d40-91c6d732227f",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
