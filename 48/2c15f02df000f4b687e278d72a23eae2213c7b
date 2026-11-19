@@ -1,0 +1,20 @@
+docs/spec/design/operational-notebook/storage-investigation.md
+  s_0dfd17a7c52051::t_56c34d2e8541d8 1-33,35-39
+  s_0dfd17a7c52051::t_7a6e3e8b42874e 34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "482c15f02df000f4b687e278d72a23eae2213c7b",
+  "prompts": {},
+  "sessions": {
+    "s_0dfd17a7c52051": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f127-10dc-72f3-8001-d26b5fa69583",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
