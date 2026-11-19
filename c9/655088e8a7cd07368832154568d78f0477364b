@@ -1,0 +1,25 @@
+crates/core/src/workbook_reference.rs
+  s_539575b4d79690::t_3039a7481f6df7 26-34
+crates/ffi/include/companion_ffi.h
+  s_539575b4d79690::t_46a253b5b638ea 816-817
+crates/ffi/src/lib.rs
+  s_539575b4d79690::t_d2231e6389a02a 1542-1609
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_539575b4d79690::t_61bc4a4490497e 1413-1421
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c9655088e8a7cd07368832154568d78f0477364b",
+  "prompts": {},
+  "sessions": {
+    "s_539575b4d79690": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f5be-176d-7972-9d40-91c6d732227f",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
