@@ -1,0 +1,34 @@
+docs/mockups/sealed-content/human-feedback-2026-11-19.md
+  s_4a7aa8f2a38fc0::t_8ea599612ea8a2 23-26
+docs/adr/0072-a-notebook-link-borrows-a-locally-owned-credential.md
+  s_4a7aa8f2a38fc0::t_5c3f7b30291c55 21
+docs/adr/0068-a-notebook-is-a-markdown-file-that-links-to-sealed-values.md
+  s_4a7aa8f2a38fc0::t_5c3f7b30291c55 84-87,123,151-152
+docs/adr/0073-copying-a-notebook-link-transfers-its-reference.md
+  s_4a7aa8f2a38fc0::t_5c3f7b30291c55 25
+docs/qa/notebook-p3-prototype.md
+  s_4a7aa8f2a38fc0::t_7f8d1a38beb85e 112-114
+  s_4a7aa8f2a38fc0::t_818e42e55f4dcc 108-110
+  s_4a7aa8f2a38fc0::t_0694cf391f4ea8 31-33,69,86-90,96
+  s_4a7aa8f2a38fc0::t_d0f9e30198ac8a 8,65-68,70-82
+  s_4a7aa8f2a38fc0::t_f99eb386e7d555 84-85
+  s_4a7aa8f2a38fc0::t_beba65592244ba 83
+docs/qa/notebook-shared-reference-cases.md
+  s_4a7aa8f2a38fc0::t_9f4eb9782d384b 19,25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "623892fa6ace0e33ef095498c52c3ceb4a088271",
+  "prompts": {},
+  "sessions": {
+    "s_4a7aa8f2a38fc0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f515-e843-79b1-bae3-10f2cac9ff7f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
