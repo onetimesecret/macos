@@ -1,0 +1,49 @@
+shell/Tests/CompanionKitTests/MarkdownSealedAtomTests.swift
+  s_29c91b972f802d::t_69b9768a2103a7 28,67
+  s_21a15e5354f497::t_933016d2f42cec 143,179,225,249,262,284,299,467,478,502,543,592,603,618,638,684,719,752
+shell/Sources/CompanionKit/SettingsSections.swift
+  s_29c91b972f802d::t_5c1c648a7c8c1c 396-397
+shell/Tests/CompanionKitTests/MarkdownDialectSettingTests.swift
+  s_29c91b972f802d::t_65b4af23d23a90 30,35-36,97
+  s_21a15e5354f497::t_fdd962d2b5260f 72,116
+shell/Tests/CompanionKitTests/MarkdownBridgeTests.swift
+  s_29c91b972f802d::t_f4d82a12a7f8f2 134,179,191,227
+shell/Tests/CompanionKitTests/MarkdownPreviewCompositionTests.swift
+  s_29c91b972f802d::t_afa191027742e0 10
+  s_21a15e5354f497::t_3a1c9ddab9b45c 121,129,143
+shell/Tests/CompanionKitTests/MarkdownParserTests.swift
+  s_29c91b972f802d::t_fc8701f02eab2e 30
+  s_21a15e5354f497::t_2062585d45bf2f 79,125,159,200,217,243,258,399,420,439
+shell/Tests/CompanionKitTests/MarkdownIntegrationPerformanceTests.swift
+  s_29c91b972f802d::t_d1c9b0b12efe31 21
+shell/Tests/CompanionKitTests/PreviewComposerTests.swift
+  s_29c91b972f802d::t_70a14eebdcceab 6,51,65,163,203,434,485,520,558,732,747,793,821
+shell/Tests/CompanionKitTests/MarkdownPreviewRenderingTests.swift
+  s_21a15e5354f497::t_d10b149fbec332 151,165,190,212,234,246,261,298,702
+shell/Tests/CompanionKitTests/PageMarkdownPreviewTests.swift
+  s_21a15e5354f497::t_41404dd9f6253b 134,165,187
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a6d511ea004c9e38f54e6c0abe4d4fabe8c26903",
+  "prompts": {},
+  "sessions": {
+    "s_21a15e5354f497": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "agent-a489dd250a08ee05a",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_29c91b972f802d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d7ee18b1-a3b7-41ea-8305-a60b2b58d51d",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
