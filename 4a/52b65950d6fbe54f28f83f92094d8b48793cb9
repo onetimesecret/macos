@@ -1,0 +1,140 @@
+docs/README.md
+  s_889230ea2d96cb::t_f63510ac21a725 52
+shell/Sources/CompanionKit/WorkbookReference.swift
+  s_889230ea2d96cb::t_f63510ac21a725 31,77,225
+docs/spec/design/command-palette/README.md
+  s_889230ea2d96cb::t_f63510ac21a725 17,39,49
+shell/Sources/CompanionKit/Preview/DocumentPreviewProvider.swift
+  s_889230ea2d96cb::t_f63510ac21a725 1-67
+shell/Tests/CompanionKitTests/BundledKeymapTests.swift
+  s_889230ea2d96cb::t_f63510ac21a725 203-207,212,214-215
+shell/Tests/CompanionKitTests/CommandPaletteTests.swift
+  s_889230ea2d96cb::t_f63510ac21a725 32
+shell/Tests/CompanionKitTests/NotebookP3Tests.swift
+  s_889230ea2d96cb::t_f63510ac21a725 380,388,494,678,680,689,762,824
+  s_889230ea2d96cb::t_46b5752c809dc7 76
+shell/Tests/CompanionKitTests/PagePreviewSurfaceTests.swift
+  s_889230ea2d96cb::t_f63510ac21a725 7,79,82,93,97,108-109,113,123,132-134,136-137,141-143,158-161,170,190,216,241,254-255,278,302,304,315,324,339,353
+shell/Sources/CompanionKit/Preview/PlainPreviewRenderer.swift
+  s_889230ea2d96cb::t_f63510ac21a725 1-38
+shell/Tests/OnetimePadTests/CommandPaletteHelpTests.swift
+  s_889230ea2d96cb::t_f63510ac21a725 103
+shell/Tests/CompanionKitTests/MarkdownIntegrationPerformanceTests.swift
+  s_889230ea2d96cb::t_f63510ac21a725 21,26,53,57,64,76
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_889230ea2d96cb::t_f63510ac21a725 163,177-179,226,241,353-356
+shell/Sources/CompanionKit/WorkbookReferenceControls.swift
+  s_889230ea2d96cb::t_f63510ac21a725 25,42
+shell/Sources/CompanionKit/Preview/Markdown/PreviewComposer.swift
+  s_889230ea2d96cb::t_f63510ac21a725 1-552
+shell/Tests/CompanionKitTests/PagePreviewChoiceTests.swift
+  s_889230ea2d96cb::t_f63510ac21a725 49-50,53,55-56,59-60,74,79,81,89,100,105,116,122-123,140-141,146,149,160-161,164-166,177-178,185-190,209,223,230
+shell/Sources/CompanionKit/Keymap/CommandID.swift
+  s_889230ea2d96cb::t_f63510ac21a725 88-90
+shell/Sources/OnetimePad/MainMenuController.swift
+  s_889230ea2d96cb::t_f63510ac21a725 14,213-216,218,220-221,280
+shell/Sources/CompanionKit/Preview/DocumentPreviewView.swift
+  s_889230ea2d96cb::t_f63510ac21a725 1-21,23-135,137-141,144-181,184-212,214-227,229-247,249-267,269-302,307-421,423-426,428-509,511-513,515-516,556-575,577-756,761-804,806-815,817-829,832-864
+  s_889230ea2d96cb::t_28b348a5a4ddbc 22,136,142-143,182-183,213,228,248,268,303-306,422,427,510,514,517-555,576,757-760,805,816,830-831
+docs/adr/0074-one-preview-command-serves-every-format-through-a-provider-for-each.md
+  s_889230ea2d96cb::t_f63510ac21a725 1-101
+shell/Sources/CompanionKit/Preview/PreviewImageLoader.swift
+  s_889230ea2d96cb::t_f63510ac21a725 1-292
+shell/Tests/CompanionKitTests/PreviewImageControlsTests.swift
+  s_889230ea2d96cb::t_f63510ac21a725 28,47,66,68,163,387-389,769-770,984
+shell/Tests/CompanionKitTests/MarkdownDialectSettingTests.swift
+  s_889230ea2d96cb::t_f63510ac21a725 30,35-36,47,70-72,75,89,97,116
+shell/Sources/CompanionKit/Preview/Markdown/MarkdownParser.swift
+  s_889230ea2d96cb::t_f63510ac21a725 1-120
+shell/Tests/CompanionKitTests/MarkdownBridgeTests.swift
+  s_889230ea2d96cb::t_f63510ac21a725 134,167,179,182,191,211,216,218,220,222,227-228,234,237
+CHANGELOG.md
+  s_889230ea2d96cb::t_f63510ac21a725 131-141
+shell/Sources/CompanionKit/Preview/Markdown/MarkdownPreviewRenderer.swift
+  s_889230ea2d96cb::t_f63510ac21a725 1-882
+shell/Sources/CompanionKit/SettingsSections.swift
+  s_889230ea2d96cb::t_f63510ac21a725 396-397
+shell/Tests/CompanionKitTests/PreviewProviderTests.swift
+  s_889230ea2d96cb::t_f63510ac21a725 1-397
+shell/Tests/CompanionKitTests/SealedNameFieldTests.swift
+  s_889230ea2d96cb::t_f63510ac21a725 84-86
+shell/Sources/CompanionKit/CommandPalette.swift
+  s_889230ea2d96cb::t_f63510ac21a725 53,106-107
+shell/Sources/CompanionKit/Preview/Markdown/MarkdownPreviewProvider.swift
+  s_889230ea2d96cb::t_f63510ac21a725 1-13
+shell/Tests/CompanionKitTests/FileMarkdownPreviewTests.swift
+  s_889230ea2d96cb::t_f63510ac21a725 72,74,83,99,102-103,105,113-114,116-117,119,121,128,130,150,152,158,166,168
+shell/Tests/OnetimePadTests/ViewMenuTests.swift
+  s_889230ea2d96cb::t_f63510ac21a725 8,46,56,73
+shell/OnetimePad-Info.plist
+  s_889230ea2d96cb::t_f63510ac21a725 108
+docs/law/0001-sealed-object.md
+  s_889230ea2d96cb::t_f63510ac21a725 53,459
+shell/Tests/CompanionKitTests/MarkdownDeferredRenderingTests.swift
+  s_889230ea2d96cb::t_f63510ac21a725 10,22,30,43,47-48,52,54,67,70,73,78-79,85,87,93,106,108,110,120,131-132,139-140,142,152,154,161,173,176,182,185,187,194,199,201,204,206,208,221-222,229-230,256
+shell/Tests/CompanionKitTests/MarkdownPreviewRenderingTests.swift
+  s_889230ea2d96cb::t_f63510ac21a725 9,151,155,165,167,190,194,212,217,234,237,246,249,261,265,298,306,336,384,430,509,518,645,649,658,669,672,686,702,704,709,732,735,738,779,785,812,825,856,863,885,891,922,929,959,979,1004,1022,1042,1054,1056,1059,1062,1067,1069,1074,1077,1080
+shell/Sources/CompanionKit/Preview/Markdown/HTMLTokenizer.swift
+  s_889230ea2d96cb::t_f63510ac21a725 1-479
+shell/Sources/CompanionKit/Preview/ProvidedPreviewView.swift
+  s_889230ea2d96cb::t_f63510ac21a725 1-67
+docs/development/document-previews.md
+  s_889230ea2d96cb::t_f63510ac21a725 1-120
+shell/Sources/CompanionKit/Preview/Markdown/HTMLEntities.swift
+  s_889230ea2d96cb::t_f63510ac21a725 1-52
+shell/Sources/CompanionKit/Preview/PagePreviewView.swift
+  s_889230ea2d96cb::t_f63510ac21a725 1-354
+shell/Sources/CompanionKit/PageSurface.swift
+  s_889230ea2d96cb::t_f63510ac21a725 73,76,80,112-119,123,175,183-184
+shell/Tests/CompanionKitTests/PageMarkdownPreviewTests.swift
+  s_889230ea2d96cb::t_f63510ac21a725 67,109-110,116,118-119,128,134,165,183,187,198,222,225-226,247,279,437,462,464,472,480,492,507,521,539,559,564,566,570,572,592,594,600,631,634,655,659-660,677,679,685,687,693,712,717,720,729-731,733,735,737-740,797,832,908,1090,1153
+shell/Sources/CompanionKit/SealedNotePopover.swift
+  s_889230ea2d96cb::t_f63510ac21a725 284,286
+shell/Tests/CompanionKitTests/CodeDirectionTests.swift
+  s_889230ea2d96cb::t_f63510ac21a725 198
+shell/Tests/CompanionKitTests/MarkdownPreviewCompositionTests.swift
+  s_889230ea2d96cb::t_f63510ac21a725 10-11,112,121,129,133,143,147,217,273,282,284,298,312,403,413,415,440,442
+shell/Sources/CompanionKit/PageModel.swift
+  s_889230ea2d96cb::t_f63510ac21a725 574-577,579,883,888,893-900,904-928,936-941,944-947,949,968,971-972,974-975,980,984-987,1231,1233-1237,1239-1240,1764,3716,5753,7972,8024,8030,8035-8044
+  s_889230ea2d96cb::t_51121e0cc0724d 8045
+shell/Sources/CompanionKit/ProjectWorkspaceView.swift
+  s_889230ea2d96cb::t_f63510ac21a725 112-113
+shell/Tests/CompanionKitTests/MarkdownParserTests.swift
+  s_889230ea2d96cb::t_f63510ac21a725 30,52,79,125,159,200,217,243,258,342,399,420,439
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_889230ea2d96cb::t_f63510ac21a725 714-715,721,724,830,836,841,857,860,866,874,881,883-885,1807,1819-1821
+shell/Sources/CompanionKit/Preview/PreviewImageControls.swift
+  s_889230ea2d96cb::t_f63510ac21a725 1-521
+shell/Sources/CompanionKit/Preview/WorkbookControls.swift
+  s_889230ea2d96cb::t_f63510ac21a725 1-218
+shell/Sources/CompanionKit/Preview/Markdown/MarkdownDocument.swift
+  s_889230ea2d96cb::t_f63510ac21a725 1-49
+shell/Tests/CompanionKitTests/DocumentChromeTests.swift
+  s_889230ea2d96cb::t_f63510ac21a725 135,140
+docs/adr/0075-a-preview-renders-through-an-existing-library-and-the-app-writes-the-integration.md
+  s_889230ea2d96cb::t_f63510ac21a725 1-94
+shell/Tests/CompanionKitTests/MarkdownSealedAtomTests.swift
+  s_889230ea2d96cb::t_f63510ac21a725 28,67,72,143,179,225,249,262,284,299,432,434,467,478,502,543,592,603,618,638,684,719,752
+shell/Sources/CompanionKit/Keymap/KeymapRegistry.swift
+  s_889230ea2d96cb::t_f63510ac21a725 101-102
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  s_889230ea2d96cb::t_f63510ac21a725 289,616,827,833-834,847,1038-1039,1072,1092,1115
+shell/Tests/CompanionKitTests/PreviewComposerTests.swift
+  s_889230ea2d96cb::t_f63510ac21a725 6,51,65,163,203,434,485,520,558,732,747,793,821
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4a52b65950d6fbe54f28f83f92094d8b48793cb9",
+  "prompts": {},
+  "sessions": {
+    "s_889230ea2d96cb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f5f5-1347-7e10-bcde-4f43942ca7f7",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
