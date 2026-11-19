@@ -1,0 +1,21 @@
+docs/qa/notebook-p3-prototype.md
+  s_8b3c05fd89ba58::t_d4e9ca7bfd7922 68-69,73,77
+shell/Tests/CompanionKitTests/NotebookP3Tests.swift
+  s_8b3c05fd89ba58::t_d4e9ca7bfd7922 117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6c94ee36356c209e012bf68c91d8704965e4fe79",
+  "prompts": {},
+  "sessions": {
+    "s_8b3c05fd89ba58": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2f2-978c-7e30-ae3b-7523a3db66eb",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
