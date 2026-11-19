@@ -1,0 +1,64 @@
+shell/Sources/CompanionKit/MarkdownPreviewView.swift
+  s_3a6dcaf10a712a::t_22fe34a0506972 707-708,764,777,888-914,920-932,937-961,963,965-978,980-982,984,1008-1012,1021-1024
+  s_3a6dcaf10a712a::t_b55bc1301fce37 883,915-919,979
+  s_3a6dcaf10a712a::t_44774957d56232 933-936,962,964
+  s_3a6dcaf10a712a::t_93b89ac9231ee9 1186,1191
+scripts/verify-vendored-comrak.py
+  s_3a6dcaf10a712a::t_44774957d56232 232
+  s_3a6dcaf10a712a::t_a89f3acb5f08ec 28
+crates/markdown/src/source.rs
+  s_3a6dcaf10a712a::t_5c0f32bba910b5 29-30,80-81,116,119,124,138-140,152-171
+  s_3a6dcaf10a712a::t_966cda4878a62b 172-173
+crates/markdown/src/tests/profile.rs
+  s_3a6dcaf10a712a::t_5c0f32bba910b5 60
+shell/Sources/CompanionKit/MarkdownDocument.swift
+  s_3a6dcaf10a712a::t_22fe34a0506972 9-17
+crates/markdown/src/tests/json.rs
+  s_3a6dcaf10a712a::t_5c0f32bba910b5 28
+crates/markdown/patches/comrak-0.57.0-vendor.json
+  s_3a6dcaf10a712a::t_8846bef1694726 10-11,31
+  s_3a6dcaf10a712a::t_5a6dad36088d1b 35
+crates/markdown/src/walker.rs
+  s_3a6dcaf10a712a::t_5c0f32bba910b5 8,18,35,113,147-149,209,300,304,306,365,460,462-471,494-499,504,507,534-563,711
+crates/markdown/src/document.rs
+  s_3a6dcaf10a712a::t_5c0f32bba910b5 25-39
+crates/markdown/patches/comrak-0.57.0-inline-code-offsets.patch
+  s_3a6dcaf10a712a::t_8846bef1694726 1-40
+  s_3a6dcaf10a712a::t_8ac6176981d560 41-43
+crates/markdown/patches/README.md
+  s_3a6dcaf10a712a::t_8846bef1694726 15-17,30
+  s_3a6dcaf10a712a::t_e9cbfab0762970 44
+shell/Sources/CompanionKit/PagePreviewView.swift
+  s_3a6dcaf10a712a::t_8560a3282e8850 42-43,131-132,182-186,196,204-217
+crates/ffi/src/lib.rs
+  s_3a6dcaf10a712a::t_44774957d56232 4856-4867
+crates/markdown/src/lib.rs
+  s_3a6dcaf10a712a::t_5c0f32bba910b5 127
+shell/Tests/CompanionKitTests/PageMarkdownPreviewTests.swift
+  s_3a6dcaf10a712a::t_77bfa57195c3b4 484-527,558-588
+  s_3a6dcaf10a712a::t_878d698269c4a4 528-557
+shell/Sources/CompanionKit/WorkbookControls.swift
+  s_3a6dcaf10a712a::t_b55bc1301fce37 4-5,120,130,134,150-152,155-156,171
+crates/markdown/src/tests/parser.rs
+  s_3a6dcaf10a712a::t_f3e59b376fffeb 849-879
+vendor/comrak/src/nodes.rs
+  s_3a6dcaf10a712a::t_b83932dde050de 864-869
+vendor/comrak/src/parser/inlines.rs
+  s_3a6dcaf10a712a::t_bcc2491c82f214 516,528-534
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "412df1b229214a40fab30c10c04f256956fd1940",
+  "prompts": {},
+  "sessions": {
+    "s_3a6dcaf10a712a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f0a8-d589-7b43-bda7-987c1c970c70",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

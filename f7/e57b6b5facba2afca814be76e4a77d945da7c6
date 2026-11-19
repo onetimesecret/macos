@@ -1,0 +1,27 @@
+tools/content-tagging/README.md
+  s_58986b24abb259::t_feaf77056847c2 47-82
+tools/content-tagging/Package.swift
+  s_58986b24abb259::t_738216a85a166a 14
+tools/content-tagging/Sources/ContentTagging/Report.swift
+  s_58986b24abb259::t_738216a85a166a 55-64
+tools/content-tagging/Fixtures/fresh-rules.json
+  s_58986b24abb259::t_c8ec69339411ed 1-936
+tools/content-tagging/Sources/ContentTagging/CLI.swift
+  s_58986b24abb259::t_738216a85a166a 17,36,43-45,69,75,81-86
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f7e57b6b5facba2afca814be76e4a77d945da7c6",
+  "prompts": {},
+  "sessions": {
+    "s_58986b24abb259": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2c9-c629-72c1-a224-725d9b6a62fd",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

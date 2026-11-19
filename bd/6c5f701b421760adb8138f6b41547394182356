@@ -1,0 +1,22 @@
+scripts/pasteboard-types.sh
+  s_1e0013c6395cf4::t_67aae2494ce645 54-55
+  s_1e0013c6395cf4::t_3cc16a71896bd1 4-6
+docs/spec/design/operational-notebook/clipboard-provenance.md
+  s_1e0013c6395cf4::t_2934d6ce43c806 105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "bd6c5f701b421760adb8138f6b41547394182356",
+  "prompts": {},
+  "sessions": {
+    "s_1e0013c6395cf4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "777903ae-cbec-4540-b7ed-9d0acd6a8989",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

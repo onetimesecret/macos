@@ -1,0 +1,36 @@
+crates/ffi/src/lib.rs
+  s_1e0013c6395cf4::t_6dfa7df6b4c321 9674
+  s_1e0013c6395cf4::t_8301e4062a838d 9675
+  s_1e0013c6395cf4::t_a46b6d3d6e6b6e 2487-2489
+  s_1e0013c6395cf4::t_afa9703dacd1a9 2461-2486,2490-2501
+  s_1e0013c6395cf4::t_794c4cff785453 5708-5738
+  s_1e0013c6395cf4::t_36e8384569e8f0 5707,9676-9678
+shell/Tests/CompanionKitTests/CoreContractTests.swift
+  s_1e0013c6395cf4::t_385c516f8ed932 218-243
+crates/ffi/include/companion_ffi.h
+  s_1e0013c6395cf4::t_395c077d193725 745-758
+crates/core/src/sheet.rs
+  s_1e0013c6395cf4::t_cb65088209d993 684-690
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_1e0013c6395cf4::t_8ff38e373e9a0e 717-733
+  s_1e0013c6395cf4::t_6addac0e2e40fa 1107-1119
+crates/core/src/blocks.rs
+  s_1e0013c6395cf4::t_222a0c9378b1dc 231-273
+  s_1e0013c6395cf4::t_82e9537f7d2a29 638-701
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "15e8b59a42bc75a8e7529f7b1843cfc1dd435e2d",
+  "prompts": {},
+  "sessions": {
+    "s_1e0013c6395cf4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "777903ae-cbec-4540-b7ed-9d0acd6a8989",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

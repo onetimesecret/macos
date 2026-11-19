@@ -1,0 +1,29 @@
+shell/Tests/CompanionKitTests/CodeDirectionTests.swift
+  s_3a6dcaf10a712a::t_76831e5b8e95c2 92,98-102,107-111,145,147-181,185,188
+  s_3a6dcaf10a712a::t_f37cb476d45219 6-7,15,47,146,182-184,186-187
+  s_58986b24abb259::t_46ac545ba7d402 189
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "63f4cbb01467a6b01fb9564e876b9676d7b9237c",
+  "prompts": {},
+  "sessions": {
+    "s_3a6dcaf10a712a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f0a8-d589-7b43-bda7-987c1c970c70",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_58986b24abb259": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2c9-c629-72c1-a224-725d9b6a62fd",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+shell/Sources/CompanionKit/PageSurface.swift
+  s_58986b24abb259::t_738216a85a166a 122,125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e5b364a9a84cea6b629fb064b3db5267c95c86be",
+  "prompts": {},
+  "sessions": {
+    "s_58986b24abb259": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2c9-c629-72c1-a224-725d9b6a62fd",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

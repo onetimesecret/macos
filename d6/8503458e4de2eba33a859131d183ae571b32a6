@@ -1,0 +1,39 @@
+crates/ffi/src/lib.rs
+  s_3a6dcaf10a712a::t_a5b3d66eda5b3f 1189-1194,1196-1206,1208-1223,1225-1228,1230-1235,1237-1243,1245-1250,1259-1271,1276-1279
+  s_3a6dcaf10a712a::t_6f92bd5979c12c 1183-1188,1195,1207,1224,1229,1236,1244,1251-1258,1272-1275,1280-1281,4108,4114-4116
+crates/ffi/include/companion_ffi.h
+  s_3a6dcaf10a712a::t_78616172db66eb 621-625
+  s_3a6dcaf10a712a::t_c170eb05fd814e 626
+crates/core/src/store.rs
+  s_3a6dcaf10a712a::t_7d1c8ee406c954 800,802,816,892,1029-1030,1034,1795-1798
+  s_3a6dcaf10a712a::t_a5b3d66eda5b3f 850-852,1031-1033,1799-1804
+  s_3a6dcaf10a712a::t_76973f6d6beffb 1035,1794
+crates/core/src/note.rs
+  s_3a6dcaf10a712a::t_a5b3d66eda5b3f 261-264,834-840
+  s_3a6dcaf10a712a::t_4f7251c71a7b0d 246,260
+crates/core/src/ink.rs
+  s_3a6dcaf10a712a::t_a5b3d66eda5b3f 11,19-20,29,73,81-83,103,146
+crates/core/src/files.rs
+  s_3a6dcaf10a712a::t_7971d373553b51 762,764,779
+crates/core/src/document.rs
+  s_3a6dcaf10a712a::t_71115ace86f2db 2102-2109,2117,2124-2125,2129-2132
+  s_3a6dcaf10a712a::t_8dd2a637408e6f 77,79,81,84-85,90,93-95,430-432,469-471,479,582-587,595-599,1406-1408,1444,1447,2099
+  s_3a6dcaf10a712a::t_a5b3d66eda5b3f 86-89,433-457,472-478,588-594,674-686,1405,1435-1442,2110-2116,2118-2123,2126-2128
+  s_3a6dcaf10a712a::t_a8ff93dca0b1cb 2100-2101
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d68503458e4de2eba33a859131d183ae571b32a6",
+  "prompts": {},
+  "sessions": {
+    "s_3a6dcaf10a712a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f0a8-d589-7b43-bda7-987c1c970c70",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

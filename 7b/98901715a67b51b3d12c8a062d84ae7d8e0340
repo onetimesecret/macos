@@ -1,0 +1,101 @@
+tools/content-tagging/Fixtures/rules.json
+  s_0dfd17a7c52051::t_94d6d326f1132d 1-810
+tools/content-tagging/Package.swift
+  s_0dfd17a7c52051::t_b6c3cf495c2d4d 12
+  s_0dfd17a7c52051::t_4f41a497b60380 1-11,13-18
+tools/content-tagging/Tests/ContentTaggingTests/EvaluationTests.swift
+  s_0dfd17a7c52051::t_3d73ecbce7e346 1,59-60
+  s_0dfd17a7c52051::t_b0c5b912890e2e 21-35
+  s_0dfd17a7c52051::t_94d6d326f1132d 91-97
+  s_0dfd17a7c52051::t_0d05b4c20291de 50
+  s_0dfd17a7c52051::t_964436ed6aab51 2-4,36-49,51-58,61-83,90,98-99
+  s_0dfd17a7c52051::t_69982ae4d3c122 5-20
+  s_0dfd17a7c52051::t_454c3359fe5bd3 84-89
+tools/content-tagging/Sources/ContentTagging/Report.swift
+  s_0dfd17a7c52051::t_aa1152a6ae402d 1-3,8-14,24,27,29,39,45-65,68-70,77-78,81,88-96,105,127-129,142-152,154,173-177,179,182-183,185-186,189-190,193,202-216,218-222,225-232,234-238,240-249,253-260,262-268,270-291
+  s_0dfd17a7c52051::t_3c056535557c54 41-44
+  s_0dfd17a7c52051::t_454eb11f80f649 117,138-141,180
+  s_0dfd17a7c52051::t_0f02136330ecc0 4-7,15-23,40,106-116,118-126,130-137,196-200
+  s_0dfd17a7c52051::t_14721cb96b5b18 25-26,28,30-38,66-67,71-76,79-80,82-87,97-104,153,155-172,178,181,184,187-188,191-192,194-195,201,217,223-224,233,239,250-252,261,269
+tools/content-tagging/Fixtures/fixtures.json
+  s_0dfd17a7c52051::t_4ab99faf19e81d 33-36,43-46,53-56,63-66,129-132,139-142,149-152,159-162,169-172,179-182,189-192,199-202,357-360,367-370
+  s_0dfd17a7c52051::t_c8624da778fe48 101,108,115,122,377,384,391
+  s_0dfd17a7c52051::t_e60d1fd8c69d94 1-32,37-42,47-52,57-62,67-100,102-107,109-114,116-121,123-128,133-138,143-148,153-158,163-168,173-178,183-188,193-198,203-356,361-366,371-376,378-383,385-390,392-444
+tools/content-tagging/Sources/ContentTagging/Evaluation.swift
+  s_0dfd17a7c52051::t_3d73ecbce7e346 24,76-87,89,91-94,128,147-158
+  s_0dfd17a7c52051::t_0d05b4c20291de 27-28,41,88,90
+  s_0dfd17a7c52051::t_4f41a497b60380 1-23,25-26,29-33,43,48-50,54-75,95-127,129-146,159-195
+  s_0dfd17a7c52051::t_c045ccdcdf1cb6 34-36,38-40
+  s_0dfd17a7c52051::t_a476a081992ed4 42
+  s_0dfd17a7c52051::t_daf6c68ff670a0 44-47
+  s_0dfd17a7c52051::t_43cbc97d401f3a 51-53
+  s_246b1fc6cc7157::t_82377a0b79e610 37
+tools/content-tagging/Sources/ContentTagging/AppleTagger.swift
+  s_0dfd17a7c52051::t_3d73ecbce7e346 28
+  s_0dfd17a7c52051::t_4f41a497b60380 1-27,29-83
+tools/content-tagging/Sources/ContentTagging/Rules.swift
+  s_0dfd17a7c52051::t_4852a5c1c6a013 134-144,212-213,217-219,221,223-233
+  s_0dfd17a7c52051::t_7654ba910d0ca4 1-21,24-133,145-152,155-160,163-211,214-216,220,222,234-254
+  s_0dfd17a7c52051::t_b7f621c9bb703b 22-23,153-154,161-162
+tools/content-tagging/try-content-tagging.command
+  s_0dfd17a7c52051::t_3c056535557c54 1-6
+tools/content-tagging/README.md
+  s_0dfd17a7c52051::t_ac4a3c854a95de 29,35,39,41-43
+  s_0dfd17a7c52051::t_aa1152a6ae402d 1-2,4,57-58,60,62-63
+  s_0dfd17a7c52051::t_e0c1db8a32572a 48,55-56,61,64,66,69
+  s_0dfd17a7c52051::t_a097add01d389a 70,72-74,76-79,81-91
+  s_0dfd17a7c52051::t_2139e2af78e8ff 67-68,80
+  s_0dfd17a7c52051::t_3747dc114c8f6d 47,53
+  s_0dfd17a7c52051::t_95e631dc9e9d8e 5-12
+  s_0dfd17a7c52051::t_b64c8661e489b4 27
+  s_0dfd17a7c52051::t_a6ac9729dd76f3 49-52,54
+  s_0dfd17a7c52051::t_c00f8e0b7882f3 3,15,21,23-24,30-34,36-38,40,44-46,59,65,71,75,92
+  s_0dfd17a7c52051::t_69982ae4d3c122 25-26,28
+  s_0dfd17a7c52051::t_3c056535557c54 13-14,16-20,22
+tools/content-tagging/Sources/ContentTagging/LabelCache.swift
+  s_0dfd17a7c52051::t_0d05b4c20291de 4-14,35-38,45-46
+  s_0dfd17a7c52051::t_b64c8661e489b4 15,21-25,27-34,40,49-53,55-60
+  s_0dfd17a7c52051::t_cd89c1a8e501f2 1-3,16-20,26,39,41-44,47-48,54,61-62
+tools/content-tagging/Sources/ContentTagging/CLI.swift
+  s_0dfd17a7c52051::t_aa1152a6ae402d 1-17,19-35,37-41,43-63,65-73,80-98,149,151,156,164-167,169,180-189,194-207
+  s_0dfd17a7c52051::t_3c056535557c54 18,36,42,64,76,78-79,99,102-103,106-111,113-118,122-123,125,130,133-135,140-146,148,150,154-155
+  s_0dfd17a7c52051::t_15f892da8ab3f5 119-120,126-129
+  s_0dfd17a7c52051::t_b64c8661e489b4 104-105,137,152
+  s_0dfd17a7c52051::t_2a991ccc7f350f 112,121,131-132,136,138
+  s_0dfd17a7c52051::t_cd89c1a8e501f2 75,77,100,139,147,153,168,170-171,173-179,191-193
+  s_0dfd17a7c52051::t_0f02136330ecc0 101,124,157-163,190
+  s_0dfd17a7c52051::t_0d05b4c20291de 172
+  s_0dfd17a7c52051::t_d75a82b8e9519c 74
+tools/content-tagging/Sources/ContentTagging/EntityConfidence.swift
+  s_0dfd17a7c52051::t_ca42209cbf1111 43-46
+  s_0dfd17a7c52051::t_8c8fab861e1985 1-42,47-56
+tools/content-tagging/Tests/ContentTaggingTests/EntityConfidenceTests.swift
+  s_0dfd17a7c52051::t_a0a6505b8ae652 1-13
+tools/content-tagging/Sources/ContentTagging/EntityExamples.swift
+  s_0dfd17a7c52051::t_b64c8661e489b4 3-13,15-19
+  s_0dfd17a7c52051::t_0e1acb76220628 1-2,14,20-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7b98901715a67b51b3d12c8a062d84ae7d8e0340",
+  "prompts": {},
+  "sessions": {
+    "s_0dfd17a7c52051": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f127-10dc-72f3-8001-d26b5fa69583",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_246b1fc6cc7157": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f262-8e9f-7d41-82e4-b33cdb3acf06",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

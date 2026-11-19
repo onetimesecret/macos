@@ -1,0 +1,22 @@
+tools/content-tagging/Sources/ContentTagging/CLI.swift
+  s_0dfd17a7c52051::t_46e7bbad2bd6d7 69
+tools/content-tagging/README.md
+  s_0dfd17a7c52051::t_1361547fd1fceb 27,79
+  s_0dfd17a7c52051::t_457a704b5d9588 63,69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "74af44de530fc50b272230b99a76f90f68ee1998",
+  "prompts": {},
+  "sessions": {
+    "s_0dfd17a7c52051": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f127-10dc-72f3-8001-d26b5fa69583",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

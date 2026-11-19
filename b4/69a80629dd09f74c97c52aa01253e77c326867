@@ -1,0 +1,20 @@
+shell/Tests/CompanionKitTests/ProjectWorkspaceTests.swift
+  s_939adc4fbbb90c::t_4dcd201c0d724f 103-104,106-108,162,168,177,182
+  s_939adc4fbbb90c::t_5cd9f57e27997f 105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b469a80629dd09f74c97c52aa01253e77c326867",
+  "prompts": {},
+  "sessions": {
+    "s_939adc4fbbb90c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e7c3-9600-7ef3-8c40-2801bac2f2cc",
+        "model": "gpt-daybreak-blue-latest"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
