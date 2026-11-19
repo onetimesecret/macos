@@ -1,0 +1,32 @@
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_82539fe1b81ee0::t_10ec18e4d41c65 1984-1988
+shell/Sources/CompanionKit/MinimapGeometry.swift
+  s_82539fe1b81ee0::t_10ec18e4d41c65 11
+shell/Tests/CompanionKitTests/WrapTests.swift
+  s_82539fe1b81ee0::t_10ec18e4d41c65 328,335,339-343
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_82539fe1b81ee0::t_10ec18e4d41c65 166
+shell/Sources/CompanionKit/EditorMinimap.swift
+  s_82539fe1b81ee0::t_10ec18e4d41c65 315-316,326-329,334-342,351-357,416,429-430,472,513-514,516-518,525-527,567,571
+shell/Tests/CompanionKitTests/EditorMinimapTests.swift
+  s_82539fe1b81ee0::t_10ec18e4d41c65 25,322,324
+  s_82539fe1b81ee0::t_f4abec41b91734 116-131
+shell/Sources/CompanionKit/PageModel.swift
+  s_82539fe1b81ee0::t_10ec18e4d41c65 1642
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "631a8a0e53ced420ad4a03443d2c08047f878c49",
+  "prompts": {},
+  "sessions": {
+    "s_82539fe1b81ee0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e7f5-6c9b-7b11-a9e9-3e043fb0a469",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+shell/Tests/CompanionKitTests/NotebookP3Tests.swift
+  s_4a7aa8f2a38fc0::t_4a0ddae14b27b8 422-446
+shell/Sources/CompanionKit/WorkbookReferenceControls.swift
+  s_4a7aa8f2a38fc0::t_e4d31c055dd110 399-406
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a1f3097d5325507436e45dbc49b6edcb66d42e41",
+  "prompts": {},
+  "sessions": {
+    "s_4a7aa8f2a38fc0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f515-e843-79b1-bae3-10f2cac9ff7f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

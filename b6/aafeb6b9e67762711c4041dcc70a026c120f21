@@ -1,0 +1,21 @@
+shell/Tests/CompanionKitTests/PreviewRenderingScopeTests.swift
+  s_1e0013c6395cf4::t_2699a957c8df1e 1-252
+shell/Tests/CompanionKitTests/PageMarkdownPreviewTests.swift
+  s_1e0013c6395cf4::t_2dfaeffd204c60 1-925
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b6aafeb6b9e67762711c4041dcc70a026c120f21",
+  "prompts": {},
+  "sessions": {
+    "s_1e0013c6395cf4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "777903ae-cbec-4540-b7ed-9d0acd6a8989",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

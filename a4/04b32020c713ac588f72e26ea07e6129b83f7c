@@ -1,0 +1,60 @@
+docs/mockups/operational-notebook/working-page.html
+  s_1e0013c6395cf4::t_ec10f61e4c5606 142
+  s_1e0013c6395cf4::t_f8dbf5f5faba0d 193-199,203,205-206
+  s_1e0013c6395cf4::t_2fe9922cbe8bae 76,78
+  s_1e0013c6395cf4::t_c7533fd95b0e70 488
+  s_1e0013c6395cf4::t_cef01d32e4ab17 538
+  s_1e0013c6395cf4::t_8b2f6b358e2746 551
+  s_1e0013c6395cf4::t_cfc7f7db934427 559
+  s_1e0013c6395cf4::t_6975f89b7c832a 576
+  s_1e0013c6395cf4::t_31f7240dafb7e4 258
+  s_1e0013c6395cf4::t_c30cc3ca0c3ba1 769-771
+  s_1e0013c6395cf4::t_fd8791396df110 98,100
+  s_1e0013c6395cf4::t_ae5b6a911d1ed2 439-440,445-449,453
+  s_1e0013c6395cf4::t_5345e5ff0e2deb 79
+  s_1e0013c6395cf4::t_a074a44ec1d8f3 703-708
+  s_1e0013c6395cf4::t_4c2e74e2f48a5b 162
+  s_1e0013c6395cf4::t_a280c087bf0d65 500
+  s_1e0013c6395cf4::t_a625e9aca8d285 670
+  s_1e0013c6395cf4::t_4b9eb0da1b9bbb 584
+  s_1e0013c6395cf4::t_838c008c6f14ae 118-119
+  s_1e0013c6395cf4::t_364013b2efd20f 1-47,49-75,77,80-97,99,101-112,114-117,120-141,143,145-161,163-192,200-202,204,207-257,259-263,265-283,285-438,441-444,450-452,454-487,489-499,501-511,514-537,539,541,543-550,552-558,560-562,564,566-575,577-582,585,587-648,650-653,655-669,671-684,689,691-702,709-729,734-768,772-777
+  s_1e0013c6395cf4::t_b7ba225ae3f993 563
+  s_1e0013c6395cf4::t_d243e4e5e86aac 512-513
+  s_1e0013c6395cf4::t_e67a5ec6c6d02e 586
+  s_1e0013c6395cf4::t_0b384d0b9b0a94 113
+  s_1e0013c6395cf4::t_ee89eced3499d5 48
+  s_1e0013c6395cf4::t_0f819cc19db1c1 654
+  s_1e0013c6395cf4::t_56f0a22c3f602d 540
+  s_1e0013c6395cf4::t_8e77ad95f54958 565
+  s_1e0013c6395cf4::t_e9d788d4766e72 690
+  s_1e0013c6395cf4::t_be0188b5d7dc4c 685-688
+  s_1e0013c6395cf4::t_b93624d3e56be4 144
+  s_1e0013c6395cf4::t_c7b2191ec08ac7 730-733
+  s_1e0013c6395cf4::t_63e81c7ac7bd06 583
+  s_1e0013c6395cf4::t_ed4e12cd9c85d5 542
+  s_1e0013c6395cf4::t_45c98a3a030847 264
+  s_1e0013c6395cf4::t_524213f11479b3 649
+  s_1e0013c6395cf4::t_e87e52f54be3d6 284
+docs/mockups/operational-notebook/README.md
+  s_1e0013c6395cf4::t_c20c4defdc3d68 58
+  s_1e0013c6395cf4::t_bf7bfff3e176d2 1-57,59-109
+docs/mockups/operational-notebook/observations.md
+  s_1e0013c6395cf4::t_ca535c8d7e00f9 1-58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a404b32020c713ac588f72e26ea07e6129b83f7c",
+  "prompts": {},
+  "sessions": {
+    "s_1e0013c6395cf4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "777903ae-cbec-4540-b7ed-9d0acd6a8989",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

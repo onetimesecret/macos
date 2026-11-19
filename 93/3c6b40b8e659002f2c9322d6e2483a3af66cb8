@@ -1,0 +1,24 @@
+docs/README.md
+  s_29c91b972f802d::t_1cd3f6d5f590e3 52
+docs/development/document-previews.md
+  s_29c91b972f802d::t_41b596d252e052 30-31
+  s_29c91b972f802d::t_a4b1d06a115a5e 69-72
+  s_29c91b972f802d::t_d1dac30b464f55 1-16,18-29,32-68,73-91
+  s_29c91b972f802d::t_5dbef378f65927 17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "933c6b40b8e659002f2c9322d6e2483a3af66cb8",
+  "prompts": {},
+  "sessions": {
+    "s_29c91b972f802d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d7ee18b1-a3b7-41ea-8305-a60b2b58d51d",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+docs/qa/notebook-shared-reference-cases.md
+  s_8b3c05fd89ba58::t_b1f7869df83548 19
+docs/adr/0072-a-notebook-link-borrows-a-locally-owned-credential.md
+  s_8b3c05fd89ba58::t_b1f7869df83548 11-12
+docs/spec/design/operational-notebook/transition.md
+  s_8b3c05fd89ba58::t_b1f7869df83548 118-120
+docs/adr/0073-copying-a-notebook-link-transfers-its-reference.md
+  s_8b3c05fd89ba58::t_b1f7869df83548 11-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4045cf2b26cb3b10f40d53a7d8cd7aa51fc40baf",
+  "prompts": {},
+  "sessions": {
+    "s_8b3c05fd89ba58": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2f2-978c-7e30-ae3b-7523a3db66eb",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

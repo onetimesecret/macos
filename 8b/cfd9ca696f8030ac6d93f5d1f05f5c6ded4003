@@ -1,0 +1,19 @@
+docs/mockups/sealed-content/human-feedback-2026-11-19.md
+  s_6a4bc058fbd633::t_d91e02398dfde1 1-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8bcfd9ca696f8030ac6d93f5d1f05f5c6ded4003",
+  "prompts": {},
+  "sessions": {
+    "s_6a4bc058fbd633": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f4b2-9350-79a2-8433-028a0fcd43c1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

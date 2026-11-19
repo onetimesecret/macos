@@ -1,0 +1,55 @@
+crates/markdown/src/document.rs
+  s_4a7aa8f2a38fc0::t_09af342b60ea7b 189-191
+crates/ffi/src/notebook_p3.rs
+  s_4a7aa8f2a38fc0::t_9ceb464dd11a44 63-64,81-82
+  s_4a7aa8f2a38fc0::t_4bf360e953ec3d 13,67
+  s_4a7aa8f2a38fc0::t_5c425bc7e53b7e 8
+  s_4a7aa8f2a38fc0::t_09af342b60ea7b 44,68,127
+  s_4a7aa8f2a38fc0::t_19cee658b187ff 65,83
+shell/Sources/CompanionKit/PreviewComposer.swift
+  s_4a7aa8f2a38fc0::t_9ceb464dd11a44 34,42,171,180-181,191-192,246,302,306,510
+crates/core/src/lib.rs
+  s_4a7aa8f2a38fc0::t_5c425bc7e53b7e 30
+crates/markdown/src/tests/mod.rs
+  s_4a7aa8f2a38fc0::t_9ceb464dd11a44 183-185
+  s_4a7aa8f2a38fc0::t_09af342b60ea7b 109
+shell/Tests/CompanionKitTests/MarkdownParserTests.swift
+  s_4a7aa8f2a38fc0::t_9ceb464dd11a44 357
+crates/ffi/src/workbook_links.rs
+  s_4a7aa8f2a38fc0::t_09af342b60ea7b 1-4,6-19,31-36,41-75,98-117,121-124,163-164
+  s_4a7aa8f2a38fc0::t_9ceb464dd11a44 37-40,76-81,83-97,118-120
+  s_4a7aa8f2a38fc0::t_4bf360e953ec3d 20-30,82
+  s_4a7aa8f2a38fc0::t_5c425bc7e53b7e 5,132-151
+  s_4a7aa8f2a38fc0::t_4879fa57dc293b 125-131,152-162
+crates/markdown/src/lib.rs
+  s_4a7aa8f2a38fc0::t_4bf360e953ec3d 160-165,183-186,189-195
+  s_4a7aa8f2a38fc0::t_9ceb464dd11a44 150-153,172-182,187-188,196-198
+  s_4a7aa8f2a38fc0::t_09af342b60ea7b 146-149,154-156,158,168-171
+crates/ffi/include/companion_ffi.h
+  s_4a7aa8f2a38fc0::t_09af342b60ea7b 254-256
+crates/ffi/src/lib.rs
+  s_4a7aa8f2a38fc0::t_9ceb464dd11a44 13
+crates/markdown/src/tests/html.rs
+  s_4a7aa8f2a38fc0::t_9ceb464dd11a44 224-226
+crates/core/src/workbook_reference.rs
+  s_4a7aa8f2a38fc0::t_5c425bc7e53b7e 1-27
+crates/markdown/src/walker.rs
+  s_4a7aa8f2a38fc0::t_9ceb464dd11a44 508-516
+  s_4a7aa8f2a38fc0::t_09af342b60ea7b 498
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0e31251daba7b316505257e506649bc2ec2125b6",
+  "prompts": {},
+  "sessions": {
+    "s_4a7aa8f2a38fc0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f515-e843-79b1-bae3-10f2cac9ff7f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

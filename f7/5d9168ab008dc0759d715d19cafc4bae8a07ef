@@ -1,0 +1,19 @@
+crates/markdown/src/lib.rs
+  s_8b3c05fd89ba58::t_8f43c38b664c88 12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f75d9168ab008dc0759d715d19cafc4bae8a07ef",
+  "prompts": {},
+  "sessions": {
+    "s_8b3c05fd89ba58": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2f2-978c-7e30-ae3b-7523a3db66eb",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

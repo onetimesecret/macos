@@ -1,0 +1,29 @@
+tools/content-tagging/Tests/Probes/measure-sensitivity.swift
+  s_0dfd17a7c52051::t_1ac1f27873bec3 62
+  s_0dfd17a7c52051::t_5b3f2141b822f8 1-21,23-44,47-50,57-58,68-69,72-78,85-88,90-92,94-97
+  s_0dfd17a7c52051::t_e029336b1bf812 80
+  s_0dfd17a7c52051::t_8a53c73925aa02 22,45-46,51-56,59-61,63-67,70-71,79,81-84,89,93
+tools/content-tagging/README.md
+  s_0dfd17a7c52051::t_a6ac9729dd76f3 53-54
+  s_0dfd17a7c52051::t_8d5b16730d1546 55-56
+tools/content-tagging/measure-sensitivity.command
+  s_0dfd17a7c52051::t_b6c3cf495c2d4d 1-5
+tools/content-tagging/Package.swift
+  s_0dfd17a7c52051::t_d585aa1c250166 12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "022bac6821d0e351b8fc9bd0134b9e1c17da9798",
+  "prompts": {},
+  "sessions": {
+    "s_0dfd17a7c52051": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f127-10dc-72f3-8001-d26b5fa69583",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

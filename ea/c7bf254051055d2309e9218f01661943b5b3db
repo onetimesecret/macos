@@ -1,0 +1,21 @@
+docs/adr/0074-one-preview-command-serves-every-format-through-a-provider-for-each.md
+  s_29c91b972f802d::t_59f46b9dfba294 1-17,20-91
+  s_29c91b972f802d::t_457a46654d0b6f 92-93
+  s_29c91b972f802d::t_a4c44f29fbdc1d 18-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "eac7bf254051055d2309e9218f01661943b5b3db",
+  "prompts": {},
+  "sessions": {
+    "s_29c91b972f802d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d7ee18b1-a3b7-41ea-8305-a60b2b58d51d",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

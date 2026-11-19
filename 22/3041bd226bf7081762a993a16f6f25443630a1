@@ -1,0 +1,29 @@
+docs/plans/operational-notebook.md
+  s_0dfd17a7c52051::t_1d24b54276aff7 85-87
+  s_0dfd17a7c52051::t_3711e656b8832d 84
+docs/mockups/operational-notebook/README.md
+  s_0dfd17a7c52051::t_c9f5e910f2cad1 163-166
+  s_0dfd17a7c52051::t_56fffb3b34245d 183-184
+  s_0dfd17a7c52051::t_1d24b54276aff7 190
+  s_0dfd17a7c52051::t_3711e656b8832d 191
+docs/mockups/operational-notebook/observations.md
+  s_0dfd17a7c52051::t_1d24b54276aff7 230-232,234
+  s_0dfd17a7c52051::t_3711e656b8832d 228
+  s_0dfd17a7c52051::t_c9f5e910f2cad1 233
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "223041bd226bf7081762a993a16f6f25443630a1",
+  "prompts": {},
+  "sessions": {
+    "s_0dfd17a7c52051": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f127-10dc-72f3-8001-d26b5fa69583",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
