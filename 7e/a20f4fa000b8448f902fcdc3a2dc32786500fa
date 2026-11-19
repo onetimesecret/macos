@@ -1,0 +1,66 @@
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_539575b4d79690::t_527e90cc45b02b 292
+  s_539575b4d79690::t_002ae827d5fffa 279,281-282,332
+  s_539575b4d79690::t_ab8babc592a03d 280
+docs/qa/notebook-p3-prototype.md
+  s_539575b4d79690::t_b3d45908c48df6 67,77-80
+shell/Tests/CompanionKitTests/NotebookP3Harness.swift
+  s_539575b4d79690::t_13d8d1f7c18e02 280-281
+shell/Sources/CompanionKit/WorkbookReference.swift
+  s_539575b4d79690::t_51c10348a72ccd 41-52
+crates/core/src/workbook_reference.rs
+  s_539575b4d79690::t_527e90cc45b02b 26
+shell/Tests/CompanionKitTests/NotebookP3Tests.swift
+  s_539575b4d79690::t_13d8d1f7c18e02 20,27,45-48,760
+  s_539575b4d79690::t_002ae827d5fffa 9,12-15,17,37-43,49-59,63,65-75,77-82,84,86
+  s_539575b4d79690::t_bfb063e17f82ad 89-116
+  s_539575b4d79690::t_539c8ecb51af1d 44,60-62,64,76,83,85
+  s_539575b4d79690::t_a9025946fbf1bf 87-88
+shell/Sources/CompanionKit/WorkbookReferenceControls.swift
+  s_539575b4d79690::t_3d678c83016fcc 11,17-18,290,294-295,311,402
+  s_539575b4d79690::t_a5b3bd67116ac6 188-193,203,345-348
+  s_539575b4d79690::t_ab8babc592a03d 264-266,498
+  s_539575b4d79690::t_527e90cc45b02b 394
+  s_539575b4d79690::t_002ae827d5fffa 349,463-497,499-511
+  s_539575b4d79690::t_f49a83dcd2c2b2 287-289,291-293,309-310,403-404
+  s_539575b4d79690::t_a554e4c782f3e4 350
+shell/Tests/CompanionKitTests/SealedDecryptedDragTests.swift
+  s_539575b4d79690::t_002ae827d5fffa 453,459,464,513
+shell/Tests/CompanionKitTests/SealedMoveHandleTests.swift
+  s_539575b4d79690::t_002ae827d5fffa 435
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_539575b4d79690::t_ab8babc592a03d 7652-7662,7679
+  s_539575b4d79690::t_527e90cc45b02b 3483-3485,5216,5345
+  s_539575b4d79690::t_002ae827d5fffa 2894,5193,7461,7702
+  s_539575b4d79690::t_0c2c10da448c35 7651
+shell/Sources/CompanionKit/MarkdownPreviewView.swift
+  s_539575b4d79690::t_3d678c83016fcc 521-524,527-529,535-539,549-552,556-559,1378-1385
+  s_539575b4d79690::t_bfb063e17f82ad 303-306
+  s_539575b4d79690::t_51c10348a72ccd 846,1370-1371,1375-1377,1386-1387
+  s_539575b4d79690::t_527e90cc45b02b 432,566,643-644,714-715
+  s_539575b4d79690::t_46e2d6460b3609 22,531-534,554
+  s_539575b4d79690::t_f49a83dcd2c2b2 845,947,1066,1298-1309
+  s_539575b4d79690::t_e984b4ae0b6ad2 525-526,530,540-548,553,555,1372-1374
+shell/Tests/CompanionKitTests/SealedCapsuleTests.swift
+  s_539575b4d79690::t_002ae827d5fffa 83
+shell/Sources/CompanionKit/WorkbookControls.swift
+  s_539575b4d79690::t_002ae827d5fffa 116
+shell/Tests/CompanionKitTests/DocumentOpsTests.swift
+  s_539575b4d79690::t_002ae827d5fffa 941,947,961
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7ea20f4fa000b8448f902fcdc3a2dc32786500fa",
+  "prompts": {},
+  "sessions": {
+    "s_539575b4d79690": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f5be-176d-7972-9d40-91c6d732227f",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
