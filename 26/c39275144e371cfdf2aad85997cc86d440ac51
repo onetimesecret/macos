@@ -1,0 +1,23 @@
+docs/qa/notebook-shared-reference-cases.md
+  s_539575b4d79690::t_cb54e0ad90b6d9 13-14
+docs/mockups/sealed-content/human-feedback-2026-11-19.md
+  s_539575b4d79690::t_cb54e0ad90b6d9 26-27
+docs/spec/design/operational-notebook/conceptual-model.md
+  s_539575b4d79690::t_cb54e0ad90b6d9 48-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "26c39275144e371cfdf2aad85997cc86d440ac51",
+  "prompts": {},
+  "sessions": {
+    "s_539575b4d79690": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f5be-176d-7972-9d40-91c6d732227f",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
