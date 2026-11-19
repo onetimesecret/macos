@@ -1,0 +1,164 @@
+shell/Tests/CompanionKitTests/MarkdownDeferredRenderingTests.swift
+  s_29c91b972f802d::t_d1a62d32914798 229
+  s_29c91b972f802d::t_80a09772a2c3b0 256
+  s_29c91b972f802d::t_f3e0d92a9f4b59 30,48,52,54,70,73,79,87,93,110,120,131-132,140,142,154,161,176,182,185,187,201,206,208,222,230
+  s_29c91b972f802d::t_8cf72bc07072fe 10,22,47,67,85,108,139,152,173,199,221
+  s_29c91b972f802d::t_b8726abd71376c 43,78,106,194,204
+shell/Tests/CompanionKitTests/MarkdownSealedAtomTests.swift
+  s_29c91b972f802d::t_65b9eb4f3a6ef9 432
+  s_29c91b972f802d::t_1e316c4a006ed0 434
+  s_29c91b972f802d::t_fa71f2579a99c3 72
+shell/Sources/CompanionKit/SealedNotePopover.swift
+  s_29c91b972f802d::t_bd40d398a842eb 284,286
+shell/Tests/CompanionKitTests/CodeDirectionTests.swift
+  s_29c91b972f802d::t_8bb01d54d6603b 198
+shell/Tests/CompanionKitTests/NotebookP3Tests.swift
+  s_29c91b972f802d::t_c64cdbd73f29e8 278
+  s_29c91b972f802d::t_c1ae7aec46d4ef 270
+shell/Tests/CompanionKitTests/MarkdownDialectSettingTests.swift
+  s_29c91b972f802d::t_5fd0237105af60 70,75
+  s_29c91b972f802d::t_a0d1cb434d4d45 71,89
+  s_29c91b972f802d::t_5aff66e190855c 47
+shell/Sources/CompanionKit/PageModel.swift
+  s_29c91b972f802d::t_1a5f7ecbaa7347 959-960,962-963,968,973
+  s_29c91b972f802d::t_55d7856c1d314a 574-577,579
+  s_29c91b972f802d::t_cdffc68da8f0c0 888,892-898,904-908,910-916,924-929,932-934
+  s_29c91b972f802d::t_6e6ac97253c6e7 909
+  s_29c91b972f802d::t_3f91f0c1aabf46 935
+  s_29c91b972f802d::t_8564f78eec8635 974-975
+shell/Tests/CompanionKitTests/MarkdownPreviewCompositionTests.swift
+  s_29c91b972f802d::t_c459723bdf2f2d 11,112,133,147,217,273,298,312,403,413,415
+  s_29c91b972f802d::t_146a5024162ced 284,442
+  s_29c91b972f802d::t_76a3ffe862ed15 282,440
+shell/Sources/CompanionKit/PageSurface.swift
+  s_29c91b972f802d::t_3e8c36e2f54220 113
+  s_29c91b972f802d::t_7218996d083c26 182
+  s_29c91b972f802d::t_40fb54370757d3 73,76,80
+  s_29c91b972f802d::t_1093e45f0b2683 112,115-118,122
+  s_29c91b972f802d::t_d34e411f47aebb 123
+  s_29c91b972f802d::t_5a4889fdcead0e 183
+shell/Tests/CompanionKitTests/PreviewImageControlsTests.swift
+  s_29c91b972f802d::t_f5138d4fe9f69c 47,66,68,387
+  s_29c91b972f802d::t_4c872e6e8c1485 28,163
+  s_29c91b972f802d::t_365a8dc912a8a9 769-770,984
+shell/Tests/CompanionKitTests/MarkdownPreviewRenderingTests.swift
+  s_29c91b972f802d::t_1ea02b03bf3dfe 509,735,779,812,856,885,922,1054,1067
+  s_29c91b972f802d::t_4837f906f2a58a 9,155,167,194,217,237,249,265,306,336,384,430,645,649,658,669,672,686,704,709,959,979,1004,1022,1042
+  s_29c91b972f802d::t_b17f8c479984c7 518,785,825,863,891,929,1056,1059,1062,1069,1074,1077,1080
+  s_29c91b972f802d::t_4f51ac6df1195b 738
+  s_29c91b972f802d::t_9ae42d22c36306 732
+shell/Sources/CompanionKit/ProjectWorkspaceView.swift
+  s_29c91b972f802d::t_bfa1383922f103 112
+shell/Sources/CompanionKit/Preview/Markdown/MarkdownPreviewProvider.swift
+  s_29c91b972f802d::t_d5c892c4b68787 1-2,4-14
+  s_29c91b972f802d::t_28a10c845ac3ef 3
+shell/Tests/CompanionKitTests/MarkdownBridgeTests.swift
+  s_29c91b972f802d::t_48846a9524c023 218,220,222,237
+  s_29c91b972f802d::t_000705b40a8580 167,182,211,228
+  s_29c91b972f802d::t_54b08eca1abbe2 216,234
+shell/Sources/CompanionKit/Preview/DocumentPreviewProvider.swift
+  s_29c91b972f802d::t_01f4decf1eec23 7-42
+  s_29c91b972f802d::t_220aff1aa36873 4-6
+  s_29c91b972f802d::t_c613a97f4f130d 43-45
+shell/Tests/CompanionKitTests/MarkdownParserTests.swift
+  s_29c91b972f802d::t_29d454d0d80191 52,342
+shell/Sources/CompanionKit/Preview/Markdown/MarkdownPreviewRenderer.swift
+  s_29c91b972f802d::t_bb8c6a3b4f271c 102,138
+  s_29c91b972f802d::t_86783aafdef838 1-3,8,63,65-101,103-137,139-791
+  s_29c91b972f802d::t_ae8c7a497697ce 4-7,9-62,64
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  s_29c91b972f802d::t_1a541533838f2f 289
+shell/Tests/CompanionKitTests/PagePreviewSurfaceTests.swift
+  s_29c91b972f802d::t_e0d71e0866d0f0 82,97
+  s_29c91b972f802d::t_a6269b86a4db5b 79,93,108,170,190,216,241,278,302,304,339,353
+  s_29c91b972f802d::t_8478db97f23505 133
+  s_29c91b972f802d::t_a523922d77179b 109,113,123
+  s_29c91b972f802d::t_e44cb23628cdb0 7
+  s_29c91b972f802d::t_67c3fa1fd179c1 134
+shell/Tests/CompanionKitTests/MarkdownIntegrationPerformanceTests.swift
+  s_29c91b972f802d::t_3760477a7771f7 57
+  s_29c91b972f802d::t_1f8b3fa5593859 26
+  s_29c91b972f802d::t_dc01e26c87e052 64,76
+  s_29c91b972f802d::t_2393540f571a09 53
+shell/Sources/CompanionKit/Preview/PreviewImageLoader.swift
+  s_29c91b972f802d::t_41987b5ec09a9c 7-17
+shell/Tests/CompanionKitTests/PagePreviewChoiceTests.swift
+  s_29c91b972f802d::t_befb3dc43cdc85 79
+  s_29c91b972f802d::t_8515988297552d 49-50,55-56,60,122-123,160-161,164,186
+  s_29c91b972f802d::t_29e0d37c7fd417 53,59,74,81,89,100,105,116,140-141,146,185,209
+  s_29c91b972f802d::t_cbfbd4f92f422e 165
+  s_21a15e5354f497::t_0d95f1e4042dca 177-178,188-189,223,230
+shell/Sources/CompanionKit/Preview/DocumentPreviewView.swift
+  s_29c91b972f802d::t_2d8c127071d201 41
+  s_29c91b972f802d::t_c33fa635bc8c01 609
+  s_29c91b972f802d::t_5a7dc11020e24a 299-300,302-303,311,320-321
+  s_29c91b972f802d::t_34f24c8f4bda74 333,342,345
+  s_29c91b972f802d::t_b8a4f94cdeb3a8 6,8,10,22
+  s_29c91b972f802d::t_76f4b08db586f9 111
+  s_29c91b972f802d::t_014d8b23c0a741 7
+  s_29c91b972f802d::t_86783aafdef838 1-5,9,11-21,23-40,42-110,112-298,301,304-310,312-319,322-332,334-341,343-344,346-353,355-608,610-623
+  s_29c91b972f802d::t_983c8a9e675205 354
+  s_29c91b972f802d::t_8e979a65dd1768 624
+shell/Tests/CompanionKitTests/PreviewProviderTests.swift
+  s_29c91b972f802d::t_dff7bf9d1639bd 1-173,175-205
+  s_29c91b972f802d::t_f06bddb430f09d 174
+shell/Tests/CompanionKitTests/DocumentChromeTests.swift
+  s_29c91b972f802d::t_a455a0152ea5ff 135,140
+docs/law/0001-sealed-object.md
+  s_29c91b972f802d::t_c3317aa62de39c 459
+  s_29c91b972f802d::t_b7562c2c240e66 53
+shell/Tests/CompanionKitTests/PageMarkdownPreviewTests.swift
+  s_29c91b972f802d::t_9c95c44e155741 119
+  s_29c91b972f802d::t_f68f729b1b6b13 110,128,183,198,559
+  s_29c91b972f802d::t_7086fef8535761 67,225-226,279,432,457,467,554,561,565,567,587,589,595,626,629,650,654-655,672,674,680,688,726,735,792
+  s_29c91b972f802d::t_43bf2c91d0e75b 109,724
+  s_29c91b972f802d::t_593f249ffd6759 116,118
+  s_29c91b972f802d::t_e5e5fca6382fc5 725
+  s_29c91b972f802d::t_10b3dbe19c7b22 734
+  s_21a15e5354f497::t_8a3a73a950a5dd 459,475,487,502,516,534,682,707,712,715,728,732,827,903,1085,1148
+shell/Tests/CompanionKitTests/FileMarkdownPreviewTests.swift
+  s_29c91b972f802d::t_50e572a77f78ad 103,105,113-114,116-117,119
+  s_29c91b972f802d::t_dcf0ac4af05436 99,128,130,150,152,158,166
+  s_29c91b972f802d::t_ec23a20d70fd1f 102
+  s_21a15e5354f497::t_0e8e4e2edc4eab 74,121,168
+shell/Sources/CompanionKit/Preview/PagePreviewView.swift
+  s_6a4bc058fbd633::t_cfa8a799f0bf86 4-5,38,68,94,118,138-140,142,155
+shell/Sources/CompanionKit/Preview/PreviewImageControls.swift
+  s_6a4bc058fbd633::t_0656e9bd983a89 5,118,134
+shell/Sources/OnetimePad/MainMenuController.swift
+  s_6a4bc058fbd633::t_917fc729f97c17 216
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_21a15e5354f497::t_0adb854bba30d1 715,721,724,836,857,874,881,884-885,1819,1821
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "459cf199b717635afbcaa8354225ab01b74b9f48",
+  "prompts": {},
+  "sessions": {
+    "s_21a15e5354f497": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "agent-a489dd250a08ee05a",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_29c91b972f802d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d7ee18b1-a3b7-41ea-8305-a60b2b58d51d",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_6a4bc058fbd633": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f4b2-9350-79a2-8433-028a0fcd43c1",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
