@@ -1,0 +1,21 @@
+crates/core/src/transfer.rs
+  s_4a7aa8f2a38fc0::t_efd69c702de534 64,66,2626-2632,2644
+  s_4a7aa8f2a38fc0::t_f9776f42c38e11 2638-2643,2647-2648
+  s_4a7aa8f2a38fc0::t_872e1dd76c0a83 2645-2646
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ad96b93dc2f0e12586c05f289a1b9b0ee03d8513",
+  "prompts": {},
+  "sessions": {
+    "s_4a7aa8f2a38fc0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f515-e843-79b1-bae3-10f2cac9ff7f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
