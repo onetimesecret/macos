@@ -1,0 +1,45 @@
+crates/ffi/src/content_json.rs
+  s_71257e5723474c::t_4068dbb4500250 7,17,21,60-65,89,92-95,116,363,730,732
+crates/sync/Cargo.toml
+  s_71257e5723474c::t_2a2dbc47174167 3,14-17
+crates/sync/FOUNDATIONS.md
+  s_71257e5723474c::t_4ef93900513743 35-43
+crates/sync/src/lib.rs
+  s_71257e5723474c::t_fcc0991800c2dd 30-31
+crates/sync/src/secret_json.rs
+  s_71257e5723474c::t_b885235968e290 6-18,32-49,52-58,87,89-91,93-97,101-104,117-127,131,133-136,143,150-179
+crates/sync/src/test_util.rs
+  s_71257e5723474c::t_65f4e5d217c18b 1-43
+docs/development/content-buffer-handling.md
+  s_71257e5723474c::t_8fa0553f18b169 162,322
+docs/spec/design/operational-notebook/baseline-inventory.md
+  s_71257e5723474c::t_d6bc320bc9a1fb 169,174,474,519,549
+Cargo.lock
+  s_489945a8c2459c::t_8490c4684f87e8 233
+crates/ffi/Cargo.toml
+  s_489945a8c2459c::t_a4fddc69f3352e 46-47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b776720d2ffee4671eca06978474432cecde1b0c",
+  "prompts": {},
+  "sessions": {
+    "s_489945a8c2459c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "agent-a434d7d95e0f139a8",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_71257e5723474c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "87e64c04-450c-48ff-9270-97b116c23e66",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
