@@ -1,0 +1,19 @@
+crates/wipe/src/json.rs
+  s_b54eb3ddd9ba0a::t_8f00ca9d916cf6 47-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "bdfef9abe6ce52e6fd76edc41703e8cb23aa1f9a",
+  "prompts": {},
+  "sessions": {
+    "s_b54eb3ddd9ba0a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "332597e3-e213-4539-bd14-7bebc6c4c507",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
