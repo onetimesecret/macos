@@ -1,0 +1,35 @@
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  s_0e276122e148b1::t_9840bf684b9d75 976,987
+  s_0e276122e148b1::t_514a697f734bc7 930,935,939,943,948-958
+  s_0e276122e148b1::t_7950632d83776d 116-117
+  s_0e276122e148b1::t_9942f1b129aa00 719
+  s_0e276122e148b1::t_385a9a8912a02d 465
+  s_0e276122e148b1::t_989781052fc4fc 931
+  s_0e276122e148b1::t_3d17fd184866dc 977
+  s_0e276122e148b1::t_90835a241d7724 512
+  s_0e276122e148b1::t_de060ac8f20f77 384
+  s_0e276122e148b1::t_61bdf94688a905 659
+  s_0e276122e148b1::t_050a360506e2a5 510-511,513-515
+  s_0e276122e148b1::t_351ec931c446cf 502
+  s_0e276122e148b1::t_cdd668f2d34281 959
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_0e276122e148b1::t_59199e2e1a9756 1540-1567
+  s_0e276122e148b1::t_615127771c8b2d 1879-2003
+  s_0e276122e148b1::t_81b085aaba235e 2037
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4ecc690b43fd5b5e985dec088d9c8f1743108a0b",
+  "prompts": {},
+  "sessions": {
+    "s_0e276122e148b1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6d69087e-0e48-40b2-9a81-68604e67122b",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
