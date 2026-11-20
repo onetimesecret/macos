@@ -1,0 +1,25 @@
+shell/Tests/CompanionKitTests/FileDocumentTests.swift
+  s_71257e5723474c::t_54f552228a82f1 88,90
+  s_71257e5723474c::t_cac75c8632cfdc 65,67,70
+  s_71257e5723474c::t_06e8a953e636e5 1473
+  s_71257e5723474c::t_11f681e2144475 1441,1444
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_71257e5723474c::t_76c7397cc088ba 2189-2191,2193-2194
+  s_71257e5723474c::t_a17fc610978020 2249-2251,2253-2254
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "776bc40efa224615ebe84de4e83dda5bce76dc44",
+  "prompts": {},
+  "sessions": {
+    "s_71257e5723474c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "87e64c04-450c-48ff-9270-97b116c23e66",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
