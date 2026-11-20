@@ -1,0 +1,35 @@
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_71257e5723474c::t_915501a006971c 1625-1626,1631
+shell/Sources/CompanionKit/SyncController.swift
+  s_71257e5723474c::t_6034b08cadab90 3,163,166,168-173,634-635,671-672,680-681,713-720,723-724,726,730,735-765
+shell/Tests/CompanionKitTests/LanguageSuggestionTests.swift
+  s_71257e5723474c::t_e5da4a01c7bc41 90-121
+shell/Tests/CompanionKitTests/SyncCeremonyTests.swift
+  s_71257e5723474c::t_b0691f1220ec27 142-144,147,149-150,152-156,159-160,163-168,170,172-173,176-179,181,185-188,199-217,222-223,226-227,231-252,254,256-299,301,304-306,309,311,313,315-317,319-345
+CHANGELOG.md
+  s_f3e1a1294af926::t_2b990c827c338e 791-807
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "16be6f2c379d55d2d83249759f392bc56a5d4d7a",
+  "prompts": {},
+  "sessions": {
+    "s_71257e5723474c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "87e64c04-450c-48ff-9270-97b116c23e66",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_f3e1a1294af926": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "agent-a2509746f332b7f21",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
