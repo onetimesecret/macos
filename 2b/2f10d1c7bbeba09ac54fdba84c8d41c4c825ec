@@ -1,0 +1,19 @@
+crates/ffi/src/content_json.rs
+  s_b54eb3ddd9ba0a::t_3d8d28c49698d2 17,270,275-276,278,390-392,496,501,521-522,525-558
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2b2f10d1c7bbeba09ac54fdba84c8d41c4c825ec",
+  "prompts": {},
+  "sessions": {
+    "s_b54eb3ddd9ba0a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "332597e3-e213-4539-bd14-7bebc6c4c507",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
