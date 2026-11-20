@@ -1,0 +1,34 @@
+shell/Sources/CompanionKit/PageModel.swift
+  s_71257e5723474c::t_2ee9d950e4e54b 3080-3081
+shell/Tests/CompanionKitTests/QuitPromptTests.swift
+  s_71257e5723474c::t_2fda34b8a2288d 22-48
+  s_71257e5723474c::t_a6db4c1aa41af6 191-213
+  s_71257e5723474c::t_8d76e7d7a323b6 241,245
+shell/Sources/OnetimePad/BackdropModel.swift
+  s_71257e5723474c::t_1abd7d3b977c57 231
+shell/Sources/CompanionKit/QuitPrompt.swift
+  s_71257e5723474c::t_8009c465177047 9-11
+  s_71257e5723474c::t_5795b5313913c7 23-27,33-34,40
+shell/Sources/CompanionKit/PageSurface.swift
+  s_71257e5723474c::t_dbd4f29f842c50 327
+shell/Tests/CompanionKitTests/FileDocumentTests.swift
+  s_71257e5723474c::t_60009ec5c80c4d 2077
+  s_71257e5723474c::t_efebb502cd87df 2039-2041,2053-2069,2072-2074
+  s_71257e5723474c::t_9229a3ec0f0b1f 2076
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f51f12130d6e1653f2d0d0d17aee455ded6f54b9",
+  "prompts": {},
+  "sessions": {
+    "s_71257e5723474c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "87e64c04-450c-48ff-9270-97b116c23e66",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
