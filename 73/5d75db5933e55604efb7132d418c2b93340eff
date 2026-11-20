@@ -1,0 +1,24 @@
+crates/sync/src/secret_json.rs
+  s_71257e5723474c::t_871619edf8aaf0 86-88
+  s_71257e5723474c::t_8e49dc855b90bc 97
+  s_71257e5723474c::t_b79b586e51ca50 6,9
+crates/ffi/src/content_json.rs
+  s_71257e5723474c::t_c881440253b8ce 21
+  s_71257e5723474c::t_6fb5e8770f36be 89-90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "735d75db5933e55604efb7132d418c2b93340eff",
+  "prompts": {},
+  "sessions": {
+    "s_71257e5723474c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "87e64c04-450c-48ff-9270-97b116c23e66",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
