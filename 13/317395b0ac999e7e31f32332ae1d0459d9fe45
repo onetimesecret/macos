@@ -1,0 +1,35 @@
+shell/Sources/CompanionKit/SystemFace.swift
+  s_a592f1f2a1fbee::t_32ba4faa7c7491 54,57-58
+  s_a592f1f2a1fbee::t_ac3edb9a334ce7 55-56
+  s_a592f1f2a1fbee::t_d5efcde7853ab1 40
+  s_a592f1f2a1fbee::t_f6c38c18a0563c 69
+  s_a592f1f2a1fbee::t_a5a7a1ec77d4cd 61-68
+  s_a592f1f2a1fbee::t_2acb1e6b91bcc0 39
+CHANGELOG.md
+  s_a592f1f2a1fbee::t_6b526f5cd2e8a8 781
+  s_a592f1f2a1fbee::t_d93569d4a9ee62 779-780
+shell/Tests/CompanionKitTests/SystemFaceTests.swift
+  s_a592f1f2a1fbee::t_aa43f6ab542a1a 111,114,116-117,119
+  s_a592f1f2a1fbee::t_8ba33bdb50d751 18-32
+  s_a592f1f2a1fbee::t_35c57ccd6aba28 174
+  s_a592f1f2a1fbee::t_e42428eb393783 107,109,112
+  s_a592f1f2a1fbee::t_748d4611b1be06 88-89
+  s_a592f1f2a1fbee::t_fe93e6e2f1dadd 97-106,108,110,113,115,118,120-123
+  s_a592f1f2a1fbee::t_bf1b9615ea7194 130
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "13317395b0ac999e7e31f32332ae1d0459d9fe45",
+  "prompts": {},
+  "sessions": {
+    "s_a592f1f2a1fbee": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "94ab6b3c-8a19-490d-99d7-e4e4c382e3bc",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
