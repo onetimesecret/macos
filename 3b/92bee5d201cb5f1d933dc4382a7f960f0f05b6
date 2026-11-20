@@ -1,0 +1,25 @@
+shell/Tests/CompanionKitTests/ProjectExplorerTests.swift
+  s_b93217ec279101::t_366f63b9d95c77 84-110,113-133
+  s_b93217ec279101::t_b098be8b5629c4 111-112
+shell/Sources/CompanionKit/ProjectExplorer.swift
+  s_b93217ec279101::t_17d690be04b01b 310-315
+  s_b93217ec279101::t_64cd33c0311c5e 90
+  s_b93217ec279101::t_2f747076a2dc58 321-323
+  s_b93217ec279101::t_f77cfe991a638d 326
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3b92bee5d201cb5f1d933dc4382a7f960f0f05b6",
+  "prompts": {},
+  "sessions": {
+    "s_b93217ec279101": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ea3316e1-e03b-4250-a4d3-467c1fbfee66",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
