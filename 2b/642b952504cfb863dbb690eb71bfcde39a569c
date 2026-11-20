@@ -1,0 +1,24 @@
+crates/wipe-probe/src/lib.rs
+  s_b54eb3ddd9ba0a::t_52a70caf430927 1-2
+  s_b54eb3ddd9ba0a::t_485da025e9865f 58-59
+  s_b54eb3ddd9ba0a::t_d4a262aa15a7f8 73-79,83-92
+crates/wipe-probe/tests/probe.rs
+  s_b54eb3ddd9ba0a::t_e6109db89e7ac2 40-63
+  s_b54eb3ddd9ba0a::t_6ec5714e495748 64-65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2b642b952504cfb863dbb690eb71bfcde39a569c",
+  "prompts": {},
+  "sessions": {
+    "s_b54eb3ddd9ba0a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "332597e3-e213-4539-bd14-7bebc6c4c507",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
