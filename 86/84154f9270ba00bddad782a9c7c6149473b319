@@ -1,0 +1,26 @@
+crates/ffi/Cargo.toml
+  s_b54eb3ddd9ba0a::t_00fc0726dd104d 41-42
+  s_b54eb3ddd9ba0a::t_ad9ebef4a0c304 3
+crates/ffi/src/persist.rs
+  s_b54eb3ddd9ba0a::t_0ee8839b569144 590-591,594-595
+crates/ffi/src/files.rs
+  s_b54eb3ddd9ba0a::t_4870bbe46f9da6 2180
+Cargo.lock
+  s_b54eb3ddd9ba0a::t_b5c88e57561b1d 184
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8684154f9270ba00bddad782a9c7c6149473b319",
+  "prompts": {},
+  "sessions": {
+    "s_b54eb3ddd9ba0a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "332597e3-e213-4539-bd14-7bebc6c4c507",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
