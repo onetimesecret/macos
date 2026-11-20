@@ -1,0 +1,66 @@
+crates/pasteboard/src/macos.rs
+  s_b54eb3ddd9ba0a::t_01c3d0e832b238 8
+  s_b54eb3ddd9ba0a::t_9f684f7963f7d5 298-299
+  s_b54eb3ddd9ba0a::t_c286f010054ec9 504
+  s_b54eb3ddd9ba0a::t_8d28e1504c2aab 406
+  s_b54eb3ddd9ba0a::t_5b4c24e3829524 247,250,253
+  s_b54eb3ddd9ba0a::t_77ea86b48f7ece 88
+  s_b54eb3ddd9ba0a::t_194bf6f7152016 534
+  s_b54eb3ddd9ba0a::t_d67e62b2c406a7 414
+  s_b54eb3ddd9ba0a::t_ed1a0700b76a34 452
+  s_b54eb3ddd9ba0a::t_cd01a1831080cf 418-430
+  s_b54eb3ddd9ba0a::t_adc14e3da0af62 330
+  s_b54eb3ddd9ba0a::t_78e626171b2bdc 435,438
+  s_b54eb3ddd9ba0a::t_b72ad220570fb2 415-417
+crates/ffi/src/lib.rs
+  s_b54eb3ddd9ba0a::t_523f3f6e2abb74 809,811-812
+  s_b54eb3ddd9ba0a::t_013b5d2a90edd6 56
+  s_b54eb3ddd9ba0a::t_3b938f87402f72 83-87,90
+  s_b54eb3ddd9ba0a::t_f041c6bba59df2 917
+  s_b54eb3ddd9ba0a::t_9b968011a3a48f 497,503
+  s_b54eb3ddd9ba0a::t_6db49b96d7e237 813,918-919,4490,4497,5969,6073,6123,6637,6699,7792,7839
+crates/core/tests/wipe.rs
+  s_b54eb3ddd9ba0a::t_bbe7efa428963f 1-48,50-53,55-58
+  s_b54eb3ddd9ba0a::t_af720da562325f 49,54
+crates/pasteboard/src/lib.rs
+  s_b54eb3ddd9ba0a::t_7c784c8229f476 21-23,26,28-52,442
+  s_b54eb3ddd9ba0a::t_2cf7864ca12407 341,349,372,390,397-436,446,448,450
+  s_b54eb3ddd9ba0a::t_0ea92dd6bfe3e7 273
+  s_b54eb3ddd9ba0a::t_8a1f7f784288eb 244,246-250,253
+  s_b54eb3ddd9ba0a::t_a645cd36d92e3b 6
+  s_b54eb3ddd9ba0a::t_2070f6e112c717 76
+  s_b54eb3ddd9ba0a::t_d1419bfc0def7c 215
+  s_b54eb3ddd9ba0a::t_87bd84cd799228 272,362,395,438-439,441,443-445,447,449,451-452,462,495
+crates/core/src/store.rs
+  s_b54eb3ddd9ba0a::t_fb2f9877eb8114 643
+  s_b54eb3ddd9ba0a::t_d3e26a69c9c341 654
+  s_b54eb3ddd9ba0a::t_53cf51f5ee5aae 2983
+  s_b54eb3ddd9ba0a::t_771186cbfeab63 575-581,592-593
+  s_b54eb3ddd9ba0a::t_b686d014113c54 2968-2977
+  s_b54eb3ddd9ba0a::t_9486bebb926414 2967,2984-2986,4069,4682,5073
+crates/core/examples/demo.rs
+  s_b54eb3ddd9ba0a::t_ea4068a6f961f9 282
+  s_b54eb3ddd9ba0a::t_351d10179a1b60 245
+crates/pasteboard/tests/wipe.rs
+  s_b54eb3ddd9ba0a::t_ef84a571a8a5bb 1-91
+  s_b54eb3ddd9ba0a::t_ad0a6a8b347b82 92-93
+crates/core/src/persist.rs
+  s_b54eb3ddd9ba0a::t_d3c6b6d02ebb6a 1213
+  s_b54eb3ddd9ba0a::t_4059860c1766a5 1214-1216
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8a2c3137b65daf65aacb1df0915d63e5e9d0e758",
+  "prompts": {},
+  "sessions": {
+    "s_b54eb3ddd9ba0a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "332597e3-e213-4539-bd14-7bebc6c4c507",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
