@@ -1,0 +1,253 @@
+shell/Tests/CompanionKitTests/EditorMinimapTests.swift
+  s_b93217ec279101::t_720a54bc1f27c7 21
+shell/Tests/CompanionKitTests/EditorHandoffTests.swift
+  s_b93217ec279101::t_8d8bac085d3f07 25
+shell/Tests/CompanionKitTests/WrapTests.swift
+  s_b93217ec279101::t_5a917a75673052 290
+  s_b93217ec279101::t_2e20c52e0a1d8f 319
+  s_b93217ec279101::t_cc955c9b281dd5 255
+  s_b93217ec279101::t_b9cd2eff8dbd71 278
+  s_b93217ec279101::t_35d8463808160b 263
+  s_b93217ec279101::t_41e26853dfb504 150
+shell/Tests/CompanionKitTests/DocumentOpsTests.swift
+  s_b93217ec279101::t_4154377d1e83a3 255
+shell/Tests/CompanionKitTests/SealedDecryptedDragTests.swift
+  s_b93217ec279101::t_e1a7ad2bddeec3 42
+shell/Tests/CompanionKitTests/PreviewProviderTests.swift
+  s_b93217ec279101::t_21ae781655bb97 12
+shell/Tests/CompanionKitTests/SealedFragmentEditorTests.swift
+  s_b93217ec279101::t_52a5d2c3d230d6 57
+shell/Tests/OnetimePadTests/CommandPaletteHelpTests.swift
+  s_b93217ec279101::t_e6d727abffc474 121
+shell/Tests/OnetimePadTests/EditorOwnershipSequenceTests.swift
+  s_b93217ec279101::t_c1d4ad8180413e 211
+shell/Tests/OnetimePadTests/SideTabPreferencesTests.swift
+  s_b93217ec279101::t_d51bb3f5ad1c96 20-22
+shell/Tests/OnetimePadTests/BackdropAltitudeKeeperTests.swift
+  s_b93217ec279101::t_3ca7a875b8462d 235
+shell/Tests/CompanionKitTests/ProjectExplorerTests.swift
+  s_b93217ec279101::t_4cd357f9e67ffa 10
+shell/Tests/CompanionKitTests/PreviewImageControlsTests.swift
+  s_b93217ec279101::t_31a3995546b771 38
+shell/Tests/CompanionKitTests/ProjectExplorerAccessibilityTests.swift
+  s_b93217ec279101::t_6f74c58f504476 11
+shell/Tests/CompanionKitTests/AutomaticPasteFencingSettingTests.swift
+  s_b93217ec279101::t_ddde34e57f4c04 10
+shell/Tests/CompanionKitTests/ConcealRecoveryTests.swift
+  s_b93217ec279101::t_07fc81f936bff0 37
+shell/Tests/CompanionKitTests/EditorPersistenceTests.swift
+  s_b93217ec279101::t_58f7da27bc2c45 24
+shell/Tests/CompanionKitTests/KeymapEventTests.swift
+  s_b93217ec279101::t_9dcdd0864f42df 34
+shell/Tests/CompanionKitTests/TabLifetimeTests.swift
+  s_b93217ec279101::t_7ddcce3e7b13d9 223,274
+  s_b93217ec279101::t_0fdef59c4ff390 21
+shell/Tests/CompanionKitTests/SyncCeremonyTests.swift
+  s_b93217ec279101::t_3a55a0a9cbcf65 31
+shell/Tests/CompanionKitTests/SealedNameFieldTests.swift
+  s_b93217ec279101::t_cd376d715e1841 21
+  s_b93217ec279101::t_39b89d9ce5b48c 626
+shell/Tests/OnetimePadTests/HelpMenuTests.swift
+  s_b93217ec279101::t_0328f2671cf76c 19
+shell/Tests/OnetimePadTests/FindMenuTests.swift
+  s_b93217ec279101::t_9f6b1c32ac7d1c 13
+shell/Tests/CompanionKitTests/TypefaceTests.swift
+  s_b93217ec279101::t_773d8c6fa9c6c5 22
+shell/Tests/CompanionKitTests/ModalSessionTests.swift
+  s_b93217ec279101::t_f50bac9d503449 120
+shell/Tests/CompanionKitTests/CodeHighlightingTests.swift
+  s_b93217ec279101::t_4f972678fb948d 177
+  s_b93217ec279101::t_e8f26b15fac1a6 204
+shell/Tests/CompanionKitTests/ConcealWireTests.swift
+  s_b93217ec279101::t_2a5d537b80a637 27
+shell/Tests/CompanionKitTests/ListAutomationTests.swift
+  s_b93217ec279101::t_4ddb3d385878ea 215
+shell/Tests/CompanionKitTests/LineNumberRulerTests.swift
+  s_b93217ec279101::t_316d321c849399 19
+shell/Tests/CompanionKitTests/KeymapOpenFileTests.swift
+  s_b93217ec279101::t_a7851b8de4cc06 35
+shell/Tests/CompanionKitTests/WrappingGeometryTests.swift
+  s_b93217ec279101::t_6ec34af908661c 146
+shell/Tests/CompanionKitTests/GlanceViewTests.swift
+  s_b93217ec279101::t_7e0fb4e19486a0 21
+shell/Tests/OnetimePadTests/IsolatedDefaults.swift
+  s_b93217ec279101::t_facf46e9217e36 1-42
+shell/Tests/CompanionKitTests/PasteboardOfferTests.swift
+  s_b93217ec279101::t_e78a6ce296ed9d 64
+shell/Tests/CompanionKitTests/ClosedPageTests.swift
+  s_b93217ec279101::t_2a1b709b84e260 52
+shell/Tests/CompanionKitTests/MarkdownPreviewRenderingTests.swift
+  s_b93217ec279101::t_578f3d4f05b937 724
+  s_b93217ec279101::t_1fd1dc15627449 847
+shell/Tests/CompanionKitTests/ProjectInspectorTests.swift
+  s_b93217ec279101::t_a78fcac4c9a576 10
+shell/Tests/CompanionKitTests/QuitPromptTests.swift
+  s_b93217ec279101::t_5989e59ed49b30 246
+  s_b93217ec279101::t_ae306304790f1e 70
+shell/Tests/CompanionKitTests/PagePreviewSurfaceTests.swift
+  s_b93217ec279101::t_7d31b47e684a22 12
+shell/Tests/CompanionKitTests/ProjectModelTests.swift
+  s_b93217ec279101::t_dfb09e71d5d8cf 16
+shell/Tests/CompanionKitTests/ProjectSwitcherTests.swift
+  s_b93217ec279101::t_bd512fa3741317 10
+shell/Tests/CompanionKitTests/SealedUXIntegrationTests.swift
+  s_b93217ec279101::t_e9c7c0f78ea2d5 12
+shell/Tests/OnetimePadTests/DiagnosticsReportTests.swift
+  s_b93217ec279101::t_b3143c4acfca3b 14
+shell/Tests/CompanionKitTests/DocumentChromeTests.swift
+  s_b93217ec279101::t_7dd6123cd29821 10
+shell/Tests/CompanionKitTests/MarkdownDeferredRenderingTests.swift
+  s_b93217ec279101::t_008719ef5ebea9 14
+  s_b93217ec279101::t_9904cbcef17095 247
+shell/Tests/CompanionKitTests/ClipboardClearLifecycleTests.swift
+  s_b93217ec279101::t_533866a9d0ac97 39
+shell/Tests/CompanionKitTests/FileAccessTests.swift
+  s_b93217ec279101::t_9b07fcd934cbe1 216
+shell/Tests/CompanionKitTests/EditStampTests.swift
+  s_b93217ec279101::t_50c22a1d6db1db 22
+shell/Tests/CompanionKitTests/PageMarkdownPreviewTests.swift
+  s_b93217ec279101::t_bf80cdc4a4c19f 12
+shell/Tests/CompanionKitTests/MarkdownDialectSettingTests.swift
+  s_b93217ec279101::t_96874381adda67 10
+shell/Tests/CompanionKitTests/MarkdownFenceTests.swift
+  s_b93217ec279101::t_b8fd97b007de73 143
+shell/Tests/CompanionKitTests/NoticeLifecycleTests.swift
+  s_b93217ec279101::t_e7d305b639f682 9
+shell/Tests/CompanionKitTests/LedgerAppendArmingTests.swift
+  s_b93217ec279101::t_d7bccbc7a2b0dd 103
+  s_b93217ec279101::t_336790159c23aa 33
+shell/Tests/CompanionKitTests/FileDocumentTests.swift
+  s_b93217ec279101::t_c51a039650f7e3 2749
+  s_b93217ec279101::t_71c20b92028ca7 3081
+  s_b93217ec279101::t_ba7a5e3a73026b 147
+shell/Tests/CompanionKitTests/PagePreviewChoiceTests.swift
+  s_b93217ec279101::t_d714428ed71343 10
+shell/Tests/CompanionKitTests/FileSurfaceTests.swift
+  s_b93217ec279101::t_a66f1c8fcfefe0 18
+shell/Tests/CompanionKitTests/CommandPaletteDocumentTests.swift
+  s_b93217ec279101::t_5aa72c467b0844 8
+shell/Tests/CompanionKitTests/PreviewRenderingScopeTests.swift
+  s_b93217ec279101::t_8392c825e6514e 27
+shell/Tests/CompanionKitTests/KeymapDispatchTests.swift
+  s_b93217ec279101::t_45f7ba3d734b59 17
+shell/Tests/CompanionKitTests/ProjectExplorerActionTests.swift
+  s_b93217ec279101::t_a982f89efb89ec 28
+shell/Tests/CompanionKitTests/VersionDisplaySettingTests.swift
+  s_b93217ec279101::t_eb21b88a6c7067 10
+shell/Tests/CompanionKitTests/CodeDirectionTests.swift
+  s_b93217ec279101::t_b185242e284293 96
+shell/Tests/CompanionKitTests/MintFocusTests.swift
+  s_b93217ec279101::t_63028bd0108966 26
+shell/Tests/CompanionKitTests/CaptureOptOutTests.swift
+  s_b93217ec279101::t_1b54bb0547fc19 44
+shell/Tests/CompanionKitTests/ProjectWorkspaceTests.swift
+  s_b93217ec279101::t_6acc73db5d4168 60
+shell/Tests/OnetimePadTests/PresentationMenuTests.swift
+  s_b93217ec279101::t_57cbb96640f53e 12,32,68
+shell/Tests/OnetimePadTests/SideTabControllerTests.swift
+  s_b93217ec279101::t_2fd4f1954e567e 52
+  s_b93217ec279101::t_ad76f9deaadeea 84
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_b93217ec279101::t_b46a4dc0304587 11
+shell/Tests/OnetimePadTests/SidebarSplitFadeTests.swift
+  s_b93217ec279101::t_f9c0aea66295a6 36
+shell/Tests/CompanionKitTests/SealedRemovalTests.swift
+  s_b93217ec279101::t_93f09a48d41594 50
+shell/Tests/OnetimePadTests/ApplicationLifecycleTests.swift
+  s_b93217ec279101::t_f20e3272ded48f 22
+shell/Tests/OnetimePadTests/BackdropModelTests.swift
+  s_b93217ec279101::t_f5237116032a91 17,19
+shell/Tests/CompanionKitTests/MarkdownLinkTests.swift
+  s_b93217ec279101::t_e2f27666a12034 115
+shell/Tests/CompanionKitTests/NoticeToneTests.swift
+  s_b93217ec279101::t_1961aff89538bb 13
+shell/Tests/CompanionKitTests/PageViewStateTests.swift
+  s_b93217ec279101::t_f21179bf42a578 30
+shell/Tests/CompanionKitTests/PageModelPreviewRenderingTests.swift
+  s_b93217ec279101::t_79f6e07dae51ab 28
+shell/Tests/CompanionKitTests/SealedCapsuleTests.swift
+  s_b93217ec279101::t_8803e44ff00747 171
+  s_b93217ec279101::t_552f92cf151912 12
+shell/Tests/CompanionKitTests/SyncOffSwitchTests.swift
+  s_b93217ec279101::t_e9420384b541b7 25,97
+shell/Tests/CompanionKitTests/ExpiryNoticeTests.swift
+  s_b93217ec279101::t_04ce11a529d7e9 206
+shell/Tests/CompanionKitTests/LanguageSuggestionTests.swift
+  s_b93217ec279101::t_79fd33bc42bce8 9
+shell/Tests/CompanionKitTests/SealedNoteTests.swift
+  s_b93217ec279101::t_1f10893d0d02a9 52
+shell/Tests/CompanionKitTests/UndoRerouteTests.swift
+  s_b93217ec279101::t_93c158791d8cb8 37
+shell/Tests/OnetimePadTests/ViewMenuTests.swift
+  s_b93217ec279101::t_66a1837498f8ba 15
+shell/Tests/CompanionKitTests/EditorFactoryTests.swift
+  s_b93217ec279101::t_bd9bc2e4e76123 26,282
+shell/Tests/CompanionKitTests/SealedMoveHandleTests.swift
+  s_b93217ec279101::t_4865449934bb38 35
+shell/Tests/CompanionKitTests/IsolatedDefaultsTests.swift
+  s_b93217ec279101::t_f47821cb8ab74f 1-68
+shell/Tests/CompanionKitTests/KeyHolderTests.swift
+  s_b93217ec279101::t_c378582e909fca 20
+shell/Tests/CompanionKitTests/ProjectExplorerWatchTests.swift
+  s_b93217ec279101::t_a86f0ec8d9c18d 49
+shell/Tests/CompanionKitTests/ProjectCatalogTests.swift
+  s_b93217ec279101::t_766f9488c8d659 7
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_b93217ec279101::t_0e6acbeb9b5c52 63
+  s_b93217ec279101::t_5573749c8f95e0 1857
+  s_b93217ec279101::t_942a48bc03be7d 1157
+  s_b93217ec279101::t_dfd6e97e3283ff 1735
+shell/Tests/CompanionKitTests/SidebarSplitViewTests.swift
+  s_b93217ec279101::t_7a9594f8736905 58
+shell/Tests/CompanionKitTests/PageSearchTests.swift
+  s_b93217ec279101::t_876a217b1c2662 89
+shell/Tests/CompanionKitTests/IsolatedDefaults.swift
+  s_b93217ec279101::t_52918c65ac2005 1-39
+shell/Tests/CompanionKitTests/LanguageDetectionPasteIntegrationTests.swift
+  s_b93217ec279101::t_70d0f875592275 9
+shell/Tests/CompanionKitTests/MarkdownIntegrationPerformanceTests.swift
+  s_b93217ec279101::t_4ec7574987901a 42
+shell/Tests/CompanionKitTests/GraceSnapTests.swift
+  s_b93217ec279101::t_ae3e89ecdcc7d0 16
+shell/Tests/CompanionKitTests/ProjectExplorerScratchTests.swift
+  s_b93217ec279101::t_d48531c8cf3ba8 10
+shell/Tests/CompanionKitTests/RestoreFailureTests.swift
+  s_b93217ec279101::t_5dc711acf3eb14 17
+shell/Tests/CompanionKitTests/TabDropTests.swift
+  s_b93217ec279101::t_da729374d8fc04 28
+shell/Tests/OnetimePadTests/BackdropGeometryTests.swift
+  s_b93217ec279101::t_70e646f8c145de 195,209
+shell/Tests/CompanionKitTests/FileMarkdownPreviewTests.swift
+  s_b93217ec279101::t_9f42a24e748918 10
+shell/Tests/CompanionKitTests/PersistenceRoundTripTests.swift
+  s_b93217ec279101::t_92ef9fbc3e72c2 26
+shell/Tests/CompanionKitTests/PresentationGuardTests.swift
+  s_b93217ec279101::t_ecceb9cbbb12bc 27
+shell/Tests/CompanionKitTests/NotebookP3Harness.swift
+  s_b93217ec279101::t_7b5dbf5d4ffca2 146
+  s_b93217ec279101::t_331723351d9381 89-90
+  s_b93217ec279101::t_706064d54d21d2 95
+  s_b93217ec279101::t_8bf8beaf176b38 71
+shell/Tests/CompanionKitTests/SealedDragTests.swift
+  s_b93217ec279101::t_089310d412541e 42
+shell/Tests/CompanionKitTests/CommandPaletteTests.swift
+  s_b93217ec279101::t_8f247a8e33d220 124,147
+shell/Tests/CompanionKitTests/MutationArmingTests.swift
+  s_b93217ec279101::t_02163c0dc9181e 44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d25cda8cb45f8c10f8f22f03213aa6ceec473af5",
+  "prompts": {},
+  "sessions": {
+    "s_b93217ec279101": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ea3316e1-e03b-4250-a4d3-467c1fbfee66",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
