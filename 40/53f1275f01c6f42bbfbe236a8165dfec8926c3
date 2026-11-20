@@ -1,0 +1,22 @@
+shell/Sources/CompanionKit/PageViewState.swift
+  s_b54eb3ddd9ba0a::t_febf1f3d2d66b9 87-88
+  s_b54eb3ddd9ba0a::t_d926e94f18aa80 108-117
+shell/Tests/CompanionKitTests/PageViewStateTests.swift
+  s_b54eb3ddd9ba0a::t_4c05272c37b599 372-421
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4053f1275f01c6f42bbfbe236a8165dfec8926c3",
+  "prompts": {},
+  "sessions": {
+    "s_b54eb3ddd9ba0a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "332597e3-e213-4539-bd14-7bebc6c4c507",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
