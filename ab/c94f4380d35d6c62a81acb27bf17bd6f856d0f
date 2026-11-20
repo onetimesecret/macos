@@ -1,0 +1,21 @@
+crates/ffi/src/lib.rs
+  s_b54eb3ddd9ba0a::t_fb8486ea67c490 58-63
+crates/core/src/lib.rs
+  s_b54eb3ddd9ba0a::t_3811f3a81cf4b3 38-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "abc94f4380d35d6c62a81acb27bf17bd6f856d0f",
+  "prompts": {},
+  "sessions": {
+    "s_b54eb3ddd9ba0a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "332597e3-e213-4539-bd14-7bebc6c4c507",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
