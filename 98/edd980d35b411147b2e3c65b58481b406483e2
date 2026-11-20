@@ -1,0 +1,19 @@
+docs/development/content-buffer-handling.md
+  s_b54eb3ddd9ba0a::t_28335ac78a1e93 444-446
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "98edd980d35b411147b2e3c65b58481b406483e2",
+  "prompts": {},
+  "sessions": {
+    "s_b54eb3ddd9ba0a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "332597e3-e213-4539-bd14-7bebc6c4c507",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
