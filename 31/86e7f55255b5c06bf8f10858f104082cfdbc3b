@@ -1,0 +1,21 @@
+shell/Sources/CompanionKit/SyncController.swift
+  s_71257e5723474c::t_76f1a1ebcf31a1 671-672
+  s_71257e5723474c::t_422201b8602c13 166
+  s_71257e5723474c::t_0847456d852055 680-681
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3186e7f55255b5c06bf8f10858f104082cfdbc3b",
+  "prompts": {},
+  "sessions": {
+    "s_71257e5723474c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "87e64c04-450c-48ff-9270-97b116c23e66",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
