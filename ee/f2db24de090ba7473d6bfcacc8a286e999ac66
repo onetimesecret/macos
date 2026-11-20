@@ -1,0 +1,37 @@
+crates/ffi/src/edit_wire.rs
+  s_b54eb3ddd9ba0a::t_c2824a83c07042 349-365,367-370
+  s_b54eb3ddd9ba0a::t_3ad17d59fa6026 348,378-391
+crates/ffi/src/continuous.rs
+  s_b54eb3ddd9ba0a::t_8b66d846e0c07c 597-601,604-607
+crates/wipe/tests/released.rs
+  s_b54eb3ddd9ba0a::t_4045c6434ee24d 32-34
+crates/core/src/fragment.rs
+  s_b54eb3ddd9ba0a::t_f09b7807434d5c 1005-1009,1017-1030
+  s_3f612468931b36::t_1684da085c6568 1031-1033
+crates/wipe/src/json.rs
+  s_b54eb3ddd9ba0a::t_23215f40b422e9 209-222
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "eef2db24de090ba7473d6bfcacc8a286e999ac66",
+  "prompts": {},
+  "sessions": {
+    "s_3f612468931b36": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a9754276-1585-42b5-a979-00ce572316f9",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_b54eb3ddd9ba0a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "332597e3-e213-4539-bd14-7bebc6c4c507",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
