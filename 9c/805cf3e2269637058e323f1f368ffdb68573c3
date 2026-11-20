@@ -1,0 +1,21 @@
+crates/sync/FOUNDATIONS.md
+  s_71257e5723474c::t_979fa7d0fa01ed 35-43
+docs/development/content-buffer-handling.md
+  s_71257e5723474c::t_756412ce76c5fb 322
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9c805cf3e2269637058e323f1f368ffdb68573c3",
+  "prompts": {},
+  "sessions": {
+    "s_71257e5723474c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "87e64c04-450c-48ff-9270-97b116c23e66",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
