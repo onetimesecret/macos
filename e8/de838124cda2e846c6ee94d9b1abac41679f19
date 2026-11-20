@@ -1,0 +1,20 @@
+shell/Sources/CompanionKit/PageModel.swift
+  s_71257e5723474c::t_db325b192f71c5 2443-2444
+  s_71257e5723474c::t_2d63f650f20043 5624-5625
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e8de838124cda2e846c6ee94d9b1abac41679f19",
+  "prompts": {},
+  "sessions": {
+    "s_71257e5723474c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "87e64c04-450c-48ff-9270-97b116c23e66",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
