@@ -1,0 +1,33 @@
+crates/core/src/workbook_reference.rs
+  s_e8f73dbcc3da53::t_2e79ed0a04ac38 26-32
+crates/core/src/store.rs
+  s_e8f73dbcc3da53::t_5cf6b023e2ce70 1760-1763,1770-1771,1826,1834-1835,1837,1845
+  s_e8f73dbcc3da53::t_36b02a84cb888c 1950-1954,1960-1975
+  s_e8f73dbcc3da53::t_d5c1b05ea0b25d 253,289,1759,1764-1769,1827-1833,1955-1959
+crates/ffi/include/companion_ffi.h
+  s_e8f73dbcc3da53::t_36b02a84cb888c 819
+  s_e8f73dbcc3da53::t_36e9ed4ef72357 815,820
+  s_e8f73dbcc3da53::t_d5c1b05ea0b25d 816
+  s_e8f73dbcc3da53::t_5f896a69a5f86b 817-818
+crates/ffi/src/lib.rs
+  s_e8f73dbcc3da53::t_36b02a84cb888c 1587,1589-1590,1609,1611,1613-1614,1624,1634,1636,1659,1679,1681,1683-1684,1691,1694,1709-1726,1732-1734
+  s_e8f73dbcc3da53::t_d5c1b05ea0b25d 1591-1607,1631,1633,1641,1662,1667,1670,1675,1700,2480,6043
+  s_e8f73dbcc3da53::t_36e9ed4ef72357 1545-1586,1588,1623,1632,1635,1640,1661,1669,1676,1685,1692,1701,1707,1735-1736
+  s_e8f73dbcc3da53::t_736a855267c20e 1608,1610,1612,1615-1622,1625-1630,1637-1639,1642-1658,1660,1663-1666,1668,1671-1674,1677-1678,1680,1682,1686-1690,1693,1695-1699,1702-1706,1708,1727-1731,2478-2479,2481-2482,6018-6042,6044
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7d91951521883519b3149d5d5e75298497268ab9",
+  "prompts": {},
+  "sessions": {
+    "s_e8f73dbcc3da53": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f606-7701-73b1-9ba5-38c61c166384",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
