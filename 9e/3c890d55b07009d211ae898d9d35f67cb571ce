@@ -1,0 +1,24 @@
+.gitlab/ci/build.yml
+  s_decda1644bede6::t_a2f1c6aed55172 101
+scripts/tests/test_verify_vendored_comrak.py
+  s_decda1644bede6::t_a2f1c6aed55172 34-48,53-63
+  s_decda1644bede6::t_e03c6401184ae3 64
+scripts/verify-vendored-comrak.py
+  s_decda1644bede6::t_a2f1c6aed55172 62,92-97,226,229-230,233
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9e3c890d55b07009d211ae898d9d35f67cb571ce",
+  "prompts": {},
+  "sessions": {
+    "s_decda1644bede6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2017a-feff-7221-8de1-fb55a43ab746",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
