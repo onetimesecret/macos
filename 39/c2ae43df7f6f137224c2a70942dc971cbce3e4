@@ -1,0 +1,23 @@
+shell/Sources/CompanionKit/ProjectWorkspaceView.swift
+  s_2d7b84aee35076::t_e92053045c1897 113
+shell/Sources/CompanionKit/RowAccessibilityActions.swift
+  s_2d7b84aee35076::t_e92053045c1897 25-26
+shell/OnetimePad-Info.plist
+  s_2d7b84aee35076::t_e92053045c1897 108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "39c2ae43df7f6f137224c2a70942dc971cbce3e4",
+  "prompts": {},
+  "sessions": {
+    "s_2d7b84aee35076": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20146-3ca6-79d3-9fe7-c30badb24ec3",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
