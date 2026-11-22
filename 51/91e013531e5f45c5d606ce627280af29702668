@@ -1,0 +1,20 @@
+docs/adr/0076-notebook-vaults-encrypt-items-and-save-selected-scratch-values.md
+  s_b6906e8c72ba71::t_21fc20a76b15e2 1-14,16-48,50-52,54-69
+  s_b6906e8c72ba71::t_f466f78e33ade3 15,49,53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5191e013531e5f45c5d606ce627280af29702668",
+  "prompts": {},
+  "sessions": {
+    "s_b6906e8c72ba71": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a202c9-c108-7db3-8151-f191d437dec8",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
