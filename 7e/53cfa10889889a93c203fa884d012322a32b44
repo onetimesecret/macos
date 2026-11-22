@@ -1,0 +1,29 @@
+crates/core/src/files.rs
+  s_24fd331b4d6b4e::t_18365a2a895104 194-196,198-200,952-981
+  s_24fd331b4d6b4e::t_3ae8b5375744a6 197
+  s_24fd331b4d6b4e::t_6f99c66d3456b9 982
+crates/ffi/include/companion_ffi.h
+  s_24fd331b4d6b4e::t_c4619a161fe19b 1961-1964
+  s_24fd331b4d6b4e::t_3ae8b5375744a6 1933,1981
+crates/ffi/src/files.rs
+  s_24fd331b4d6b4e::t_3ae8b5375744a6 2186-2199,2931-2935,4006,4082
+  s_24fd331b4d6b4e::t_3aa6d36a8dc89a 1519-1521,1528-1529
+  s_24fd331b4d6b4e::t_18365a2a895104 82-86,177-205,210,230-237,279-283,785-806,819-823
+  s_24fd331b4d6b4e::t_1d2a23521b4ba6 2185
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7e53cfa10889889a93c203fa884d012322a32b44",
+  "prompts": {},
+  "sessions": {
+    "s_24fd331b4d6b4e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2016d-ad0d-7d91-8d86-1a3b9ec8f89c",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
