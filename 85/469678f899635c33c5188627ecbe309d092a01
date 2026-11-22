@@ -1,0 +1,43 @@
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  s_24fd331b4d6b4e::t_b2c7bfa993b993 884-885,1172-1173,1357,1359
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_24fd331b4d6b4e::t_7ab1709e361b0b 887-891,901-907
+  s_24fd331b4d6b4e::t_21cf5e50024973 782
+shell/Sources/CompanionKit/PageModel.swift
+  s_24fd331b4d6b4e::t_b2c7bfa993b993 4373
+  s_24fd331b4d6b4e::t_97d7ff1c122ad8 4570
+shell/Tests/CompanionKitTests/FileDocumentTests.swift
+  s_24fd331b4d6b4e::t_b2c7bfa993b993 18,28,30
+  s_24fd331b4d6b4e::t_effd3c9c83d5eb 589-612,660,663
+  s_24fd331b4d6b4e::t_cfeae00ee1af33 613-622
+shell/Sources/CompanionKit/Keymap/KeymapRegistry.swift
+  s_24fd331b4d6b4e::t_b2c7bfa993b993 92-98
+shell/Sources/OnetimePad/MainMenuController.swift
+  s_24fd331b4d6b4e::t_b2c7bfa993b993 88,263
+shell/Sources/CompanionKit/FileCoordinator.swift
+  s_24fd331b4d6b4e::t_cfeae00ee1af33 463-467,475
+  s_24fd331b4d6b4e::t_b2c7bfa993b993 13,399-400,428,433,462,469,471
+docs/spec/feature/file-editing/README.md
+  s_24fd331b4d6b4e::t_16612a724bacbc 222-226
+  s_24fd331b4d6b4e::t_4f22b34b2fa05d 608-610,619,624-625
+shell/Tests/CompanionKitTests/FileAccessTests.swift
+  s_24fd331b4d6b4e::t_17de01ce934457 2662
+shell/Tests/CompanionKitTests/FileSurfaceTests.swift
+  s_24fd331b4d6b4e::t_195538b424791f 509
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "85469678f899635c33c5188627ecbe309d092a01",
+  "prompts": {},
+  "sessions": {
+    "s_24fd331b4d6b4e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2016d-ad0d-7d91-8d86-1a3b9ec8f89c",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
