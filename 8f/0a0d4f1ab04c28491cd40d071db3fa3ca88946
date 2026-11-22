@@ -1,0 +1,32 @@
+shell/Sources/CompanionKit/VaultCatalog.swift
+  s_34ccdd38be1b33::t_16adfebce518f1 1-45
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_34ccdd38be1b33::t_a71f59054bc6e3 1488-1491
+  s_34ccdd38be1b33::t_16adfebce518f1 1480-1487
+crates/ffi/src/lib.rs
+  s_34ccdd38be1b33::t_a71f59054bc6e3 6097-6108,6119-6129,6134-6137
+  s_34ccdd38be1b33::t_fe756a94fdfa5b 14
+crates/ffi/src/vault_catalog.rs
+  s_34ccdd38be1b33::t_a71f59054bc6e3 33-36,126-160,162
+  s_34ccdd38be1b33::t_fe756a94fdfa5b 1-32,37-39,43-46,52-53,58-68,75-78,83-91,98-113,120,124-125,161,163
+  s_34ccdd38be1b33::t_2304faa16089c9 40-42,47-51,54-57,69-74,79-82,92-97,114-119,121-123
+crates/ffi/include/companion_ffi.h
+  s_34ccdd38be1b33::t_fe756a94fdfa5b 822-825
+  s_34ccdd38be1b33::t_a71f59054bc6e3 826-827
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8f0a0d4f1ab04c28491cd40d071db3fa3ca88946",
+  "prompts": {},
+  "sessions": {
+    "s_34ccdd38be1b33": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ff0b-a0c9-7791-b436-f5fa3c2566c6",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
