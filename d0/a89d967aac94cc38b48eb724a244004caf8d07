@@ -1,0 +1,48 @@
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_34ccdd38be1b33::t_615d9a43f6486b 286,288,298
+  s_34ccdd38be1b33::t_1f73a372c29975 324,336-337,343-344,348,350-353,484
+  s_34ccdd38be1b33::t_c959cdfef2850d 349,354
+shell/Sources/CompanionKit/OnetimePadAccessibilityID.swift
+  s_34ccdd38be1b33::t_f9236070aee0e4 21,44-45
+shell/Sources/CompanionKit/ProjectExplorer.swift
+  s_34ccdd38be1b33::t_f9236070aee0e4 101,211,225,458-459
+  s_34ccdd38be1b33::t_1f73a372c29975 444
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_34ccdd38be1b33::t_f9236070aee0e4 73,83,258-259,273-279,388-389,402,406-410,447,516-517,782,847-849
+shell/Sources/CompanionKit/WorkbookReferenceControls.swift
+  s_34ccdd38be1b33::t_16adfebce518f1 461
+  s_34ccdd38be1b33::t_c959cdfef2850d 462
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_34ccdd38be1b33::t_c959cdfef2850d 406-409
+  s_34ccdd38be1b33::t_1f73a372c29975 83,398,401-405,410-414,418-423
+  s_34ccdd38be1b33::t_a71f59054bc6e3 415-417
+shell/Sources/CompanionKit/PageModel.swift
+  s_34ccdd38be1b33::t_16adfebce518f1 1335,1339,1348,1352-1355
+  s_34ccdd38be1b33::t_a71f59054bc6e3 1356-1357
+  s_34ccdd38be1b33::t_c959cdfef2850d 1358-1361
+  s_34ccdd38be1b33::t_1bf1471dc77e9e 1362-1363
+shell/Sources/CompanionKit/Preview/DocumentPreviewView.swift
+  s_34ccdd38be1b33::t_c959cdfef2850d 587-596
+shell/Tests/CompanionKitTests/ProjectExplorerAccessibilityTests.swift
+  s_34ccdd38be1b33::t_615d9a43f6486b 54
+shell/Sources/CompanionKit/VaultsView.swift
+  s_34ccdd38be1b33::t_a71f59054bc6e3 35,73-75,102-107,258-263
+  s_34ccdd38be1b33::t_c959cdfef2850d 10,118,239-240
+  s_34ccdd38be1b33::t_8a6b0b36c2a43b 1-9,11-34,36-72,76-101,108-117,119-238,241-257,264-266
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d0a89d967aac94cc38b48eb724a244004caf8d07",
+  "prompts": {},
+  "sessions": {
+    "s_34ccdd38be1b33": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ff0b-a0c9-7791-b436-f5fa3c2566c6",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
