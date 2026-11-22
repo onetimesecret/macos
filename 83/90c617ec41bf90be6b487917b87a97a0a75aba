@@ -1,0 +1,56 @@
+crates/core/src/workbook_reference.rs
+  s_b6906e8c72ba71::t_92de6a44aa6770 29-30
+shell/Sources/CompanionKit/Preview/Markdown/MarkdownPreviewRenderer.swift
+  s_b6906e8c72ba71::t_00ce91e92b91d9 8,12,20,105,140,215,240,548
+shell/Tests/CompanionKitTests/NotebookP3Harness.swift
+  s_b6906e8c72ba71::t_be9c7bfec679fe 113-120,122-127
+shell/Tests/CompanionKitTests/PreviewProviderTests.swift
+  s_b6906e8c72ba71::t_00ce91e92b91d9 488,500
+shell/Sources/CompanionKit/Preview/DocumentPreviewView.swift
+  s_b6906e8c72ba71::t_f60d5dde57cee4 602-607,618-622
+  s_b6906e8c72ba71::t_00ce91e92b91d9 16,453,583,588
+  s_b6906e8c72ba71::t_c202cf49807dcc 434,436-437,446,591-601,608-617,623
+shell/Sources/CompanionKit/WorkbookReferenceControls.swift
+  s_b6906e8c72ba71::t_f60d5dde57cee4 443-446
+  s_b6906e8c72ba71::t_00ce91e92b91d9 354,454,487
+shell/Tests/CompanionKitTests/NotebookP3Tests.swift
+  s_b6906e8c72ba71::t_00ce91e92b91d9 144,678,711,717
+  s_b6906e8c72ba71::t_1b49ac2562ba1e 636-643
+  s_b6906e8c72ba71::t_be9c7bfec679fe 620-635,644-645
+shell/Sources/CompanionKit/PageModel.swift
+  s_b6906e8c72ba71::t_00ce91e92b91d9 1371-1375
+  s_b6906e8c72ba71::t_947e148a1c211a 1361,1376,8240
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_b6906e8c72ba71::t_00ce91e92b91d9 1510-1511
+  s_b6906e8c72ba71::t_d799ce46fe9281 1507-1509
+shell/Sources/CompanionKit/Preview/DocumentPreviewProvider.swift
+  s_b6906e8c72ba71::t_00ce91e92b91d9 29,31
+shell/Sources/CompanionKit/WorkbookReference.swift
+  s_b6906e8c72ba71::t_00ce91e92b91d9 5-9,11-12,38,106,132,138,143,148,175,201
+crates/ffi/include/companion_ffi.h
+  s_b6906e8c72ba71::t_92de6a44aa6770 818,820-821
+shell/Tests/CompanionKitTests/SealedMoveHandleTests.swift
+  s_b6906e8c72ba71::t_00ce91e92b91d9 433,463,503
+shell/Sources/CompanionKit/Preview/PlainPreviewRenderer.swift
+  s_b6906e8c72ba71::t_00ce91e92b91d9 7,18
+crates/ffi/src/lib.rs
+  s_b6906e8c72ba71::t_94f2a98375b09d 1792,1798-1821,6103-6141,6197,6213,6216
+shell/Sources/CompanionKit/VaultsView.swift
+  s_b6906e8c72ba71::t_7e25017a265b38 250
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8390c617ec41bf90be6b487917b87a97a0a75aba",
+  "prompts": {},
+  "sessions": {
+    "s_b6906e8c72ba71": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a202c9-c108-7db3-8151-f191d437dec8",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
