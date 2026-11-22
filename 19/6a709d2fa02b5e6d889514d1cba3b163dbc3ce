@@ -1,0 +1,51 @@
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_decda1644bede6::t_4684fea29a7927 3936
+shell/Sources/CompanionKit/FileSurface.swift
+  s_decda1644bede6::t_4684fea29a7927 9-10,17-18,161-163
+  s_f8b86f7f8ba66b::t_85845c7877964d 164
+shell/Sources/CompanionKit/PreferredTextFiles.swift
+  s_decda1644bede6::t_4684fea29a7927 5
+shell/Tests/CompanionKitTests/PreviewProviderTests.swift
+  s_decda1644bede6::t_63bb128bf28956 37,49,53-62,141-142,165-168,187
+  s_decda1644bede6::t_599bc678554168 3,120,123-124,135-140,145-149,151-154,157-164,169-170,185-186,188-229
+  s_decda1644bede6::t_e813f1feadc2f5 155
+  s_decda1644bede6::t_08f9480b55005f 171-173
+  s_decda1644bede6::t_85b132dc88b6ec 134,143-144,156,177,184
+  s_decda1644bede6::t_03ccd393c466fe 150,174-176,178-183
+  s_decda1644bede6::t_2159fec662f0af 230
+shell/Sources/CompanionKit/PageModel.swift
+  s_decda1644bede6::t_4684fea29a7927 4111-4115,4120,4172-4173
+shell/Sources/CompanionKit/Preview/DocumentPreviewProvider.swift
+  s_decda1644bede6::t_4684fea29a7927 57-59
+shell/Sources/CompanionKit/Preview/SVG/SVGPreviewProvider.swift
+  s_decda1644bede6::t_a874e5fff13acf 1-54
+shell/Sources/CompanionKit/Preview/HTML/HTMLPreviewProvider.swift
+  s_decda1644bede6::t_08f9480b55005f 26,43-45,51-55
+  s_decda1644bede6::t_a874e5fff13acf 1-25,27-42,46-50,56-101
+shell/Tests/CompanionKitTests/PreferredTextFilesTests.swift
+  s_decda1644bede6::t_08f9480b55005f 9-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "196a709d2fa02b5e6d889514d1cba3b163dbc3ce",
+  "prompts": {},
+  "sessions": {
+    "s_decda1644bede6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2017a-feff-7221-8de1-fb55a43ab746",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_f8b86f7f8ba66b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a202c5-516d-7152-aff0-590f6ac8928e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
