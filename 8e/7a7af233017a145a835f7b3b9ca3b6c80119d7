@@ -1,0 +1,24 @@
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_34ccdd38be1b33::t_f9c3eb4c82a58c 1205,1210,1219
+  s_34ccdd38be1b33::t_f9236070aee0e4 1209,1211-1218
+shell/Tests/CompanionKitTests/NotebookP3Tests.swift
+  s_34ccdd38be1b33::t_615d9a43f6486b 116-118,141-142
+  s_34ccdd38be1b33::t_c959cdfef2850d 111-112,128-132,139-140
+  s_34ccdd38be1b33::t_f9c3eb4c82a58c 121-125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8e7a7af233017a145a835f7b3b9ca3b6c80119d7",
+  "prompts": {},
+  "sessions": {
+    "s_34ccdd38be1b33": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ff0b-a0c9-7791-b436-f5fa3c2566c6",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
