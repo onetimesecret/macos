@@ -1,0 +1,50 @@
+shell/Sources/CompanionKit/VaultsView.swift
+  s_b6906e8c72ba71::t_c2adf9918ea596 4-23,73,84,86,104,158-159,192-195
+  s_b6906e8c72ba71::t_ea53baa1007206 26-42,62,79-83,85,87-89,91-103,105,110,113,117-125,128,136,156-157,160-164,187-189,198,200,202-215
+  s_b6906e8c72ba71::t_33b403c261d312 190-191,196-197,199
+  s_b6906e8c72ba71::t_92dae9fc5f7a3b 201
+  s_b6906e8c72ba71::t_a79ccb34614224 216
+shell/Tests/CompanionKitTests/FileDocumentTests.swift
+  s_b6906e8c72ba71::t_cb1ffb4a41ea76 766-770,773-776,778-783
+  s_b6906e8c72ba71::t_92dae9fc5f7a3b 771-772
+  s_b6906e8c72ba71::t_e8f4e3f114df44 2,742,764-765,777,784
+  s_b6906e8c72ba71::t_761129415ad582 744-763
+  s_b6906e8c72ba71::t_f9a5a135179bcb 11-18,632,640-641,645-649,656-658,664-741
+  s_b6906e8c72ba71::t_a8bf4013b4ff3c 743,785
+shell/Sources/CompanionKit/PageModel.swift
+  s_b6906e8c72ba71::t_761129415ad582 4601,4608-4611,4636
+  s_b6906e8c72ba71::t_fc629f1c97b161 4580-4581,4585,4631-4633,4635,4637-4638,4640,4642-4647,4676-4677
+  s_b6906e8c72ba71::t_5175b69efccbe6 4502,4540-4544,4549-4551,4584,4588-4589,4592-4598,4600,4602-4607,4612-4630,4634,4639,4641,4648-4652,4654-4660,4662-4675,4678-4685
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_b6906e8c72ba71::t_86dd6cf97a4a04 1497,1499-1502,1504-1505,1507,1512-1521,1523-1525,1530
+  s_b6906e8c72ba71::t_76ff7dfe2f7295 1498,1522,1526-1529
+  s_b6906e8c72ba71::t_5175b69efccbe6 1503,1506
+  s_b6906e8c72ba71::t_f560c6bf2daf19 1508-1511,1531-1532
+shell/Sources/CompanionKit/FileCoordinator.swift
+  s_b6906e8c72ba71::t_fc629f1c97b161 412-425
+  s_b6906e8c72ba71::t_761129415ad582 2
+  s_b6906e8c72ba71::t_76ff7dfe2f7295 16-18,29-31,426,463-474
+  s_b6906e8c72ba71::t_eec4cc83fc47b7 32-33,427,475
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_b6906e8c72ba71::t_fc629f1c97b161 419-420
+  s_b6906e8c72ba71::t_ccb246ed3b93e8 398,401-402,406-418
+  s_b6906e8c72ba71::t_554b18a00b9a22 399-400
+shell/Sources/CompanionKit/VaultCatalog.swift
+  s_b6906e8c72ba71::t_76ff7dfe2f7295 8-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "fa4a35fe19da0279c769a8a1d86f244255cbfbb3",
+  "prompts": {},
+  "sessions": {
+    "s_b6906e8c72ba71": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a202c9-c108-7db3-8151-f191d437dec8",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
