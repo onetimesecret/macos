@@ -1,0 +1,101 @@
+crates/markdown/src/walker.rs
+  s_decda1644bede6::t_0e11ab6c75e857 364-366,371,387-395
+  s_decda1644bede6::t_bc8a0eafb4b643 317-321
+  s_decda1644bede6::t_5c32b4d38bd7db 1,9-10,19-20,22-24,31-33,37-44,46,152,157-159,223-224,227-228,230-231,234-235,250-251,254-270,273,276,286-288,290-313,324,326-330,334,336,342,345-350,354-357,360-363,367,370,374-376,386,400,406,408,411,417,419-427,429,432,434-439,441,447,449,452-456,458-461,468-469,478-479,485,487,497-499,503,510-511,513-550,552-554,556-585,590-626,629,640-654,658,783-787
+  s_decda1644bede6::t_bb7dcb06b174ce 5,229,277-285,314-316,322-323,396-397,457,462-467
+crates/markdown/Cargo.toml
+  s_decda1644bede6::t_7d5e0e41975ec8 4,15-16
+crates/markdown/src/cells.rs
+  s_decda1644bede6::t_5c32b4d38bd7db 1,21
+  s_decda1644bede6::t_b8241040b968aa 57-65,69,72,106-122,366
+THIRD_PARTY_NOTICES.md
+  s_decda1644bede6::t_250cffc74f4602 1067,1069,1073,1079-1084,1089-1093,1097,1099,1103,1107-1115,1117-1119,1121-1129,1131,1133,1137,1141-1149,1151-1153,1155-1163,1165,1167,1171,1175-1183,1185-1187,1189-1197,1199,1201,1205,1209-1217,1219-1221,1223-1387
+  s_decda1644bede6::t_ca68ebca2a9bae 3-5,1066,1068,1070-1072,1074-1078,1085-1088,1094-1096,1098,1100-1102,1104-1106,1116,1120,1130,1132,1134-1136,1138-1140,1150,1154,1164,1166,1168-1170,1172-1174,1184,1188,1198,1200,1202-1204,1206-1208,1218,1222
+crates/markdown/src/lib.rs
+  s_decda1644bede6::t_0e11ab6c75e857 124-127,129-131,149,157
+  s_decda1644bede6::t_5c32b4d38bd7db 1,4,7,9,15,76,94-96,142-144,146-148,150-156,160-165,167-171,191-193,198-201,204-214,216-220
+  s_decda1644bede6::t_73a8906c8816e2 121-123,128,141,145,158-159,194-197
+shell/Sources/CompanionKit/Preview/WorkbookControls.swift
+  s_decda1644bede6::t_b0a36e01296d10 195-197
+crates/markdown/src/source.rs
+  s_decda1644bede6::t_5c32b4d38bd7db 161-164,369-372
+  s_decda1644bede6::t_30d660e3196287 1,26,31,83,90,143,154-160,165-173,181,242,247,268,373
+  s_decda1644bede6::t_c1469fe040da06 298,306
+shell/Tests/CompanionKitTests/MarkdownParserTests.swift
+  s_decda1644bede6::t_d0e5766896e3d9 82-83,203,315
+crates/markdown/src/tests/parser.rs
+  s_decda1644bede6::t_bc8a0eafb4b643 32-33
+  s_decda1644bede6::t_a5d109584edebf 449,456,507,703,790,794,796-804
+shell/Tests/CompanionKitTests/MarkdownSealedAtomTests.swift
+  s_decda1644bede6::t_d0e5766896e3d9 407-408
+shell/Sources/CompanionKit/Preview/Markdown/MarkdownPreviewProvider.swift
+  s_decda1644bede6::t_0d02fa29254f8f 1
+crates/markdown/src/tests/tree_shapes.rs
+  s_decda1644bede6::t_0e11ab6c75e857 2-26,35,37,51-52,54,56,69-70,72,86-87,89,91,102-103,105,119-120,122-123,125,137-138,140,154-155,158,160,163,176-177,179,193-194,196,198,223,225,230-231,233-234,251,253,261-262,265-272
+crates/markdown/src/syntax.rs
+  s_decda1644bede6::t_0e11ab6c75e857 58,147-148,150
+  s_decda1644bede6::t_5c32b4d38bd7db 111-116,131-134,141-143,154-159,161-166,168-171,182-188
+  s_decda1644bede6::t_30d660e3196287 1-2,4-57,59-64,98,101-110,117-130,135-140,144-146,149,151-153,160,167,172-181,189-190
+  s_decda1644bede6::t_372a78a3b96480 3,65-97,99-100
+shell/Tests/CompanionKitTests/FileMarkdownPreviewTests.swift
+  s_decda1644bede6::t_38d6e3792879cb 52-54,68,70,77,80-84,87,94-96
+  s_decda1644bede6::t_fb4996a17e6322 97
+shell/Sources/CompanionKit/Preview/Markdown/MarkdownPreviewRenderer.swift
+  s_decda1644bede6::t_0d02fa29254f8f 4,65,307,493,505,507-511,522-528,568-569,611,618,622,646-660,663,665,673,679,696
+  s_decda1644bede6::t_d0e5766896e3d9 661-662,664
+shell/Tests/CompanionKitTests/CaptureMarkdownTests.swift
+  s_decda1644bede6::t_b0a36e01296d10 83-90
+  s_decda1644bede6::t_f201b3526b9976 1-82,91-92
+shell/Sources/CompanionKit/Preview/PreviewImageControls.swift
+  s_decda1644bede6::t_bc8a0eafb4b643 337-339,348,398-407,414
+shell/Tests/CompanionKitTests/MarkdownPreviewRenderingTests.swift
+  s_decda1644bede6::t_d0e5766896e3d9 479-481
+Cargo.lock
+  s_decda1644bede6::t_f29a502a2cf94b 81,203-204,579-588,867-877,900-901,903,1116,1118,1126,1128,1136,1138,1146,1148,1181-1186,1206-1216,1555-1578,1624-1632,1762-1763,1765,1768-1769,1771,1885-1896
+crates/ffi/include/companion_ffi.h
+  s_decda1644bede6::t_55c0eec438c588 154,162-164
+crates/ffi/src/content_json.rs
+  s_decda1644bede6::t_07fed44d3b8291 2
+crates/ffi/src/lib.rs
+  s_decda1644bede6::t_1a9a391519a4f2 350-373
+crates/ffi/src/workbook_links.rs
+  s_decda1644bede6::t_7cf6ea162835f8 130-157
+crates/markdown/src/autolinks.rs
+  s_decda1644bede6::t_a155754212e47f 1-157
+crates/markdown/src/html.rs
+  s_decda1644bede6::t_f2c2c4a80395c4 1-69
+crates/markdown/src/tests/corpus.rs
+  s_decda1644bede6::t_f86c84be3fda2b 225,228
+crates/markdown/src/tests/mod.rs
+  s_decda1644bede6::t_d7ad3b6d5bd75f 51-54,59-85
+crates/markdown/src/tests/profile.rs
+  s_decda1644bede6::t_f9243a458afe6f 30,34-35,40,46,51
+docs/qa/fixtures/markdown-preview.md
+  s_decda1644bede6::t_321ac95a492808 1-23
+scripts/build-core.sh
+  s_decda1644bede6::t_bf77cf7a005bdd 59
+shell/Sources/CompanionKit/Preview/Markdown/MarkdownParser.swift
+  s_decda1644bede6::t_62f4d680c85ffb 14-31
+shell/Sources/CompanionKit/Preview/Markdown/PreviewComposer.swift
+  s_decda1644bede6::t_06cb7dbf45717c 339-341,373-377,382,402,414-418,420
+shell/Tests/CompanionKitTests/NotebookP3Tests.swift
+  s_decda1644bede6::t_bebb20554af9d5 20-22,29,37-41
+shell/Tests/CompanionKitTests/PageMarkdownPreviewTests.swift
+  s_decda1644bede6::t_2838c126aaf7df 482,484,488-491,494,499-501,506,509-510
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d5bd1b72c56b944c898122e24b95bf889a5a3b2f",
+  "prompts": {},
+  "sessions": {
+    "s_decda1644bede6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2017a-feff-7221-8de1-fb55a43ab746",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
