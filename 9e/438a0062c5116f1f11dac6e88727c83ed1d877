@@ -1,0 +1,22 @@
+docs/qa/markdown-extended-view/README.md
+  s_91e44ca45338b8::t_0d418f36d894ee 36-39
+  s_91e44ca45338b8::t_96f3b1416fb9ea 28-33
+  s_91e44ca45338b8::t_4ff1f32fea508c 34-35
+  s_91e44ca45338b8::t_49fe5a71f25581 1-27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9e438a0062c5116f1f11dac6e88727c83ed1d877",
+  "prompts": {},
+  "sessions": {
+    "s_91e44ca45338b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a200c6-5b2d-7930-864c-18e376a0ce82",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
