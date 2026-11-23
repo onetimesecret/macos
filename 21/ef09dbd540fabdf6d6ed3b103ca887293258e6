@@ -1,0 +1,47 @@
+docs/spec/feature/dock-terminal/evidence/2026-11-22/folder-bare-path.log
+  s_2d5eeb346993b8::t_adf0c48fd459e1 1-9
+docs/spec/feature/dock-terminal/evidence/2026-11-22/sealed-pipe-entitlements.plist
+  s_2d5eeb346993b8::t_adf0c48fd459e1 1
+docs/spec/feature/dock-terminal/evidence/2026-11-22/unsandboxed-interaction.log
+  s_2d5eeb346993b8::t_adf0c48fd459e1 1-12
+docs/spec/feature/dock-terminal/evidence/2026-11-22/sandbox-interaction.log
+  s_2d5eeb346993b8::t_adf0c48fd459e1 1-13
+docs/spec/feature/dock-terminal/evidence/2026-11-22/child-commands-bare-path.log
+  s_2d5eeb346993b8::t_adf0c48fd459e1 1-18
+docs/spec/feature/dock-terminal/probe/README.md
+  s_2d5eeb346993b8::t_32289adeb9fe8f 1-21
+docs/spec/feature/dock-terminal/evidence/2026-11-22/sandbox-entitlements.plist
+  s_2d5eeb346993b8::t_adf0c48fd459e1 1
+docs/spec/feature/dock-terminal/evidence/2026-11-22/README.md
+  s_2d5eeb346993b8::t_32289adeb9fe8f 1-16
+docs/spec/feature/dock-terminal/evidence/2026-11-22/sealed-pipe-results.json
+  s_2d5eeb346993b8::t_adf0c48fd459e1 1-23
+docs/spec/feature/dock-terminal/evidence/2026-11-22/sandbox-invalid-shell.log
+  s_2d5eeb346993b8::t_adf0c48fd459e1 1-2
+docs/spec/feature/dock-terminal/evidence/2026-11-22/folder-picker.log
+  s_2d5eeb346993b8::t_adf0c48fd459e1 1-9
+docs/spec/feature/dock-terminal/evidence/2026-11-22/child-commands-bookmark.log
+  s_2d5eeb346993b8::t_adf0c48fd459e1 1-18
+docs/spec/feature/dock-terminal/evidence/2026-11-22/sealed-pipe-initial-setup.stderr
+  s_2d5eeb346993b8::t_adf0c48fd459e1 1
+docs/spec/feature/dock-terminal/evidence/2026-11-22/child-commands-folder.log
+  s_2d5eeb346993b8::t_adf0c48fd459e1 1-18
+docs/spec/feature/dock-terminal/evidence/2026-11-22/folder-bookmark.log
+  s_2d5eeb346993b8::t_adf0c48fd459e1 1-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "21ef09dbd540fabdf6d6ed3b103ca887293258e6",
+  "prompts": {},
+  "sessions": {
+    "s_2d5eeb346993b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20460-f64d-75f0-90fc-2eecfa7cd6d1",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
