@@ -1,0 +1,53 @@
+shell/Sources/TerminalService/main.swift
+  s_5569eaa8470d35::t_575b1644af7054 29,50-58,60,62-63,67-68,74-84,87-90,93-94,232-233,235-251,358-363
+  s_5569eaa8470d35::t_19f58099972a6b 70-73
+docs/spec/feature/dock-terminal/probe/IntegratedHost.swift
+  s_5569eaa8470d35::t_19f58099972a6b 127-130,144
+  s_5569eaa8470d35::t_dc4594a9fbf8f4 54-61,70-77,100,111,118,124,179-180,196
+docs/spec/feature/dock-terminal/probe/run_integrated.py
+  s_5569eaa8470d35::t_664c024a05ba33 72
+shell/Sources/OnetimePad/TerminalDockView.swift
+  s_5569eaa8470d35::t_47e0a87b1da4b8 83
+scripts/package-app.sh
+  s_5569eaa8470d35::t_12b5b58507c458 928,953
+shell/Sources/OnetimePad/PrimaryEditorWindowController.swift
+  s_5569eaa8470d35::t_47e0a87b1da4b8 197
+  s_5569eaa8470d35::t_781863acf40f55 95-96,187,190-193
+scripts/tests/test_terminal_service_packaging.py
+  s_5569eaa8470d35::t_69160388fe2053 89,114-144
+  s_5569eaa8470d35::t_ead37747c1830b 145
+shell/Sources/OnetimePad/BackdropApp.swift
+  s_5569eaa8470d35::t_b50da091dc5a2f 525-526
+  s_5569eaa8470d35::t_47e0a87b1da4b8 537
+shell/Tests/CompanionKitTests/ModalSessionTests.swift
+  s_5569eaa8470d35::t_47e0a87b1da4b8 119-121,123
+  s_5569eaa8470d35::t_b50da091dc5a2f 122
+shell/Sources/TerminalProtocol/TerminalXPCProtocol.swift
+  s_5569eaa8470d35::t_575b1644af7054 20
+shell/Tests/OnetimePadTests/TerminalSessionsTests.swift
+  s_5569eaa8470d35::t_e7aec5cc0c8fcc 325,329,345-349,362-368
+  s_5569eaa8470d35::t_dddf1cf5c6401c 235,238,241,251-253,255,295-312,315
+  s_5569eaa8470d35::t_12ae2a3b141cf4 227-234,236-237,239-240,242-250,254,256-294,313-314,316-317
+shell/Sources/CompanionKit/ModalSession.swift
+  s_5569eaa8470d35::t_316faa1820ef8d 7-8
+shell/Sources/OnetimePad/TerminalSessions.swift
+  s_5569eaa8470d35::t_6ef12f52a6478c 316-317,323-325
+  s_5569eaa8470d35::t_bf9f61528d13fb 11-18,34-35,51-54,120,145-147,222,226,259,296-297,305-306,315,318-322,326-372,391,538
+  s_5569eaa8470d35::t_8912f49ca74ec4 499-507
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5f4db38d1119780caabb19ffc944a6dca9dc7bef",
+  "prompts": {},
+  "sessions": {
+    "s_5569eaa8470d35": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2097b-97da-7093-bc8d-be2e9edc29df",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
