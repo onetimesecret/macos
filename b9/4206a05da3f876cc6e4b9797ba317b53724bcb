@@ -1,0 +1,20 @@
+docs/adr/0077-encrypted-recovery-preserves-notebook-item-uuids.md
+  s_b6906e8c72ba71::t_628bdab688f2b7 1-12,14,17-24,26-39,41-50
+  s_b6906e8c72ba71::t_876eb7a1fce207 13,15-16,25,40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b94206a05da3f876cc6e4b9797ba317b53724bcb",
+  "prompts": {},
+  "sessions": {
+    "s_b6906e8c72ba71": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a202c9-c108-7db3-8151-f191d437dec8",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
