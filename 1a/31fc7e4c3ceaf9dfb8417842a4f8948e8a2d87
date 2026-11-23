@@ -1,0 +1,14 @@
+.vscode/mcp.json
+  h_c08d886a405493 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "1a31fc7e4c3ceaf9dfb8417842a4f8948e8a2d87",
+  "prompts": {},
+  "humans": {
+    "h_c08d886a405493": {
+      "author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
