@@ -1,0 +1,45 @@
+shell/Sources/OnetimePad/PrimaryEditorWindowController.swift
+  s_146788712a4983::t_802dbbe670ad25 546-547
+shell/Sources/OnetimePad/TerminalDockView.swift
+  s_146788712a4983::t_010fdb178ab599 8,18,80,83-84,88-92,94-96,98-115
+  s_146788712a4983::t_dcf25821329259 82
+  s_146788712a4983::t_802dbbe670ad25 15-17,19-20,22-23
+shell/Sources/CompanionKit/ProjectInspectorView.swift
+  s_146788712a4983::t_802dbbe670ad25 25-26
+shell/Tests/OnetimePadTests/PrimaryEditorWindowControllerTests.swift
+  s_146788712a4983::t_010fdb178ab599 89
+  s_146788712a4983::t_da124047213c69 79-88,90-95
+shell/Sources/CompanionKit/ProjectWorkspaceView.swift
+  s_146788712a4983::t_6b48499059f820 61-63,74,81,83-85,87
+  s_146788712a4983::t_010fdb178ab599 64-66
+shell/Tests/CompanionKitTests/ProjectWorkspaceTests.swift
+  s_146788712a4983::t_aecc2e554a8ff2 71-73,75,167-189
+  s_146788712a4983::t_da124047213c69 142,145-151,154,156,163,192,262-265,274-276
+  s_bfcfe026f32f5f::t_f5ef97e79563c2 190-191
+docs/spec/feature/document-window/README.md
+  s_146788712a4983::t_cc5c4a531dd73d 41,70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "882372619fe8613b82abf92107526e8fd3756283",
+  "prompts": {},
+  "sessions": {
+    "s_146788712a4983": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2066a-b770-7623-a65c-a4b2da3fa3dc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_bfcfe026f32f5f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20680-326e-7282-90b6-41a20cfd1a5b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
