@@ -1,0 +1,25 @@
+crates/ffi/src/workbook_links.rs
+  s_decda1644bede6::t_fd45593da0621c 6,18,49,51-63,66,68,71
+crates/markdown/src/lib.rs
+  s_decda1644bede6::t_fd45593da0621c 15,194-229,258
+crates/ffi/src/notebook_save.rs
+  s_decda1644bede6::t_fd45593da0621c 62,66,92,94-99
+  s_decda1644bede6::t_bd2bcdd8858b89 516-550
+  s_decda1644bede6::t_63c2e26d06d7b9 515
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f44ab3db2c50a309c4f091e1cbf9d6053d182fc8",
+  "prompts": {},
+  "sessions": {
+    "s_decda1644bede6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2017a-feff-7221-8de1-fb55a43ab746",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
