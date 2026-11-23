@@ -1,0 +1,25 @@
+docs/spec/feature/dock-terminal/probe/sealed_pipe.py
+  s_d10e5e241ed51b::t_d242b09e50bebd 37-42
+  s_d10e5e241ed51b::t_8bf8c764a4da5f 35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "421d6c2e4e76086ea422b39cf3f0ec66901c493f",
+  "prompts": {},
+  "humans": {
+    "h_c08d886a405493": {
+      "author": "delano <delano@onetimesecret.com>"
+    }
+  },
+  "sessions": {
+    "s_d10e5e241ed51b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20468-025b-7b90-be37-99b91e4c3ad7",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
