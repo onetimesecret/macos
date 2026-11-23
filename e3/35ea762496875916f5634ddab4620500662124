@@ -1,0 +1,40 @@
+docs/spec/feature/dock-terminal/02-implementation-brief.md
+  s_d10e5e241ed51b::t_5960cf411882a7 60
+  s_2d5eeb346993b8::t_5fea95976da285 1-59,61-87
+docs/spec/feature/dock-terminal/README.md
+  s_2d5eeb346993b8::t_32289adeb9fe8f 1-8,10-15
+  s_2d5eeb346993b8::t_4330614261baca 9
+docs/spec/feature/dock-terminal/01-overview.md
+  s_2d5eeb346993b8::t_b8d9bb0d7bc0f9 1-4,6-16,18-28,31-46,48-62,67,69-137,139-170
+  s_2d5eeb346993b8::t_7e5243e1e0ddce 5,30,47,63-66,68,138,171
+  s_2d5eeb346993b8::t_44f2896aed3cd5 17
+  s_2d5eeb346993b8::t_ceb3dcb0eda5b7 29
+docs/spec/feature/dock-terminal/03-stdin-stdout.md
+  s_d10e5e241ed51b::t_2eca861e9f853e 56
+  s_d10e5e241ed51b::t_87cc3011915d3d 1-41,43,45-55,57-58,60-61,63-74
+  s_2d5eeb346993b8::t_4330614261baca 42,44,59,62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e335ea762496875916f5634ddab4620500662124",
+  "prompts": {},
+  "sessions": {
+    "s_2d5eeb346993b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20460-f64d-75f0-90fc-2eecfa7cd6d1",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_d10e5e241ed51b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20468-025b-7b90-be37-99b91e4c3ad7",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
