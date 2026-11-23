@@ -1,0 +1,23 @@
+docs/spec/feature/document-window/README.md
+  s_146788712a4983::t_ef060ace5d34bb 27
+  s_146788712a4983::t_66d5f06d3e09dc 25,32
+  s_146788712a4983::t_8b86df0997627f 22,69,72
+  s_146788712a4983::t_6f23c90e9b2888 43
+  s_146788712a4983::t_2786682e1686d6 40-41,65,70-71
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ddda0f758f41f79e5608703ca0b84a95475c1540",
+  "prompts": {},
+  "sessions": {
+    "s_146788712a4983": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2066a-b770-7623-a65c-a4b2da3fa3dc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
