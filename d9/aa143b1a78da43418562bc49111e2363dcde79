@@ -1,0 +1,19 @@
+docs/spec/feature/dock-terminal/02-implementation-brief.md
+  s_d10e5e241ed51b::t_6c66729825d8d0 29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d9aa143b1a78da43418562bc49111e2363dcde79",
+  "prompts": {},
+  "sessions": {
+    "s_d10e5e241ed51b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20468-025b-7b90-be37-99b91e4c3ad7",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
