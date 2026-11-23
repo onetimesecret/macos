@@ -1,0 +1,85 @@
+docs/spec/feature/dock-terminal/README.md
+  s_2d5eeb346993b8::t_40db0d844d75f0 12
+  s_e2ed41406df563::t_4b88ef5c200e39 3,10-11,17
+docs/spec/feature/dock-terminal/evidence/2026-11-22/xpc-job-control-results.json
+  s_2d5eeb346993b8::t_bc77baae8ddac2 3,11,17,25
+  s_2d5eeb346993b8::t_99c69d7fba5e1e 1-2,4-10,12-16,18-24,26-30
+docs/spec/feature/dock-terminal/probe/xpc-job-control/README.md
+  s_2d5eeb346993b8::t_40f910de23c5db 1-5
+docs/spec/feature/dock-terminal/evidence/2026-11-22/xpc-service-no-sandbox-entitlements.plist
+  s_2d5eeb346993b8::t_99c69d7fba5e1e 1-5
+docs/spec/feature/dock-terminal/probe/README.md
+  s_2d5eeb346993b8::t_40db0d844d75f0 3,13-14,27
+  s_a9133cb90d7958::t_8b19f037973981 28
+docs/spec/feature/dock-terminal/probe/xpc-job-control/service.c
+  s_2d5eeb346993b8::t_08ca437ec648c7 72
+  s_2d5eeb346993b8::t_5286ffef822bdc 1-71,73-90
+docs/spec/feature/dock-terminal/evidence/2026-11-22/xpc-service-sandbox-entitlements.plist
+  s_2d5eeb346993b8::t_99c69d7fba5e1e 1-8
+docs/spec/feature/dock-terminal/evidence/2026-11-22/README.md
+  s_2d5eeb346993b8::t_40db0d844d75f0 13,18
+  s_2d5eeb346993b8::t_145cea486e3674 14
+docs/spec/feature/dock-terminal/evidence/2026-11-22/xpc-host-entitlements.plist
+  s_2d5eeb346993b8::t_99c69d7fba5e1e 1-8
+docs/spec/feature/dock-terminal/04-job-control-investigation.md
+  s_2d5eeb346993b8::t_32d2afd7457bea 1-2,4-32,34,36,38,40
+  s_e2ed41406df563::t_4b88ef5c200e39 3,35,37,39,41
+  s_2d5eeb346993b8::t_145cea486e3674 33
+docs/spec/feature/dock-terminal/probe/xpc-job-control/run.py
+  s_2d5eeb346993b8::t_51bdef6d981d46 80,88,102,116-120
+  s_2d5eeb346993b8::t_40f910de23c5db 1-79,81-87,89-95,97-101,103,106-115,121-132
+  s_2d5eeb346993b8::t_08ca437ec648c7 96,104-105
+docs/spec/feature/dock-terminal/02-implementation-brief.md
+  s_e2ed41406df563::t_4b88ef5c200e39 3,5,14,48-54
+docs/spec/feature/dock-terminal/01-overview.md
+  s_e2ed41406df563::t_cf2633c283c06d 3,5,13,70,79-85,100,104,108-109,111-112,118,120,122,136,146-147,149,151,156,158,160,165
+docs/spec/feature/dock-terminal/05-sandboxed-app-terminal-decision.md
+  s_e2ed41406df563::t_ea66054953fc96 36,85-87
+  s_e2ed41406df563::t_5db02331327976 28-29
+  s_e2ed41406df563::t_20c9f15f6b3bf4 1-27,30-35,37-62,72-84,88-152
+  s_e2ed41406df563::t_b14ed47a94dded 63-71
+docs/spec/feature/dock-terminal/probe/xpc-job-control/host.c
+  s_2d5eeb346993b8::t_5286ffef822bdc 1-25
+docs/spec/feature/dock-terminal/evidence/2026-11-22/service-with-sandbox.log
+  s_2d5eeb346993b8::t_774d2e17a18f02 1-24
+docs/spec/feature/dock-terminal/evidence/2026-11-22/service-without-sandbox.log
+  s_2d5eeb346993b8::t_570a0c2caf5b88 1-20
+docs/spec/feature/dock-terminal/evidence/2026-11-22/tty-dev-exception-diagnostics.log
+  s_2d5eeb346993b8::t_7a81783f74cffd 1-8
+docs/spec/feature/dock-terminal/evidence/2026-11-22/tty-dev-exception-entitlements.plist
+  s_2d5eeb346993b8::t_84cb0eff9aae35 1
+docs/spec/feature/dock-terminal/evidence/2026-11-22/tty-dev-exception-interaction.log
+  s_2d5eeb346993b8::t_e8224427553a8e 1-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ad4b152814b0cd68c243a5e9f3ded6230f08ed74",
+  "prompts": {},
+  "sessions": {
+    "s_2d5eeb346993b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20460-f64d-75f0-90fc-2eecfa7cd6d1",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_a9133cb90d7958": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2046c-ee2b-70c0-a531-d1e8ecc082e8",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_e2ed41406df563": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2072c-e7c7-7472-9c6c-315b3b893dcf",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
