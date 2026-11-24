@@ -1,0 +1,24 @@
+shell/Sources/CompanionKit/EditorDocumentTabsView.swift
+  s_13c9eb8ef432ca::t_7ad9dece1351db 33-36,78-81,89-90,97,132-136
+shell/Sources/CompanionKit/FileSurface.swift
+  s_13c9eb8ef432ca::t_2d1c297470a543 243,245,247,250-252
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_13c9eb8ef432ca::t_7ad9dece1351db 323-331
+  s_13c9eb8ef432ca::t_2d1c297470a543 332-337
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0ec6366d9cb0b32717fb126c790957d5fbdb6de2",
+  "prompts": {},
+  "sessions": {
+    "s_13c9eb8ef432ca": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20c47-78d5-78e2-b3e6-627ec1d55874",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
