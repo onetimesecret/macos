@@ -1,0 +1,28 @@
+scripts/install.sh
+  s_20d50a117ea313::t_591d65ecc043d2 82-111,113-119
+shell/OnetimePad-Info.plist
+  s_20d50a117ea313::t_0fa5870e223fb9 108
+shell/Tests/CompanionKitTests/ModalSessionTests.swift
+  s_20d50a117ea313::t_2ded1d8ff20add 124-131
+CHANGELOG.md
+  s_20d50a117ea313::t_84297a2e658c7a 773-780
+shell/Sources/OnetimePad/BackdropApp.swift
+  s_20d50a117ea313::t_d53268317590ab 532
+  s_20d50a117ea313::t_6110e41d35daea 505-510,515
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ec7b5bbb2cc7688c3c7509dfa02eda39143f6487",
+  "prompts": {},
+  "sessions": {
+    "s_20d50a117ea313": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ef7571dd-1580-4a91-93ad-ebb82231799b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
