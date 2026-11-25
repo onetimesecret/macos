@@ -1,0 +1,102 @@
+shell/Sources/CompanionKit/SheetTab.swift
+  s_25e2b75972ecc2::t_199c42031d878f 47
+  s_25e2b75972ecc2::t_6d5b5e4e90dcf9 345
+  s_25e2b75972ecc2::t_0f17af5ee4bc4c 88
+  s_25e2b75972ecc2::t_4f576527f6e890 98,106,351
+  s_25e2b75972ecc2::t_e46787875f9e15 352
+shell/Sources/CompanionKit/DocumentMetadataView.swift
+  s_25e2b75972ecc2::t_812b6885d9c319 105
+  s_25e2b75972ecc2::t_c0c4c2820f728b 22
+  s_25e2b75972ecc2::t_57692dbb3f7692 92
+  s_25e2b75972ecc2::t_ef6d42518b4e1b 62
+  s_25e2b75972ecc2::t_67abb522d4cc8b 45
+shell/Sources/CompanionKit/ProjectInspectorView.swift
+  s_25e2b75972ecc2::t_6a37146625ba4c 29
+  s_25e2b75972ecc2::t_3946ab18e852b2 47
+  s_25e2b75972ecc2::t_792b0e4916bd11 72
+  s_25e2b75972ecc2::t_d291f2f7064b2c 58
+  s_25e2b75972ecc2::t_3d4256e57acbcf 57
+  s_25e2b75972ecc2::t_39a6c293ac6ea2 28
+  s_25e2b75972ecc2::t_600707a57d1c27 104,123
+  s_25e2b75972ecc2::t_c920346e63e2a3 32
+  s_25e2b75972ecc2::t_2a1e5c1dbe361a 113
+shell/Sources/CompanionKit/SettingsSections.swift
+  s_25e2b75972ecc2::t_98dc759996b27c 158
+shell/Sources/CompanionKit/ConcealView.swift
+  s_25e2b75972ecc2::t_40180f7c7bfe81 51
+  s_25e2b75972ecc2::t_6843d72ba403f0 24,131,224,235
+  s_25e2b75972ecc2::t_fb9b85acf0d9c9 62
+  s_25e2b75972ecc2::t_d42d929d6568fa 136
+  s_25e2b75972ecc2::t_9b0308e977f4d3 44
+  s_25e2b75972ecc2::t_927a0bcbb88ef6 247
+  s_25e2b75972ecc2::t_beaa3afd2a19bd 52
+  s_25e2b75972ecc2::t_65d710b5263bfb 57,171,180,229
+shell/Sources/CompanionKit/PageSurface.swift
+  s_25e2b75972ecc2::t_dd5bf288000fe5 106
+  s_25e2b75972ecc2::t_6e843fdf8ecfcc 223
+  s_25e2b75972ecc2::t_d347f8bedc8feb 288,306,339,358,419,450,472
+  s_25e2b75972ecc2::t_a6fc7f3ef53da8 132,301,319,330,354,375,388,404,438,463,485
+  s_25e2b75972ecc2::t_a20d6fe8109f69 418
+  s_25e2b75972ecc2::t_45f75ace6d08fc 300,318,329,353,374,387,403,437,462,484
+  s_25e2b75972ecc2::t_3427507dbd733c 131
+shell/Sources/CompanionKit/SyncSettingsSection.swift
+  s_25e2b75972ecc2::t_9132059455e4f4 133
+  s_25e2b75972ecc2::t_effb72dd3ab7db 225
+shell/Sources/CompanionKit/LedgerView.swift
+  s_25e2b75972ecc2::t_588a10bb748b15 49,63
+  s_25e2b75972ecc2::t_b0449cd3b54960 26
+  s_25e2b75972ecc2::t_0c513b2d1f0032 80
+  s_25e2b75972ecc2::t_a86b82fe154465 21
+  s_25e2b75972ecc2::t_92a80537b0c66d 48
+  s_25e2b75972ecc2::t_07914d45f3bc42 34
+shell/Sources/CompanionKit/FileSurface.swift
+  s_25e2b75972ecc2::t_4964534a77a938 224,344,418,541
+  s_25e2b75972ecc2::t_9e502da5b12ad2 186,323,408,525
+  s_25e2b75972ecc2::t_d5f3af5c41fc09 225,345,419,542
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_25e2b75972ecc2::t_cd4b9f5ae6c51e 13
+  s_25e2b75972ecc2::t_c280f34b99a774 774
+  s_25e2b75972ecc2::t_46ff150bc76943 1117
+  s_25e2b75972ecc2::t_b7309e52aadb01 1129
+  s_25e2b75972ecc2::t_9bd86a2ec526fb 1135,1137
+  s_25e2b75972ecc2::t_2e122e984710de 793
+shell/Sources/CompanionKit/VaultsView.swift
+  s_25e2b75972ecc2::t_3b5c9b1343523a 291
+  s_25e2b75972ecc2::t_38974e66f63191 199
+  s_25e2b75972ecc2::t_b5c31ca6470a82 109
+  s_25e2b75972ecc2::t_d4478e5d28ef21 167
+  s_25e2b75972ecc2::t_cde16300f65dbb 235
+  s_25e2b75972ecc2::t_577b85645fe162 270
+shell/Sources/CompanionKit/ProjectSwitcherView.swift
+  s_25e2b75972ecc2::t_155e992262e465 70
+  s_25e2b75972ecc2::t_16f5f00cfe0c4e 152
+  s_25e2b75972ecc2::t_d3b4d96b3d8d64 68
+  s_25e2b75972ecc2::t_a7c3d10a2df2b7 21
+  s_25e2b75972ecc2::t_c67f58277f0352 24
+  s_25e2b75972ecc2::t_4a5dcc40d7fbc5 64
+  s_25e2b75972ecc2::t_f719e6870f6452 49
+  s_25e2b75972ecc2::t_cb0ed1e57c0b74 50
+shell/Sources/CompanionKit/EditorDocumentTabsView.swift
+  s_25e2b75972ecc2::t_071da1e97a028d 150
+  s_25e2b75972ecc2::t_bf04e39da5980f 118
+  s_25e2b75972ecc2::t_be85961da37aff 10
+  s_25e2b75972ecc2::t_c7067fe325a2df 45
+  s_25e2b75972ecc2::t_b005985788ef14 46
+  s_25e2b75972ecc2::t_726a9e467f001e 94
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "90e427c144c835691d075e8e770154e2b8d44c3e",
+  "prompts": {},
+  "sessions": {
+    "s_25e2b75972ecc2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "28586af9-49c1-4e8b-832b-d5cddd0f2c99",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
