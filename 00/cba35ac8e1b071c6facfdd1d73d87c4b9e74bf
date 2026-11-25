@@ -1,0 +1,25 @@
+shell/Sources/CompanionKit/Preview/DocumentPreviewView.swift
+  s_25e2b75972ecc2::t_1d284fb1b6f958 95
+shell/Sources/CompanionKit/Theme.swift
+  s_25e2b75972ecc2::t_7455e9904d4d79 58-65
+shell/Sources/CompanionKit/GlanceView.swift
+  s_25e2b75972ecc2::t_f6842524853ee4 81-83
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_25e2b75972ecc2::t_c88a0e8fa0d4ed 208
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "00cba35ac8e1b071c6facfdd1d73d87c4b9e74bf",
+  "prompts": {},
+  "sessions": {
+    "s_25e2b75972ecc2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "28586af9-49c1-4e8b-832b-d5cddd0f2c99",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
