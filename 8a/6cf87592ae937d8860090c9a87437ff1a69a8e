@@ -1,0 +1,23 @@
+shell/Tests/LayoutHarnessTests/SpineTests.swift
+  s_25e2b75972ecc2::t_143e455032e8a0 33
+  s_25e2b75972ecc2::t_1df1c1130228cb 1-6,8-20,29-32,34-39
+  s_25e2b75972ecc2::t_787d287abd5dfd 7,21-28
+shell/Tests/LayoutHarnessTests/LayoutHarness.swift
+  s_25e2b75972ecc2::t_0f5f638761f9fd 35-58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8a6cf87592ae937d8860090c9a87437ff1a69a8e",
+  "prompts": {},
+  "sessions": {
+    "s_25e2b75972ecc2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "28586af9-49c1-4e8b-832b-d5cddd0f2c99",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
