@@ -1,0 +1,19 @@
+shell/Sources/OnetimePad/PrimaryEditorWindowController.swift
+  s_25e2b75972ecc2::t_b5a6aa6dc64f57 568,577-578,591
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9764571ebfcbfe298f6dafe305c570e48bc1d462",
+  "prompts": {},
+  "sessions": {
+    "s_25e2b75972ecc2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "28586af9-49c1-4e8b-832b-d5cddd0f2c99",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
