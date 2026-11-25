@@ -1,0 +1,35 @@
+CHANGELOG.md
+  s_25e2b75972ecc2::t_b0f3c38b9271e2 131-136
+shell/Tests/LayoutHarnessTests/LayoutSnapshotTests.swift
+  s_25e2b75972ecc2::t_5ffa1a5b12899c 45
+  s_25e2b75972ecc2::t_3edbba83dde24f 70
+  s_25e2b75972ecc2::t_66ec63a5fd9a43 46-53
+  s_25e2b75972ecc2::t_84c709c63700ef 159
+  s_25e2b75972ecc2::t_8a7085f9a47887 65,71-88
+  s_25e2b75972ecc2::t_f755cb1775bf3a 150-156,160-161,163
+  s_25e2b75972ecc2::t_6d6abcd9917f2d 89
+shell/Sources/OnetimePad/PrimaryEditorWindowController.swift
+  s_25e2b75972ecc2::t_4783b60ac05905 583
+  s_25e2b75972ecc2::t_4dcb7d6ad84339 584
+shell/Sources/OnetimePad/Views/BackdropRootView.swift
+  s_25e2b75972ecc2::t_b0c481885bbc7b 188
+  s_25e2b75972ecc2::t_d62ac0a100620a 189
+shell/Sources/CompanionKit/PageSurface.swift
+  s_25e2b75972ecc2::t_9259dedcec527e 268
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b42c7a56833e0ad68c6602325a8acf7841ca57dd",
+  "prompts": {},
+  "sessions": {
+    "s_25e2b75972ecc2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "28586af9-49c1-4e8b-832b-d5cddd0f2c99",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
