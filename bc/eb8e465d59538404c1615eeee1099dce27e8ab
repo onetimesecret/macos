@@ -1,0 +1,29 @@
+shell/Sources/CompanionKit/PageMenuTitles.swift
+  s_25e2b75972ecc2::t_4bb1954442940d 1-19
+shell/Tests/CompanionKitTests/SyncSurfaceTests.swift
+  s_25e2b75972ecc2::t_a119bd9381dae7 135-136
+shell/Tests/CompanionKitTests/TabLifetimeTests.swift
+  s_25e2b75972ecc2::t_b004e3047794ea 448-450,456-457,460-461
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_25e2b75972ecc2::t_23aa993f93ceab 622
+  s_25e2b75972ecc2::t_5537ca0b8d03ca 617-619
+shell/Sources/CompanionKit/FileSurface.swift
+  s_25e2b75972ecc2::t_d95179b5f8b08d 265-266
+  s_25e2b75972ecc2::t_2cad967ab0aa99 28-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "bceb8e465d59538404c1615eeee1099dce27e8ab",
+  "prompts": {},
+  "sessions": {
+    "s_25e2b75972ecc2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "28586af9-49c1-4e8b-832b-d5cddd0f2c99",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
