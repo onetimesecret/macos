@@ -1,0 +1,22 @@
+CHANGELOG.md
+  s_25e2b75972ecc2::t_0ca446956e7db8 132-134
+shell/Tests/LayoutHarnessTests/SpineTests.swift
+  s_25e2b75972ecc2::t_237ac736c2411c 8
+  s_25e2b75972ecc2::t_252cd1cdbd43ca 19,28-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e5aa9876469e8a1ad1ac2112930f6beba2b63c07",
+  "prompts": {},
+  "sessions": {
+    "s_25e2b75972ecc2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "28586af9-49c1-4e8b-832b-d5cddd0f2c99",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
