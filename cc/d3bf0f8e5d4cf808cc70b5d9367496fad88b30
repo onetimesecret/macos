@@ -1,0 +1,24 @@
+scripts/tests/test_check_layout_literals.py
+  s_25e2b75972ecc2::t_5d6b06e978a740 1-58
+scripts/check-layout-literals.py
+  s_25e2b75972ecc2::t_b5beefa8cbb8f7 20-21
+  s_25e2b75972ecc2::t_bbe808c4660530 1-19,22-125
+scripts/test-shell.sh
+  s_25e2b75972ecc2::t_117dc63a61eff3 26-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ccd3bf0f8e5d4cf808cc70b5d9367496fad88b30",
+  "prompts": {},
+  "sessions": {
+    "s_25e2b75972ecc2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "28586af9-49c1-4e8b-832b-d5cddd0f2c99",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
