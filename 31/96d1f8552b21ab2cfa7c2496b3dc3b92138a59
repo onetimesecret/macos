@@ -1,0 +1,42 @@
+shell/Sources/CompanionKit/FileSurface.swift
+  s_25e2b75972ecc2::t_c7f10d5dcf7f27 323,409,526
+shell/Sources/OnetimePad/TerminalDockView.swift
+  s_25e2b75972ecc2::t_eb52263ed7c39d 142
+shell/Sources/CompanionKit/LedgerView.swift
+  s_25e2b75972ecc2::t_55a62cbb187056 58
+scripts/tests/test_check_layout_literals.py
+  s_25e2b75972ecc2::t_ce2b9924170ba5 32-47
+  s_25e2b75972ecc2::t_09fd90efca5857 55-56
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_25e2b75972ecc2::t_ee641dec551a85 1131-1132
+scripts/check-layout-literals.py
+  s_25e2b75972ecc2::t_6ac8a1671845df 87
+  s_25e2b75972ecc2::t_a0be7e9611a725 106,110-112
+  s_25e2b75972ecc2::t_a8faf557417c8f 121
+  s_25e2b75972ecc2::t_b9cac7718e74e2 25
+  s_25e2b75972ecc2::t_9e9f04c2c56778 4-10
+  s_25e2b75972ecc2::t_7c6bf9fa632233 24,26-28
+shell/Sources/OnetimePad/KeychainIntroduction.swift
+  s_25e2b75972ecc2::t_90998b577b004b 25
+  s_25e2b75972ecc2::t_0c7de9e5b2cf0a 37
+shell/Sources/CompanionKit/ConcealView.swift
+  s_25e2b75972ecc2::t_00314391855697 231
+  s_25e2b75972ecc2::t_f2cf6f80055245 132
+  s_25e2b75972ecc2::t_f019c6b26a8186 59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3196d1f8552b21ab2cfa7c2496b3dc3b92138a59",
+  "prompts": {},
+  "sessions": {
+    "s_25e2b75972ecc2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "28586af9-49c1-4e8b-832b-d5cddd0f2c99",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
