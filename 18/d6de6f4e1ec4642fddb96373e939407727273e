@@ -1,0 +1,22 @@
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_d9d67f15e51a39::t_113d497ee2e852 5873-5874
+  s_d9d67f15e51a39::t_9cd2ff83c2e8a4 5875-5876
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_d9d67f15e51a39::t_b1628503e99f08 1373-1381
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "18d6de6f4e1ec4642fddb96373e939407727273e",
+  "prompts": {},
+  "sessions": {
+    "s_d9d67f15e51a39": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9bd4cf92-1b1b-4e04-aac9-2a5599442eea",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
