@@ -1,0 +1,32 @@
+shell/Sources/OnetimePad/PrimaryEditorWindowController.swift
+  s_a7df2914c66b7a::t_639734bffc6adf 41,331-334,453,601-605,676-694
+  s_a7df2914c66b7a::t_67a899ce9c46e1 695
+shell/Sources/CompanionKit/PageRefusalBanner.swift
+  s_a7df2914c66b7a::t_639734bffc6adf 7-8,10-13,47-55,63-68,140-157
+  s_a7df2914c66b7a::t_93bf44aa6bc6f9 158
+shell/Sources/CompanionKit/PageSurface.swift
+  s_a7df2914c66b7a::t_639734bffc6adf 135-139,223-226
+  s_a7df2914c66b7a::t_4eac9e955016d8 134
+shell/Tests/LayoutHarnessTests/ResizeTests.swift
+  s_a7df2914c66b7a::t_639734bffc6adf 17-24,32-33,36,39-40,65,69-104,109-111,127,129,135,137,142,144-145,148-152,155-158,160-164,168-193
+  s_a7df2914c66b7a::t_4d892d801a6c05 194
+shell/Sources/OnetimePad/TerminalDockView.swift
+  s_a7df2914c66b7a::t_639734bffc6adf 120-124,126,143,146,148,165-170
+  s_a7df2914c66b7a::t_6e982902805042 171-172
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6ea0e829da585f1c4119b1cebea34025b11e4caf",
+  "prompts": {},
+  "sessions": {
+    "s_a7df2914c66b7a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "03f3697a-64a0-4214-8afc-b9308f034a6a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
