@@ -1,0 +1,43 @@
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  s_a7df2914c66b7a::t_fd2135a61910f3 1385-1386
+  s_a7df2914c66b7a::t_4f280c8e3ce64d 1484-1485,1488
+  s_a7df2914c66b7a::t_d1a774faf3b204 382
+  s_a7df2914c66b7a::t_a7a9e7aa0da628 223-229
+  s_a7df2914c66b7a::t_97e624e7516b9a 1322
+  s_a7df2914c66b7a::t_87249e7e9f5d13 1350,1352
+  s_a7df2914c66b7a::t_2956cbdc10f1db 1389-1390,1392-1394
+  s_a7df2914c66b7a::t_2fa9ad1a9ecf18 1410,1412-1413,1416-1420
+  s_a7df2914c66b7a::t_38dee33e97655f 398
+  s_a7df2914c66b7a::t_ccf2472fdd1d43 1509-1512
+  s_a7df2914c66b7a::t_7d2f61ee9c20a0 891
+  s_a7df2914c66b7a::t_21fc48f8a10475 243
+  s_a7df2914c66b7a::t_09d94287286efc 1358
+  s_a7df2914c66b7a::t_2450a89792d15b 1299,1301
+  s_a7df2914c66b7a::t_2f6741111a5bc7 1367-1373
+  s_a7df2914c66b7a::t_059641a3303771 163
+  s_a7df2914c66b7a::t_d4661bd16e5f2d 158-162,164-172,176
+  s_a7df2914c66b7a::t_c7445bc9c5a812 1284-1295,1298,1300,1302-1321,1323-1349,1351,1353-1357,1359-1364,1375-1384,1395,1397-1403
+  s_a7df2914c66b7a::t_aa023bcc714fa7 415
+  s_a7df2914c66b7a::t_47d18ea29cd056 190,192,195
+  s_a7df2914c66b7a::t_1ffd801e413671 1387-1388,1391
+  s_a7df2914c66b7a::t_b3935831650a7a 1489,1491
+  s_a7df2914c66b7a::t_356f1563df3e58 1296-1297
+  s_a7df2914c66b7a::t_2f121b9d38a176 173-175
+  s_a7df2914c66b7a::t_d27f83e131a2d5 352
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "571de0fafe4b42bd3a6b504f81b5fb3ffc4e479a",
+  "prompts": {},
+  "sessions": {
+    "s_a7df2914c66b7a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "03f3697a-64a0-4214-8afc-b9308f034a6a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
