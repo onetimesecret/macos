@@ -1,0 +1,80 @@
+shell/Tests/OnetimePadTests/TerminalSessionsTests.swift
+  s_d9d67f15e51a39::t_106c821b99bda0 296
+  s_d9d67f15e51a39::t_3eb7b463ffa8e8 295
+scripts/tests/test_check_ui_literals.py
+  s_d9d67f15e51a39::t_5747a3f9c6921a 70-81
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_d9d67f15e51a39::t_2f951f5786dfb0 1126
+  s_d9d67f15e51a39::t_2c766848985b08 1335
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_d9d67f15e51a39::t_5b6dd2b3989b7f 5844-5848,5851-5852
+  s_d9d67f15e51a39::t_8fd547ffe33288 5849-5850
+  s_d9d67f15e51a39::t_c3520993bf33ce 5884-5886
+shell/Sources/CompanionKit/Preview/HTML/HTMLPreviewProvider.swift
+  s_d9d67f15e51a39::t_e54b2a2f91d795 96
+  s_d9d67f15e51a39::t_d3ac19e2f46f70 36-42
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_d9d67f15e51a39::t_fb215653a009a6 1099
+  s_d9d67f15e51a39::t_e5e8629c5cc8e1 1117
+  s_d9d67f15e51a39::t_83ca0d3c7db602 1127
+  s_d9d67f15e51a39::t_af5d4ce298f880 1335
+  s_d9d67f15e51a39::t_4b8c4b161c650f 1104
+  s_d9d67f15e51a39::t_8988cd165abfe9 1101
+  s_d9d67f15e51a39::t_17e622ba34a95b 1108
+  s_d9d67f15e51a39::t_9c8dfe11cc747c 1126
+  s_d9d67f15e51a39::t_b99c1fa2263e50 1378-1382
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_d9d67f15e51a39::t_1fc77b7f48c9fd 1333
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_d9d67f15e51a39::t_8b9e142310a3fb 1335
+  s_d9d67f15e51a39::t_9ce0a50e8239df 1117
+  s_d9d67f15e51a39::t_71de0994cb9e75 1126
+  s_d9d67f15e51a39::t_cc38d0f73d33e8 1379-1382
+  s_d9d67f15e51a39::t_4dfac370422b1b 1108
+  s_d9d67f15e51a39::t_ff23ca4e9f4c44 1101
+  s_d9d67f15e51a39::t_f30ba813cdee15 1060
+  s_d9d67f15e51a39::t_222f134e2bb7be 1319
+  s_d9d67f15e51a39::t_0318d9d0a322ee 1127
+shell/Sources/CompanionKit/CompanionLocalization.swift
+  s_d9d67f15e51a39::t_c598fd080408c8 43-58
+  s_d9d67f15e51a39::t_47e4d4e1e8450e 97-101
+  s_d9d67f15e51a39::t_25bdce1faa1784 35-37
+  s_d9d67f15e51a39::t_9ad66ad7043611 38-42,59-61,76,81-89,91-96,110,122,137
+  s_d9d67f15e51a39::t_8beaaba7c75a5e 113-117
+shell/Sources/CompanionKit/EditStamps.swift
+  s_d9d67f15e51a39::t_b42288f7e4b518 62-63,65-67
+  s_d9d67f15e51a39::t_d4a9bfc4066e9d 44
+shell/Tests/CompanionKitTests/LocalizationKeyTests.swift
+  s_d9d67f15e51a39::t_d017799163f79d 1-106
+shell/Sources/CompanionKit/ConcealView.swift
+  s_d9d67f15e51a39::t_cecf5a67667270 269-271
+scripts/check-ui-literals.py
+  s_d9d67f15e51a39::t_69b0d4bc1fd864 108-109
+  s_d9d67f15e51a39::t_e2ccc39bd856fc 43-44
+  s_d9d67f15e51a39::t_066fbb9c88eb57 38-39
+  s_d9d67f15e51a39::t_d6c646325a5543 188-189,192,196-197
+  s_d9d67f15e51a39::t_861f7eb3cfe897 36-37
+  s_d9d67f15e51a39::t_924aa22cfff134 179
+  s_d9d67f15e51a39::t_722d0181fc5fd5 124-125
+  s_d9d67f15e51a39::t_892c85aaf1380c 54
+shell/Sources/CompanionKit/SettingsSections.swift
+  s_d9d67f15e51a39::t_0c5f6cfc921a65 610-611
+shell/Sources/CompanionKit/PageModel.swift
+  s_d9d67f15e51a39::t_4b20937cc2fbd2 4723
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0b7583e8ba04dc41550f85eb407874a502b0f726",
+  "prompts": {},
+  "sessions": {
+    "s_d9d67f15e51a39": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9bd4cf92-1b1b-4e04-aac9-2a5599442eea",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
