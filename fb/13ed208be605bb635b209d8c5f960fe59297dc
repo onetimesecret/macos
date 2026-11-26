@@ -1,0 +1,29 @@
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_a7df2914c66b7a::t_083cfba2ed6a21 1172-1174
+  s_a7df2914c66b7a::t_05639aeab4fa6c 868-879
+  s_a7df2914c66b7a::t_0764d8f68e9779 1165-1171,1175-1176,1178-1181
+  s_a7df2914c66b7a::t_6bf433fbad04ee 1211-1229
+  s_a7df2914c66b7a::t_0684052aa72ec3 734,736,738-740
+  s_a7df2914c66b7a::t_8596e7023f46e6 121-122
+  s_a7df2914c66b7a::t_bb9773a759a9d2 1075
+  s_a7df2914c66b7a::t_330b4c12a081fa 1137-1138
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_a7df2914c66b7a::t_fbb78fcd9de771 260
+  s_a7df2914c66b7a::t_dc1b2433789efa 164-186
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "fb13ed208be605bb635b209d8c5f960fe59297dc",
+  "prompts": {},
+  "sessions": {
+    "s_a7df2914c66b7a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "03f3697a-64a0-4214-8afc-b9308f034a6a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
