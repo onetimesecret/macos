@@ -1,0 +1,37 @@
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_a7df2914c66b7a::t_a8b5d0ec19d25f 7382-7388
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_a7df2914c66b7a::t_cc42704885dbdf 868
+  s_a7df2914c66b7a::t_7e24af49b2baa1 398-400
+  s_a7df2914c66b7a::t_87e0d2094cd2d9 975
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_a7df2914c66b7a::t_f9d38c8645a0b0 868
+  s_a7df2914c66b7a::t_ea53d2def63fb1 975
+  s_a7df2914c66b7a::t_2eb776f33248b2 398-400
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_a7df2914c66b7a::t_0bcc2862633b0a 973
+  s_a7df2914c66b7a::t_4f076129499106 396-398
+  s_a7df2914c66b7a::t_4b8d01834ad783 866
+shell/Sources/OnetimePad/TerminalDockView.swift
+  s_a7df2914c66b7a::t_90e1dbe00771c7 188
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_a7df2914c66b7a::t_2b3091a14282c5 868
+  s_a7df2914c66b7a::t_7dad1ea1dc3252 975
+  s_a7df2914c66b7a::t_fc09d8882d2fad 398-400
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ea24efefcf35b7d954a2c2aea74a16c0feb85c3d",
+  "prompts": {},
+  "sessions": {
+    "s_a7df2914c66b7a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "03f3697a-64a0-4214-8afc-b9308f034a6a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
