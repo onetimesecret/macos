@@ -1,0 +1,29 @@
+shell/Sources/CompanionKit/SealedNotePopover.swift
+  s_a7df2914c66b7a::t_02a60bd41dd1c3 87-89,101-104,110-114,127,130-162
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_a7df2914c66b7a::t_493cda35a3f0af 7400,7527,7640
+  s_a7df2914c66b7a::t_a8cdee20b5a5d7 7628
+shell/Sources/OnetimePad/SideTabController.swift
+  s_a7df2914c66b7a::t_030138c0b5c8fe 297
+  s_a7df2914c66b7a::t_8ac8c03b1fce1e 296,299-303
+shell/Sources/CompanionKit/SealedNameField.swift
+  s_a7df2914c66b7a::t_6510314ffdbcf8 246,248-250,253-254,257-258,260,262-268,270-271,274,276-277,279,281-284,288-290,294-295,297-299,301-302,305
+shell/Sources/OnetimePad/KeychainIntroduction.swift
+  s_a7df2914c66b7a::t_a6c34b7f541f3e 23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ee9264772aca77edba841e8b0f9275ade00309c6",
+  "prompts": {},
+  "sessions": {
+    "s_a7df2914c66b7a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "03f3697a-64a0-4214-8afc-b9308f034a6a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
