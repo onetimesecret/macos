@@ -1,0 +1,89 @@
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_a7df2914c66b7a::t_3f9787f08cc0b2 1196-1204,1207
+  s_a7df2914c66b7a::t_56d0a710b2f2f3 960
+shell/Sources/CompanionKit/ProjectInspectorView.swift
+  s_a7df2914c66b7a::t_98c446d6b9a1bd 65
+  s_a7df2914c66b7a::t_c076f19cbd28bf 115
+shell/Sources/CompanionKit/EditorDocumentTabsView.swift
+  s_a7df2914c66b7a::t_bf3c8fbb4dba29 156
+shell/Sources/CompanionKit/LogoMark.swift
+  s_a7df2914c66b7a::t_c533ac52a224b1 34
+shell/Sources/CompanionKit/SealedNotePopover.swift
+  s_a7df2914c66b7a::t_ca09648275a975 14
+shell/Tests/CompanionKitTests/SystemFaceTests.swift
+  s_a7df2914c66b7a::t_8358ae1ebc9dd4 147
+  s_a7df2914c66b7a::t_ae879825133749 151
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  s_a7df2914c66b7a::t_68edc4b1fea494 190
+shell/Sources/CompanionKit/SealedNameField.swift
+  s_a7df2914c66b7a::t_660e23f56cc2a9 315
+scripts/check-layout-literals.py
+  s_a7df2914c66b7a::t_0b328dfb8ae67d 128-133
+  s_a7df2914c66b7a::t_70bfb7e600b5de 2,7-17
+  s_a7df2914c66b7a::t_d0afe0d0f5e5fd 31-40
+  s_a7df2914c66b7a::t_88475fa0d8cc69 146
+shell/Sources/OnetimePad/BackdropApp.swift
+  s_a7df2914c66b7a::t_353db20041c267 1187-1188
+  s_a7df2914c66b7a::t_a74cbe031aa811 1206-1207,1209
+shell/Sources/CompanionKit/ProjectWorkspaceView.swift
+  s_a7df2914c66b7a::t_e51c3f8031564a 89
+shell/Sources/CompanionKit/PageRefusalBanner.swift
+  s_a7df2914c66b7a::t_90fbca4423eabd 47
+shell/Sources/CompanionKit/LedgerView.swift
+  s_a7df2914c66b7a::t_61c6a41cef9aa0 83
+shell/Sources/OnetimePad/Views/BackdropRootView.swift
+  s_a7df2914c66b7a::t_82966474fc9b4c 201,212,218
+  s_a7df2914c66b7a::t_093ab423ce9bcd 39
+shell/Sources/CompanionKit/LineNumberRuler.swift
+  s_a7df2914c66b7a::t_011dc1c41f0611 146
+shell/Sources/CompanionKit/Theme.swift
+  s_a7df2914c66b7a::t_a896f268771533 56-69,75-87
+  s_a7df2914c66b7a::t_909ef6c95a925a 114-136
+  s_a7df2914c66b7a::t_17eb8f1ffa3f5a 70-74
+shell/Sources/OnetimePad/FeedbackWindowController.swift
+  s_a7df2914c66b7a::t_d0031c64396331 196
+  s_a7df2914c66b7a::t_8ee0dbc91a00dd 182
+scripts/tests/test_check_layout_literals.py
+  s_a7df2914c66b7a::t_b3e1783bdd4126 62-88
+shell/Sources/CompanionKit/WorkbookReferenceControls.swift
+  s_a7df2914c66b7a::t_a92484de9e41b1 180
+  s_a7df2914c66b7a::t_4b8bedbac85970 50,52
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_a7df2914c66b7a::t_a3b4fd88768d06 7762-7763,7765
+  s_a7df2914c66b7a::t_edd050df200ff2 7663-7664
+  s_a7df2914c66b7a::t_c76cf107fd49a3 4682
+shell/Sources/OnetimePad/TerminalDockView.swift
+  s_a7df2914c66b7a::t_7b5ccd2f20747a 192-193
+  s_a7df2914c66b7a::t_153ba2b01bbbc7 83-84
+shell/Sources/OnetimePad/SideTabController.swift
+  s_a7df2914c66b7a::t_d3f4c9a6e26d0e 290
+shell/Sources/CompanionKit/ConcealView.swift
+  s_a7df2914c66b7a::t_580c1a8d24cf91 48-49
+shell/Sources/OnetimePad/TerminalSessions.swift
+  s_a7df2914c66b7a::t_356072c6d07ec1 532
+  s_a7df2914c66b7a::t_3f01c8d2468594 454
+shell/Tests/CompanionKitTests/ThemeMetricsTests.swift
+  s_a7df2914c66b7a::t_0f06d3022f6a1e 27-32
+shell/Sources/CompanionKit/EditStamps.swift
+  s_a7df2914c66b7a::t_56f0dd2713556c 22
+shell/Sources/CompanionKit/SealedBlockLayout.swift
+  s_a7df2914c66b7a::t_fbe9fe98a8daf7 81
+shell/Sources/CompanionKit/EditorMinimap.swift
+  s_a7df2914c66b7a::t_bb475b95ce41e3 526
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "31861128709a47d3880ca23f35088adad7a75475",
+  "prompts": {},
+  "sessions": {
+    "s_a7df2914c66b7a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "03f3697a-64a0-4214-8afc-b9308f034a6a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
