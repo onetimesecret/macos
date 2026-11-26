@@ -1,0 +1,23 @@
+scripts/tests/test_check_layout_literals.py
+  s_25e2b75972ecc2::t_fef0d0bf47e2a2 73-81
+scripts/check-layout-literals.py
+  s_25e2b75972ecc2::t_70e335965bc58e 121
+shell/Sources/OnetimePad/KeychainIntroduction.swift
+  s_25e2b75972ecc2::t_90c193d64c2eb0 37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "be5d06046068462071dc629f708fb85e8d0e5904",
+  "prompts": {},
+  "sessions": {
+    "s_25e2b75972ecc2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "28586af9-49c1-4e8b-832b-d5cddd0f2c99",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
