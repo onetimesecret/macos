@@ -1,0 +1,19 @@
+shell/Sources/CompanionKit/CompanionLocalization.swift
+  s_d9d67f15e51a39::t_dc89864f7629a0 30-39,42-57,59-69,71,73-83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d555991199c39a99be2ae0969601ee0e17a5d459",
+  "prompts": {},
+  "sessions": {
+    "s_d9d67f15e51a39": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9bd4cf92-1b1b-4e04-aac9-2a5599442eea",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
