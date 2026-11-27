@@ -1,0 +1,19 @@
+shell/Sources/CompanionKit/SidebarSplitView.swift
+  s_a7df2914c66b7a::t_7bdced78c9a2c3 88-91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9c7464319be3578efd1914a8a0631297bcb041ac",
+  "prompts": {},
+  "sessions": {
+    "s_a7df2914c66b7a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "03f3697a-64a0-4214-8afc-b9308f034a6a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
