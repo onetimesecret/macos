@@ -1,0 +1,86 @@
+shell/Sources/CompanionKit/LogoMark.swift
+  s_a7df2914c66b7a::t_bf4c598cc4aa7f 34
+shell/Sources/OnetimePad/FeedbackWindowController.swift
+  s_a7df2914c66b7a::t_bf4c598cc4aa7f 182,196
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_a7df2914c66b7a::t_bf4c598cc4aa7f 950,958-959,961,1197-1205,1208
+shell/Sources/CompanionKit/SealedNotePopover.swift
+  s_a7df2914c66b7a::t_bf4c598cc4aa7f 14
+shell/Sources/OnetimePad/SideTabController.swift
+  s_a7df2914c66b7a::t_bf4c598cc4aa7f 290
+scripts/check-layout-literals.py
+  s_a7df2914c66b7a::t_bf4c598cc4aa7f 2,7-17,31-40,128-133,146
+shell/Sources/CompanionKit/EditStamps.swift
+  s_a7df2914c66b7a::t_bf4c598cc4aa7f 22
+shell/Tests/CompanionKitTests/ThemeMetricsTests.swift
+  s_a7df2914c66b7a::t_bf4c598cc4aa7f 27-32
+shell/Tests/CompanionKitTests/SystemFaceTests.swift
+  s_a7df2914c66b7a::t_bf4c598cc4aa7f 147,151
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_a7df2914c66b7a::t_bf4c598cc4aa7f 4682,7663-7664,7762-7763,7765
+shell/Sources/CompanionKit/ProjectWorkspaceView.swift
+  s_a7df2914c66b7a::t_bf4c598cc4aa7f 89
+shell/Sources/CompanionKit/LineNumberRuler.swift
+  s_a7df2914c66b7a::t_bf4c598cc4aa7f 146
+shell/Sources/OnetimePad/TerminalSessions.swift
+  s_a7df2914c66b7a::t_bf4c598cc4aa7f 454,532
+scripts/tests/test_check_layout_literals.py
+  s_a7df2914c66b7a::t_bf4c598cc4aa7f 62-88
+shell/Sources/OnetimePad/BackdropApp.swift
+  s_a7df2914c66b7a::t_bf4c598cc4aa7f 1187-1188,1206-1207,1209
+shell/Sources/CompanionKit/LedgerView.swift
+  s_a7df2914c66b7a::t_bf4c598cc4aa7f 83
+shell/Sources/CompanionKit/EditorDocumentTabsView.swift
+  s_a7df2914c66b7a::t_bf4c598cc4aa7f 156
+shell/Sources/CompanionKit/ProjectInspectorView.swift
+  s_a7df2914c66b7a::t_bf4c598cc4aa7f 65,115
+shell/Sources/CompanionKit/SealedBlockLayout.swift
+  s_a7df2914c66b7a::t_bf4c598cc4aa7f 81
+shell/Sources/OnetimePad/Views/BackdropRootView.swift
+  s_a7df2914c66b7a::t_bf4c598cc4aa7f 39,201,212,218
+shell/Sources/CompanionKit/Theme.swift
+  s_a7df2914c66b7a::t_bf4c598cc4aa7f 56-92,119-140
+  s_a7df2914c66b7a::t_b44d35cbdf067a 141
+shell/Tests/OnetimePadTests/CommandPaletteHelpTests.swift
+  s_a7df2914c66b7a::t_bf4c598cc4aa7f 45
+shell/Sources/CompanionKit/SealedNameField.swift
+  s_a7df2914c66b7a::t_bf4c598cc4aa7f 325
+shell/Sources/CompanionKit/EditorMinimap.swift
+  s_a7df2914c66b7a::t_bf4c598cc4aa7f 526
+shell/Sources/CompanionKit/PageRefusalBanner.swift
+  s_a7df2914c66b7a::t_bf4c598cc4aa7f 58
+shell/Sources/CompanionKit/WorkbookReferenceControls.swift
+  s_a7df2914c66b7a::t_bf4c598cc4aa7f 50,52,180
+shell/Sources/CompanionKit/ConcealView.swift
+  s_a7df2914c66b7a::t_bf4c598cc4aa7f 48-49
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  s_a7df2914c66b7a::t_4a82773cbcf93f 1358,1363
+  s_a7df2914c66b7a::t_bf4c598cc4aa7f 152,1356-1357,1359,1364,1413-1441
+  s_4a4027d972030f::t_61a6abf29957be 1442-1443
+shell/Sources/OnetimePad/TerminalDockView.swift
+  s_a7df2914c66b7a::t_bf4c598cc4aa7f 83-84,205-206
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "453795ca9416da3f7335f8060c0088a71dd778f9",
+  "prompts": {},
+  "sessions": {
+    "s_4a4027d972030f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7b85fd97-58db-47eb-8887-9264824eaf5a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_a7df2914c66b7a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "03f3697a-64a0-4214-8afc-b9308f034a6a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
