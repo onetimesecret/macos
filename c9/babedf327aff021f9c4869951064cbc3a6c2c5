@@ -1,0 +1,20 @@
+docs/qa/probe-runs/2026-1129-scratchpad-calculations/README.md
+  s_a7359b28a3238f::t_8270c9295563af 40
+  s_a7359b28a3238f::t_4fb10e60a79bda 32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c9babedf327aff021f9c4869951064cbc3a6c2c5",
+  "prompts": {},
+  "sessions": {
+    "s_a7359b28a3238f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "42ab585b-376a-451f-8372-62f59d837f9a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
