@@ -1,0 +1,26 @@
+shell/Sources/CompanionKit/ScratchpadSurface.swift
+  s_a6df396b424ce1::t_3cb4213f176138 116-117,153,202-205,230-231
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_a6df396b424ce1::t_9f5c14b1b996d7 214,227
+  s_a6df396b424ce1::t_844ac47feeb3ad 228-229
+  s_a6df396b424ce1::t_71b0dc206b23e4 236,262
+  s_a6df396b424ce1::t_fd065c523f5471 206-209,211-213,215-216
+  s_a6df396b424ce1::t_163ae456ddee59 210,223
+  s_a6df396b424ce1::t_90192ab2ce6236 189
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7dda5de8be2663affda01aeb20f782309becbb8e",
+  "prompts": {},
+  "sessions": {
+    "s_a6df396b424ce1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "89e5abd5-0fca-4a3b-a590-57a0d3bab06e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
