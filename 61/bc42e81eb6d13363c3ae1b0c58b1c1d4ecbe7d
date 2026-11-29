@@ -1,0 +1,29 @@
+crates/markdown/src/cells.rs
+  s_4a327ffb280f43::t_33656cb298f4af 350
+crates/ffi/src/sync_driver.rs
+  s_4a327ffb280f43::t_448b9b85b81e42 1163-1167
+.gitlab/ci/build.yml
+  s_4a327ffb280f43::t_cc98bf5cd6cd52 51
+Cargo.toml
+  s_4a327ffb280f43::t_bf7fdbed9a3d6e 30
+rust-toolchain.toml
+  s_4a327ffb280f43::t_6db467a0dbb041 3
+crates/sync/src/loopback.rs
+  s_4a327ffb280f43::t_7b277f909641eb 36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "61bc42e81eb6d13363c3ae1b0c58b1c1d4ecbe7d",
+  "prompts": {},
+  "sessions": {
+    "s_4a327ffb280f43": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2255f-2b8b-7482-b992-2285f2fd7329",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
