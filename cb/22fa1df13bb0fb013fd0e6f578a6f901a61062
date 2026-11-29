@@ -1,0 +1,22 @@
+deny.toml
+  s_4a327ffb280f43::t_0330138b57da14 33-36
+THIRD_PARTY_NOTICES.md
+  s_4a327ffb280f43::t_d70d67bed29a06 36-37,39-45,47-197
+  s_4a327ffb280f43::t_76890aa7da138c 35,38,46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "cb22fa1df13bb0fb013fd0e6f578a6f901a61062",
+  "prompts": {},
+  "sessions": {
+    "s_4a327ffb280f43": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2255f-2b8b-7482-b992-2285f2fd7329",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
