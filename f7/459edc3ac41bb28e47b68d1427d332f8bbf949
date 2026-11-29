@@ -1,0 +1,19 @@
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_4a327ffb280f43::t_c40c7d5909c1f7 100
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f7459edc3ac41bb28e47b68d1427d332f8bbf949",
+  "prompts": {},
+  "sessions": {
+    "s_4a327ffb280f43": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2255f-2b8b-7482-b992-2285f2fd7329",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
