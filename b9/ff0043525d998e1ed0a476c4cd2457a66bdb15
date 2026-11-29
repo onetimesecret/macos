@@ -1,0 +1,91 @@
+crates/ffi/src/files.rs
+  s_e2cf4d876af888::t_56c6a3902fb2d5 1174,1427
+crates/ffi/src/lib.rs
+  s_e2cf4d876af888::t_56c6a3902fb2d5 3288
+  s_e2cf4d876af888::t_7650ba3fa2e620 15
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_e2cf4d876af888::t_6f4563c4e88bed 1391-1406
+docs/spec/feature/document-window/README.md
+  s_e2cf4d876af888::t_3ef439aa37d2ba 7-11
+shell/Sources/CompanionKit/PageModel.swift
+  s_e2cf4d876af888::t_d96ac45eca201c 4152,5974-5976,6144,8949,9032
+  s_e2cf4d876af888::t_9b4a0155014203 1167-1169,1586-1587,1842,2189,2451-2458,2589-2590,2678-2683,2727,2824,3199,3364,3495,3582-3585,3600,3610,3617-3618,4118,4128,4142,4556-4560,4869-4876,4904,4946-4951,4969,4999-5002,5097-5104,5108,5392,7691,7853,7954
+  s_e2cf4d876af888::t_51ec9bf3257f02 4718-4742,4744-4746,4750,8932-8948,8950-9031,9033-9050
+  s_e2cf4d876af888::t_ec8250ea736a00 9051
+shell/Sources/CompanionKit/ProjectExplorer.swift
+  s_e2cf4d876af888::t_3cb28ca7877135 129-130,172,224-225,331-336,338,350,380,450,457,468,503-504,513,528-529
+  s_e2cf4d876af888::t_d96ac45eca201c 530-533
+shell/Tests/CompanionKitTests/BundledKeymapTests.swift
+  s_e2cf4d876af888::t_3cb28ca7877135 30,184,188
+shell/Sources/CompanionKit/DocumentMetadataView.swift
+  s_e2cf4d876af888::t_51ec9bf3257f02 68-70,101
+shell/Sources/CompanionKit/ScratchpadSurface.swift
+  s_e2cf4d876af888::t_51ec9bf3257f02 89-95
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_e2cf4d876af888::t_3cb28ca7877135 260,269-270,272-274
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_e2cf4d876af888::t_9b4a0155014203 138,2380-2388
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_e2cf4d876af888::t_6f4563c4e88bed 1389-1404
+shell/Sources/CompanionKit/Keymap/KeymapRegistry.swift
+  s_e2cf4d876af888::t_51ec9bf3257f02 48-49
+crates/ffi/src/project_drafts.rs
+  s_e2cf4d876af888::t_efa297bde2f995 1-26,28-30,32-55,57-58,60-71,73-74,76-77,79-81,83-84,86-96,98-105
+  s_e2cf4d876af888::t_39f3fc5034c1ff 27,31,56,59,72,75,78,82,85,97
+crates/ffi/src/persist.rs
+  s_e2cf4d876af888::t_56c6a3902fb2d5 103-104,106,120-121,123
+  s_e2cf4d876af888::t_bd3ce7d983d109 105,122
+shell/Sources/OnetimePad/MainMenuController.swift
+  s_e2cf4d876af888::t_51ec9bf3257f02 69-73
+shell/Sources/CompanionKit/ProjectDraft.swift
+  s_e2cf4d876af888::t_9b4a0155014203 1-35
+crates/core/src/file_persist.rs
+  s_e2cf4d876af888::t_56c6a3902fb2d5 34,60-61
+shell/Sources/CompanionKit/FileSurface.swift
+  s_e2cf4d876af888::t_51ec9bf3257f02 95-98,116
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_e2cf4d876af888::t_6f4563c4e88bed 1391-1406
+shell/Sources/CompanionKit/Keymap/CommandID.swift
+  s_e2cf4d876af888::t_51ec9bf3257f02 51
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_e2cf4d876af888::t_6f4563c4e88bed 1391-1406
+crates/ffi/include/companion_ffi.h
+  s_e2cf4d876af888::t_56c6a3902fb2d5 1820-1824
+shell/Sources/CompanionKit/CommandPalette.swift
+  s_e2cf4d876af888::t_51ec9bf3257f02 49,91-92
+crates/core/src/files.rs
+  s_e2cf4d876af888::t_56c6a3902fb2d5 338,396-398,405-409,687,714-719,721-730,732-749,751-756,973,1011,1045,1096,1301,1324
+  s_e2cf4d876af888::t_6f4563c4e88bed 750
+  s_e2cf4d876af888::t_e48a5c238af291 720,731
+shell/Sources/CompanionKit/Resources/default-keymap.json
+  s_e2cf4d876af888::t_51ec9bf3257f02 54
+shell/Sources/CompanionKit/OnetimePadAccessibilityID.swift
+  s_e2cf4d876af888::t_3cb28ca7877135 30-31
+shell/Tests/CompanionKitTests/ProjectModelTests.swift
+  s_e2cf4d876af888::t_3ef439aa37d2ba 59-156
+shell/Tests/CompanionKitTests/CommandPaletteTests.swift
+  s_e2cf4d876af888::t_3ef439aa37d2ba 70,73
+  s_e2cf4d876af888::t_3cb28ca7877135 28
+shell/Tests/CompanionKitTests/KeymapDispatchTests.swift
+  s_e2cf4d876af888::t_3cb28ca7877135 240
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_e2cf4d876af888::t_3cb28ca7877135 304-306,318,328,522-533,1031,1037,1076-1081
+shell/Sources/CompanionKit/CommandPaletteDocument.swift
+  s_e2cf4d876af888::t_d96ac45eca201c 92,95-97,121
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b9ff0043525d998e1ed0a476c4cd2457a66bdb15",
+  "prompts": {},
+  "sessions": {
+    "s_e2cf4d876af888": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2255b-5b3c-7cd3-b7f7-3e9cbcde7bf0",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
