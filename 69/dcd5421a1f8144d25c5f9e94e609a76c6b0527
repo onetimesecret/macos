@@ -1,0 +1,21 @@
+crates/ffi/src/project_drafts.rs
+  s_e2cf4d876af888::t_ccb572d3c2fc5d 72-76,79
+shell/Tests/CompanionKitTests/ProjectModelTests.swift
+  s_e2cf4d876af888::t_d04260417b2f10 175-193
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "69dcd5421a1f8144d25c5f9e94e609a76c6b0527",
+  "prompts": {},
+  "sessions": {
+    "s_e2cf4d876af888": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2255b-5b3c-7cd3-b7f7-3e9cbcde7bf0",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
