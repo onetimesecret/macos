@@ -1,0 +1,35 @@
+crates/ffi/benches/babbage_evaluation.rs
+  s_a7359b28a3238f::t_a48037f6cbc299 67
+  s_a7359b28a3238f::t_e4478bdbf80cd0 1-3
+  s_a7359b28a3238f::t_3e90998825ae28 16-18
+  s_a7359b28a3238f::t_d4264500aa92db 4-6,13-15
+  s_a7359b28a3238f::t_025c8358a3b411 19-21,64-66
+  s_a7359b28a3238f::t_5b2cfdf1d41a6c 68-70
+  s_a7359b28a3238f::t_210048ef4473bf 7-12,22-63,71-76
+crates/ffi/Cargo.toml
+  s_4a327ffb280f43::t_c5d7d7217869a1 51-54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "61b8c20926d13092477d6b06bdb88a962ea37d24",
+  "prompts": {},
+  "sessions": {
+    "s_4a327ffb280f43": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2255f-2b8b-7482-b992-2285f2fd7329",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_a7359b28a3238f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "42ab585b-376a-451f-8372-62f59d837f9a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
