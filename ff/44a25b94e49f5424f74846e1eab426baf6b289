@@ -1,0 +1,27 @@
+docs/qa/probe-runs/2026-1129-scratchpad-calculations/prose-restyle-8192.csv
+  s_4a327ffb280f43::t_bfa440c03185b7 1-73
+docs/qa/probe-runs/2026-1129-scratchpad-calculations/production-429-8192.csv
+  s_4a327ffb280f43::t_bfa440c03185b7 1-73
+docs/qa/probe-runs/2026-1129-scratchpad-calculations/block-restyle-8192.csv
+  s_4a327ffb280f43::t_ce101c7b7e1a76 1-73
+docs/qa/probe-runs/2026-1129-scratchpad-calculations/Babbage429LatencyProbe.swift
+  s_4a327ffb280f43::t_bfa440c03185b7 1-74
+docs/qa/probe-runs/2026-1129-scratchpad-calculations/README.md
+  s_4a327ffb280f43::t_2fc8dea839106e 1-28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ff44a25b94e49f5424f74846e1eab426baf6b289",
+  "prompts": {},
+  "sessions": {
+    "s_4a327ffb280f43": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2255f-2b8b-7482-b992-2285f2fd7329",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
