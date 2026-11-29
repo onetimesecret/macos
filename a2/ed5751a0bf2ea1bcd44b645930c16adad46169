@@ -1,0 +1,25 @@
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_4a327ffb280f43::t_fa39fb90df44e2 4120-4124
+docs/qa/probe-runs/2026-1129-scratchpad-calculations/block-restyle-8192.csv
+  s_4a327ffb280f43::t_59c3a698afc214 2-73
+docs/qa/probe-runs/2026-1129-scratchpad-calculations/README.md
+  s_4a327ffb280f43::t_3eb60400ce1aac 7-9
+shell/Tests/CompanionKitTests/EditorCalculationTests.swift
+  s_4a327ffb280f43::t_bd06e652650ef8 207-234
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a2ed5751a0bf2ea1bcd44b645930c16adad46169",
+  "prompts": {},
+  "sessions": {
+    "s_4a327ffb280f43": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2255f-2b8b-7482-b992-2285f2fd7329",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
