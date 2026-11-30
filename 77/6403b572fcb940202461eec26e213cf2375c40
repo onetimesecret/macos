@@ -1,0 +1,37 @@
+docs/law/0007-edit-in-place.md
+  s_3963bdc80e19fe::t_da1461d83e357b 32
+docs/development/content-buffer-handling.md
+  s_3963bdc80e19fe::t_da1461d83e357b 201
+docs/spec/feature/document-history/decision-background.md
+  s_3963bdc80e19fe::t_da1461d83e357b 82
+docs/adr/0033-separate-the-primary-editor-from-the-ambient-panel.md
+  s_3963bdc80e19fe::t_da1461d83e357b 69
+docs/adr/0038-explicit-clipboard-operations.md
+  s_3963bdc80e19fe::t_da1461d83e357b 78
+docs/spec/feature/json5-settings/assessment.md
+  s_3963bdc80e19fe::t_da1461d83e357b 286
+docs/development/sealed-objects-core-interface.md
+  s_3963bdc80e19fe::t_da1461d83e357b 64-67,567
+docs/law/0001-sealed-object.md
+  s_3963bdc80e19fe::t_da1461d83e357b 46-54,56,1745-1746
+docs/adr/0044-a-sealed-objects-note-is-edited-on-the-pages-own-surface.md
+  s_3963bdc80e19fe::t_da1461d83e357b 70
+docs/law/0003-paste.md
+  s_3963bdc80e19fe::t_da1461d83e357b 14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "776403b572fcb940202461eec26e213cf2375c40",
+  "prompts": {},
+  "sessions": {
+    "s_3963bdc80e19fe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c99c3bdb-1bca-4f31-b0ce-5ed35443dfce",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
