@@ -1,0 +1,36 @@
+crates/ffi/src/calculations.rs
+  s_983a82fb90aa6b::t_82fcd2e56c97f1 9,187
+  s_983a82fb90aa6b::t_b98fe2159c8126 15,19,23-26,28,35-36,41,43-44,71,74-81,113,168-174,176-177,179,183
+  s_65a58cc39298c9::t_ef0236dd5ebd4d 51
+  s_983a82fb90aa6b::t_0b6ffc483a897b 8,49-50,52-70,178,184-186
+  s_983a82fb90aa6b::t_68724607ce5d09 29-34,37-40,175,180-182
+  s_983a82fb90aa6b::t_5c8acab8311dd0 72-73
+crates/ffi/Cargo.toml
+  s_983a82fb90aa6b::t_68724607ce5d09 35-36
+Cargo.lock
+  s_983a82fb90aa6b::t_082002f4ff8f0a 258
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e159dc59312728c3f7def002f3933411c7ca8381",
+  "prompts": {},
+  "sessions": {
+    "s_65a58cc39298c9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "29086594-873e-4b9f-9c89-fc2a261cb5b8",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_983a82fb90aa6b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6147d13a-5eea-4287-af63-a3838955a80d",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
