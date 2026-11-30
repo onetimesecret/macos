@@ -1,0 +1,19 @@
+shell/Tests/CompanionKitTests/PageMarkdownPreviewTests.swift
+  s_3963bdc80e19fe::t_71607d0e559237 1087-1089,1109-1132,1134-1136
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "dede4b3264eb4b04e26a7cc2f24fd07211d7bfcb",
+  "prompts": {},
+  "sessions": {
+    "s_3963bdc80e19fe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c99c3bdb-1bca-4f31-b0ce-5ed35443dfce",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
