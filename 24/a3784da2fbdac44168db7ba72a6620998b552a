@@ -1,0 +1,33 @@
+shell/Sources/CompanionKit/Editor/EditorStorageOps.swift
+  s_3963bdc80e19fe::t_89f9caea7c3a99 1-200
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_3963bdc80e19fe::t_89f9caea7c3a99 1299,2433,2520,2583,2598,2751,2755,2786,2797,3263,3820,3854,3880,3910,4639,5667,5824,6399
+shell/Tests/CompanionKitTests/SealedRemovalTests.swift
+  s_3963bdc80e19fe::t_89f9caea7c3a99 314,438,964
+shell/Tests/CompanionKitTests/DocumentOpsTests.swift
+  s_3963bdc80e19fe::t_c23e57e685eb5c 90-96
+  s_3963bdc80e19fe::t_5e45e4ca8c0cb8 81-89,97-105
+  s_3963bdc80e19fe::t_89f9caea7c3a99 19,30,43,60,71,74,77,112,125,152,158,163,332,908
+shell/Sources/CompanionKit/PageModel.swift
+  s_3963bdc80e19fe::t_89f9caea7c3a99 8341,8353,8363
+shell/Tests/CompanionKitTests/SealedCapsuleTests.swift
+  s_3963bdc80e19fe::t_89f9caea7c3a99 656
+shell/Tests/CompanionKitTests/SealedDragTests.swift
+  s_3963bdc80e19fe::t_89f9caea7c3a99 749
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "24a3784da2fbdac44168db7ba72a6620998b552a",
+  "prompts": {},
+  "sessions": {
+    "s_3963bdc80e19fe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c99c3bdb-1bca-4f31-b0ce-5ed35443dfce",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
