@@ -1,0 +1,26 @@
+shell/Tests/OnetimePadTests/ViewMenuTests.swift
+  s_89a0fab4e857c2::t_f89df04e1df06a 116-124
+  s_89a0fab4e857c2::t_3d5825dae66bdc 96-115,125-132
+shell/Sources/CompanionKit/OnetimePadAccessibilityID.swift
+  s_89a0fab4e857c2::t_14290b62352edc 14
+shell/Sources/CompanionKit/ScratchpadSurface.swift
+  s_89a0fab4e857c2::t_3a3b772328c0cf 13-14,16,18-26
+shell/Sources/OnetimePad/MainMenuController.swift
+  s_89a0fab4e857c2::t_a64aa691c3bf85 16-17,222-227,284-290,345-346
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4e2df940cc998b38238107183c8c60c8dc2cded0",
+  "prompts": {},
+  "sessions": {
+    "s_89a0fab4e857c2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cda7f9be-b290-442c-94f7-b56a4c40134c",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
