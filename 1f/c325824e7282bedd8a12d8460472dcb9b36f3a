@@ -1,0 +1,21 @@
+shell/Sources/CompanionKit/Editor/InkTextView.swift
+  s_3963bdc80e19fe::t_ce30d6e98724ed 1-2380
+shell/Sources/CompanionKit/Editor/EditorViewportClipView.swift
+  s_3963bdc80e19fe::t_ce30d6e98724ed 1-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "1fc325824e7282bedd8a12d8460472dcb9b36f3a",
+  "prompts": {},
+  "sessions": {
+    "s_3963bdc80e19fe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c99c3bdb-1bca-4f31-b0ce-5ed35443dfce",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
