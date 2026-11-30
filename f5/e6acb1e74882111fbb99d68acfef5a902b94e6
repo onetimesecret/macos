@@ -1,0 +1,21 @@
+shell/Tests/TerminalPTYTests/TerminalPTYProbe.c
+  s_65a58cc39298c9::t_a2ceb53617efe7 50-79,84,89,100,146,255,297,300
+shell/Sources/TerminalService/main.swift
+  s_65a58cc39298c9::t_8bed462b51a781 34,142,145,154,159,177-178,183-199,244,247
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f5e6acb1e74882111fbb99d68acfef5a902b94e6",
+  "prompts": {},
+  "sessions": {
+    "s_65a58cc39298c9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "29086594-873e-4b9f-9c89-fc2a261cb5b8",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
