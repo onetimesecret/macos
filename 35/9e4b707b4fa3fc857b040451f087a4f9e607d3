@@ -1,0 +1,33 @@
+shell/Tests/CompanionKitTests/WrapTests.swift
+  s_3963bdc80e19fe::t_6ae3f1e18e1d02 65,81,97,101,117,133
+shell/Sources/CompanionKit/TabDropTarget.swift
+  s_3963bdc80e19fe::t_6ae3f1e18e1d02 216
+shell/Sources/CompanionKit/ContinuousPadDocument.swift
+  s_3963bdc80e19fe::t_6ae3f1e18e1d02 35
+shell/Tests/CompanionKitTests/WrappingGeometryTests.swift
+  s_3963bdc80e19fe::t_6ae3f1e18e1d02 56,83,89,96,113,136,159,199,203,247,259,273,276,280,283,288,325,338,358,361,366,375
+shell/Tests/CompanionKitTests/DocumentOpsTests.swift
+  s_3963bdc80e19fe::t_6ae3f1e18e1d02 848
+shell/Sources/CompanionKit/Editor/InkEditorCoordinator.swift
+  s_3963bdc80e19fe::t_6ae3f1e18e1d02 505,566,765,1105,1121,1140,1236,1266,1295,1471
+shell/Sources/CompanionKit/Editor/EditorViewport.swift
+  s_3963bdc80e19fe::t_6ae3f1e18e1d02 191,221,357-431
+shell/Sources/CompanionKit/Editor/InkTextView.swift
+  s_3963bdc80e19fe::t_6ae3f1e18e1d02 1300-1324
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "359e4b707b4fa3fc857b040451f087a4f9e607d3",
+  "prompts": {},
+  "sessions": {
+    "s_3963bdc80e19fe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c99c3bdb-1bca-4f31-b0ce-5ed35443dfce",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
