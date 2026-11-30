@@ -1,0 +1,75 @@
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_2145957d45f70b::t_7c674d5fde5ba7 961
+shell/Sources/CompanionKit/Keymap/Keymap.swift
+  s_2145957d45f70b::t_e16501b523143c 207-210
+shell/Sources/CompanionKit/Keymap/CommandID.swift
+  s_2145957d45f70b::t_e16501b523143c 24,160
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_2145957d45f70b::t_7c674d5fde5ba7 6363-6365,6367-6368
+  s_2145957d45f70b::t_e16501b523143c 6361-6362,6366
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_2145957d45f70b::t_7c674d5fde5ba7 961
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_2145957d45f70b::t_7c674d5fde5ba7 963
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_2145957d45f70b::t_7c674d5fde5ba7 961
+shell/Sources/CompanionKit/ProjectWorkspaceView.swift
+  s_2145957d45f70b::t_b2f6f7cd65f197 35,42,49,54-56,60-61,63,77,83-86,88,108,122,133,136
+shell/Tests/CompanionKitTests/CommandPaletteTests.swift
+  s_2145957d45f70b::t_ee1b7150fd93c8 31,43
+shell/Sources/CompanionKit/SealedNotePopover.swift
+  s_2145957d45f70b::t_e16501b523143c 362
+shell/Tests/OnetimePadTests/ApplicationLifecycleTests.swift
+  s_2145957d45f70b::t_77a2297eaa4da5 553,557
+  s_2145957d45f70b::t_537ef0265a4e91 532-552,554-556,558-596
+shell/Sources/OnetimePad/MainMenuController.swift
+  s_2145957d45f70b::t_ee1b7150fd93c8 254-257
+shell/Tests/CompanionKitTests/BundledKeymapTests.swift
+  s_2145957d45f70b::t_ee1b7150fd93c8 50,157,225-237
+  s_2145957d45f70b::t_fdb68a862763b5 238-242
+  s_2145957d45f70b::t_0643ce50c1543a 243-244
+shell/Sources/OnetimePad/BackdropApp.swift
+  s_2145957d45f70b::t_ee1b7150fd93c8 131,810-818
+  s_2145957d45f70b::t_fdb68a862763b5 135-137
+  s_2145957d45f70b::t_3aa17ecc332834 819
+shell/Sources/OnetimePad/TerminalSessions.swift
+  s_2145957d45f70b::t_f484bdc1d70c01 21,68
+  s_2145957d45f70b::t_2912380f7a5157 188-189
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_2145957d45f70b::t_b6ec0ece973e2b 159-176
+shell/Sources/OnetimePad/PrimaryEditorWindowController.swift
+  s_2145957d45f70b::t_2912380f7a5157 71-72,76-79,82-91
+  s_2145957d45f70b::t_29a0f562894333 66,75,80-81,92-102,111-112,129-130,138-139,189,203,380,519,585,587-591,594-595,661,668,671,677
+  s_2145957d45f70b::t_ebabd025983e47 662
+  s_2145957d45f70b::t_2d1df28cd7673e 73,122-127,319,366,376-379,715-722
+  s_2145957d45f70b::t_2089ee36df53bb 74
+  s_2145957d45f70b::t_894dbd813e5dcb 723-724
+shell/Sources/CompanionKit/Keymap/KeymapRegistry.swift
+  s_2145957d45f70b::t_e16501b523143c 128
+shell/Sources/CompanionKit/CommandPalette.swift
+  s_2145957d45f70b::t_e16501b523143c 52,65-69,71,109
+shell/Sources/OnetimePad/TerminalDockView.swift
+  s_2145957d45f70b::t_b2f6f7cd65f197 10,54,74
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  s_2145957d45f70b::t_7c674d5fde5ba7 1243,1245
+  s_2145957d45f70b::t_fdb68a862763b5 77,181,1244
+  s_2145957d45f70b::t_ee1b7150fd93c8 186
+shell/Sources/CompanionKit/Resources/default-keymap.json
+  s_2145957d45f70b::t_e16501b523143c 88-90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "35eb31d5d62550262af96ea93a7b3eae5b3920b5",
+  "prompts": {},
+  "sessions": {
+    "s_2145957d45f70b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a229b1-7072-7533-9fe2-59876d6e306b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
