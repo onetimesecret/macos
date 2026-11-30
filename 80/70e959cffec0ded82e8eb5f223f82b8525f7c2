@@ -1,0 +1,19 @@
+docs/mockups/scratchpad-calculations/babbage-integration-mockups.html
+  s_ad72e0730d092d::t_21a527d6026bbe 36,285,442-458,460,465-466,500-502,504-505,507,511-514,516,523,537,539
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8070e959cffec0ded82e8eb5f223f82b8525f7c2",
+  "prompts": {},
+  "sessions": {
+    "s_ad72e0730d092d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22da7-d212-7161-8667-c6292fbfae8e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
