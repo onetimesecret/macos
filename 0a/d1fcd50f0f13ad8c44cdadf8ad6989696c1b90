@@ -1,0 +1,32 @@
+shell/Sources/CompanionKit/Editor/InkTextView.swift
+  s_89a0fab4e857c2::t_1f40da84334072 9
+shell/Sources/CompanionKit/EditorCalculations.swift
+  s_89a0fab4e857c2::t_1f40da84334072 10-17,19-105,127-142,146-149,157-158,212-213,218-219,222,227-241,245-251,289,292-295,299,301-308,311-324,327-329,338-339,351,353-354,363,367-368,387-388,392-395,403-407,409,411-414,416-418,420,422-446,448-451,455-456,458-462,465-466
+  s_89a0fab4e857c2::t_009a922fdd22a2 18
+  s_89a0fab4e857c2::t_348a55eee4b992 447
+  s_89a0fab4e857c2::t_5f99a4e7f51282 452-454,457
+shell/Sources/CompanionKit/EditStamps.swift
+  s_89a0fab4e857c2::t_1f40da84334072 110,113-118,122,222-223,242-244,246-247
+shell/Sources/CompanionKit/Editor/LineAnnotations.swift
+  s_89a0fab4e857c2::t_3d35fabaf636be 1-47
+shell/Tests/CompanionKitTests/EditorCalculationTests.swift
+  s_89a0fab4e857c2::t_0c789b3d60cb83 63-146
+shell/Sources/CompanionKit/Theme.swift
+  s_89a0fab4e857c2::t_eb1fde27e0b421 162-167
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0ad1fcd50f0f13ad8c44cdadf8ad6989696c1b90",
+  "prompts": {},
+  "sessions": {
+    "s_89a0fab4e857c2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cda7f9be-b290-442c-94f7-b56a4c40134c",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
