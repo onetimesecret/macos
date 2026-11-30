@@ -1,0 +1,21 @@
+shell/Sources/CompanionKit/Editor/InkTextView+SealedControls.swift
+  s_3963bdc80e19fe::t_79f0a385716f61 3-5
+shell/Sources/CompanionKit/Editor/InkTextView+Selections.swift
+  s_3963bdc80e19fe::t_79f0a385716f61 3-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ead3777363e6b14832ab97590a3d07cf21876d64",
+  "prompts": {},
+  "sessions": {
+    "s_3963bdc80e19fe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c99c3bdb-1bca-4f31-b0ce-5ed35443dfce",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
