@@ -1,0 +1,30 @@
+shell/Tests/CompanionKitTests/PageDropRoutingTests.swift
+  s_3963bdc80e19fe::t_17ac56a3277670 115
+  s_3963bdc80e19fe::t_056a80ea935b20 111
+  s_3963bdc80e19fe::t_e21b839b82ec03 1-110,112-114,116-127,130-133,137,140-152
+  s_3963bdc80e19fe::t_878c9a5e93e747 128-129,134-136,138-139
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_3963bdc80e19fe::t_83703c52f26349 3246,3324,6440,6446-6447
+shell/Tests/CompanionKitTests/SealedDragTests.swift
+  s_3963bdc80e19fe::t_83703c52f26349 172-175
+shell/Sources/CompanionKit/Editor/PageDropRouting.swift
+  s_3963bdc80e19fe::t_83703c52f26349 1-88
+shell/Sources/CompanionKit/TabDropTarget.swift
+  s_3963bdc80e19fe::t_83703c52f26349 67,73,76,79,123
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2f1fada5c9dc38cb5def9ea52379e790f52e1c1b",
+  "prompts": {},
+  "sessions": {
+    "s_3963bdc80e19fe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c99c3bdb-1bca-4f31-b0ce-5ed35443dfce",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
