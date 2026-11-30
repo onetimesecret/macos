@@ -1,0 +1,27 @@
+docs/law/0003-paste.md
+  s_3963bdc80e19fe::t_8fb446deb5c8cb 14
+docs/law/0001-sealed-object.md
+  s_3963bdc80e19fe::t_8fb446deb5c8cb 46
+docs/qa/probe-runs/2026-1129-scratchpad-calculations/Babbage429LatencyProbe.swift
+  s_3963bdc80e19fe::t_8fb446deb5c8cb 19
+docs/mockups/sealed-name-and-note.md
+  s_3963bdc80e19fe::t_8fb446deb5c8cb 32
+docs/spec/feature/json5-settings/assessment.md
+  s_3963bdc80e19fe::t_8fb446deb5c8cb 286
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5af27cb8b7428b3e1d36d63a96a608c7b785544d",
+  "prompts": {},
+  "sessions": {
+    "s_3963bdc80e19fe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c99c3bdb-1bca-4f31-b0ce-5ed35443dfce",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
