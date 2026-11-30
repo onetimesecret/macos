@@ -1,0 +1,60 @@
+shell/Tests/CompanionKitTests/ScratchpadSidebarRowsTests.swift
+  s_89a0fab4e857c2::t_b2952c416012bc 36,39,46-47
+  s_89a0fab4e857c2::t_47faaa124e5ad4 1-33,40-45,49-52
+  s_89a0fab4e857c2::t_c55636eb34e5b8 34-35,37-38,48
+shell/Tests/CompanionKitTests/ProjectExplorerAccessibilityTests.swift
+  s_89a0fab4e857c2::t_47faaa124e5ad4 53
+shell/Sources/CompanionKit/PageModel.swift
+  s_89a0fab4e857c2::t_31b2170d221875 1826,2030,2034-2039,6467-6471
+  s_89a0fab4e857c2::t_4f268f43e23357 6472
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_89a0fab4e857c2::t_c55b1edd9d075f 209
+  s_89a0fab4e857c2::t_47faaa124e5ad4 128-129,167-174,179-183,185-193,195-198,200-208,231-235,654-656,681
+  s_89a0fab4e857c2::t_c55636eb34e5b8 194,199,210-230
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_89a0fab4e857c2::t_cfe747d682f48e 1396-1397
+  s_89a0fab4e857c2::t_44507215098234 1391-1395
+  s_89a0fab4e857c2::t_98499d69638deb 1389-1390
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_89a0fab4e857c2::t_cfe747d682f48e 1396-1397
+  s_89a0fab4e857c2::t_44507215098234 1391-1395
+  s_89a0fab4e857c2::t_2c4bdf8a14f771 1389-1390
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_89a0fab4e857c2::t_c55636eb34e5b8 255,485
+  s_89a0fab4e857c2::t_5072f506769af1 194-195,245-252,254,337,371,373-374,377-382,386,421,484,486,508,944,947
+  s_89a0fab4e857c2::t_44507215098234 941-943,945,948
+  s_89a0fab4e857c2::t_6254e84f9a51a3 482
+  s_89a0fab4e857c2::t_31b2170d221875 93,101-116,189-193,196-197,216-217,253,265,351,369-370,372,375-376,383-385,387-402,412-413,483,487,531-536,563-565,568-571,616,822,827-828,837-839,849-851,856-861,876-886,910-916,921,932-935,1137-1147
+  s_89a0fab4e857c2::t_c7e68fb581fc82 1200-1201,1283,1326
+  s_89a0fab4e857c2::t_049ce90757c6ef 949,1148
+shell/Sources/CompanionKit/ScratchpadSidebarRows.swift
+  s_89a0fab4e857c2::t_c55636eb34e5b8 25,60-73,75-76,78-79
+  s_89a0fab4e857c2::t_7cce068ba56d27 1-24,26-53,57-59,74,77,80-93
+  s_89a0fab4e857c2::t_cfe747d682f48e 54-56
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_89a0fab4e857c2::t_cfe747d682f48e 1394-1395
+  s_89a0fab4e857c2::t_44507215098234 1389-1393
+  s_89a0fab4e857c2::t_5d98804e57ad56 1387-1388
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_89a0fab4e857c2::t_cfe747d682f48e 1396-1397
+  s_89a0fab4e857c2::t_f89df04e1df06a 1389-1390
+  s_89a0fab4e857c2::t_44507215098234 1391-1395
+CHANGELOG.md
+  s_89a0fab4e857c2::t_dc588be98a9222 12-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "12a410c9b36d459cf50c593c06001b5eeafc15c3",
+  "prompts": {},
+  "sessions": {
+    "s_89a0fab4e857c2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cda7f9be-b290-442c-94f7-b56a4c40134c",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
