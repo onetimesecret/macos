@@ -1,0 +1,56 @@
+shell/Sources/CompanionKit/Editor/EditorLayoutMetrics.swift
+  s_6960e6727e294e::t_dbb02b84e6bd38 1,17-34
+  s_6960e6727e294e::t_929c5c49fa7355 35
+shell/Tests/CompanionKitTests/EditorCalculationTests.swift
+  s_6960e6727e294e::t_b525e8fb1a3ca0 296,298-309,330-349
+  s_6960e6727e294e::t_c33a049dc846ed 234,265,274,289
+  s_6960e6727e294e::t_b2a16b1d71ac08 310-329
+  s_6960e6727e294e::t_cd863dd7ef7b45 288,290,295
+  s_6960e6727e294e::t_d3414c46ae8b0b 52,56,61-64,167,183-185
+  s_6960e6727e294e::t_5d0fddef4f2655 54-55,57-60,242
+  s_6960e6727e294e::t_fca9f806fe167b 297
+shell/Sources/CompanionKit/Editor/InkEditorCoordinator.swift
+  s_6960e6727e294e::t_2a9392b3ce09d1 686,694,701
+shell/Sources/CompanionKit/Editor/EditorViewport.swift
+  s_6960e6727e294e::t_a210cbc8a192fb 215
+  s_6960e6727e294e::t_ee35bdb0bc6325 214,216-226,234-235,355-358,379,384,387-389,427-428,433-434
+shell/Tests/CompanionKitTests/ScratchpadHeaderRoomTests.swift
+  s_6960e6727e294e::t_363894b43d0f53 47-53,151-154,175-176
+  s_6960e6727e294e::t_299462c4330cdd 70,73-75,77-78,81,83-92,94-106,174
+  s_6960e6727e294e::t_9dc50bffefaeaa 93
+  s_6960e6727e294e::t_08e3cbfa84812b 111
+  s_6960e6727e294e::t_9fab9fb03f91e0 17-21,37-45,54,107-110,112-150,155-173,177-183
+  s_6960e6727e294e::t_98171ea6e11b75 46
+  s_6960e6727e294e::t_4d2d9143a89890 55
+shell/Sources/CompanionKit/EditorCalculations.swift
+  s_6960e6727e294e::t_9cc6c10c30d976 513-515,526-529,532,545-548
+  s_6960e6727e294e::t_f74c7e0d9035e0 171-177,179,181,183,241-243,252,282-284,288-291,294,307,344,423
+  s_6960e6727e294e::t_8a318fbbcd4c6f 572,579,582,584-589
+  s_6960e6727e294e::t_4f9c00f1d79136 85,255-264,522
+  s_6960e6727e294e::t_6e15de235fd94f 280-281
+  s_6960e6727e294e::t_2de4752fcfe866 182,285-287
+  s_6960e6727e294e::t_5a3512a64dd2d3 224-225,535-537
+  s_6960e6727e294e::t_d3a30d834b5324 26
+  s_6960e6727e294e::t_7a24712b603e35 253,471-472,475-480,484-490,493,504-505,516-517,530-531,538-544,551-553,561-568,570,573,577-578,590-591,593
+  s_6960e6727e294e::t_0093220f103146 128
+  s_6960e6727e294e::t_5d56aa2c6e89a9 5-11,15-21,27-30,68
+  s_6960e6727e294e::t_a60f848d0d28bf 254
+shell/Sources/CompanionKit/ScratchpadSurface.swift
+  s_6960e6727e294e::t_c8f0cb206aba73 135-136,145-149,190-203,274
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b1c559e47aa0eddf9fa374afeda21d74f37f505e",
+  "prompts": {},
+  "sessions": {
+    "s_6960e6727e294e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22d9b-658a-7282-a0aa-0315c4a3db2c",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
