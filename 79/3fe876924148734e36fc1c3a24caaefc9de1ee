@@ -1,0 +1,22 @@
+shell/Sources/CompanionKit/ScratchpadSurface.swift
+  s_ccadc5b19a71fe::t_f07caa3452579d 189,192-195,197-199,206-208,210-232
+  s_ccadc5b19a71fe::t_d34a232b80b02d 200-205
+shell/Tests/CompanionKitTests/ScratchpadHeaderRoomTests.swift
+  s_ccadc5b19a71fe::t_a8d1b56d85de7f 89-117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "793fe876924148734e36fc1c3a24caaefc9de1ee",
+  "prompts": {},
+  "sessions": {
+    "s_ccadc5b19a71fe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "af62d99f-e764-43df-ae65-a5a76c1312c3",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
