@@ -1,0 +1,21 @@
+shell/Tests/CompanionKitTests/EditorCalculationTests.swift
+  s_ccadc5b19a71fe::t_d89c9f1af70e5c 329-355
+shell/Sources/CompanionKit/EditorCalculations.swift
+  s_ccadc5b19a71fe::t_6f54e86fc1a3ae 134-136,138,142,175-176,181,183-185,187,240,252,319-320,343,347,356,358-359,368-378,559-561,564-565,567,569-571,635-636
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "25908f7e74e5763ee8ff6ff65d0c961e8dee1035",
+  "prompts": {},
+  "sessions": {
+    "s_ccadc5b19a71fe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "af62d99f-e764-43df-ae65-a5a76c1312c3",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
