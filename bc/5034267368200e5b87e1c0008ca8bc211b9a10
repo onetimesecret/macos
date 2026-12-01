@@ -1,0 +1,19 @@
+docs/plans/large-file-refactors.md
+  s_867d189d8d944b::t_c67d7967660a07 1-55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "bc5034267368200e5b87e1c0008ca8bc211b9a10",
+  "prompts": {},
+  "sessions": {
+    "s_867d189d8d944b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22d90-8609-7530-bf0a-64c924af3774",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
