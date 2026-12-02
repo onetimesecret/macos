@@ -1,0 +1,21 @@
+shell/Sources/CompanionKit/Editor/InkLayoutManager.swift
+  s_1a8b696d9cf60d::t_5180a4d0e3e3ea 16-23
+shell/Tests/CompanionKitTests/ScratchpadLongPageTests.swift
+  s_1a8b696d9cf60d::t_4dd65447dc11e4 210-246
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "bb0a33e0070b1099c3881795338f7516fe820e8d",
+  "prompts": {},
+  "sessions": {
+    "s_1a8b696d9cf60d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23793-fa0a-70c3-98c6-13437b30cd47",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
