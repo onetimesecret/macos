@@ -1,0 +1,21 @@
+Cargo.lock
+  s_82f2bf06db9b1f::t_1cc13a83fb3c84 1257,1259
+shell/Sources/CompanionKit/Resources/Acknowledgements.json
+  s_82f2bf06db9b1f::t_2669142e8fa110 2025
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "411856444b7fc172d0857128e312c5a9ab1a8af8",
+  "prompts": {},
+  "sessions": {
+    "s_82f2bf06db9b1f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "039800a5-8a11-4308-bf53-f62a95b73f26",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
