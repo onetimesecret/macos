@@ -1,0 +1,19 @@
+shell/Sources/CompanionKit/NetworkActivityStore.swift
+  s_82f2bf06db9b1f::t_f420e251708c08 157
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b83a5f70343d23b524d07fca97fda53ba383a332",
+  "prompts": {},
+  "sessions": {
+    "s_82f2bf06db9b1f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "039800a5-8a11-4308-bf53-f62a95b73f26",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
