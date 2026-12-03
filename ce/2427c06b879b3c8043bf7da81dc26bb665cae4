@@ -1,0 +1,40 @@
+shell/Sources/CompanionKit/LineNumberRuler.swift
+  s_1a8b696d9cf60d::t_8dacc9e477259b 97-101,106,110,130,152,154
+shell/Tests/CompanionKitTests/EditorMinimapTests.swift
+  s_1a8b696d9cf60d::t_d35e5ed052d4b7 91-115
+  s_1a8b696d9cf60d::t_3ded2610f790ae 381,391-392
+  s_1a8b696d9cf60d::t_c387d2b1f9ebe7 441-444
+shell/Sources/CompanionKit/PageModel.swift
+  s_1a8b696d9cf60d::t_1abbb7a10175d4 1151-1157,1832-1834
+shell/Sources/CompanionKit/MinimapGeometry.swift
+  s_1a8b696d9cf60d::t_1abbb7a10175d4 11,22-23,276-277,286,288-289
+shell/Sources/CompanionKit/Editor/EditorViewport.swift
+  s_1a8b696d9cf60d::t_1abbb7a10175d4 266-269
+shell/Sources/CompanionKit/EditorMinimap.swift
+  s_1a8b696d9cf60d::t_8dacc9e477259b 3-52
+  s_1a8b696d9cf60d::t_1abbb7a10175d4 446,464,477,566,582
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_1a8b696d9cf60d::t_583223c52fc282 7-8
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_1a8b696d9cf60d::t_22f43095d1eb72 9-10
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_1a8b696d9cf60d::t_ba98ecab5708e1 9-10
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_1a8b696d9cf60d::t_ac6b318a7b376e 9-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ce2427c06b879b3c8043bf7da81dc26bb665cae4",
+  "prompts": {},
+  "sessions": {
+    "s_1a8b696d9cf60d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23793-fa0a-70c3-98c6-13437b30cd47",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
