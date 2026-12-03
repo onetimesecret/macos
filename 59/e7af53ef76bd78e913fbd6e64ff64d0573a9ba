@@ -1,0 +1,21 @@
+shell/Sources/CompanionKit/FileSurface.swift
+  s_1a8b696d9cf60d::t_442a7c99a7f29a 217-219
+shell/Tests/CompanionKitTests/FileDocumentTests.swift
+  s_1a8b696d9cf60d::t_971b25939e75e9 507-531
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "59e7af53ef76bd78e913fbd6e64ff64d0573a9ba",
+  "prompts": {},
+  "sessions": {
+    "s_1a8b696d9cf60d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23793-fa0a-70c3-98c6-13437b30cd47",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
