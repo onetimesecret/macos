@@ -1,0 +1,24 @@
+clippy.toml
+  s_82f2bf06db9b1f::t_6f49fa1bf76e48 1-27
+crates/sync/src/loopback.rs
+  s_82f2bf06db9b1f::t_3ea48f912ac4ed 6-8
+crates/transport/src/lib.rs
+  s_82f2bf06db9b1f::t_fa3ad6267e09d3 5-6
+  s_82f2bf06db9b1f::t_90e6a59ef8ae85 7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c94d8e8578bbb522135eaa2a50647bb08c9e2eca",
+  "prompts": {},
+  "sessions": {
+    "s_82f2bf06db9b1f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "039800a5-8a11-4308-bf53-f62a95b73f26",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
