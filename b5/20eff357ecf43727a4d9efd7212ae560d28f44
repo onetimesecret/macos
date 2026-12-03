@@ -1,0 +1,40 @@
+scripts/ci/check-egress-symbols.py
+  s_82f2bf06db9b1f::t_e2cd1ac6570a02 1-100
+scripts/tests/test_shell_live_build_guard.py
+  s_82f2bf06db9b1f::t_928fe205c877c1 36
+scripts/tests/test_check_network_egress.py
+  s_82f2bf06db9b1f::t_22143475a98d99 1-125
+.gitlab/ci/build.yml
+  s_82f2bf06db9b1f::t_89719dd81ac5c9 104
+  s_82f2bf06db9b1f::t_3184832f5478e6 16
+scripts/check-network-egress.py
+  s_82f2bf06db9b1f::t_8b8b0d345b61da 1-127,132-212
+  s_82f2bf06db9b1f::t_8c89f3849b8b8e 128-131,213
+scripts/test-shell.sh
+  s_82f2bf06db9b1f::t_89719dd81ac5c9 31-32
+scripts/ci/check-bundle.sh
+  s_82f2bf06db9b1f::t_de193f3de973d7 33-35
+scripts/tests/test_check_egress_symbols.py
+  s_82f2bf06db9b1f::t_89e62b40c1d061 1-41,43-58
+  s_82f2bf06db9b1f::t_81b16fb57bb6b5 42
+scripts/tests/fixtures/egress-symbols-onetimepad.nm
+  s_82f2bf06db9b1f::t_84bce368c4ecde 1-19
+scripts/tests/fixtures/egress-symbols-onetimepad.otool
+  s_82f2bf06db9b1f::t_216d89541755eb 1-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b520eff357ecf43727a4d9efd7212ae560d28f44",
+  "prompts": {},
+  "sessions": {
+    "s_82f2bf06db9b1f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "039800a5-8a11-4308-bf53-f62a95b73f26",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
