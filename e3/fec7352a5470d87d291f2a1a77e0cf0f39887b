@@ -1,0 +1,32 @@
+crates/transport/Cargo.toml
+  s_82f2bf06db9b1f::t_1c887f8838bb13 18-19
+deny.toml
+  s_82f2bf06db9b1f::t_1c887f8838bb13 85
+crates/transport/src/activity.rs
+  s_82f2bf06db9b1f::t_49f577040bc52c 197,394,637-639,642-647,649,654-658,667-675,701,708-714,804-819,824-831,854-855,862-868,870-871
+  s_82f2bf06db9b1f::t_1c887f8838bb13 951-952,956-957,1285,1290-1296
+  s_82f2bf06db9b1f::t_a82ca88e9b4f64 820-823,1404,1416,1512-1624,1637,1643
+  s_82f2bf06db9b1f::t_d3e113777c8e51 955,1286-1289
+crates/ffi/include/companion_ffi.h
+  s_82f2bf06db9b1f::t_c01447dbe2a182 1332-1335
+crates/ffi/src/network_log.rs
+  s_82f2bf06db9b1f::t_c01447dbe2a182 182-183
+Cargo.lock
+  s_82f2bf06db9b1f::t_372224cc65cb20 313
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e3fec7352a5470d87d291f2a1a77e0cf0f39887b",
+  "prompts": {},
+  "sessions": {
+    "s_82f2bf06db9b1f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "039800a5-8a11-4308-bf53-f62a95b73f26",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
