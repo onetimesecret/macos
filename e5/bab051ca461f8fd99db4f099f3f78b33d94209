@@ -1,0 +1,24 @@
+scripts/check-network-egress.py
+  s_82f2bf06db9b1f::t_e4b3b9572ca9be 9-11,15,40-41,43-44,62-63,69-79,81-84,89-96,100-102,144-156,161-166,171-177,211-213,217-268,271,274,276,278-279,288,291-292,294,296-301
+  s_82f2bf06db9b1f::t_721a89de4a242f 80
+  s_82f2bf06db9b1f::t_59a2a8e6c82f45 188-195,356,359
+scripts/tests/test_check_network_egress.py
+  s_82f2bf06db9b1f::t_5be58580230b91 72-150,168-174,212-231
+  s_82f2bf06db9b1f::t_a68d6686eca3b2 232
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e5bab051ca461f8fd99db4f099f3f78b33d94209",
+  "prompts": {},
+  "sessions": {
+    "s_82f2bf06db9b1f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "039800a5-8a11-4308-bf53-f62a95b73f26",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
