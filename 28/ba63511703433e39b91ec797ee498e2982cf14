@@ -1,0 +1,29 @@
+shell/Sources/CompanionKit/ScratchpadSurface.swift
+  s_1a8b696d9cf60d::t_c7285d6eb58aaf 409,415-417
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_1a8b696d9cf60d::t_c7285d6eb58aaf 1390
+docs/spec/feature/document-window/README.md
+  s_1a8b696d9cf60d::t_c7285d6eb58aaf 7
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_1a8b696d9cf60d::t_c7285d6eb58aaf 1392
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_1a8b696d9cf60d::t_c7285d6eb58aaf 1392
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_1a8b696d9cf60d::t_c7285d6eb58aaf 1392
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "28ba63511703433e39b91ec797ee498e2982cf14",
+  "prompts": {},
+  "sessions": {
+    "s_1a8b696d9cf60d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23793-fa0a-70c3-98c6-13437b30cd47",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
