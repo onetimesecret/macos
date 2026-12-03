@@ -1,0 +1,54 @@
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_82f2bf06db9b1f::t_ab1c870cd310d8 643,1578
+shell/Sources/CompanionKit/PageModel.swift
+  s_82f2bf06db9b1f::t_dd6a2f3ae2227d 1637-1649,1786-1787,1810-1811,1832,1933,2046,2327,2330,2761,6224-6231,6234-6250,6253-6262,6265-6268
+  s_82f2bf06db9b1f::t_21a5db86e514e1 6232-6233,6251-6252
+  s_82f2bf06db9b1f::t_435789cb2cff92 6263-6264
+  s_82f2bf06db9b1f::t_8ae34097f89dbe 6269
+shell/Sources/CompanionKit/NetworkActivityPanel.swift
+  s_82f2bf06db9b1f::t_8dd101cfeaf773 166
+shell/Tests/CompanionKitTests/NetworkActivityTests.swift
+  s_82f2bf06db9b1f::t_298804ab2d99c1 492-495,497
+  s_82f2bf06db9b1f::t_c56e94fe225de2 57-60
+  s_82f2bf06db9b1f::t_c851ec92bd64f3 156,388,402,408,412-432,435-440,442,446,454-455,460,463-464,468-491,496,498-526
+  s_82f2bf06db9b1f::t_9f8baf5226b675 369,373-383
+  s_82f2bf06db9b1f::t_a48472dab8b3b6 132-155
+  s_82f2bf06db9b1f::t_5cebd01a46a1ed 7,16,30,221,224,226,229,232-267,273-274,277,280,289,292,294,302,320-322,324-325,335,338
+  s_82f2bf06db9b1f::t_a1493c13df169c 157,527
+shell/Sources/CompanionKit/PageRefusalBanner.swift
+  s_82f2bf06db9b1f::t_828ae9c0c2928d 17,114-116
+  s_82f2bf06db9b1f::t_3dbf0b6006cd6a 117-121
+shell/Sources/CompanionKit/NetworkActivity.swift
+  s_82f2bf06db9b1f::t_cf44c551e87c02 38-39,58,182,185,192,196-197
+  s_82f2bf06db9b1f::t_c56e94fe225de2 78
+shell/Tests/LayoutHarnessTests/NetworkActivityPanelTests.swift
+  s_82f2bf06db9b1f::t_c56e94fe225de2 35
+  s_82f2bf06db9b1f::t_41208d74d69185 87-88,90-91
+  s_82f2bf06db9b1f::t_8f25ce3a505021 12
+  s_82f2bf06db9b1f::t_1eb8632b98d178 122-181
+  s_82f2bf06db9b1f::t_2f3655ea235479 182
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_82f2bf06db9b1f::t_ab1c870cd310d8 134,643,1578
+shell/Sources/CompanionKit/NetworkActivityStore.swift
+  s_82f2bf06db9b1f::t_ab8777f5d87a0c 5-6,44,52,55-56,64-65,112-115,117-133,139-140,145-146,154
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_82f2bf06db9b1f::t_ab1c870cd310d8 645,1576
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_82f2bf06db9b1f::t_ab1c870cd310d8 643,1578
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9c071e671f8f015746bfcb73969f637f10f538ba",
+  "prompts": {},
+  "sessions": {
+    "s_82f2bf06db9b1f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "039800a5-8a11-4308-bf53-f62a95b73f26",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
