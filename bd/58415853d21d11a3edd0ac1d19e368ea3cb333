@@ -1,0 +1,26 @@
+shell/Sources/CompanionKit/DocumentMetadataView.swift
+  s_1a8b696d9cf60d::t_baecb939fa8c9d 88,166
+  s_1a8b696d9cf60d::t_52f3eca753fb74 138-155,157-158,160-164,167-169
+shell/Tests/CompanionKitTests/FileDocumentTests.swift
+  s_1a8b696d9cf60d::t_88c0b41687e35f 384-386,397-399
+  s_1a8b696d9cf60d::t_84cb0d4ef61c0a 402,406
+  s_1a8b696d9cf60d::t_4ab304a24a4714 380-383,387-396,400-401,403-405,407-414
+  s_1a8b696d9cf60d::t_68e90a28682434 415-417
+  s_1a8b696d9cf60d::t_96da84f71b9202 418-419
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "bd58415853d21d11a3edd0ac1d19e368ea3cb333",
+  "prompts": {},
+  "sessions": {
+    "s_1a8b696d9cf60d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23793-fa0a-70c3-98c6-13437b30cd47",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
