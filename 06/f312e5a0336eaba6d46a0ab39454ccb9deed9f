@@ -1,0 +1,38 @@
+crates/ots-client/src/auth.rs
+  s_82f2bf06db9b1f::t_31d397dc244562 82,92,99
+crates/sync/src/relay.rs
+  s_82f2bf06db9b1f::t_9758c0b306673a 10,135,141,163,209,241,273,304,340-346,353,364,497-522
+  s_82f2bf06db9b1f::t_6c2235996a01e7 523-524
+crates/sync/src/oauth.rs
+  s_82f2bf06db9b1f::t_9af41bf69c8645 721,735-742
+  s_82f2bf06db9b1f::t_6157bc83c887f2 15
+  s_82f2bf06db9b1f::t_9758c0b306673a 468-474
+  s_82f2bf06db9b1f::t_022cdda1102f60 743-744
+crates/ffi/src/conceal.rs
+  s_82f2bf06db9b1f::t_de193f3de973d7 452,454-455
+  s_82f2bf06db9b1f::t_6b44e9f376125b 451,456-457
+crates/ots-client/src/api.rs
+  s_82f2bf06db9b1f::t_684331376933a5 7,62,71-76,82-86,94,107,339-353
+crates/ots-client/src/http.rs
+  s_82f2bf06db9b1f::t_a3fef3847ac13c 5-8,19-20,24-26,29,32,36-41
+crates/ots-client/src/lib.rs
+  s_82f2bf06db9b1f::t_303fe4ef5c7651 11,16
+crates/ots-client/src/route.rs
+  s_82f2bf06db9b1f::t_b9cf4d8df2e777 1-134
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "06f312e5a0336eaba6d46a0ab39454ccb9deed9f",
+  "prompts": {},
+  "sessions": {
+    "s_82f2bf06db9b1f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "039800a5-8a11-4308-bf53-f62a95b73f26",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
