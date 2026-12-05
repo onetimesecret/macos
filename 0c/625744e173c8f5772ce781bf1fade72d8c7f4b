@@ -1,0 +1,20 @@
+docs/mockups/vault-workspace/index.html
+  s_d3e278fae312c9::t_44e1cbd48f1b18 1-53
+  s_d3e278fae312c9::t_c95d7d2730b0e4 54-71
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0c625744e173c8f5772ce781bf1fade72d8c7f4b",
+  "prompts": {},
+  "sessions": {
+    "s_d3e278fae312c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24761-e16e-7501-8332-95d6dd2da001",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
