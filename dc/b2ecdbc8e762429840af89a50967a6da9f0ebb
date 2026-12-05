@@ -1,0 +1,31 @@
+docs/adr/0083-record-operational-network-activity-by-source.md
+  s_fb86a818f79e31::t_6a22b32b801296 32-33,53-55,101-103
+  s_fb86a818f79e31::t_b81a6752684dff 67-69
+  s_fb86a818f79e31::t_52a331e48ae716 1-31,34-52,56-66,70-100,104-109
+docs/adr/0080-network-activity-is-recorded-inside-the-one-transport.md
+  s_fb86a818f79e31::t_52a331e48ae716 7,9,188-189
+docs/adr/0081-a-sandboxed-egress-service-is-the-only-process-with-network-client.md
+  s_fb86a818f79e31::t_6a22b32b801296 134-135
+  s_fb86a818f79e31::t_1efd1203195cd3 15-17,107-109,120-121,136-140
+  s_fb86a818f79e31::t_52a331e48ae716 9,40-42
+docs/adr/0082-evaluate-the-notebook-by-secure-operational-work.md
+  s_fb86a818f79e31::t_52a331e48ae716 1-22,29-100
+  s_fb86a818f79e31::t_6a22b32b801296 23-24,26-28
+  s_fb86a818f79e31::t_8542da0381630b 25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "dcb2ecdbc8e762429840af89a50967a6da9f0ebb",
+  "prompts": {},
+  "sessions": {
+    "s_fb86a818f79e31": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24750-aa12-7733-b418-6dd3f8ddc844",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
