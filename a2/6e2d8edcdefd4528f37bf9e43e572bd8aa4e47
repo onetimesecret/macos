@@ -1,0 +1,21 @@
+docs/spec/feature/operational-terminal-audit/README.md
+  s_14764818c16ebb::t_fa7baec563ed11 80-82,156-159
+  s_14764818c16ebb::t_48a86e78bfe294 1-55,63-79,83-155,160,164-193
+  s_14764818c16ebb::t_9ac7da508f4036 56-62,161-163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a26e2d8edcdefd4528f37bf9e43e572bd8aa4e47",
+  "prompts": {},
+  "sessions": {
+    "s_14764818c16ebb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2474d-6a83-7ef1-b9fc-cb04007f98ab",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
