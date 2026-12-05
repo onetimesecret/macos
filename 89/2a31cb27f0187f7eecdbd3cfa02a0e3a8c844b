@@ -1,0 +1,65 @@
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_d3e278fae312c9::t_06a81448b14f37 1633
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_d3e278fae312c9::t_b7873b8b2861cc 1528-1535
+  s_d3e278fae312c9::t_84e4e5ebadb963 1546-1550
+shell/Sources/CompanionKit/VaultWorkspaceContentView.swift
+  s_d3e278fae312c9::t_84e4e5ebadb963 106
+shell/Sources/OnetimePad/BackdropApp.swift
+  s_d3e278fae312c9::t_6af9d89a673a70 560
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_d3e278fae312c9::t_42101ddc4999e1 1633
+crates/ffi/include/companion_ffi.h
+  s_d3e278fae312c9::t_84e4e5ebadb963 843-844
+  s_d3e278fae312c9::t_e8e300d5ceca1e 853-855
+shell/Sources/CompanionKit/PageModel.swift
+  s_d3e278fae312c9::t_d184bdb9dde4a3 519,1585-1588,1605-1606,1608-1610,1615
+  s_d3e278fae312c9::t_6af9d89a673a70 1435,1560-1571,1579-1580
+  s_d3e278fae312c9::t_84e4e5ebadb963 1632,1635
+  s_d3e278fae312c9::t_1f0d704b9ddf3a 8798-8799,8807,8873
+shell/Tests/CompanionKitTests/VaultWorkspaceNavigationTests.swift
+  s_d3e278fae312c9::t_84e4e5ebadb963 128-134,136-142
+  s_d3e278fae312c9::t_edb030c62dbfe1 60-71,104-105
+  s_d3e278fae312c9::t_55836eac949181 135
+  s_d3e278fae312c9::t_361b7d03b495ad 1,72-103
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_d3e278fae312c9::t_cc83285af48c8a 1631
+crates/ffi/src/vault_catalog.rs
+  s_d3e278fae312c9::t_84e4e5ebadb963 440-460,463,465-485
+  s_d3e278fae312c9::t_13841c26586ac4 412,418,421-427,436
+shell/Sources/CompanionKit/PageSurface.swift
+  s_d3e278fae312c9::t_1f0d704b9ddf3a 425
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_d3e278fae312c9::t_166c7ad0dad4ef 1633
+crates/ffi/src/vault_organization.rs
+  s_d3e278fae312c9::t_07ecbaa4bfa7f9 732-738,748-753
+  s_d3e278fae312c9::t_33df53b79bbb82 527-531
+  s_d3e278fae312c9::t_9b87bc1ea5c0c0 724-731,739-747,754-759
+  s_d3e278fae312c9::t_9871710906fba0 200-206,237,250-254,285,390,397,400,407,410,414,433-434
+  s_d3e278fae312c9::t_475e3425bf0df4 575,582-583
+  s_d3e278fae312c9::t_f7cd5f05f55606 526,532-538
+  s_d3e278fae312c9::t_4f40f21ffe7028 723
+shell/Tests/CompanionKitTests/VaultItemWorkspaceTests.swift
+  s_d3e278fae312c9::t_44c1118873288b 59-61,77-109
+  s_d3e278fae312c9::t_77cd97bc6d45d9 110-111
+shell/Sources/CompanionKit/VaultMoveConfirmation.swift
+  s_d3e278fae312c9::t_959f4067d158d9 52-58,63-72
+shell/Sources/CompanionKit/VaultSidebar.swift
+  s_d3e278fae312c9::t_6af9d89a673a70 149,200
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "892a31cb27f0187f7eecdbd3cfa02a0e3a8c844b",
+  "prompts": {},
+  "sessions": {
+    "s_d3e278fae312c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24761-e16e-7501-8332-95d6dd2da001",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
