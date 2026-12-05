@@ -1,0 +1,107 @@
+shell/Tests/CompanionKitTests/ClipboardClearLifecycleTests.swift
+  s_d3e278fae312c9::t_9fff9ded599dbf 66,86,115,139,148,173
+shell/Sources/CompanionKit/VaultMoveConfirmation.swift
+  s_d3e278fae312c9::t_d2141cc6c4831c 66
+  s_d3e278fae312c9::t_a87e0e5a896cbf 56
+crates/ffi/src/vault_organization.rs
+  s_d3e278fae312c9::t_5c00c1bc916674 425,431,433-435
+  s_d3e278fae312c9::t_6d3be7334021bc 468-471,479-485,489-495,498-501,503-504,507-512
+  s_d3e278fae312c9::t_cd2110bcd859fb 120
+  s_d3e278fae312c9::t_9cba268767028f 778-799
+  s_d3e278fae312c9::t_6ff91ac0ea8bf5 465-467,472-478,486-488,496-497,502,505-506,513-517,777
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_d3e278fae312c9::t_d748fbf49ba0c4 788,794,796,801,805
+  s_d3e278fae312c9::t_cd2110bcd859fb 1961,1964
+  s_d3e278fae312c9::t_84674a3e58eeb3 1950-1951
+  s_d3e278fae312c9::t_f0b7db64c53d01 1528,1532,1535,1538-1539
+crates/ffi/include/companion_ffi.h
+  s_d3e278fae312c9::t_cd2110bcd859fb 1585,1587
+  s_d3e278fae312c9::t_9718e3a7c60a9c 286,1572-1573,1575
+  s_d3e278fae312c9::t_98f6a136be96a7 857-858
+crates/pasteboard/Cargo.toml
+  s_d3e278fae312c9::t_9718e3a7c60a9c 19-21
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_d3e278fae312c9::t_8e9f4c05483131 991
+  s_d3e278fae312c9::t_4125a449238b7e 14-18,37,39-43,49,53,61
+crates/ffi/src/vault_catalog.rs
+  s_d3e278fae312c9::t_cd2110bcd859fb 380-387,391,394-398,400-406
+shell/Tests/CompanionKitTests/VaultItemWorkspaceTests.swift
+  s_d3e278fae312c9::t_cd2110bcd859fb 62,69,104,130,136
+  s_d3e278fae312c9::t_efd4e57127a2f1 75-82
+shell/Sources/CompanionKit/VaultSidebar.swift
+  s_d3e278fae312c9::t_8e9f4c05483131 124-129,150-153,155-157,169,171,173,210,217,246-250
+shell/Sources/CompanionKit/ConcealView.swift
+  s_d3e278fae312c9::t_1772a5256faa06 257-258
+  s_d3e278fae312c9::t_d748fbf49ba0c4 224,254-256,279-281
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_d3e278fae312c9::t_112cd2e5c3461b 1636-1637
+  s_d3e278fae312c9::t_c5d6b3b473edd4 414-415,418-419
+  s_d3e278fae312c9::t_81d9da070dc597 1638
+shell/Tests/CompanionKitTests/VaultWorkspaceNavigationTests.swift
+  s_d3e278fae312c9::t_fbbe3431e83228 92,100-126
+  s_d3e278fae312c9::t_2372ccafb6f132 42-67,127
+  s_d3e278fae312c9::t_2b3b8e592a7170 128
+shell/Sources/CompanionKit/VaultWorkspaceContentView.swift
+  s_d3e278fae312c9::t_8e9f4c05483131 103-108
+  s_d3e278fae312c9::t_cd2110bcd859fb 286
+  s_d3e278fae312c9::t_0c19695be8b091 10,17-23,169-172
+shell/Tests/CompanionKitTests/EphemeralClient.swift
+  s_d3e278fae312c9::t_9fff9ded599dbf 73-76
+crates/pasteboard/src/lib.rs
+  s_d3e278fae312c9::t_1772a5256faa06 233
+  s_d3e278fae312c9::t_9718e3a7c60a9c 202-203,234-238,294-297
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_d3e278fae312c9::t_c5d6b3b473edd4 414-415,418-419
+  s_d3e278fae312c9::t_5bac1cf3b7b05a 1636-1637
+  s_d3e278fae312c9::t_e6afbe6a819525 1638
+shell/Sources/CompanionKit/PageSurface.swift
+  s_d3e278fae312c9::t_cd2110bcd859fb 424-425
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_d3e278fae312c9::t_c5d6b3b473edd4 416-417,420-421
+  s_d3e278fae312c9::t_624f7ffc378e70 1636
+  s_d3e278fae312c9::t_32c7a15c50a953 1634-1635
+shell/Sources/CompanionKit/VaultItemTable.swift
+  s_d3e278fae312c9::t_0c19695be8b091 69
+crates/ffi/Cargo.toml
+  s_d3e278fae312c9::t_9718e3a7c60a9c 20
+shell/Tests/CompanionKitTests/ProjectWorkspaceTests.swift
+  s_d3e278fae312c9::t_2426c150bf1e43 146-176
+shell/Sources/CompanionKit/PageModel.swift
+  s_d3e278fae312c9::t_84674a3e58eeb3 8878
+  s_d3e278fae312c9::t_f1b9286d7e2cd4 517,680,683-684,1390,1459,1479,3975,5407,5471,6618,6624-6630,6783,7234
+  s_d3e278fae312c9::t_d748fbf49ba0c4 115,8868-8869,8893,8895-8899,8941
+  s_d3e278fae312c9::t_cd2110bcd859fb 90,93,8811-8812,8828-8830,8836-8837,8854-8855,8903
+  s_d3e278fae312c9::t_8163864f7ac1a7 522,1599-1602,1619,1634-1644,1646-1647
+  s_d3e278fae312c9::t_8e9f4c05483131 1568,1587-1590
+  s_d3e278fae312c9::t_d2141cc6c4831c 1571,1645
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_d3e278fae312c9::t_c5d6b3b473edd4 414-415,418-419
+  s_d3e278fae312c9::t_04cc5145ce3bad 1636-1637
+  s_d3e278fae312c9::t_62b86834b62d27 1638
+crates/ffi/src/lib.rs
+  s_d3e278fae312c9::t_9718e3a7c60a9c 521-535,543-545,4040-4048
+  s_d3e278fae312c9::t_d748fbf49ba0c4 536-542
+  s_d3e278fae312c9::t_84674a3e58eeb3 3691-3692,3990,6480,6488-6489,6496-6499,8478
+  s_d3e278fae312c9::t_cd2110bcd859fb 3825,3831-3834,3847,6474,6484
+  s_d3e278fae312c9::t_6ff91ac0ea8bf5 6444-6449,10626
+shell/Tests/CompanionKitTests/ConcealRecoveryTests.swift
+  s_d3e278fae312c9::t_9fff9ded599dbf 107-135,207-208,229,266-267,270-271
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_d3e278fae312c9::t_8b3800a4ba681a 680-695
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "cffd20aa3c465e55124bbfa898d16dadb9c0608c",
+  "prompts": {},
+  "sessions": {
+    "s_d3e278fae312c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24761-e16e-7501-8332-95d6dd2da001",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
