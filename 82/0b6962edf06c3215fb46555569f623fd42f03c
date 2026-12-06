@@ -1,0 +1,130 @@
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_9a153467a99cc3::t_b698ca82bfb6a5 1529,1542
+crates/ffi/src/conceal.rs
+  s_9a153467a99cc3::t_1e19fa4a4c6478 4,131,137-138
+crates/egress/src/service.rs
+  s_9a153467a99cc3::t_c935441a184688 1
+  s_9a153467a99cc3::t_ed1e4889806a35 44,187-189,197-202,205,207,218,224,229-232
+  s_9a153467a99cc3::t_fb3207add28453 46,270,320,329
+  s_9a153467a99cc3::t_1f2429f032fbb2 2-43,45,47-146,151-153,156-186,190-196,203-204,206,208-217,219-223,233-242,251-269,271-319,321-328,330-332
+  s_9a153467a99cc3::t_558423d160b1d9 147-150,154-155,225-228,243-250
+scripts/Companion.entitlements
+  s_9a153467a99cc3::t_e06896e5dc6bc7 4-6
+crates/egress/Cargo.toml
+  s_9a153467a99cc3::t_2a833100c617e3 1-25
+crates/egress/src/lib.rs
+  s_9a153467a99cc3::t_c935441a184688 4,38,47,60,147,174,205
+  s_9a153467a99cc3::t_558423d160b1d9 112-116
+  s_9a153467a99cc3::t_8f3ca2059ee76a 1-3,5-37,39-46,48-59,61-111,117-146,148-173,175-204,206-225
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_9a153467a99cc3::t_b698ca82bfb6a5 1531,1544
+crates/egress/src/wire.rs
+  s_9a153467a99cc3::t_c935441a184688 1-89
+crates/transport/Cargo.toml
+  s_9a153467a99cc3::t_2a833100c617e3 14-17
+crates/ffi/Cargo.toml
+  s_9a153467a99cc3::t_1e19fa4a4c6478 28-29
+scripts/check-network-egress.py
+  s_9a153467a99cc3::t_610f662af2ccc8 31
+crates/egress/src/client.rs
+  s_9a153467a99cc3::t_558423d160b1d9 139-143,235-237,241-243
+  s_9a153467a99cc3::t_fb3207add28453 19-21,44
+  s_9a153467a99cc3::t_1f2429f032fbb2 1-2,4-18,22-43,45-138,144-234,238-240,244-270
+  s_9a153467a99cc3::t_f0b991397156df 3
+crates/ffi/src/lib.rs
+  s_9a153467a99cc3::t_586fac84a50e32 687-694,701
+  s_9a153467a99cc3::t_1e19fa4a4c6478 220-223,710,721,725-741,4205,4254,4945,4954,4965
+  s_9a153467a99cc3::t_7d6473664bee73 431-435
+scripts/tests/test_app_localizations.py
+  s_9a153467a99cc3::t_aef8c14a1e3feb 23-24,32
+CHANGELOG.md
+  s_9a153467a99cc3::t_0430e5d9f8199a 63-74
+scripts/tests/test_check_egress_symbols.py
+  s_9a153467a99cc3::t_aecca95d112e1c 48-53
+crates/egress/src/tests.rs
+  s_9a153467a99cc3::t_b49ea135f0f605 1-33,39-44,51-55,60-133,138-172,178-179
+  s_9a153467a99cc3::t_ed1e4889806a35 180-200
+  s_9a153467a99cc3::t_558423d160b1d9 34-38,45-50,56-59,134-137,173-177
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_9a153467a99cc3::t_b698ca82bfb6a5 1531,1544
+crates/egress/src/xpc.rs
+  s_9a153467a99cc3::t_c3bed2a50eebf7 1-78,80-86,88,90-103,109-115,127-141,143-200,204-218,223-277,279-291,293-317,324-373,375-399,401-403,405-417
+  s_9a153467a99cc3::t_fb3207add28453 79,87,89,142,278,292,374,400,404
+  s_9a153467a99cc3::t_558423d160b1d9 104-108,116-126,201,203,219-222,318-323
+  s_9a153467a99cc3::t_f6e8161fac4e73 202
+Cargo.toml
+  s_9a153467a99cc3::t_2a833100c617e3 16,63-64
+crates/ffi/include/companion_ffi.h
+  s_9a153467a99cc3::t_559aacd0834b39 1354-1355,2426-2431
+  s_9a153467a99cc3::t_629121eefba479 2432
+shell/Tests/CompanionKitTests/BundleDeclarationTests.swift
+  s_9a153467a99cc3::t_7d6473664bee73 113,119-120
+  s_9a153467a99cc3::t_65ad7ff55d6b07 45-60,62-67
+shell/Package.swift
+  s_9a153467a99cc3::t_11d7f2fb96357a 53-57
+  s_9a153467a99cc3::t_e06896e5dc6bc7 48-52,58
+crates/ffi/src/sync_driver.rs
+  s_9a153467a99cc3::t_f035efc05f5c0e 14,68-69,233,241,251,473,598,713,1297,1319,1420,1458,2128,2142,2207,2262-2266,2410,2434,2449,2459,2477,2494,2499,2506,2512,2519,2535,2541,2576,2600,2627,2629,2695,2752,5435,5870,5971-5975
+  s_9a153467a99cc3::t_9df162c8134e13 2536-2539
+shell/Sources/CompanionKit/NetworkActivity.swift
+  s_9a153467a99cc3::t_b698ca82bfb6a5 8-9,16-17,111-112
+shell/Sources/EgressService/main.swift
+  s_9a153467a99cc3::t_e06896e5dc6bc7 1-6
+crates/sync/src/loopback.rs
+  s_9a153467a99cc3::t_c3bed2a50eebf7 16
+crates/transport/src/image.rs
+  s_9a153467a99cc3::t_558423d160b1d9 13,93-113,142,148,156,176-177,182-183,374,417,432,461,477
+crates/ffi/src/files.rs
+  s_9a153467a99cc3::t_1e19fa4a4c6478 1682,1691,1702
+crates/ffi/src/network_log.rs
+  s_9a153467a99cc3::t_1e19fa4a4c6478 265-266
+  s_9a153467a99cc3::t_9df162c8134e13 12
+crates/transport/src/activity.rs
+  s_b6296131f6f6dc::t_4648f7d41941b8 58-60,178-180,182,248,262-325,329-332,360-361,416,446-546,740,746-762,773,785,833
+  s_9a153467a99cc3::t_2a833100c617e3 713-722
+  s_9a153467a99cc3::t_5f7fc1013c9a69 547,1967-2057
+  s_9a153467a99cc3::t_6e98c5fd0896a6 548
+scripts/package-app.sh
+  s_9a153467a99cc3::t_f17817ec3f3bc4 681-689,768-771,934-937,959-977,1047,1064-1095,1207,1211-1212
+scripts/tests/test_app_store_entitlements.py
+  s_9a153467a99cc3::t_65ad7ff55d6b07 17,25-26,145,148-161
+scripts/ci/check-egress-symbols.py
+  s_9a153467a99cc3::t_53800aaca60264 11-12,48-50
+shell/EgressService-Info.plist
+  s_9a153467a99cc3::t_e06896e5dc6bc7 1-23
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_9a153467a99cc3::t_b698ca82bfb6a5 1531,1544
+shell/Sources/CompanionKit/NetworkActivityPanel.swift
+  s_9a153467a99cc3::t_e06896e5dc6bc7 31
+  s_9a153467a99cc3::t_b698ca82bfb6a5 13
+scripts/EgressService.entitlements
+  s_9a153467a99cc3::t_e06896e5dc6bc7 1-16
+Cargo.lock
+  s_9a153467a99cc3::t_0ed60d6e25cb27 243-255,264
+crates/transport/src/lib.rs
+  s_9a153467a99cc3::t_36d7dd40184e83 22-24,52,90,105,112-113,121-122,124-130,188,191,351,356,362-363,370-371,385-387,392,404-406,445,467-468
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "820b6962edf06c3215fb46555569f623fd42f03c",
+  "prompts": {},
+  "sessions": {
+    "s_9a153467a99cc3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5c0c4867-ae39-41bb-a961-d2fb1f7c2a4a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_b6296131f6f6dc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a0c-69e3-7431-8786-ea546184595f",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
