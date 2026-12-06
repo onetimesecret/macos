@@ -1,0 +1,22 @@
+shell/Sources/OnetimePad/TerminalDockView.swift
+  s_6450b443d7a47f::t_b4becc9a252b92 231
+  s_6450b443d7a47f::t_307427ec18efc7 130,136-142
+CHANGELOG.md
+  s_6450b443d7a47f::t_b4c32615228e00 12-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0592a0d36b33abe17473550a10ba91c8c70c666d",
+  "prompts": {},
+  "sessions": {
+    "s_6450b443d7a47f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c3e75b4e-b870-4126-aa52-8d3e8cc98c61",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
