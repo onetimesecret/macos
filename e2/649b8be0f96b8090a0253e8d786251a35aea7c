@@ -1,0 +1,109 @@
+shell/Package.swift
+  s_72c8e2cdfc2acb::t_017ece2aff67f2 48-52
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_72c8e2cdfc2acb::t_33981e5213fa9d 1656-1657
+  s_72c8e2cdfc2acb::t_1c35d51279e607 1658
+  s_72c8e2cdfc2acb::t_f078d29434e013 1639-1655
+shell/Tests/TerminalServiceTests/ContainerRuntimeTests.swift
+  s_72c8e2cdfc2acb::t_017ece2aff67f2 1-47,63-90,92-99,101-104,106-108
+  s_72c8e2cdfc2acb::t_9ddc8366e48d1b 100,105
+  s_72c8e2cdfc2acb::t_236ca1c23a6e52 48-62,91
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_72c8e2cdfc2acb::t_33981e5213fa9d 1656-1657
+  s_72c8e2cdfc2acb::t_1c35d51279e607 1658
+  s_72c8e2cdfc2acb::t_f078d29434e013 1639-1655
+shell/Tests/LayoutHarnessTests/SilentTerminalService.swift
+  s_72c8e2cdfc2acb::t_c21ed1e153ca84 8,11-14
+  s_72c8e2cdfc2acb::t_a94b19bceb246e 6-7,9-10
+shell/Sources/OnetimePad/TerminalDockView.swift
+  s_72c8e2cdfc2acb::t_c21ed1e153ca84 5,11,133-146,148-151,205-211,236-238,299-302
+  s_72c8e2cdfc2acb::t_d90747eaf4c5c9 266-268,270-297,303,319
+  s_72c8e2cdfc2acb::t_6fb1ca3252efd6 40,81
+  s_72c8e2cdfc2acb::t_1827fc2b2817bf 147
+  s_72c8e2cdfc2acb::t_33981e5213fa9d 318
+shell/Sources/TerminalProtocol/TerminalXPCProtocol.swift
+  s_72c8e2cdfc2acb::t_4a557e1b6ed7b2 24-27
+shell/Sources/CompanionKit/CommandPalette.swift
+  s_72c8e2cdfc2acb::t_69ea6f6c9fb9f3 52,108
+shell/Sources/OnetimePad/PrimaryEditorWindowController.swift
+  s_72c8e2cdfc2acb::t_d90747eaf4c5c9 289,294-295,299
+  s_72c8e2cdfc2acb::t_69ea6f6c9fb9f3 1,144-151,155-156,218,410-411,716,752
+  s_72c8e2cdfc2acb::t_1c35d51279e607 172-173,311,316-321
+  s_72c8e2cdfc2acb::t_fde9efc5bde622 279-288,290-293,296-298,300-307
+shell/Sources/TerminalProtocol/ContainerInventory.swift
+  s_72c8e2cdfc2acb::t_4a557e1b6ed7b2 1-70
+shell/Tests/CompanionKitTests/CommandPaletteTests.swift
+  s_72c8e2cdfc2acb::t_69ea6f6c9fb9f3 31,43
+shell/Sources/TerminalPTY/include/TerminalPTY.h
+  s_72c8e2cdfc2acb::t_4a557e1b6ed7b2 23-24
+shell/Sources/CompanionKit/Keymap/CommandID.swift
+  s_72c8e2cdfc2acb::t_69ea6f6c9fb9f3 24,167
+shell/Sources/TerminalPTY/TerminalPTY.c
+  s_72c8e2cdfc2acb::t_4a557e1b6ed7b2 30-36,75
+  s_72c8e2cdfc2acb::t_46e5830d56087a 29
+shell/Sources/TerminalService/ContainerRuntime.swift
+  s_72c8e2cdfc2acb::t_1827fc2b2817bf 43,50,119,132-135
+  s_72c8e2cdfc2acb::t_33981e5213fa9d 105
+  s_72c8e2cdfc2acb::t_9ddc8366e48d1b 8-9,11-18,92
+  s_72c8e2cdfc2acb::t_f90079a39de9c7 1-7,10,19-42,44-49,51-87,91,93-104,106-118,120-131,136-215
+  s_72c8e2cdfc2acb::t_236ca1c23a6e52 88-90
+shell/Sources/OnetimePad/TerminalSessions.swift
+  s_72c8e2cdfc2acb::t_33981e5213fa9d 37,211-212,215,222,488
+  s_72c8e2cdfc2acb::t_69ea6f6c9fb9f3 38,71,73,78,207-210,213-214,216-221,223-253,276,304,442,444-445,477,502-503,519-520,540,549,585,587
+  s_72c8e2cdfc2acb::t_d90747eaf4c5c9 441,443,529-533,541-548
+  s_72c8e2cdfc2acb::t_fde9efc5bde622 90,98-99
+  s_72c8e2cdfc2acb::t_a598921b69fa18 534-539,550
+shell/Sources/TerminalService/ContainerForeground.swift
+  s_72c8e2cdfc2acb::t_236ca1c23a6e52 46-53
+  s_72c8e2cdfc2acb::t_9ddc8366e48d1b 1-45,54-117
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_72c8e2cdfc2acb::t_33981e5213fa9d 1656-1657
+  s_72c8e2cdfc2acb::t_1c35d51279e607 1658
+  s_72c8e2cdfc2acb::t_f078d29434e013 1639-1655
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  s_72c8e2cdfc2acb::t_69ea6f6c9fb9f3 1246
+docs/spec/feature/dock-terminal/probe/run_integrated.py
+  s_72c8e2cdfc2acb::t_bc349d1dd92d98 47,59,62,78,82
+shell/Sources/OnetimePad/TerminalTargetPicker.swift
+  s_72c8e2cdfc2acb::t_c21ed1e153ca84 1-29,34-35,37-50,61-69,74-82,87-94,96-113
+  s_72c8e2cdfc2acb::t_1827fc2b2817bf 36,70-73
+  s_72c8e2cdfc2acb::t_ac9abeb9c52023 51-60
+  s_72c8e2cdfc2acb::t_33981e5213fa9d 30-33,83-86,95
+shell/Sources/OnetimePad/MainMenuController.swift
+  s_72c8e2cdfc2acb::t_1827fc2b2817bf 279-282
+shell/Tests/OnetimePadTests/TerminalSessionsTests.swift
+  s_72c8e2cdfc2acb::t_33981e5213fa9d 76
+  s_72c8e2cdfc2acb::t_c21ed1e153ca84 488-489
+  s_72c8e2cdfc2acb::t_9ddc8366e48d1b 68,70-71
+  s_72c8e2cdfc2acb::t_017ece2aff67f2 58-67,69,72-75,77-82,456-457,485-487,490-493
+shell/Sources/CompanionKit/Keymap/KeymapRegistry.swift
+  s_72c8e2cdfc2acb::t_69ea6f6c9fb9f3 130
+shell/Sources/OnetimePad/BackdropApp.swift
+  s_72c8e2cdfc2acb::t_1827fc2b2817bf 134,830-833
+  s_72c8e2cdfc2acb::t_5a9e868fd89060 834-835
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_72c8e2cdfc2acb::t_1c35d51279e607 1656
+  s_72c8e2cdfc2acb::t_33981e5213fa9d 1654-1655
+  s_72c8e2cdfc2acb::t_f078d29434e013 1637-1653
+shell/Sources/TerminalService/main.swift
+  s_72c8e2cdfc2acb::t_265b8250a539c4 354-387,389-394,400-407,409-415,440-445
+  s_72c8e2cdfc2acb::t_9ddc8366e48d1b 25,46-47,166-170,173,176,189,199-214,388,416-417,460-461
+shell/Tests/LayoutHarnessTests/ResizeTests.swift
+  s_72c8e2cdfc2acb::t_6fb16daccf9682 88-102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e2649b8be0f96b8090a0253e8d786251a35aea7c",
+  "prompts": {},
+  "sessions": {
+    "s_72c8e2cdfc2acb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2492b-a987-77f3-ae8c-f254ef2a0d71",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
