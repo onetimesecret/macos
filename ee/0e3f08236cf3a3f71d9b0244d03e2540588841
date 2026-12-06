@@ -1,0 +1,21 @@
+shell/Sources/TerminalPTY/TerminalPTY.c
+  s_2b0b29804041a4::t_8f2378229dcab3 29-36,75
+shell/Sources/TerminalPTY/include/TerminalPTY.h
+  s_2b0b29804041a4::t_45c1c503ddbd9f 23-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ee0e3f08236cf3a3f71d9b0244d03e2540588841",
+  "prompts": {},
+  "sessions": {
+    "s_2b0b29804041a4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24959-231b-7f40-b228-b03594fd13e4",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
