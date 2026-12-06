@@ -1,0 +1,47 @@
+shell/Sources/CompanionKit/CommandPalette.swift
+  s_2b0b29804041a4::t_ae5b6b445aaa4e 52,108
+shell/Sources/CompanionKit/Keymap/CommandID.swift
+  s_2b0b29804041a4::t_bd30037cdcbc51 24,167
+shell/Sources/CompanionKit/Keymap/KeymapRegistry.swift
+  s_2b0b29804041a4::t_cc027edcc26453 130
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_2b0b29804041a4::t_ac475421931990 1637-1656
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_2b0b29804041a4::t_542cac18b8a662 1639-1658
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_2b0b29804041a4::t_6b0c237db498f1 1639-1658
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_2b0b29804041a4::t_1943b68bb94fd2 1639-1658
+shell/Sources/OnetimePad/BackdropApp.swift
+  s_2b0b29804041a4::t_afa0b84dcb26a7 134,830-835
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  s_2b0b29804041a4::t_1abe662badf1d3 1246
+shell/Sources/OnetimePad/MainMenuController.swift
+  s_2b0b29804041a4::t_9a25410d63d9ac 279-282
+shell/Sources/OnetimePad/PrimaryEditorWindowController.swift
+  s_2b0b29804041a4::t_ef9269e034c91f 1,144-151,155-156,172-173,218,279-307,311,316-321,410-411,716,752
+shell/Sources/OnetimePad/TerminalDockView.swift
+  s_2b0b29804041a4::t_0de1e21bc5401d 5,11,40,81,133-151,205-211,236-238,266-268,270-297,299-303,318-319
+shell/Sources/OnetimePad/TerminalTargetPicker.swift
+  s_2b0b29804041a4::t_46c5e68b7c4ea6 1-113
+shell/Tests/CompanionKitTests/CommandPaletteTests.swift
+  s_2b0b29804041a4::t_a1344c8bc52499 31,43
+shell/Tests/LayoutHarnessTests/ResizeTests.swift
+  s_2b0b29804041a4::t_cdbb68eee4f4cc 88-102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8540cf940093f8e6c69d86e16fd2137e4d659eba",
+  "prompts": {},
+  "sessions": {
+    "s_2b0b29804041a4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24959-231b-7f40-b228-b03594fd13e4",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
