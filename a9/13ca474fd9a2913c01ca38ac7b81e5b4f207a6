@@ -18,6 +18,7 @@ shell/Sources/OnetimePad/TerminalDockView.swift
   s_b6296131f6f6dc::t_7330a69f9f408f 151
 CHANGELOG.md
   s_6450b443d7a47f::t_d1680e66af720a 12-18
+  s_d3e278fae312c9::t_ac4f5118471c7c 18
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -37,6 +38,14 @@ CHANGELOG.md
       "agent_id": {
         "tool": "codex",
         "id": "01a24a0c-69e3-7431-8786-ea546184595f",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_d3e278fae312c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24761-e16e-7501-8332-95d6dd2da001",
         "model": "gpt-6.2-astra"
       },
       "human_author": "delano <delano@onetimesecret.com>"
