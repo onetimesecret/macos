@@ -1,0 +1,32 @@
+shell/Sources/OnetimePad/TerminalAuditView.swift
+  s_6f4a09f0169cac::t_a8c28f55cc9688 194
+docs/spec/feature/operational-terminal-audit/README.md
+  s_6f4a09f0169cac::t_400eb1cd874d14 3-7
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_6f4a09f0169cac::t_a8c28f55cc9688 1767
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_6f4a09f0169cac::t_a8c28f55cc9688 1765
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_6f4a09f0169cac::t_a8c28f55cc9688 1767
+crates/core/src/terminal_audit.rs
+  s_6f4a09f0169cac::t_a8c28f55cc9688 908,1217-1224
+  s_6f4a09f0169cac::t_400eb1cd874d14 905-907,909-910,947,1216,1225-1226
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_6f4a09f0169cac::t_a8c28f55cc9688 1767
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1ab6bc2d07551486e0a251f890da611683d62272",
+  "prompts": {},
+  "sessions": {
+    "s_6f4a09f0169cac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a74-6d89-78e3-a2c8-d599b9a81924",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
