@@ -1,0 +1,19 @@
+CHANGELOG.md
+  s_d3e278fae312c9::t_ac4f5118471c7c 18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a913ca474fd9a2913c01ca38ac7b81e5b4f207a6",
+  "prompts": {},
+  "sessions": {
+    "s_d3e278fae312c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24761-e16e-7501-8332-95d6dd2da001",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
