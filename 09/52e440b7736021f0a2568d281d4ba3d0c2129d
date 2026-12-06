@@ -1,0 +1,20 @@
+shell/Tests/LayoutHarnessTests/ResizeTests.swift
+  s_2b0b29804041a4::t_b1f6f3da414e0c 91-94,105
+  s_2b0b29804041a4::t_be030f637d0b11 87,100
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0952e440b7736021f0a2568d281d4ba3d0c2129d",
+  "prompts": {},
+  "sessions": {
+    "s_2b0b29804041a4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24959-231b-7f40-b228-b03594fd13e4",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
