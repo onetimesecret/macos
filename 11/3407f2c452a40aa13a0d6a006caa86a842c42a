@@ -1,0 +1,53 @@
+crates/egress/src/tests.rs
+  s_bfe9a0dd76fa96::t_a4290df8889692 229-254
+crates/egress/src/xpc.rs
+  s_bfe9a0dd76fa96::t_36a3cbdfe2d411 15,80,95-96,100-105,249-253,381-394,407-416
+crates/egress/src/client.rs
+  s_bfe9a0dd76fa96::t_a4290df8889692 11,75-87,89-100,155,157,160,162-177,179-185,198,210-229,299-319
+  s_bfe9a0dd76fa96::t_7f927c3caf396e 26
+crates/egress/src/service.rs
+  s_bfe9a0dd76fa96::t_a4290df8889692 10,34,49,53-58,60-62,66-67,87,89,115,117,127,146,155,290-291,294,302-310,313-323,326-328,330-331,333-335,337-339,364-379
+  s_bfe9a0dd76fa96::t_d00a3d945ba3d5 329,332
+Cargo.lock
+  s_bfe9a0dd76fa96::t_93877f565f56ec 247
+crates/egress/Cargo.toml
+  s_9a153467a99cc3::t_16a4a90e77fda2 28-30
+crates/egress/build.rs
+  s_6f4a09f0169cac::t_ad18baf5040492 1-11
+crates/egress/src/reply.c
+  s_9a153467a99cc3::t_a78788d18ce483 1-8
+scripts/build-core.sh
+  s_9a153467a99cc3::t_7246c64439106e 59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "113407f2c452a40aa13a0d6a006caa86a842c42a",
+  "prompts": {},
+  "sessions": {
+    "s_6f4a09f0169cac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a74-6d89-78e3-a2c8-d599b9a81924",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_9a153467a99cc3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5c0c4867-ae39-41bb-a961-d2fb1f7c2a4a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_bfe9a0dd76fa96": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a71-e1c7-7d50-ad23-a41ab3034cd7",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
