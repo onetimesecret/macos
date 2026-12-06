@@ -1,0 +1,19 @@
+scripts/sandbox-network-probe.sh
+  s_1955d8196ddcf2::t_7275f1cb69a051 51,53-58,60,71-75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d10bfdb40a6a5723dc670ea43332ee4d83d5fd91",
+  "prompts": {},
+  "sessions": {
+    "s_1955d8196ddcf2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ac4d7dcf-e870-4cce-b976-d607d61c2b38",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
