@@ -1,0 +1,55 @@
+shell/Sources/OnetimePad/PrimaryEditorWindowController.swift
+  s_6450b443d7a47f::t_c2ba2bf7d63f37 742-743,755-756
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_6450b443d7a47f::t_c2ba2bf7d63f37 1649
+shell/Tests/OnetimePadTests/TerminalSessionsTests.swift
+  s_6450b443d7a47f::t_63aa184ee4855d 136-138
+  s_6450b443d7a47f::t_145806c90bfad8 124,127,131-135,139-144
+  s_6450b443d7a47f::t_6d66af1183126e 125-126,128-130
+shell/Sources/OnetimePad/TerminalSessions.swift
+  s_6450b443d7a47f::t_c2ba2bf7d63f37 530-531,568
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_6450b443d7a47f::t_c2ba2bf7d63f37 1649
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_6450b443d7a47f::t_c2ba2bf7d63f37 1647
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_6450b443d7a47f::t_c2ba2bf7d63f37 1649
+shell/Sources/OnetimePad/TerminalDockView.swift
+  s_6450b443d7a47f::t_c2ba2bf7d63f37 74-76,268-273,275-276,278-292,294-298,320-346,348-368
+  s_6450b443d7a47f::t_145806c90bfad8 347
+  s_b6296131f6f6dc::t_eb95ff6c37fba5 369
+CHANGELOG.md
+  s_9a153467a99cc3::t_19207a351d837d 27-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d549ebb5d6961ad9bb67d4855007e2448e29a7d5",
+  "prompts": {},
+  "sessions": {
+    "s_6450b443d7a47f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c3e75b4e-b870-4126-aa52-8d3e8cc98c61",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_9a153467a99cc3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5c0c4867-ae39-41bb-a961-d2fb1f7c2a4a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_b6296131f6f6dc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a0c-69e3-7431-8786-ea546184595f",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
