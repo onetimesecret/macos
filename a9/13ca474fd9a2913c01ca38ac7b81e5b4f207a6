@@ -1,5 +1,23 @@
+shell/Sources/TerminalProtocol/TerminalXPCProtocol.swift
+  s_6450b443d7a47f::t_7dc5e70c6bdac7 8-10
+shell/Tests/OnetimePadTests/TerminalSessionsTests.swift
+  s_6450b443d7a47f::t_39c8c27d3dc95e 29-48
+shell/Sources/TerminalService/main.swift
+  s_6450b443d7a47f::t_7dc5e70c6bdac7 42,148,164-166,188-201
+  s_6450b443d7a47f::t_b2cd7665bb6152 202-203
+shell/Sources/OnetimePad/TerminalSessions.swift
+  s_6450b443d7a47f::t_cf0f57cf0ced1e 415-418,437-438,440-442,495-511,515,517,653-656
+  s_6450b443d7a47f::t_50f9518aac5aea 215,516
+  s_b6296131f6f6dc::t_e2385481af82b9 518
+shell/Sources/TerminalPTY/include/TerminalPTY.h
+  s_6450b443d7a47f::t_4542c4dd8e32fc 34-35
+shell/Sources/TerminalPTY/TerminalPTY.c
+  s_6450b443d7a47f::t_4542c4dd8e32fc 219-222
+shell/Sources/OnetimePad/TerminalDockView.swift
+  s_6450b443d7a47f::t_e0b6e81947888c 119-120,146-150
+  s_b6296131f6f6dc::t_7330a69f9f408f 151
 CHANGELOG.md
-  s_d3e278fae312c9::t_ac4f5118471c7c 18
+  s_6450b443d7a47f::t_d1680e66af720a 12-18
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -7,10 +25,18 @@ CHANGELOG.md
   "base_commit_sha": "a913ca474fd9a2913c01ca38ac7b81e5b4f207a6",
   "prompts": {},
   "sessions": {
-    "s_d3e278fae312c9": {
+    "s_6450b443d7a47f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c3e75b4e-b870-4126-aa52-8d3e8cc98c61",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_b6296131f6f6dc": {
       "agent_id": {
         "tool": "codex",
-        "id": "01a24761-e16e-7501-8332-95d6dd2da001",
+        "id": "01a24a0c-69e3-7431-8786-ea546184595f",
         "model": "gpt-6.2-astra"
       },
       "human_author": "delano <delano@onetimesecret.com>"
