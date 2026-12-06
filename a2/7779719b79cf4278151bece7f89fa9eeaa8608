@@ -1,0 +1,23 @@
+scripts/tests/test_terminal_audit_sockets.py
+  s_6f4a09f0169cac::t_74ccc93fee850f 136
+docs/spec/feature/dock-terminal/probe/run_signed_audit.py
+  s_6f4a09f0169cac::t_fc78823f6efdd8 7-8,19,22-32,34,86
+docs/spec/feature/operational-terminal-audit/README.md
+  s_6f4a09f0169cac::t_d5fed7fa6d26da 8-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a27779719b79cf4278151bece7f89fa9eeaa8608",
+  "prompts": {},
+  "sessions": {
+    "s_6f4a09f0169cac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a74-6d89-78e3-a2c8-d599b9a81924",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
