@@ -1,0 +1,27 @@
+shell/Sources/OnetimePad/TerminalTargetPicker.swift
+  s_6f4a09f0169cac::t_3d0b6e1da76a7c 17-20
+  s_6f4a09f0169cac::t_5eb001ffff4124 15-16,25
+shell/Tests/OnetimePadTests/TerminalSessionsTests.swift
+  s_6f4a09f0169cac::t_5eb001ffff4124 58-75
+docs/spec/feature/dock-terminal/probe/run_signed_containers.py
+  s_6f4a09f0169cac::t_9df09b5b8395a0 188,196
+docs/spec/feature/dock-terminal/probe/SignedContainerTest.swift
+  s_6f4a09f0169cac::t_9df09b5b8395a0 130,173-175,197-198,229-230
+  s_6f4a09f0169cac::t_3d0b6e1da76a7c 184-186
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "615f11da9e3e96adc6aadf214435afb4c805842d",
+  "prompts": {},
+  "sessions": {
+    "s_6f4a09f0169cac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a74-6d89-78e3-a2c8-d599b9a81924",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
