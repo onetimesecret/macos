@@ -1,0 +1,39 @@
+crates/ffi/src/lib.rs
+  s_bfe9a0dd76fa96::t_a4290df8889692 4203-4212,4216
+shell/Sources/CompanionKit/SyncController.swift
+  s_bfe9a0dd76fa96::t_b5014833e783ba 95,268,270-271,274-292,295,301,343-344
+crates/ffi/src/sync_driver.rs
+  s_bfe9a0dd76fa96::t_36a3cbdfe2d411 237-238,240,244-259,270,2273-2292
+  s_bfe9a0dd76fa96::t_78e245a03d3011 91
+  s_bfe9a0dd76fa96::t_a7d2c5fe798626 2293
+crates/ffi/include/companion_ffi.h
+  s_6f4a09f0169cac::t_d67c86358a24f1 1662
+shell/Sources/CompanionKit/SyncSettingsSection.swift
+  s_bfe9a0dd76fa96::t_1d33784d058bff 40,52
+shell/Tests/CompanionKitTests/SyncCeremonyTests.swift
+  s_bfe9a0dd76fa96::t_4e3a555395c5b7 56,71,99,120-131
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "af7e45339aad14d7fc860a921ef7bcc534d43500",
+  "prompts": {},
+  "sessions": {
+    "s_6f4a09f0169cac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a74-6d89-78e3-a2c8-d599b9a81924",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_bfe9a0dd76fa96": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a71-e1c7-7d50-ad23-a41ab3034cd7",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
