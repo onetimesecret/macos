@@ -1,0 +1,27 @@
+shell/Package.swift
+  s_2b0b29804041a4::t_7ac1cd4a3b25ea 48-52
+shell/Sources/TerminalProtocol/ContainerInventory.swift
+  s_2b0b29804041a4::t_23cc9ec5435ddc 1-70
+shell/Sources/TerminalService/ContainerForeground.swift
+  s_2b0b29804041a4::t_116dac0f80fba0 1-117
+shell/Sources/TerminalService/ContainerRuntime.swift
+  s_2b0b29804041a4::t_a0300d0deb6aca 1-215
+shell/Tests/TerminalServiceTests/ContainerRuntimeTests.swift
+  s_2b0b29804041a4::t_44aab6bc7d76bb 1-108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "385bb4d3b49d63c15303af976c6a4b57b3a79d01",
+  "prompts": {},
+  "sessions": {
+    "s_2b0b29804041a4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24959-231b-7f40-b228-b03594fd13e4",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
