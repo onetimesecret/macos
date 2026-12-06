@@ -1,0 +1,21 @@
+shell/Sources/OnetimePad/TerminalSessions.swift
+  s_2b0b29804041a4::t_d6a43c3265d12d 96-105,108,245,252,254,321-324,356-375,479,538
+shell/Tests/OnetimePadTests/TerminalSessionsTests.swift
+  s_2b0b29804041a4::t_a444024c7d8b58 102-122,500,540
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1039518a4e4cba63d32a4d0493c10994123ddccd",
+  "prompts": {},
+  "sessions": {
+    "s_2b0b29804041a4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24959-231b-7f40-b228-b03594fd13e4",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
