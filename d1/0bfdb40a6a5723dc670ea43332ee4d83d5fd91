@@ -1,5 +1,5 @@
 scripts/sandbox-network-probe.sh
-  s_1955d8196ddcf2::t_7275f1cb69a051 51,53-58,60,71-75
+  s_9a153467a99cc3::t_5105b5bf5c5835 51,53-58,60,71-75
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -7,10 +7,10 @@ scripts/sandbox-network-probe.sh
   "base_commit_sha": "d10bfdb40a6a5723dc670ea43332ee4d83d5fd91",
   "prompts": {},
   "sessions": {
-    "s_1955d8196ddcf2": {
+    "s_9a153467a99cc3": {
       "agent_id": {
         "tool": "claude",
-        "id": "ac4d7dcf-e870-4cce-b976-d607d61c2b38",
+        "id": "5c0c4867-ae39-41bb-a961-d2fb1f7c2a4a",
         "model": "claude-opus-5-5"
       },
       "human_author": "delano <delano@onetimesecret.com>"
