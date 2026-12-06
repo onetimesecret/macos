@@ -1,0 +1,33 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "39fc3365779a4869f4177a08ca99df71a97c20c5",
+  "prompts": {},
+  "sessions": {
+    "s_6450b443d7a47f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c3e75b4e-b870-4126-aa52-8d3e8cc98c61",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_9a153467a99cc3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5c0c4867-ae39-41bb-a961-d2fb1f7c2a4a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_b6296131f6f6dc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a0c-69e3-7431-8786-ea546184595f",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
