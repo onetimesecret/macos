@@ -1,0 +1,22 @@
+shell/Tests/OnetimePadTests/PrimaryEditorWindowControllerTests.swift
+  s_14764818c16ebb::t_b72142e752fa9c 100-102,109-130
+  s_14764818c16ebb::t_8ef0e698376b17 131-132
+shell/Sources/OnetimePad/PrimaryEditorWindowController.swift
+  s_14764818c16ebb::t_b72142e752fa9c 148-152
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d789a44ce73d9dd8cda3717e30975005edc6cd22",
+  "prompts": {},
+  "sessions": {
+    "s_14764818c16ebb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2474d-6a83-7ef1-b9fc-cb04007f98ab",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
