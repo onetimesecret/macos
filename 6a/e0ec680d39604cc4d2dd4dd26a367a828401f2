@@ -1,0 +1,127 @@
+shell/Sources/OnetimePad/PrimaryEditorWindowController.swift
+  s_269acc366049eb::t_17851f9ba95d43 59,205-206,211-212,216-219,279,459-460,787,799-801,826
+crates/core/src/lib.rs
+  s_269acc366049eb::t_17851f9ba95d43 31
+crates/ffi/src/persist.rs
+  s_269acc366049eb::t_17851f9ba95d43 318-330
+crates/ffi/src/terminal_audit_policy.rs
+  s_269acc366049eb::t_17851f9ba95d43 1-124
+shell/Sources/OnetimePad/TerminalAuditArchiveView.swift
+  s_269acc366049eb::t_17851f9ba95d43 1-54
+shell/Sources/TerminalPTY/include/TerminalPTY.h
+  s_269acc366049eb::t_17851f9ba95d43 6-21
+shell/Sources/CompanionKit/Resources/terminal-audit-policy.schema.json
+  s_269acc366049eb::t_17851f9ba95d43 1-119
+shell/Sources/CompanionKit/TerminalAuditPolicy.swift
+  s_269acc366049eb::t_17851f9ba95d43 1-153
+shell/Sources/OnetimePad/TerminalAuditWriter.swift
+  s_269acc366049eb::t_17851f9ba95d43 1-264
+docs/spec/feature/dock-terminal/probe/run_integrated.py
+  s_269acc366049eb::t_17851f9ba95d43 56,66-67,86
+shell/Sources/OnetimePad/TerminalDockView.swift
+  s_269acc366049eb::t_17851f9ba95d43 12-13,46,65-70
+docs/spec/feature/dock-terminal/probe/SignedAuditTest.swift
+  s_269acc366049eb::t_17851f9ba95d43 1-160
+shell/Package.swift
+  s_269acc366049eb::t_17851f9ba95d43 61
+shell/Sources/OnetimePad/BackdropApp.swift
+  s_269acc366049eb::t_17851f9ba95d43 834-838
+docs/spec/feature/operational-terminal-audit/README.md
+  s_269acc366049eb::t_17851f9ba95d43 3-49
+shell/Sources/TerminalPTY/TerminalSockets.c
+  s_269acc366049eb::t_17851f9ba95d43 1-115
+shell/Sources/TerminalService/ZshCommandObserver.swift
+  s_269acc366049eb::t_17851f9ba95d43 1-274
+shell/Tests/CompanionKitTests/TerminalAuditPolicyTests.swift
+  s_269acc366049eb::t_17851f9ba95d43 1-175
+crates/ffi/src/lib.rs
+  s_269acc366049eb::t_17851f9ba95d43 18-19
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_269acc366049eb::t_17851f9ba95d43 1513,1657-1769
+crates/transport/src/activity.rs
+  s_269acc366049eb::t_17851f9ba95d43 604-613
+scripts/package-app.sh
+  s_269acc366049eb::t_17851f9ba95d43 756
+shell/Sources/OnetimePad/MainMenuController.swift
+  s_269acc366049eb::t_17851f9ba95d43 288-290
+shell/Sources/OnetimePad/TerminalSessions.swift
+  s_269acc366049eb::t_17851f9ba95d43 8-13,46,49-64,66-70,72-76,102-104,108-131,135,222,251,326,329,332,344,348-350,354-472,504,548,559-560,572-575,667,706-710,944,949,960-972,974
+shell/Sources/TerminalService/main.swift
+  s_269acc366049eb::t_17851f9ba95d43 26-27,48-49,51-52,61-62,67-75,332,356,366-367,369-372,383-399,446,448,451,453,462-464,471-480,518-519,522,524-529,656
+crates/ffi/src/terminal_audit.rs
+  s_269acc366049eb::t_17851f9ba95d43 1-1359
+shell/Sources/CompanionKit/TerminalAudit.swift
+  s_269acc366049eb::t_17851f9ba95d43 1-220
+shell/Tests/LayoutHarnessTests/SilentTerminalService.swift
+  s_269acc366049eb::t_17851f9ba95d43 16-19
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_269acc366049eb::t_17851f9ba95d43 952-960
+docs/spec/feature/dock-terminal/probe/run_signed_audit.py
+  s_269acc366049eb::t_17851f9ba95d43 1-130
+shell/Tests/OnetimePadTests/TerminalAuditSessionTests.swift
+  s_269acc366049eb::t_17851f9ba95d43 1-370
+shell/Sources/OnetimePad/TerminalAuditView.swift
+  s_269acc366049eb::t_17851f9ba95d43 1-609
+crates/ffi/include/companion_ffi.h
+  s_269acc366049eb::t_17851f9ba95d43 6,8,10-11,59-92
+  s_269acc366049eb::t_ee2b7d2af62c12 93
+docs/spec/feature/dock-terminal/probe/run_signed_containers.py
+  s_269acc366049eb::t_17851f9ba95d43 50,74-76,78-81,86-87
+shell/Sources/TerminalService/TerminalFlowObserver.swift
+  s_269acc366049eb::t_17851f9ba95d43 1-130
+shell/Tests/OnetimePadTests/TerminalAuditArchiveTests.swift
+  s_269acc366049eb::t_17851f9ba95d43 1-36
+shell/Sources/TerminalProtocol/TerminalXPCProtocol.swift
+  s_269acc366049eb::t_17851f9ba95d43 4-8,27-30,33,44-52
+  s_269acc366049eb::t_225c3125740666 53
+shell/Tests/TerminalServiceTests/ZshCommandObserverTests.swift
+  s_269acc366049eb::t_17851f9ba95d43 1-251
+scripts/check-network-egress.py
+  s_269acc366049eb::t_17851f9ba95d43 55-56,174-175
+shell/Tests/OnetimePadTests/TerminalAuditWriterPolicyTests.swift
+  s_269acc366049eb::t_17851f9ba95d43 1-193
+shell/Tests/OnetimePadTests/TerminalSessionsTests.swift
+  s_269acc366049eb::t_17851f9ba95d43 543-551,600-601,607-610
+shell/Tests/TerminalServiceTests/TerminalFlowObservationTests.swift
+  s_269acc366049eb::t_17851f9ba95d43 1-15
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_269acc366049eb::t_17851f9ba95d43 1513,1657-1769
+crates/ffi/tests/terminal_audit_descriptors.rs
+  s_269acc366049eb::t_17851f9ba95d43 1-42
+docs/spec/feature/dock-terminal/probe/IntegratedHost.swift
+  s_269acc366049eb::t_17851f9ba95d43 25-29
+shell/Sources/CompanionKit/Resources/terminal-audit-policy.json
+  s_269acc366049eb::t_17851f9ba95d43 1-22
+scripts/tests/test_terminal_audit_sockets.py
+  s_269acc366049eb::t_17851f9ba95d43 1-149
+scripts/tests/test_check_network_egress.py
+  s_269acc366049eb::t_17851f9ba95d43 40-48
+shell/Sources/CompanionKit/PageModel.swift
+  s_269acc366049eb::t_17851f9ba95d43 1832,2127-2131
+docs/adr/0081-a-sandboxed-egress-service-is-the-only-process-with-network-client.md
+  s_269acc366049eb::t_17851f9ba95d43 58-62,109-114
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_269acc366049eb::t_17851f9ba95d43 1511,1655-1767
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_269acc366049eb::t_17851f9ba95d43 1513,1657-1769
+shell/Sources/CompanionKit/TerminalAuditStorage.swift
+  s_269acc366049eb::t_17851f9ba95d43 1-117
+crates/core/src/terminal_audit.rs
+  s_269acc366049eb::t_17851f9ba95d43 1-1283
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6ae0ec680d39604cc4d2dd4dd26a367a828401f2",
+  "prompts": {},
+  "sessions": {
+    "s_269acc366049eb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fc23214c-1032-495b-a656-7de1616b613b",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
