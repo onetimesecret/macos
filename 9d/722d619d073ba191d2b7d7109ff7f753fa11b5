@@ -1,0 +1,64 @@
+shell/Sources/CompanionKit/Preview/HTML/HTMLDocumentParser.swift
+  s_269acc366049eb::t_2739169950fbfc 449-453,515
+  s_269acc366049eb::t_4b9055a8c7af33 1-350,356-448,454-514,516-751
+  s_269acc366049eb::t_256ea846692d1c 351-355
+shell/Sources/CompanionKit/Preview/HTML/HTMLPreviewProvider.swift
+  s_269acc366049eb::t_b40de1b76cdb15 1,3-5,14,18-21,24-25,28-29,32-35
+shell/Sources/CompanionKit/Keymap/KeymapRegistry.swift
+  s_269acc366049eb::t_fa46e884ea3cec 54
+  s_269acc366049eb::t_1eb84eedfb7e19 55
+shell/Sources/CompanionKit/Preview/Markdown/MarkdownPreviewRenderer.swift
+  s_269acc366049eb::t_2739169950fbfc 40,61-67,69,108,148-149,164,168-169,178-181,195-204
+shell/Tests/CompanionKitTests/CommandPaletteTests.swift
+  s_269acc366049eb::t_fa46e884ea3cec 34
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_269acc366049eb::t_fa46e884ea3cec 217
+shell/Tests/CompanionKitTests/HTMLDocumentParserTests.swift
+  s_269acc366049eb::t_f9278ec430927e 1-15,17-133
+  s_269acc366049eb::t_5571f1b6b86bd9 16
+scripts/check-network-egress.py
+  s_269acc366049eb::t_df2198889fd8ad 70-71
+shell/Sources/CompanionKit/Keymap/CommandID.swift
+  s_269acc366049eb::t_fa46e884ea3cec 57-58
+docs/development/document-previews.md
+  s_269acc366049eb::t_df2198889fd8ad 47-61
+scripts/tests/test_check_network_egress.py
+  s_269acc366049eb::t_df2198889fd8ad 53,136
+shell/Sources/CompanionKit/PageModel.swift
+  s_269acc366049eb::t_fa46e884ea3cec 1080-1094
+docs/adr/0081-a-sandboxed-egress-service-is-the-only-process-with-network-client.md
+  s_269acc366049eb::t_df2198889fd8ad 87-89,127-140,243-245
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_269acc366049eb::t_fa46e884ea3cec 217
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  s_269acc366049eb::t_fa46e884ea3cec 1272-1274
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_269acc366049eb::t_fa46e884ea3cec 217
+shell/Sources/CompanionKit/CommandPalette.swift
+  s_269acc366049eb::t_fa46e884ea3cec 55,130
+CHANGELOG.md
+  s_269acc366049eb::t_0147373d5e21f1 63-69
+  s_269acc366049eb::t_ebb2fb7a8228e8 70
+shell/Tests/CompanionKitTests/PreviewProviderTests.swift
+  s_269acc366049eb::t_f9278ec430927e 180,184-185,203-206,208
+  s_269acc366049eb::t_1eb84eedfb7e19 190,194,207
+  s_269acc366049eb::t_92133542222cc0 136,154-155,162-163,165-169,178-179,181-183,186,188-189,191-193,195-202
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_269acc366049eb::t_fa46e884ea3cec 217
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9d722d619d073ba191d2b7d7109ff7f753fa11b5",
+  "prompts": {},
+  "sessions": {
+    "s_269acc366049eb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fc23214c-1032-495b-a656-7de1616b613b",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
