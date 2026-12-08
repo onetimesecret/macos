@@ -1,0 +1,21 @@
+shell/Sources/CompanionKit/Preview/HTML/HTMLDocumentParser.swift
+  s_269acc366049eb::t_c607f28de7bcf8 501-503
+shell/Tests/CompanionKitTests/HTMLDocumentParserTests.swift
+  s_269acc366049eb::t_572ead5ecc3405 128-134
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6d687c6f90fedbc4c5e4a015e48c1ed39b301932",
+  "prompts": {},
+  "sessions": {
+    "s_269acc366049eb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fc23214c-1032-495b-a656-7de1616b613b",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
