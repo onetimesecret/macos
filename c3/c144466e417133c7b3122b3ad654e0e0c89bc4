@@ -1,0 +1,24 @@
+scripts/sandbox-network-probe.sh
+  s_269acc366049eb::t_e7fff49d664251 61-73
+  s_269acc366049eb::t_8b8174f22273af 23-24
+docs/adr/0081-a-sandboxed-egress-service-is-the-only-process-with-network-client.md
+  s_269acc366049eb::t_8b8174f22273af 84-90,128-130,165-188,233-235
+scripts/sandbox-network-probe.swift
+  s_269acc366049eb::t_b7d75f8064ca8d 15,125-190
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c3c144466e417133c7b3122b3ad654e0e0c89bc4",
+  "prompts": {},
+  "sessions": {
+    "s_269acc366049eb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fc23214c-1032-495b-a656-7de1616b613b",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
