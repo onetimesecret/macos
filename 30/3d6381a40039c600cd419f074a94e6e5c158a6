@@ -1,0 +1,26 @@
+shell/Sources/CompanionKit/Preview/WorkbookControls.swift
+  s_1f593ecfeefdf5::t_91bd41066950de 225
+shell/Tests/CompanionKitTests/PageMarkdownPreviewTests.swift
+  s_1f593ecfeefdf5::t_ca38f75ca5cef2 619-628,641,645
+shell/Sources/CompanionKit/Preview/PagePreviewView.swift
+  s_1f593ecfeefdf5::t_91bd41066950de 348-349
+docs/plans/notebook-ux.md
+  s_1f593ecfeefdf5::t_3dfc1db145138a 12-17
+  s_1f593ecfeefdf5::t_1710869e7ec2d5 44-60,89,96,233-245
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "303d6381a40039c600cd419f074a94e6e5c158a6",
+  "prompts": {},
+  "sessions": {
+    "s_1f593ecfeefdf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bdb-d4a9-7f81-aeef-3a59f8518247",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
