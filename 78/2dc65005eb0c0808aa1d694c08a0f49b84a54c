@@ -1,0 +1,19 @@
+Cargo.lock
+  s_78335be590405b::t_9e1347b11b3bcf 1595,1597
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "782dc65005eb0c0808aa1d694c08a0f49b84a54c",
+  "prompts": {},
+  "sessions": {
+    "s_78335be590405b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a262aa-0114-7960-afc5-2cb3a064022d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
