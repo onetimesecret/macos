@@ -1,0 +1,19 @@
+docs/qa/audits/2026-1212-mr468-editor-focus-and-sidebar-resizing.md
+  s_2f75540f624dfb::t_9358bd3f01d5cb 1-128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2378fdcc6b2cbab3f23ceaba0f86d886930813d5",
+  "prompts": {},
+  "sessions": {
+    "s_2f75540f624dfb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a262f1-9343-7970-9027-c10daeff3230",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
