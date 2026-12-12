@@ -1,0 +1,24 @@
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_1f593ecfeefdf5::t_dbfc09d34598d4 1988-1990,1995-1998,2005
+  s_1f593ecfeefdf5::t_f8cf4c1114b27c 1966-1987,1991-1994,1999-2004,2006-2010
+docs/plans/notebook-ux.md
+  s_1f593ecfeefdf5::t_d8921da172ea7e 21-22,53-66
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  s_1f593ecfeefdf5::t_dbfc09d34598d4 497-504
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ac7f315435ef574a851786e7799c81d399a91e51",
+  "prompts": {},
+  "sessions": {
+    "s_1f593ecfeefdf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bdb-d4a9-7f81-aeef-3a59f8518247",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
