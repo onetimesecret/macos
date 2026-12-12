@@ -1,0 +1,21 @@
+shell/Tests/CompanionKitTests/AccountBrowserRoundTripTests.swift
+  s_41f726c225e92b::t_f068cda96e180d 18
+shell/Tests/CompanionKitTests/DocumentOpsTests.swift
+  s_41f726c225e92b::t_f068cda96e180d 2,370,379
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "43923cc023363e8e9b046dbbbc3eeb4684792ce8",
+  "prompts": {},
+  "sessions": {
+    "s_41f726c225e92b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26c47-40fc-7e42-a94f-0afa8b08efa8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
