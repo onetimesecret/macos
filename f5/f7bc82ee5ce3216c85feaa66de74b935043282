@@ -1,0 +1,26 @@
+scripts/tests/test_shell_live_build_guard.py
+  s_41f726c225e92b::t_abd7907cecdc9c 20,38,46-49,64-76
+  s_41f726c225e92b::t_a61989485f479c 77
+scripts/test-shell.sh
+  s_41f726c225e92b::t_36e20739615b3c 38-52
+.github/workflows/gitlab-macos.yml
+  s_41f726c225e92b::t_36e20739615b3c 98
+shell/README.md
+  s_41f726c225e92b::t_36e20739615b3c 50-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f5f7bc82ee5ce3216c85feaa66de74b935043282",
+  "prompts": {},
+  "sessions": {
+    "s_41f726c225e92b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26c47-40fc-7e42-a94f-0afa8b08efa8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
