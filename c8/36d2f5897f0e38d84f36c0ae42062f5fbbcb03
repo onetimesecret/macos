@@ -1,0 +1,21 @@
+shell/Tests/CompanionKitTests/WorkbookReferenceNavigationTests.swift
+  s_1f593ecfeefdf5::t_4062686613d418 174,275
+shell/Tests/CompanionKitTests/PageMarkdownPreviewTests.swift
+  s_1f593ecfeefdf5::t_4062686613d418 7-22,686,692
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c836d2f5897f0e38d84f36c0ae42062f5fbbcb03",
+  "prompts": {},
+  "sessions": {
+    "s_1f593ecfeefdf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bdb-d4a9-7f81-aeef-3a59f8518247",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
