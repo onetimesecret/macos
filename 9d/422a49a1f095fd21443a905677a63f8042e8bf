@@ -1,0 +1,21 @@
+docs/plans/notebook-ux.md
+  s_1f593ecfeefdf5::t_3b0133395c4680 16,58-59,289-300
+shell/Tests/CompanionKitTests/WorkbookReferenceNavigationTests.swift
+  s_1f593ecfeefdf5::t_e074deff10d828 124-159
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9d422a49a1f095fd21443a905677a63f8042e8bf",
+  "prompts": {},
+  "sessions": {
+    "s_1f593ecfeefdf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bdb-d4a9-7f81-aeef-3a59f8518247",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
