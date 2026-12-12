@@ -1,0 +1,23 @@
+shell/Tests/CompanionKitTests/NotebookP3Tests.swift
+  s_1f593ecfeefdf5::t_4eaa7a14ef74c3 692-705
+shell/Sources/CompanionKit/WorkbookReferenceControls.swift
+  s_1f593ecfeefdf5::t_052d0f7290a3c7 195-217
+docs/plans/notebook-ux.md
+  s_1f593ecfeefdf5::t_2151d199be3914 35-36,164-175
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "68d60c65979d4105949f3fe76cc7217da2a9cdf5",
+  "prompts": {},
+  "sessions": {
+    "s_1f593ecfeefdf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bdb-d4a9-7f81-aeef-3a59f8518247",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
