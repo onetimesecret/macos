@@ -1,0 +1,26 @@
+scripts/check-test-desktop.py
+  s_41f726c225e92b::t_110008144da89b 13,16-18,20,27,30
+  s_41f726c225e92b::t_0611487a5a487d 1-12,14-15,19,21-26,28-29,31-53
+scripts/test-shell.sh
+  s_41f726c225e92b::t_a5ce2f20823d7c 27-28
+scripts/tests/test_shell_live_build_guard.py
+  s_41f726c225e92b::t_a5ce2f20823d7c 34
+scripts/tests/test_check_test_desktop.py
+  s_41f726c225e92b::t_34ba4cdfc7e380 1-40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "66b725d09d6c3151fa1f23132656c8c539982982",
+  "prompts": {},
+  "sessions": {
+    "s_41f726c225e92b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26c47-40fc-7e42-a94f-0afa8b08efa8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
