@@ -1,0 +1,68 @@
+shell/Tests/OnetimePadTests/BackdropHotKeyTests.swift
+  s_41f726c225e92b::t_63e1e4d033d9ee 3,11
+shell/Tests/OnetimePadTests/CompanionWindowIdentityTests.swift
+  s_41f726c225e92b::t_63e1e4d033d9ee 2,49
+shell/Tests/OnetimePadTests/KeyWindowFactsTests.swift
+  s_41f726c225e92b::t_bf194827ce2f1c 12-13,44,75
+  s_41f726c225e92b::t_bfb0939c4d452a 11,14-17
+shell/Tests/CompanionKitTests/NotebookP3Tests.swift
+  s_41f726c225e92b::t_a5ce2f20823d7c 943,947-951
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_41f726c225e92b::t_07a84c73e64dc2 3,957
+shell/Tests/CompanionKitTests/FileDocumentTests.swift
+  s_41f726c225e92b::t_c2dd8ab4b38a61 453,513
+shell/Tests/OnetimePadTests/SideTabControllerTests.swift
+  s_41f726c225e92b::t_87b8b0b9029a55 143-144,158-159,180-181,202-203,223-224,239-240,263-264,280-281,394-395,455-456
+  s_41f726c225e92b::t_63e1e4d033d9ee 3,106
+  s_41f726c225e92b::t_dd8bfee1209c57 11-17,111-114
+  s_41f726c225e92b::t_bf194827ce2f1c 83-84
+shell/Tests/LayoutHarnessTests/ResizeTests.swift
+  s_41f726c225e92b::t_c2dd8ab4b38a61 2,89
+shell/Sources/OnetimePad/SideTabController.swift
+  s_41f726c225e92b::t_dd8bfee1209c57 68,86,267-272
+shell/Tests/LayoutHarnessTests/LayoutHarness.swift
+  s_41f726c225e92b::t_c2dd8ab4b38a61 58
+shell/Package.swift
+  s_41f726c225e92b::t_06153ad609863a 64,73,95,102
+shell/README.md
+  s_41f726c225e92b::t_0cafd7fc429337 38-60
+.github/workflows/gitlab-macos.yml
+  s_41f726c225e92b::t_a5ce2f20823d7c 98-100
+shell/Tests/CompanionKitTests/EditorMinimapTests.swift
+  s_41f726c225e92b::t_07a84c73e64dc2 2,93,361
+shell/Tests/OnetimePadTests/ApplicationLifecycleTests.swift
+  s_41f726c225e92b::t_bfb0939c4d452a 1098-1102,1106-1107,1109-1110,1118-1119
+  s_41f726c225e92b::t_63e1e4d033d9ee 3,72,92,117,129,161,181,199,235,257,282,319,391,416,446,489,548,649,730,775,799,839,918,976
+  s_41f726c225e92b::t_bf194827ce2f1c 1103-1104,1121
+  s_41f726c225e92b::t_48463e217521af 1105
+shell/Tests/OnetimePadTests/PrimaryEditorWindowControllerTests.swift
+  s_41f726c225e92b::t_bfb0939c4d452a 150
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_41f726c225e92b::t_b386b70603bb07 3,10-15,104,258,523,1173,1609,2038,2088-2089,2416-2417
+shell/Tests/OnetimePadTests/AcknowledgementsMenuTests.swift
+  s_41f726c225e92b::t_63e1e4d033d9ee 3,76-77
+shell/Tests/CompanionKitTests/SealedFragmentEditorTests.swift
+  s_41f726c225e92b::t_87d78c44c9a1d6 2,652-661,671,2523-2536
+shell/Tests/CompanionKitTests/DocumentChromeTests.swift
+  s_41f726c225e92b::t_07a84c73e64dc2 2,81,160,213
+shell/Tests/DesktopTestSupport/InteractiveDesktop.swift
+  s_41f726c225e92b::t_06153ad609863a 1-9
+shell/Tests/OnetimePadTests/EditorOwnershipSequenceTests.swift
+  s_41f726c225e92b::t_63e1e4d033d9ee 3,38,82,112,147,179
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "321a911f9f5cfcaa87d573dcf6fcc0ec69eaa983",
+  "prompts": {},
+  "sessions": {
+    "s_41f726c225e92b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26c47-40fc-7e42-a94f-0afa8b08efa8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
