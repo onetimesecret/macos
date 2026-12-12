@@ -1,0 +1,22 @@
+shell/Tests/LayoutHarnessTests/RowLayoutTests.swift
+  s_2f75540f624dfb::t_adf1f968483e37 56-80
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_2f75540f624dfb::t_7b3f86465b1f1b 1267,1282,1291,1340-1342,1423-1426,1429-1430,1468-1469,1478
+  s_2f75540f624dfb::t_9a7f7fed00ca05 1427-1428
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d54bfb1275a626ad1f7376885e69af237de2085b",
+  "prompts": {},
+  "sessions": {
+    "s_2f75540f624dfb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a262f1-9343-7970-9027-c10daeff3230",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
