@@ -1,0 +1,21 @@
+docs/dogfood/DOGFOOD.md
+  s_bfb98953f96ddb::t_17cfd3be69d98c 40-64
+scripts/codex-file-handler.py
+  s_bfb98953f96ddb::t_4f152c48c7e58f 1-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f1dc1a6caadbd957491a100610b2e30b21f86b01",
+  "prompts": {},
+  "sessions": {
+    "s_bfb98953f96ddb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26e42-d68a-7a30-bd86-8be9030fb607",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
