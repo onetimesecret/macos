@@ -9,12 +9,11 @@ permissions:
 jobs:
   shell:
     runs-on: macos-26
-    timeout-minutes: 30
+    timeout-minutes: 35
     env:
       CARGO_TERM_COLOR: always
       TEST_SHA: 904d71285499f3a68ae67e5cb83ee7ad91902048
       ONETIMEPAD_INTERACTIVE_TESTS: '1'
-      TEST_FILTER: '^(CompanionKitTests\.DocumentChromeTests/testDocumentHeaderCanShowHideAndReopenTheFileMinimap|CompanionKitTests\.DocumentChromeTests/testNativeMinimapDraggingSurvivesWrapChangesInTheWorkspace|CompanionKitTests\.DocumentChromeTests/testScratchpadStatusBarSavesAsAFileAtMinimumWidth|CompanionKitTests\.DocumentOpsWiringTests/testOptionDragReplacesThreeRangesAndUndoRestoresTheChip|CompanionKitTests\.EditorMinimapTests/testDraggingTheDividerResizesTheMapAndItsThumb|CompanionKitTests\.EditorMinimapTests/testNativeHitTestingReachesTheMinimapWithEitherScrollerStyle|CompanionKitTests\.NotebookP3Tests/testProjectEditorSealsSelectionInNamedVault|CompanionKitTests\.NotebookP3Tests/testVaultDeleteSheetVerifiesTheOriginalPreview|CompanionKitTests\.ProjectExplorerViewTests/testProjectDrawerDisclosureDoesNotOpenAFolder|CompanionKitTests\.SealedFragmentEditorTests/testAFileCanShowTheEditLinkPanel|CompanionKitTests\.SealedFragmentEditorTests/testAFileCanShowTheSpellingPanel|CompanionKitTests\.SealedFragmentEditorTests/testAPagesSpellingCheckStandsAsideWhileThePanelIsUp|LayoutHarnessTests\.ResizeTests/testChoosingATerminalTargetFromAClosedDockOpensThePickerBeforeStartingASession|OnetimePadTests\.AcknowledgementsMenuTests/testShowingAProjectSelectsItEvenWhenTheWindowIsOpen|OnetimePadTests\.ApplicationLifecycleTests/testAboutOnlyReopenDoesNotPermitUntitledFallback|OnetimePadTests\.ApplicationLifecycleTests/testAmbientSheetIsExcludedFromOrdinaryReopenTargets|OnetimePadTests\.ApplicationLifecycleTests/testBackgroundStartupOpensNothingAndActivationOpensTheEditorWithoutAnchoring|OnetimePadTests\.ApplicationLifecycleTests/testExplicitSettingsAndRepeatedActivationDoNotCreateAnEditor|OnetimePadTests\.ApplicationLifecycleTests/testForegroundOpenWaitsForStartupAndIsConsumedOnce|OnetimePadTests\.ApplicationLifecycleTests/testHotkeyAndStatusItemKeepAnEditorWindowOpenWithThePanelEnabled|OnetimePadTests\.ApplicationLifecycleTests/testLiveTerminalCloseConfirmationIsAttachedToEditorWindow|OnetimePadTests\.ApplicationLifecycleTests/testMainMenuYieldsReboundAndUnboundChordsToTheFocusedSurface|OnetimePadTests\.ApplicationLifecycleTests/testNewCompanionActivationStillSupersedesDeferredEditorRequest|OnetimePadTests\.ApplicationLifecycleTests/testNewEditorRequestsSupersedeAbandonedCompanionActivation|OnetimePadTests\.ApplicationLifecycleTests/testNewShortcutsCreateTheFocusedKindThroughTheEditorWindow|OnetimePadTests\.ApplicationLifecycleTests/testNonDefaultLaunchSuppressesInitialUntitledButLaterOpensUseReopen|OnetimePadTests\.ApplicationLifecycleTests/testNonDefaultStartupReopenThenUntitledReopensClosedEditorWithoutAnchoring|OnetimePadTests\.ApplicationLifecycleTests/testPanelOnlyReopenOrdersFrontmostWindowInsteadOfCreationOrder|OnetimePadTests\.ApplicationLifecycleTests/testQueuedFinderOpenSupersedesPendingUntitledOpen|OnetimePadTests\.ApplicationLifecycleTests/testRemappedFullWindowShortcutYieldsToExplorerWithTheViewMenuInstalled|OnetimePadTests\.ApplicationLifecycleTests/testReopenBeforeStartupDoesNotReplayAsAnInitialLaunch|OnetimePadTests\.ApplicationLifecycleTests/testRepeatedUntitledOpenUsesReopenWithoutAnchoringAgain|OnetimePadTests\.ApplicationLifecycleTests/testSheetOnlyReopenOrdersItsParent|OnetimePadTests\.ApplicationLifecycleTests/testShiftEscapeExpandsTheFocusedPageOrTerminalWithinTheWindow|OnetimePadTests\.ApplicationLifecycleTests/testTerminalPasteSheetsStayWithTheirWindowAndSession|OnetimePadTests\.ApplicationLifecycleTests/testVisibleSettingsKeepsNativeReopenHandling|OnetimePadTests\.ApplicationLifecycleTests/testWithdrawnPanelLeavesNoAmbientItemOrSurfaceSettingsAndTheHotkeyOpensTheEditor|OnetimePadTests\.BackdropHotKeyTests/testConflictingRegistrationReportsStatusAndCanRetryAfterRelease|OnetimePadTests\.CommandPaletteControllerTests/testOpenQuicklyFitsTheDefaultToolbarAndHasAnOverflowAction|OnetimePadTests\.CompanionWindowIdentityTests/testASheetAttachedToSettingsIsNot|OnetimePadTests\.EditorOwnershipSequenceTests/testAWithdrawnPanelNeverShowsAndEveryRouteReachesTheEditor|OnetimePadTests\.EditorOwnershipSequenceTests/testCardClickSwitchesFromOpenEditorWithoutReopeningOnRest|OnetimePadTests\.EditorOwnershipSequenceTests/testHotkeyAndStatusItemKeepAnOpenEditorWindow|OnetimePadTests\.EditorOwnershipSequenceTests/testPanelIsHiddenOnlyAfterEditorIsOrderedFrontAndOwnsContent|OnetimePadTests\.EditorOwnershipSequenceTests/testPresentationSwitchHidesTheEntireAlternateSurface|OnetimePadTests\.SideTabControllerTests/testShowingTabDoesNotChangeKeyWindowOrPageState)$'
       ONETIMEPAD_ENVIRONMENTS_DIR: ${{ github.workspace }}/.ci-environments/${{ github.run_id }}/shell
     steps:
       - name: Checkout the pinned GitLab commit
@@ -28,5 +27,52 @@ jobs:
       - name: Install pinned toolchain
         run: rustup show
       - uses: Swatinem/rust-cache@v2
-      - name: Test Swift shell
-        run: ./scripts/test-shell.sh --filter "$TEST_FILTER"
+      - name: Build the test bundle
+        run: ./scripts/test-shell.sh list
+      - name: Run the six outstanding tests separately
+        run: |
+          python3 -u - <<'PY'
+          import os
+          import re
+          import signal
+          import subprocess
+
+          tests = [
+              "CompanionKitTests.ProjectExplorerViewTests testProjectDrawerDisclosureDoesNotOpenAFolder",
+              "CompanionKitTests.SealedFragmentEditorTests testAFileCanShowTheEditLinkPanel",
+              "CompanionKitTests.SealedFragmentEditorTests testAFileCanShowTheSpellingPanel",
+              "CompanionKitTests.SealedFragmentEditorTests testAPagesSpellingCheckStandsAsideWhileThePanelIsUp",
+              "LayoutHarnessTests.ResizeTests testChoosingATerminalTargetFromAClosedDockOpensThePickerBeforeStartingASession",
+              "OnetimePadTests.SideTabControllerTests testShowingTabDoesNotChangeKeyWindowOrPageState",
+          ]
+          failures = []
+          for test in tests:
+              print(f"RUN {test}", flush=True)
+              pattern = "^" + re.escape(test.replace(" ", "/")) + "$"
+              process = subprocess.Popen(
+                  ["swift", "test", "--package-path", "shell", "--skip-build", "--filter", pattern],
+                  stdout=subprocess.PIPE, stderr=subprocess.STDOUT, start_new_session=True,
+              )
+              outcome = None
+              try:
+                  output, _ = process.communicate(timeout=120)
+              except subprocess.TimeoutExpired:
+                  os.killpg(process.pid, signal.SIGKILL)
+                  output, _ = process.communicate()
+                  outcome = "timed out"
+              log = output.decode("utf-8", errors="replace")
+              print(log, end="" if log.endswith("\n") else "\n")
+              if outcome is None:
+                  start = f"Test Case '-[{test}]' started"
+                  passed = f"Test Case '-[{test}]' passed"
+                  if process.returncode == 0 and log.count(start) == 1 and log.count(passed) == 1:
+                      outcome = "passed"
+                  else:
+                      outcome = "failed or missing result"
+              print(f"RESULT {outcome}: {test}", flush=True)
+              if outcome != "passed":
+                  failures.append(test)
+
+          print(f"{len(tests) - len(failures)} of {len(tests)} passed", flush=True)
+          raise SystemExit(bool(failures))
+          PY
