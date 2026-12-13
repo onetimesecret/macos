@@ -9,10 +9,10 @@ permissions:
 jobs:
   shell:
     runs-on: macos-26
-    timeout-minutes: 35
+    timeout-minutes: 40
     env:
       CARGO_TERM_COLOR: always
-      TEST_SHA: 904d71285499f3a68ae67e5cb83ee7ad91902048
+      TEST_SHA: ffb1068ae20d4273e0bd49ae706d5d4e17938710
       ONETIMEPAD_INTERACTIVE_TESTS: '1'
       ONETIMEPAD_ENVIRONMENTS_DIR: ${{ github.workspace }}/.ci-environments/${{ github.run_id }}/shell
     steps:
@@ -29,7 +29,7 @@ jobs:
       - uses: Swatinem/rust-cache@v2
       - name: Build the test bundle
         run: ./scripts/test-shell.sh list
-      - name: Run the six outstanding tests separately
+      - name: Run all 46 interactive tests separately
         run: |
           python3 -u - <<'PY'
           import os
@@ -38,11 +38,51 @@ jobs:
           import subprocess
 
           tests = [
+              "CompanionKitTests.DocumentChromeTests testDocumentHeaderCanShowHideAndReopenTheFileMinimap",
+              "CompanionKitTests.DocumentChromeTests testNativeMinimapDraggingSurvivesWrapChangesInTheWorkspace",
+              "CompanionKitTests.DocumentChromeTests testScratchpadStatusBarSavesAsAFileAtMinimumWidth",
+              "CompanionKitTests.DocumentOpsWiringTests testOptionDragReplacesThreeRangesAndUndoRestoresTheChip",
+              "CompanionKitTests.EditorMinimapTests testDraggingTheDividerResizesTheMapAndItsThumb",
+              "CompanionKitTests.EditorMinimapTests testNativeHitTestingReachesTheMinimapWithEitherScrollerStyle",
+              "CompanionKitTests.NotebookP3Tests testProjectEditorSealsSelectionInNamedVault",
+              "CompanionKitTests.NotebookP3Tests testVaultDeleteSheetVerifiesTheOriginalPreview",
               "CompanionKitTests.ProjectExplorerViewTests testProjectDrawerDisclosureDoesNotOpenAFolder",
               "CompanionKitTests.SealedFragmentEditorTests testAFileCanShowTheEditLinkPanel",
               "CompanionKitTests.SealedFragmentEditorTests testAFileCanShowTheSpellingPanel",
               "CompanionKitTests.SealedFragmentEditorTests testAPagesSpellingCheckStandsAsideWhileThePanelIsUp",
               "LayoutHarnessTests.ResizeTests testChoosingATerminalTargetFromAClosedDockOpensThePickerBeforeStartingASession",
+              "OnetimePadTests.AcknowledgementsMenuTests testShowingAProjectSelectsItEvenWhenTheWindowIsOpen",
+              "OnetimePadTests.ApplicationLifecycleTests testAboutOnlyReopenDoesNotPermitUntitledFallback",
+              "OnetimePadTests.ApplicationLifecycleTests testAmbientSheetIsExcludedFromOrdinaryReopenTargets",
+              "OnetimePadTests.ApplicationLifecycleTests testBackgroundStartupOpensNothingAndActivationOpensTheEditorWithoutAnchoring",
+              "OnetimePadTests.ApplicationLifecycleTests testExplicitSettingsAndRepeatedActivationDoNotCreateAnEditor",
+              "OnetimePadTests.ApplicationLifecycleTests testForegroundOpenWaitsForStartupAndIsConsumedOnce",
+              "OnetimePadTests.ApplicationLifecycleTests testHotkeyAndStatusItemKeepAnEditorWindowOpenWithThePanelEnabled",
+              "OnetimePadTests.ApplicationLifecycleTests testLiveTerminalCloseConfirmationIsAttachedToEditorWindow",
+              "OnetimePadTests.ApplicationLifecycleTests testMainMenuYieldsReboundAndUnboundChordsToTheFocusedSurface",
+              "OnetimePadTests.ApplicationLifecycleTests testNewCompanionActivationStillSupersedesDeferredEditorRequest",
+              "OnetimePadTests.ApplicationLifecycleTests testNewEditorRequestsSupersedeAbandonedCompanionActivation",
+              "OnetimePadTests.ApplicationLifecycleTests testNewShortcutsCreateTheFocusedKindThroughTheEditorWindow",
+              "OnetimePadTests.ApplicationLifecycleTests testNonDefaultLaunchSuppressesInitialUntitledButLaterOpensUseReopen",
+              "OnetimePadTests.ApplicationLifecycleTests testNonDefaultStartupReopenThenUntitledReopensClosedEditorWithoutAnchoring",
+              "OnetimePadTests.ApplicationLifecycleTests testPanelOnlyReopenOrdersFrontmostWindowInsteadOfCreationOrder",
+              "OnetimePadTests.ApplicationLifecycleTests testQueuedFinderOpenSupersedesPendingUntitledOpen",
+              "OnetimePadTests.ApplicationLifecycleTests testRemappedFullWindowShortcutYieldsToExplorerWithTheViewMenuInstalled",
+              "OnetimePadTests.ApplicationLifecycleTests testReopenBeforeStartupDoesNotReplayAsAnInitialLaunch",
+              "OnetimePadTests.ApplicationLifecycleTests testRepeatedUntitledOpenUsesReopenWithoutAnchoringAgain",
+              "OnetimePadTests.ApplicationLifecycleTests testSheetOnlyReopenOrdersItsParent",
+              "OnetimePadTests.ApplicationLifecycleTests testShiftEscapeExpandsTheFocusedPageOrTerminalWithinTheWindow",
+              "OnetimePadTests.ApplicationLifecycleTests testTerminalPasteSheetsStayWithTheirWindowAndSession",
+              "OnetimePadTests.ApplicationLifecycleTests testVisibleSettingsKeepsNativeReopenHandling",
+              "OnetimePadTests.ApplicationLifecycleTests testWithdrawnPanelLeavesNoAmbientItemOrSurfaceSettingsAndTheHotkeyOpensTheEditor",
+              "OnetimePadTests.BackdropHotKeyTests testConflictingRegistrationReportsStatusAndCanRetryAfterRelease",
+              "OnetimePadTests.CommandPaletteControllerTests testOpenQuicklyFitsTheDefaultToolbarAndHasAnOverflowAction",
+              "OnetimePadTests.CompanionWindowIdentityTests testASheetAttachedToSettingsIsNot",
+              "OnetimePadTests.EditorOwnershipSequenceTests testAWithdrawnPanelNeverShowsAndEveryRouteReachesTheEditor",
+              "OnetimePadTests.EditorOwnershipSequenceTests testCardClickSwitchesFromOpenEditorWithoutReopeningOnRest",
+              "OnetimePadTests.EditorOwnershipSequenceTests testHotkeyAndStatusItemKeepAnOpenEditorWindow",
+              "OnetimePadTests.EditorOwnershipSequenceTests testPanelIsHiddenOnlyAfterEditorIsOrderedFrontAndOwnsContent",
+              "OnetimePadTests.EditorOwnershipSequenceTests testPresentationSwitchHidesTheEntireAlternateSurface",
               "OnetimePadTests.SideTabControllerTests testShowingTabDoesNotChangeKeyWindowOrPageState",
           ]
           failures = []
@@ -57,7 +97,10 @@ jobs:
               try:
                   output, _ = process.communicate(timeout=120)
               except subprocess.TimeoutExpired:
-                  os.killpg(process.pid, signal.SIGKILL)
+                  try:
+                      os.killpg(process.pid, signal.SIGKILL)
+                  except ProcessLookupError:
+                      pass
                   output, _ = process.communicate()
                   outcome = "timed out"
               log = output.decode("utf-8", errors="replace")
