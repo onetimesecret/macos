@@ -1,0 +1,33 @@
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_1f593ecfeefdf5::t_cbd27a5c78dcf2 2109-2111,2114,2317,2321-2354
+  s_1f593ecfeefdf5::t_c1f9f0a9cdc91c 2311-2312,2316,2320
+  s_1f593ecfeefdf5::t_cb7cc0fffb6bcd 2305-2307
+  s_1f593ecfeefdf5::t_cf8af4f0718fef 2256-2263,2266-2276,2278,2280-2290,2293-2304,2308-2309,2318-2319,2355-2356
+  s_1f593ecfeefdf5::t_216039f990f008 2310,2313-2315
+  s_1f593ecfeefdf5::t_35348d81fec9c2 2264-2265,2277,2279,2291-2292
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  s_1f593ecfeefdf5::t_35348d81fec9c2 1451,1480-1481
+  s_1f593ecfeefdf5::t_cbcf06e08bf091 177-178,808-809,1503-1511,1515-1521,1523-1534,1536
+  s_1f593ecfeefdf5::t_587bf9b7cd83f7 168-176,810,1155,1450,1452-1455,1482-1502,1512-1513,1535,1537
+  s_1f593ecfeefdf5::t_1a17d1b773931c 37-38,1021-1025,1027,1479,1514,1522
+docs/plans/notebook-ux.md
+  s_1f593ecfeefdf5::t_2213a583554eb3 14,19,85-86,497-517,523-530
+  s_1f593ecfeefdf5::t_8ca5291713a7f2 87,518-522
+  s_1f593ecfeefdf5::t_52a5396d98f586 531
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4d63eee51b2ca82599aa10ab6d2ecb2404929da0",
+  "prompts": {},
+  "sessions": {
+    "s_1f593ecfeefdf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bdb-d4a9-7f81-aeef-3a59f8518247",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
