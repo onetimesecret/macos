@@ -1,0 +1,32 @@
+docs/plans/notebook-ux.md
+  s_1f593ecfeefdf5::t_9b33a76f0730f1 14,19,88-90,587-595,603-622
+  s_1f593ecfeefdf5::t_2e3fd3b1afeef2 596-602
+  s_1f593ecfeefdf5::t_088a9154a0cb65 623
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_1f593ecfeefdf5::t_d61bf61cfb4741 583-597,602-614,628,633-636,639-640,643-645,652-658,663-667
+  s_1f593ecfeefdf5::t_505db7ebfa964e 626,631
+  s_1f593ecfeefdf5::t_b3c4beb2db3f11 598-601,615-617,620-625,627,646-651,659,662
+  s_1f593ecfeefdf5::t_bb1896b059066f 629-630
+  s_1f593ecfeefdf5::t_c5aeaaf4c4c7a2 637-638,641-642
+  s_1f593ecfeefdf5::t_92a1ee4536dff5 618-619,660-661,668
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_1f593ecfeefdf5::t_b3c4beb2db3f11 842-843,845-846
+  s_1f593ecfeefdf5::t_505db7ebfa964e 208,612-613,844
+  s_1f593ecfeefdf5::t_c7880a0f1451d4 10,18,22,143,180,207
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "bde4010e2450679de8e0eb9ac19835e75f5713ac",
+  "prompts": {},
+  "sessions": {
+    "s_1f593ecfeefdf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bdb-d4a9-7f81-aeef-3a59f8518247",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
