@@ -1,0 +1,52 @@
+shell/Tests/OnetimePadTests/WorkspaceScenarioTests.swift
+  s_1f593ecfeefdf5::t_c61c8ace070ac0 36
+  s_1f593ecfeefdf5::t_a658e06bf89bd5 11,14,22
+  s_1f593ecfeefdf5::t_dd2785b5d408c5 30-32,51,68
+  s_1f593ecfeefdf5::t_deaff66941d4bb 9-10,12-13,15-21,23-29,50,52,55-56,61-64,66,88-89
+  s_1f593ecfeefdf5::t_a752884040ad22 57-60,67,69-74,87
+  s_1f593ecfeefdf5::t_ec0819032aa1ca 53-54
+  s_1f593ecfeefdf5::t_920fb986b81cf0 33-35,39,43,45-46,75,79,84
+  s_1f593ecfeefdf5::t_6063b72f0ee28a 80
+  s_1f593ecfeefdf5::t_3125db905059b3 37-38,40-42,44,47-49,65,76-78,81-83,85-86
+docs/plans/notebook-ux.md
+  s_1f593ecfeefdf5::t_b6a6e1be68f5d0 14,19,89,91,625-659
+  s_fc5437de86b637::t_ced188fa605a52 660
+shell/Tests/CompanionKitTests/FileSurfaceTests.swift
+  s_1f593ecfeefdf5::t_55a09760738dbf 133-165,168,170-172
+  s_1f593ecfeefdf5::t_639e924eccc38c 166-167,169
+shell/Tests/OnetimePadTests/WorkspaceScenario.swift
+  s_1f593ecfeefdf5::t_a658e06bf89bd5 32,66
+  s_1f593ecfeefdf5::t_deaff66941d4bb 44-46
+shell/Sources/CompanionKit/FileSurface.swift
+  s_1f593ecfeefdf5::t_5bad5c597647ca 307-330
+  s_1f593ecfeefdf5::t_3125db905059b3 297,301
+  s_1f593ecfeefdf5::t_c532695f3bca6e 266-269,271,273,293-296,298-300,302-306,331
+  s_fc5437de86b637::t_edc1b9927c4ece 332-333
+shell/Sources/CompanionKit/EditorDocumentTabsView.swift
+  s_1f593ecfeefdf5::t_3125db905059b3 14,48,51-52,55,57,60,89,115,124,129,149
+  s_1f593ecfeefdf5::t_5bad5c597647ca 13,41,46,49,53-54,83-84,86,102,116,136,152
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6c097fba9c4c56b5704506adeebcc291f5a41b5d",
+  "prompts": {},
+  "sessions": {
+    "s_1f593ecfeefdf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bdb-d4a9-7f81-aeef-3a59f8518247",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_fc5437de86b637": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bdf-dcab-7333-95b5-40021cd738b3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
