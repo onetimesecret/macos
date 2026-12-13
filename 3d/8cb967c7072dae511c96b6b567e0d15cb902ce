@@ -1,0 +1,21 @@
+shell/Sources/CompanionKit/VaultSidebar.swift
+  s_1f593ecfeefdf5::t_afe632a50a5476 260
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_1f593ecfeefdf5::t_ef286b64243aa1 934-973
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3d8cb967c7072dae511c96b6b567e0d15cb902ce",
+  "prompts": {},
+  "sessions": {
+    "s_1f593ecfeefdf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bdb-d4a9-7f81-aeef-3a59f8518247",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
