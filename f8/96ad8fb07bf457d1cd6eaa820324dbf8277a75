@@ -1,0 +1,21 @@
+shell/Sources/CompanionKit/PageModel.swift
+  s_1f593ecfeefdf5::t_e9942a675cc128 5492
+shell/Tests/CompanionKitTests/FileDocumentTests.swift
+  s_1f593ecfeefdf5::t_e87d13fc1a7637 3380-3404
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f896ad8fb07bf457d1cd6eaa820324dbf8277a75",
+  "prompts": {},
+  "sessions": {
+    "s_1f593ecfeefdf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bdb-d4a9-7f81-aeef-3a59f8518247",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
