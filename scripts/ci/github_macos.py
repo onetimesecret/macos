@@ -23,7 +23,7 @@ GITLAB_PROJECT = f"/projects/{PROJECT_ID}"
 GITHUB_REPO = "/repos/" + GITHUB_REPOSITORY
 MAX_RESPONSE = 8_388_608
 WAIT_SECONDS = 3_000
-POLL_SECONDS = 90
+POLL_SECONDS = 180
 SHA = re.compile(r"^[0-9a-f]{40}$")
 
 
@@ -136,7 +136,11 @@ class API:
         body = None if data is None else json.dumps(data).encode()
         if body is not None:
             headers["Content-Type"] = "application/json"
-        for attempt in range(6):
+        # A lost dispatch response can mean the worker is already queued.
+        # Let the next controller scan check for it before trying again.
+        dispatch = self.service == "github" and method == "POST" and path.endswith("/dispatches")
+        attempts = 1 if dispatch else 6
+        for attempt in range(attempts):
             remaining = self.deadline - self.clock()
             if remaining <= 0:
                 raise BridgeError("Bridge API deadline exceeded")
@@ -150,11 +154,11 @@ class API:
             except urllib.error.HTTPError as error:
                 rate_limited = error.code == 403 and (error.headers.get("Retry-After") or error.headers.get("X-RateLimit-Remaining") == "0")
                 retry = error.code in {409, 429, 500, 502, 503, 504} or rate_limited
-                if not retry or attempt == 5:
+                if not retry or attempt + 1 == attempts:
                     raise BridgeError(f"{self.service} API request failed with status {error.code}") from None
                 self.pause(self.retry_delay(error.headers, attempt))
             except (urllib.error.URLError, TimeoutError, OSError):
-                if attempt == 5:
+                if attempt + 1 == attempts:
                     raise BridgeError(f"{self.service} API request failed") from None
                 self.pause(min(2 ** attempt, 30))
             except (ValueError, UnicodeDecodeError):
