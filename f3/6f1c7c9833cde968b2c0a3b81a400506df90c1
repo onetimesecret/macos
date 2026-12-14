@@ -1,0 +1,26 @@
+scripts/ci/select-xcode.sh
+  s_1f593ecfeefdf5::t_c9a4640a68ef8c 1-19
+scripts/tests/test_select_xcode.py
+  s_1f593ecfeefdf5::t_4a5fa4689cf1d9 1-60
+.gitlab-ci.yml
+  s_1f593ecfeefdf5::t_c9a4640a68ef8c 5
+  s_1f593ecfeefdf5::t_db1af9a1c9a91a 39
+.gitlab/ci/build.yml
+  s_1f593ecfeefdf5::t_c9a4640a68ef8c 88-94,129-139,142
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f36f1c7c9833cde968b2c0a3b81a400506df90c1",
+  "prompts": {},
+  "sessions": {
+    "s_1f593ecfeefdf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bdb-d4a9-7f81-aeef-3a59f8518247",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
