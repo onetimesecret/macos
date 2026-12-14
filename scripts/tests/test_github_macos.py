@@ -175,6 +175,30 @@ class ControllerTests(unittest.TestCase):
             self.assertEqual(ci.controller(GH_ENV, FakeGitLab(), github)["dispatched"], 0)
             self.assertFalse(any(method == "POST" for method, _, _ in github.calls))
 
+    def test_queued_worker_only_deduplicates_its_own_job_attempt(self):
+        gitlab = FakeGitLab()
+        github = FakeGitHub([worker(status="queued", conclusion=None)])
+        self.assertEqual(ci.controller(GH_ENV, gitlab, github)["dispatched"], 0)
+        gitlab.job["id"] = 46
+        self.assertEqual(ci.controller(GH_ENV, gitlab, github)["dispatched"], 1)
+        dispatches = [data["inputs"] for method, _, data in github.calls if method == "POST"]
+        self.assertEqual(dispatches, [{"pipeline_id": "23", "job_id": "46", "sha": HEAD}])
+
+    def test_lost_dispatch_response_is_reconciled_on_next_scan(self):
+        for failure in [TimeoutError(), http_error(502)]:
+            with self.subTest(failure=failure):
+                clock = Clock()
+                opener = Opener(
+                    {"workflow_runs": []},
+                    failure,
+                    {"workflow_runs": [worker(status="queued", conclusion=None)]},
+                )
+                github = ci.API("github", opener=opener, clock=clock.now, sleep=clock.sleep)
+                with self.assertRaises(ci.BridgeError):
+                    ci.controller(GH_ENV, FakeGitLab(), github)
+                self.assertEqual(ci.controller(GH_ENV, FakeGitLab(), github)["dispatched"], 0)
+                self.assertEqual([r.get_method() for r in opener.requests], ["GET", "POST", "GET"])
+
     def test_finished_binding_does_not_block_later_waiting_pipeline(self):
         for finished in ["pipeline", "job"]:
             with self.subTest(finished=finished):
@@ -291,14 +315,30 @@ class WaitTests(unittest.TestCase):
             clock = Clock()
             with self.assertRaisesRegex(ci.BridgeError, "Timed out"):
                 ci.wait(CI_ENV, FakeGitHub(runs), clock=clock.now, sleep=clock.sleep, deadline=200)
-            self.assertEqual(clock.sleeps, [90, 90, 20])
+            self.assertEqual(clock.sleeps, [170, 30])
+            self.assertEqual(clock.now(), 200)
+
+    def test_late_worker_success_is_seen_before_the_wait_deadline(self):
+        github = FakeGitHub([worker(status="in_progress", conclusion=None)])
+        clock = Clock()
+
+        def advance(seconds):
+            clock.sleep(seconds)
+            if clock.now() >= 2920:
+                github.runs = [worker()]
+
+        result = ci.wait(CI_ENV, github, clock=clock.now, sleep=advance)
+        self.assertEqual(result, {"run_id": 67, "conclusion": "success"})
+        self.assertEqual(clock.now(), 2970)
+        self.assertEqual(len(github.calls), 19)  # 18 workflow polls and the suite results.
 
     def test_polling_uses_one_request_per_interval_with_full_identity(self):
         github = FakeGitHub([worker(head_branch="untrusted")])
         clock = Clock()
         with self.assertRaises(ci.BridgeError):
-            ci.wait(CI_ENV, github, clock=clock.now, sleep=clock.sleep, deadline=180)
-        self.assertEqual(len(github.calls), 2)
+            ci.wait(CI_ENV, github, clock=clock.now, sleep=clock.sleep, deadline=360)
+        self.assertEqual(clock.sleeps, [180, 150, 30])
+        self.assertEqual(len(github.calls), 3)
         self.assertTrue(all("/actions/workflows/" in path for _, path, _ in github.calls))
 
     def test_newer_matching_failure_prevents_stale_green(self):
