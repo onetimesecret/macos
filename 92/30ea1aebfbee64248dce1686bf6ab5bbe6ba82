@@ -1,0 +1,21 @@
+scripts/tests/test_select_xcode.py
+  s_1f593ecfeefdf5::t_207269aec2ca2c 16,51
+scripts/ci/select-xcode.sh
+  s_1f593ecfeefdf5::t_1814770d61d38d 5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9230ea1aebfbee64248dce1686bf6ab5bbe6ba82",
+  "prompts": {},
+  "sessions": {
+    "s_1f593ecfeefdf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bdb-d4a9-7f81-aeef-3a59f8518247",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
