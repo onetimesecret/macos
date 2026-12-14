@@ -315,14 +315,30 @@ class WaitTests(unittest.TestCase):
             clock = Clock()
             with self.assertRaisesRegex(ci.BridgeError, "Timed out"):
                 ci.wait(CI_ENV, FakeGitHub(runs), clock=clock.now, sleep=clock.sleep, deadline=200)
-            self.assertEqual(clock.sleeps, [180, 20])
+            self.assertEqual(clock.sleeps, [170, 30])
+            self.assertEqual(clock.now(), 200)
+
+    def test_late_worker_success_is_seen_before_the_wait_deadline(self):
+        github = FakeGitHub([worker(status="in_progress", conclusion=None)])
+        clock = Clock()
+
+        def advance(seconds):
+            clock.sleep(seconds)
+            if clock.now() >= 2920:
+                github.runs = [worker()]
+
+        result = ci.wait(CI_ENV, github, clock=clock.now, sleep=advance)
+        self.assertEqual(result, {"run_id": 67, "conclusion": "success"})
+        self.assertEqual(clock.now(), 2970)
+        self.assertEqual(len(github.calls), 19)  # 18 workflow polls and the suite results.
 
     def test_polling_uses_one_request_per_interval_with_full_identity(self):
         github = FakeGitHub([worker(head_branch="untrusted")])
         clock = Clock()
         with self.assertRaises(ci.BridgeError):
             ci.wait(CI_ENV, github, clock=clock.now, sleep=clock.sleep, deadline=360)
-        self.assertEqual(len(github.calls), 2)
+        self.assertEqual(clock.sleeps, [180, 150, 30])
+        self.assertEqual(len(github.calls), 3)
         self.assertTrue(all("/actions/workflows/" in path for _, path, _ in github.calls))
 
     def test_newer_matching_failure_prevents_stale_green(self):

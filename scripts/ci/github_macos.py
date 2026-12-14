@@ -24,6 +24,7 @@ GITHUB_REPO = "/repos/" + GITHUB_REPOSITORY
 MAX_RESPONSE = 8_388_608
 WAIT_SECONDS = 3_000
 POLL_SECONDS = 180
+FINAL_POLL_RESERVE = 30
 SHA = re.compile(r"^[0-9a-f]{40}$")
 
 
@@ -317,6 +318,7 @@ def write_test_report(path, run, results):
 def wait(env, github, clock=time.monotonic, sleep=time.sleep, deadline=None, report_path=None):
     binding = waiter_binding(env)
     deadline = deadline if deadline is not None else clock() + WAIT_SECONDS
+    final_poll = deadline - FINAL_POLL_RESERVE
     while clock() < deadline:
         runs = [run for run in worker_runs(github) if matches_run(run, binding)]
         if runs:
@@ -328,10 +330,12 @@ def wait(env, github, clock=time.monotonic, sleep=time.sleep, deadline=None, rep
                 if current.get("conclusion") == "success" and all(result == "success" for result in results.values()):
                     return {"run_id": current["id"], "conclusion": "success"}
                 raise BridgeError("GitHub macOS worker did not succeed")
-        remaining = deadline - clock()
-        if remaining <= 0:
+        now = clock()
+        if now >= deadline:
             break
-        sleep(min(POLL_SECONDS, remaining))
+        # Leave time for the final workflow and suite requests before the API deadline.
+        wake_at = final_poll if now < final_poll else deadline
+        sleep(min(POLL_SECONDS, wake_at - now))
     raise BridgeError("Timed out waiting for GitHub macOS results")
 
 
