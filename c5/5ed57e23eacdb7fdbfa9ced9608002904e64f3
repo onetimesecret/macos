@@ -1,0 +1,19 @@
+shell/Tests/CompanionKitTests/KeymapValidationTests.swift
+  s_6335ceae7bc0f6::t_a4df59ff724ddf 615,621-622
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c55ed57e23eacdb7fdbfa9ced9608002904e64f3",
+  "prompts": {},
+  "sessions": {
+    "s_6335ceae7bc0f6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "071dca45-c2b1-4ab1-8278-75cbae6a4c7e",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
