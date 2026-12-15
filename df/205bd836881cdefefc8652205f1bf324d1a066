@@ -1,33 +1,33 @@
 CHANGELOG.md
-  s_99d99b6206f7ec::t_491b8833498c26 18
+  s_28bfd4fb8b61b1::t_7317f7cb828674 18
 docs/spec/feature/document-window/README.md
-  s_99d99b6206f7ec::t_ace92990e57de9 49-51
+  s_28bfd4fb8b61b1::t_e0ee59077b7273 49-51
 shell/Sources/CompanionKit/DocumentOutline.swift
-  s_99d99b6206f7ec::t_fddd8264775b0c 5,16-37,42-44,48-77,83-89,93-95,100-102,107,111-113,115-124,127-128
+  s_28bfd4fb8b61b1::t_8ff8cfa7e4ff0d 5,16-37,42-44,48-77,83-89,93-95,100-102,107,111-113,115-124,127-128
 shell/Sources/CompanionKit/LedgerView.swift
-  s_99d99b6206f7ec::t_fbaf172ffed805 115-122
+  s_28bfd4fb8b61b1::t_12afba82ae7e60 115-122
 shell/Sources/CompanionKit/OutlineStore.swift
-  s_99d99b6206f7ec::t_14e56bc34a6974 22,30,34-36,43-45,60,71,76,81-103,110-112,115,141-142,145
+  s_28bfd4fb8b61b1::t_ef8a972e72a010 22,30,34-36,43-45,60,71,76,81-103,110-112,115,141-142,145
 shell/Sources/CompanionKit/OutlineView.swift
-  s_99d99b6206f7ec::t_9623eb4b4abac5 26,54,56,85-91,99-101,103-104,107-108,110,112-120,142,158,164-167,176-179,182,207,220,261
+  s_28bfd4fb8b61b1::t_e73e9b14187612 26,54,56,85-91,99-101,103-104,107-108,110,112-120,142,158,164-167,176-179,182,207,220,261
 shell/Sources/CompanionKit/PageModel+Outline.swift
-  s_99d99b6206f7ec::t_f53ce6af4f571b 23-25,28
+  s_28bfd4fb8b61b1::t_79a5ae28928f24 23-25,28
 shell/Sources/CompanionKit/ProjectWorkspaceView.swift
-  s_99d99b6206f7ec::t_c1db6f6695ae9c 151-156
+  s_28bfd4fb8b61b1::t_331e6e8136972c 151-156
 shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
-  s_99d99b6206f7ec::t_eb9264dc23ba37 1806-1810
+  s_28bfd4fb8b61b1::t_60c4ba3feb7a24 1806-1810
 shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
-  s_99d99b6206f7ec::t_54a417e07db0b8 1808-1812
+  s_28bfd4fb8b61b1::t_0c2de523032268 1808-1812
 shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
-  s_99d99b6206f7ec::t_27371a193eca75 1808-1812
+  s_28bfd4fb8b61b1::t_4f75f3ce1aa834 1808-1812
 shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
-  s_99d99b6206f7ec::t_c27992a39b0fcf 1808-1812
+  s_28bfd4fb8b61b1::t_2504f9a6029ace 1808-1812
 shell/Sources/OnetimePad/CommandPaletteController.swift
-  s_99d99b6206f7ec::t_70864e995c47fa 1338
+  s_28bfd4fb8b61b1::t_bd4f53a6e059fc 1338
 shell/Sources/OnetimePad/MainMenuController.swift
-  s_99d99b6206f7ec::t_9a77d0aaf9db92 248-249
+  s_28bfd4fb8b61b1::t_65b0d339b47347 248-249
 shell/Tests/CompanionKitTests/OutlineTests.swift
-  s_99d99b6206f7ec::t_221554b36e1a86 83-111,173,193-201,204-216,249,252-253,256,270,276-299,305
+  s_28bfd4fb8b61b1::t_64cfa98784091e 83-111,173,193-201,204-216,249,252-253,256,270,276-299,305
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -35,11 +35,11 @@ shell/Tests/CompanionKitTests/OutlineTests.swift
   "base_commit_sha": "df205bd836881cdefefc8652205f1bf324d1a066",
   "prompts": {},
   "sessions": {
-    "s_99d99b6206f7ec": {
+    "s_28bfd4fb8b61b1": {
       "agent_id": {
         "tool": "claude",
-        "id": "0907da9d-94d6-4bbd-a39c-3d44cbb7d20f",
-        "model": "unknown"
+        "id": "6bde7e7a-ced2-4901-9dd6-92ead12f1b70",
+        "model": "claude-opus-5-5"
       },
       "human_author": "delano <delano@onetimesecret.com>"
     }
