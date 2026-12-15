@@ -1,0 +1,34 @@
+shell/Sources/CompanionKit/PageModel.swift
+  s_aa99192db60a9e::t_84f65a0c1637e8 476-477
+  s_aa99192db60a9e::t_8d3f75df0ff84a 2,9190,9193,9196,9199
+shell/Sources/CompanionKit/ProjectExplorer.swift
+  s_aa99192db60a9e::t_2c98eb9a622765 249-250,271-281,287,290,292-295,303-312
+shell/Tests/CompanionKitTests/DocumentChromeTests.swift
+  s_aa99192db60a9e::t_84f65a0c1637e8 79-87,102
+  s_aa99192db60a9e::t_456580a7852cad 88-101
+  s_aa99192db60a9e::t_7845e429eab704 103
+shell/Tests/CompanionKitTests/ProjectExplorerScratchTests.swift
+  s_aa99192db60a9e::t_456580a7852cad 67-69,72,75-92
+shell/Sources/CompanionKit/DocumentMetadataView.swift
+  s_aa99192db60a9e::t_62b56f919679a1 1,138-145,255-263,265-276,285-287
+  s_aa99192db60a9e::t_84f65a0c1637e8 264,277-283
+  s_aa99192db60a9e::t_b1f09c46874578 284
+shell/Tests/CompanionKitTests/ClosedPageTests.swift
+  s_aa99192db60a9e::t_456580a7852cad 471,477-480,482,484,486-490,492
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "82c018f6be0212bb544ce215424c639bffacd00b",
+  "prompts": {},
+  "sessions": {
+    "s_aa99192db60a9e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a272dd-2952-7f31-abd9-40dcc003da23",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
