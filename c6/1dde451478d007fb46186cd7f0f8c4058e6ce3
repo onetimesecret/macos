@@ -1,0 +1,36 @@
+shell/Tests/OnetimePadTests/PrimaryEditorWindowControllerTests.swift
+  s_2449edee90b0bd::t_785986b502a95c 201-204,218-222,264-267,269-270,273,330-338
+  s_2449edee90b0bd::t_edf5980c5a1554 271,274
+  s_2449edee90b0bd::t_dbeddb9a6d261d 339
+shell/Tests/OnetimePadTests/ApplicationLifecycleTests.swift
+  s_2449edee90b0bd::t_45dd5d3806370a 1006-1014,1019-1021,1023-1033
+  s_2449edee90b0bd::t_5849c712f8ac12 1015-1018,1022
+shell/Sources/OnetimePad/MainMenuController.swift
+  s_2449edee90b0bd::t_c6920bade68a60 30-31,460,462-463,466,497-499
+shell/Sources/OnetimePad/PresentationContentContainer.swift
+  s_2449edee90b0bd::t_f9769e14dff44b 7,30
+shell/Sources/OnetimePad/PrimaryEditorWindowController.swift
+  s_2449edee90b0bd::t_87466c1f13c272 166,172-175,467-473
+shell/Tests/CompanionKitTests/KeymapValidationTests.swift
+  s_2449edee90b0bd::t_a0d2e3e40014c0 625-642
+shell/Sources/CompanionKit/Keymap/Keymap.swift
+  s_2449edee90b0bd::t_c86b4beac9821b 474,541-543,568-574,619-620,622,624-626
+shell/Sources/OnetimePad/BackdropApp.swift
+  s_2449edee90b0bd::t_ae31ddb9232437 222-226
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c61dde451478d007fb46186cd7f0f8c4058e6ce3",
+  "prompts": {},
+  "sessions": {
+    "s_2449edee90b0bd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27373-7b77-7b63-b661-264c88a9ccc3",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
