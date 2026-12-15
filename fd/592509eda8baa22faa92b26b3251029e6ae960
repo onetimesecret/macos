@@ -1,0 +1,23 @@
+scripts/ci/watch_github_macos.py
+  s_559926edb77124::t_967da2b27504fd 44,56,59-61,65-67,78-79,86-88,94-95
+scripts/tests/test_watch_github_macos.py
+  s_559926edb77124::t_967da2b27504fd 116-157
+docs/development/gitlab-ci.md
+  s_559926edb77124::t_20d0ca09a59b2d 154-166
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "fd592509eda8baa22faa92b26b3251029e6ae960",
+  "prompts": {},
+  "sessions": {
+    "s_559926edb77124": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2785d-50b5-72b0-b6bb-4e4ae223f1d0",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
