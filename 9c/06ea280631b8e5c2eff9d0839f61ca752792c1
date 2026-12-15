@@ -1,0 +1,53 @@
+docs/spec/feature/operational-terminal-audit/README.md
+  s_8f1fb808c57ac4::t_8ae8e1e2b3e8f9 16-24
+shell/Sources/OnetimePad/BackdropApp.swift
+  s_8f1fb808c57ac4::t_8ae8e1e2b3e8f9 148-151,844,857,862-892,899
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_8f1fb808c57ac4::t_c4cd0e67f9a14e 1815
+  s_8f1fb808c57ac4::t_8ae8e1e2b3e8f9 1665-1666,1816-1820
+shell/Sources/OnetimePad/MainMenuController.swift
+  s_8f1fb808c57ac4::t_8ae8e1e2b3e8f9 284-285,288,291
+shell/Sources/CompanionKit/BrowserHandoff.swift
+  s_8f1fb808c57ac4::t_8ae8e1e2b3e8f9 50-65
+docs/dogfood/DOGFOOD.md
+  s_8f1fb808c57ac4::t_8ae8e1e2b3e8f9 40-64
+CHANGELOG.md
+  s_8f1fb808c57ac4::t_8ae8e1e2b3e8f9 79-83
+  s_8f1fb808c57ac4::t_468d5fb2af776b 84
+docs/plans/notebook-ux.md
+  s_8f1fb808c57ac4::t_8ae8e1e2b3e8f9 22,52-76,148-150,1224-1284
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_8f1fb808c57ac4::t_8ae8e1e2b3e8f9 1665-1666,1816-1820
+  s_8f1fb808c57ac4::t_c4cd0e67f9a14e 1815
+shell/Sources/OnetimePad/TerminalAuditView.swift
+  s_8f1fb808c57ac4::t_8ae8e1e2b3e8f9 192-202,222-227
+shell/Tests/CompanionKitTests/ProjectModelTests.swift
+  s_8f1fb808c57ac4::t_8ae8e1e2b3e8f9 652-791
+scripts/codex-file-handler.py
+  s_8f1fb808c57ac4::t_8ae8e1e2b3e8f9 1-39
+shell/Tests/OnetimePadTests/ApplicationLifecycleTests.swift
+  s_8f1fb808c57ac4::t_8ae8e1e2b3e8f9 11-29,1132-1241
+  s_8f1fb808c57ac4::t_e5abc0da5e80ee 1242
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_8f1fb808c57ac4::t_8ae8e1e2b3e8f9 1665-1666,1816-1820
+  s_8f1fb808c57ac4::t_c4cd0e67f9a14e 1815
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_8f1fb808c57ac4::t_8ae8e1e2b3e8f9 1663-1664,1814-1818
+  s_8f1fb808c57ac4::t_c4cd0e67f9a14e 1813
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9c06ea280631b8e5c2eff9d0839f61ca752792c1",
+  "prompts": {},
+  "sessions": {
+    "s_8f1fb808c57ac4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27ae5-bc58-7022-a1c6-77d2bb7023f5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
