@@ -1,0 +1,24 @@
+scripts/build-icons.sh
+  s_559926edb77124::t_cf5ef990fedf68 49,73,80,98,111,117,129,135,338,346,386,400,418,423
+scripts/render-icon.swift
+  s_559926edb77124::t_1086312c2e297f 470,472,474,476,478
+  s_559926edb77124::t_cf5ef990fedf68 1,174,206,307,367,372,394-396
+shell/Sources/OnetimePad/BackdropApp.swift
+  s_559926edb77124::t_cf5ef990fedf68 305-308,338-342
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c7569d61f15cf89a74f1f266f2fc8b1aa8a9fc44",
+  "prompts": {},
+  "sessions": {
+    "s_559926edb77124": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2785d-50b5-72b0-b6bb-4e4ae223f1d0",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
