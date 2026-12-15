@@ -1,0 +1,21 @@
+shell/Sources/CompanionKit/DocumentOutline.swift
+  s_307c4bd6d8d4cb::t_0ab1344e8f60a5 58,73-76,86-89,128-135
+shell/Tests/CompanionKitTests/OutlineTests.swift
+  s_307c4bd6d8d4cb::t_fc90c706344494 71,79-82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "16041a38a87089e83efa7c63f40a6cddcef02420",
+  "prompts": {},
+  "sessions": {
+    "s_307c4bd6d8d4cb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a278af-cb3a-7991-bee2-e03d75109f4d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
