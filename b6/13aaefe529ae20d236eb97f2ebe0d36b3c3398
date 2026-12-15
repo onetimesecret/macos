@@ -1,0 +1,19 @@
+shell/Tests/CompanionKitTests/ProjectModelTests.swift
+  s_7b6dbbd101c9eb::t_df4cc064f477de 607-651
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b613aaefe529ae20d236eb97f2ebe0d36b3c3398",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
