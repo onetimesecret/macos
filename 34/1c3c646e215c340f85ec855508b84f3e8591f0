@@ -1,0 +1,24 @@
+docs/spec/feature/file-editing/README.md
+  s_7b6dbbd101c9eb::t_b0d7f12a0ac36f 222
+  s_7b6dbbd101c9eb::t_3777e68e461e05 223-224
+shell/Sources/CompanionKit/ProjectExplorer.swift
+  s_7b6dbbd101c9eb::t_9f84aaf409fa2a 368-370
+shell/Tests/OnetimePadTests/WorkspaceScenarioTests.swift
+  s_7b6dbbd101c9eb::t_4e8606dbff74f1 312-341
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "341c3c646e215c340f85ec855508b84f3e8591f0",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
