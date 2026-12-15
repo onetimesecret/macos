@@ -1,0 +1,23 @@
+shell/Sources/CompanionKit/PageModel+Outline.swift
+  s_99d99b6206f7ec::t_2ee9017ee94d3b 23-24
+shell/Sources/CompanionKit/PageModel.swift
+  s_99d99b6206f7ec::t_49819ed3a47726 6724-6728
+shell/Tests/CompanionKitTests/OutlineTests.swift
+  s_99d99b6206f7ec::t_d9ec9b2b4ad1ad 159,245-246
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ad7054ebc3e48ad82904346fda0c8e22826ee066",
+  "prompts": {},
+  "sessions": {
+    "s_99d99b6206f7ec": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0907da9d-94d6-4bbd-a39c-3d44cbb7d20f",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

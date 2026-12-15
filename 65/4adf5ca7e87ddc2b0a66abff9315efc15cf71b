@@ -1,0 +1,19 @@
+docs/spec/design/operational-notebook/sidebar-information-architecture.md
+  s_47ba46d2de47f0::t_0f3246eb11168d 274-276
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "654adf5ca7e87ddc2b0a66abff9315efc15cf71b",
+  "prompts": {},
+  "sessions": {
+    "s_47ba46d2de47f0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786c-cffa-7f81-b07f-76b5a9c167b9",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
