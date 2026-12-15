@@ -1,0 +1,20 @@
+shell/Tests/OnetimePadTests/ApplicationLifecycleTests.swift
+  s_7b6dbbd101c9eb::t_dfb97f211be521 1115,1119-1120,1127-1129,1169
+  s_7b6dbbd101c9eb::t_1527761202c9ff 1116-1118,1121-1126,1222-1256,1279-1290
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c5d33507ec7955dc5be801849073d30c2b9ceb4a",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
