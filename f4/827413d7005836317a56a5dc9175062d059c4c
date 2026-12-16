@@ -1,0 +1,21 @@
+shell/Tests/CompanionKitTests/MarkdownIntegrationPerformanceTests.swift
+  s_7b6dbbd101c9eb::t_f95fc4cae5693b 64,73
+  s_7b6dbbd101c9eb::t_fd59e090fc75b2 59,65-67,89,98
+  s_7b6dbbd101c9eb::t_9bbcbdc5016fa5 15-17,60-63,68-72,74,77-84,88,90-97,99-101,103-104,109,113,115-116
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f4827413d7005836317a56a5dc9175062d059c4c",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
