@@ -1,0 +1,23 @@
+docs/spec/feature/document-window/README.md
+  s_7b6dbbd101c9eb::t_9a6d991b4d8045 55
+shell/Sources/CompanionKit/Preview/DocumentPreviewView.swift
+  s_7b6dbbd101c9eb::t_9a6d991b4d8045 65-69,489-493
+shell/Tests/CompanionKitTests/MarkdownIntegrationPerformanceTests.swift
+  s_7b6dbbd101c9eb::t_9a6d991b4d8045 43-49,110,123
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "73fd4c89e0e1d9f6bfe4b0431e8592fd450a7967",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
