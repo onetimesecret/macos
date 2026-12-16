@@ -1,0 +1,24 @@
+crates/ffi/include/companion_ffi.h
+  s_7b6dbbd101c9eb::t_a7cfdcd9f16201 67-69
+crates/ffi/src/terminal_audit.rs
+  s_7b6dbbd101c9eb::t_a7cfdcd9f16201 173-211,273,484-499,1038-1066
+  s_7b6dbbd101c9eb::t_33e90a68c1aaf1 1067
+crates/core/src/terminal_audit.rs
+  s_7b6dbbd101c9eb::t_a7cfdcd9f16201 370-380
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "30f7f013b2fefc54df96dc3c20bbf0e0a9d1ebe5",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
