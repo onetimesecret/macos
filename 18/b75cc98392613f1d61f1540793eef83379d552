@@ -1,0 +1,21 @@
+docs/spec/feature/document-window/README.md
+  s_7b6dbbd101c9eb::t_a7eb0340714e9f 59-62
+shell/Sources/CompanionKit/EditorDocumentTabsView.swift
+  s_7b6dbbd101c9eb::t_a7eb0340714e9f 131-150,164-168
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "18b75cc98392613f1d61f1540793eef83379d552",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
