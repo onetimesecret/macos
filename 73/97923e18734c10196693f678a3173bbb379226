@@ -1,0 +1,73 @@
+shell/Sources/CompanionKit/PageModel.swift
+  s_7b6dbbd101c9eb::t_1af03b26fa6455 7121-7122,7132
+shell/Tests/OnetimePadTests/InspectorHeaderTests.swift
+  s_7b6dbbd101c9eb::t_1af03b26fa6455 1-161
+docs/spec/feature/document-window/README.md
+  s_7b6dbbd101c9eb::t_1af03b26fa6455 49
+scripts/ci/github_macos.py
+  s_7b6dbbd101c9eb::t_1af03b26fa6455 24,28,263,308,319-325,329-339,341-345,351,353-355,378-379
+docs/spec/design/operational-notebook/sidebar-information-architecture.md
+  s_7b6dbbd101c9eb::t_1af03b26fa6455 3,152-159,198-314
+  s_7b6dbbd101c9eb::t_1bfa3d5e03d17a 315
+docs/mockups/sidebar-information-architecture/outline-panel.svg
+  s_7b6dbbd101c9eb::t_1af03b26fa6455 1-96
+docs/development/gitlab-ci.md
+  s_7b6dbbd101c9eb::t_1af03b26fa6455 181-182
+docs/mockups/sidebar-information-architecture/history-placements.svg
+  s_7b6dbbd101c9eb::t_1af03b26fa6455 1-67
+docs/README.md
+  s_7b6dbbd101c9eb::t_1af03b26fa6455 88-91
+shell/Sources/CompanionKit/OutlineView.swift
+  s_7b6dbbd101c9eb::t_1af03b26fa6455 10-29,31,37-100
+shell/Sources/CompanionKit/ProjectInspectorView.swift
+  s_7b6dbbd101c9eb::t_1af03b26fa6455 51-64,79
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_1af03b26fa6455 277-278
+docs/plans/notebook-ux.md
+  s_7b6dbbd101c9eb::t_1af03b26fa6455 11
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_1af03b26fa6455 277-278
+docs/mockups/sidebar-information-architecture/main-window.svg
+  s_7b6dbbd101c9eb::t_1af03b26fa6455 1-73
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_1af03b26fa6455 277-278
+docs/mockups/sidebar-information-architecture/draft-to-file.svg
+  s_7b6dbbd101c9eb::t_1af03b26fa6455 1-86
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  s_7b6dbbd101c9eb::t_1af03b26fa6455 147-152,459,524-526,801-803,806-807,877,1191-1193,1197,1216-1219,1221-1225
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_7b6dbbd101c9eb::t_1af03b26fa6455 1720-1802,1882-1968
+  s_7b6dbbd101c9eb::t_39fc7ec2da921f 1969
+docs/mockups/sidebar-information-architecture/unfiled-secret.svg
+  s_7b6dbbd101c9eb::t_1af03b26fa6455 1-70
+docs/spec/design/command-palette/README.md
+  s_7b6dbbd101c9eb::t_1af03b26fa6455 33,39
+  s_7b6dbbd101c9eb::t_eb6cf3dbd33dfd 40
+scripts/tests/test_github_macos.py
+  s_7b6dbbd101c9eb::t_1af03b26fa6455 313-337,345,350,358,362-404
+  s_7b6dbbd101c9eb::t_8cff65dccc95f3 405-406
+docs/mockups/sidebar-information-architecture/vault-references.svg
+  s_7b6dbbd101c9eb::t_1af03b26fa6455 1-70
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_1af03b26fa6455 277-278
+shell/Tests/CompanionKitTests/ProjectModelTests.swift
+  s_7b6dbbd101c9eb::t_1af03b26fa6455 665,668-800,880,909-924
+shell/Tests/OnetimePadTests/WorkspaceScenario.swift
+  s_7b6dbbd101c9eb::t_1af03b26fa6455 32-33,65,109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7397923e18734c10196693f678a3173bbb379226",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
