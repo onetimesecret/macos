@@ -1,0 +1,27 @@
+docs/plans/notebook-ux.md
+  s_49e199667d313c::t_030982867f470c 13
+docs/spec/feature/primary-editor/README.md
+  s_49e199667d313c::t_c53b0bb2574666 96-103
+shell/Sources/CompanionKit/ProjectWorkspaceView.swift
+  s_49e199667d313c::t_5023abda65f1d0 8,19-23,75-76
+shell/Sources/CompanionKit/SidebarSplitView.swift
+  s_49e199667d313c::t_3048b49d357b20 41,52-53,169,175-176,202-203,213,223,244-245,324-333,514-516
+shell/Tests/OnetimePadTests/InspectorHeaderTests.swift
+  s_49e199667d313c::t_e3e21b285c9a38 9-42,70-88,90-91,94-95,98-108,110-118,127-131,133-222,274-275,279-280,282-284,297-307,309-330
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7b362cf6380003531b2925753f991cb337411ff4",
+  "prompts": {},
+  "sessions": {
+    "s_49e199667d313c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28007-7282-7aa0-8f69-4f9841ec392c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
