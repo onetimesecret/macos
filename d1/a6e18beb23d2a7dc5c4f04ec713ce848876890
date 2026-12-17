@@ -1,0 +1,14 @@
+shell/Sources/CompanionKit/OutlineView.swift
+  h_c08d886a405493 66,91-101
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d1a6e18beb23d2a7dc5c4f04ec713ce848876890",
+  "prompts": {},
+  "humans": {
+    "h_c08d886a405493": {
+      "author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
