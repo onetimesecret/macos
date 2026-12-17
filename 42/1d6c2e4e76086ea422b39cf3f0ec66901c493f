@@ -1,17 +1,11 @@
 docs/spec/feature/dock-terminal/probe/sealed_pipe.py
-  s_d10e5e241ed51b::t_d242b09e50bebd 37-42
-  s_d10e5e241ed51b::t_8bf8c764a4da5f 35
+  s_d10e5e241ed51b::t_8d5a91c5135b33 35,37-42
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.6",
+  "git_ai_version": "1.7.8",
   "base_commit_sha": "421d6c2e4e76086ea422b39cf3f0ec66901c493f",
   "prompts": {},
-  "humans": {
-    "h_c08d886a405493": {
-      "author": "delano <delano@onetimesecret.com>"
-    }
-  },
   "sessions": {
     "s_d10e5e241ed51b": {
       "agent_id": {
