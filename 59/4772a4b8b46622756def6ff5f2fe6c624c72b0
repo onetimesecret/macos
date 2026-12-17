@@ -1,0 +1,71 @@
+tools/content-tagging/Fixtures/fixtures.json
+  s_0dfd17a7c52051::t_2c9227dfea0fa4 1-444
+tools/content-tagging/Fixtures/rules.json
+  s_0dfd17a7c52051::t_45b4962943e51f 1-810
+tools/content-tagging/Package.swift
+  s_8b3c05fd89ba58::t_85eddb8ff6bd56 1-18
+tools/content-tagging/README.md
+  s_8b3c05fd89ba58::t_a9396de3c8daba 1-92
+tools/content-tagging/Sources/ContentTagging/AppleTagger.swift
+  s_0dfd17a7c52051::t_a7ba9acf767a4b 1-83
+tools/content-tagging/Sources/ContentTagging/CLI.swift
+  s_8b3c05fd89ba58::t_c7a424c2f20111 1-207
+tools/content-tagging/Sources/ContentTagging/EntityConfidence.swift
+  s_0dfd17a7c52051::t_97a4a325f2c850 1-56
+tools/content-tagging/Sources/ContentTagging/EntityExamples.swift
+  s_0dfd17a7c52051::t_d6b718c4a41cab 1-23
+tools/content-tagging/Sources/ContentTagging/LabelCache.swift
+  s_0dfd17a7c52051::t_c45f55b55ddeb9 1-62
+tools/content-tagging/Sources/ContentTagging/Report.swift
+  s_8b3c05fd89ba58::t_166f6ecc018b35 1-291
+tools/content-tagging/Sources/ContentTagging/Rules.swift
+  s_0dfd17a7c52051::t_e79a42d8c712b8 1-254
+tools/content-tagging/try-content-tagging.command
+  s_f4b09fe1f48771::t_ae3d60bf6b39b8 1-6
+tools/content-tagging/Sources/ContentTagging/Evaluation.swift
+  s_246b1fc6cc7157::t_7b64fae0724945 1-195
+tools/content-tagging/Tests/ContentTaggingTests/EntityConfidenceTests.swift
+  s_0dfd17a7c52051::t_727b6770c699e7 1-13
+tools/content-tagging/Tests/ContentTaggingTests/EvaluationTests.swift
+  s_8b3c05fd89ba58::t_a2e7d0c3aac156 1-99
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "594772a4b8b46622756def6ff5f2fe6c624c72b0",
+  "prompts": {},
+  "sessions": {
+    "s_0dfd17a7c52051": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f127-10dc-72f3-8001-d26b5fa69583",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_246b1fc6cc7157": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f262-8e9f-7d41-82e4-b33cdb3acf06",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_8b3c05fd89ba58": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2f2-978c-7e30-ae3b-7523a3db66eb",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_f4b09fe1f48771": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "79a11938-def0-4de9-92dd-33561f015991",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
