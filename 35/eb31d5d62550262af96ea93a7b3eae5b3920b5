@@ -70,6 +70,14 @@ shell/Sources/CompanionKit/Resources/default-keymap.json
         "model": "gpt-6.2-sol"
       },
       "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_a7359b28a3238f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "42ab585b-376a-451f-8372-62f59d837f9a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
     }
   }
 }
