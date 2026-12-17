@@ -1,0 +1,92 @@
+shell/Tests/CompanionKitTests/NotebookP3Tests.swift
+  s_6335ceae7bc0f6::t_e3156835971bc9 76
+  s_889230ea2d96cb::t_695bded207bf51 89-107
+  s_6335ceae7bc0f6::t_a40da33c097e91 9,12-15,17,20,27,37-75,77-88,108-135,779
+  s_6335ceae7bc0f6::t_07b7cc1b92964e 10-11,16,18-19,21-26,28-36,136-137,746
+shell/Tests/CompanionKitTests/SealedBlockTests.swift
+  s_889230ea2d96cb::t_81ec935ce8e04b 332
+shell/Sources/CompanionKit/WorkbookReferenceControls.swift
+  s_555e9e680dc5be::t_7a3d811f898c17 399
+  s_555e9e680dc5be::t_5083bad82e5cb2 11,17-18,188-193,203,264-266,287-295,309-311,345-350,402-404,463-511
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_5b25387c8a7061 279-282,332
+shell/Tests/CompanionKitTests/SealedMoveHandleTests.swift
+  s_6335ceae7bc0f6::t_a6e5f31a3ee89a 435
+shell/Tests/CompanionKitTests/SealedDecryptedDragTests.swift
+  s_6335ceae7bc0f6::t_03e4ce3ca38c81 453,459,464,513
+shell/Sources/CompanionKit/WorkbookReference.swift
+  s_555e9e680dc5be::t_9c40762659dd31 18-27
+  s_555e9e680dc5be::t_b4de6525928b12 41-52
+docs/mockups/sealed-content/human-feedback-2026-11-19.md
+  s_889230ea2d96cb::t_87af1fbf123f47 26-27
+shell/Tests/CompanionKitTests/DocumentOpsTests.swift
+  s_6335ceae7bc0f6::t_283ffd7e4a745a 941,947,961
+docs/qa/notebook-p3-prototype.md
+  s_889230ea2d96cb::t_3d0feed8009e72 67,77-80
+shell/Sources/CompanionKit/Preview/DocumentPreviewView.swift
+  s_7b6dbbd101c9eb::t_68eb8d9431ae89 22,136,142-143,182-183,213,228,248,268,303-306,422,427,510,514,519-557,576,757-760,805,816,830-831
+docs/spec/design/operational-notebook/conceptual-model.md
+  s_889230ea2d96cb::t_847cab036ea07d 48-60
+shell/Tests/CompanionKitTests/NotebookP3Harness.swift
+  s_555e9e680dc5be::t_15788dbb460dab 280-281
+docs/qa/notebook-shared-reference-cases.md
+  s_889230ea2d96cb::t_07a9eb86bc48cb 13-14
+shell/Tests/CompanionKitTests/MarkdownPreviewRenderingTests.swift
+  s_6335ceae7bc0f6::t_63a0d5f52560be 872
+shell/Tests/CompanionKitTests/SealedNameFieldTests.swift
+  s_6335ceae7bc0f6::t_b1f07a26b5473e 80,88-89
+shell/Tests/CompanionKitTests/SealedCapsuleTests.swift
+  s_6335ceae7bc0f6::t_aa17b66aee7b74 83
+shell/Sources/CompanionKit/Preview/Markdown/MarkdownPreviewRenderer.swift
+  s_8f1fb808c57ac4::t_0885ba6b6e4b9f 107,226,458-469,530-547
+shell/Sources/CompanionKit/Preview/WorkbookControls.swift
+  s_555e9e680dc5be::t_f99371b1e534f4 116
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ece7ecb70d8ae8dccb1829dfd16cb1e6ee9c9e81",
+  "prompts": {},
+  "sessions": {
+    "s_555e9e680dc5be": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "47ce91a9-c4c2-4e2d-ab0f-b7babfc584ad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_6335ceae7bc0f6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "071dca45-c2b1-4ab1-8278-75cbae6a4c7e",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_889230ea2d96cb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f5f5-1347-7e10-bcde-4f43942ca7f7",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_8f1fb808c57ac4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27ae5-bc58-7022-a1c6-77d2bb7023f5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
