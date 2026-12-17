@@ -16,6 +16,14 @@ shell/Tests/CompanionKitTests/NotebookP3Tests.swift
         "model": "gpt-6.2-sol"
       },
       "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_6335ceae7bc0f6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "071dca45-c2b1-4ab1-8278-75cbae6a4c7e",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
     }
   }
 }
