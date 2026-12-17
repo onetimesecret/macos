@@ -1,24 +1,29 @@
-shell/Tests/OnetimePadTests/ViewMenuTests.swift
-  s_89a0fab4e857c2::t_f89df04e1df06a 116-124
-  s_89a0fab4e857c2::t_3d5825dae66bdc 96-115,125-132
 shell/Sources/CompanionKit/OnetimePadAccessibilityID.swift
-  s_89a0fab4e857c2::t_14290b62352edc 14
+  s_8f1fb808c57ac4::t_6d779c160e601f 14
 shell/Sources/CompanionKit/ScratchpadSurface.swift
-  s_89a0fab4e857c2::t_3a3b772328c0cf 13-14,16,18-26
+  s_12247f0fcbae58::t_c86920b8cfc82a 13-14,16,18-26
 shell/Sources/OnetimePad/MainMenuController.swift
-  s_89a0fab4e857c2::t_a64aa691c3bf85 16-17,222-227,284-290,345-346
+  s_8f1fb808c57ac4::t_5291908628b21a 16-17,222-227,284-290,345-346
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.6",
+  "git_ai_version": "1.7.8",
   "base_commit_sha": "4e2df940cc998b38238107183c8c60c8dc2cded0",
   "prompts": {},
   "sessions": {
-    "s_89a0fab4e857c2": {
+    "s_12247f0fcbae58": {
       "agent_id": {
         "tool": "claude",
-        "id": "cda7f9be-b290-442c-94f7-b56a4c40134c",
-        "model": "claude-fable-5-2"
+        "id": "ef3961d6-aef4-41e5-8c1f-64d27f7ab615",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_8f1fb808c57ac4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27ae5-bc58-7022-a1c6-77d2bb7023f5",
+        "model": "gpt-6.2-sol"
       },
       "human_author": "delano <delano@onetimesecret.com>"
     }
