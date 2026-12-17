@@ -1,17 +1,15 @@
-tools/content-tagging/Tests/Probes/measure-sensitivity.swift
-  s_0dfd17a7c52051::t_457a704b5d9588 81-84
-tools/content-tagging/Tests/ContentTaggingTests/EvaluationTests.swift
-  s_0dfd17a7c52051::t_1361547fd1fceb 77-78,80-86
-  s_0dfd17a7c52051::t_f2f3bdb9fc0be4 63-76,79,87-94
-tools/content-tagging/Sources/ContentTagging/CLI.swift
-  s_0dfd17a7c52051::t_46e7bbad2bd6d7 50,57-59,73,78-79,89,101-108,111-112,147-148,156-157,162,164-165,167,206,208
-  s_0dfd17a7c52051::t_b946412b07be0a 207
 tools/content-tagging/README.md
-  s_0dfd17a7c52051::t_fbe6770e6666b4 71-72
+  s_8b3c05fd89ba58::t_e472e8aca95a86 71-72
+tools/content-tagging/Sources/ContentTagging/CLI.swift
+  s_8b3c05fd89ba58::t_9e132aa91cc164 50,57-59,73,78-79,89,101-108,111-112,147-148,156-157,162,164-165,167,206-208
+tools/content-tagging/Tests/ContentTaggingTests/EvaluationTests.swift
+  s_8b3c05fd89ba58::t_e0955be3ffe7bb 63-94
+tools/content-tagging/Tests/Probes/measure-sensitivity.swift
+  s_0dfd17a7c52051::t_4b9052126c46ca 81-84
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.6",
+  "git_ai_version": "1.7.8",
   "base_commit_sha": "95717f358de8ac806cfa39451362868f72703731",
   "prompts": {},
   "sessions": {
@@ -19,6 +17,14 @@ tools/content-tagging/README.md
       "agent_id": {
         "tool": "codex",
         "id": "01a1f127-10dc-72f3-8001-d26b5fa69583",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_8b3c05fd89ba58": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2f2-978c-7e30-ae3b-7523a3db66eb",
         "model": "gpt-6.2-sol"
       },
       "human_author": "delano <delano@onetimesecret.com>"
