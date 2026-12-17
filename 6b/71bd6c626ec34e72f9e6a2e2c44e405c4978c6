@@ -1,22 +1,29 @@
-scripts/sandbox-network-probe.sh
-  s_269acc366049eb::t_e7fff49d664251 61-73
-  s_269acc366049eb::t_8b8174f22273af 23-24
 docs/adr/0081-a-sandboxed-egress-service-is-the-only-process-with-network-client.md
-  s_269acc366049eb::t_8b8174f22273af 79-85,117-119,154-177,222-224
+  s_28bfd4fb8b61b1::t_7bc56f496b95f6 79-85,117-119,154-177,222-224
+scripts/sandbox-network-probe.sh
+  s_313c4d381e3c8d::t_ff1fe31f9ec6a1 23-24,61-73
 scripts/sandbox-network-probe.swift
-  s_269acc366049eb::t_b7d75f8064ca8d 15,125-190
+  s_313c4d381e3c8d::t_86e48443719a29 15,125-190
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.7",
+  "git_ai_version": "1.7.8",
   "base_commit_sha": "6b71bd6c626ec34e72f9e6a2e2c44e405c4978c6",
   "prompts": {},
   "sessions": {
-    "s_269acc366049eb": {
+    "s_28bfd4fb8b61b1": {
       "agent_id": {
         "tool": "claude",
-        "id": "fc23214c-1032-495b-a656-7de1616b613b",
-        "model": "claude-fable-5-2"
+        "id": "6bde7e7a-ced2-4901-9dd6-92ead12f1b70",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_313c4d381e3c8d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e196a135-9f72-427e-b776-eecc8350800a",
+        "model": "claude-opus-5-5"
       },
       "human_author": "delano <delano@onetimesecret.com>"
     }
