@@ -9,13 +9,70 @@ shell/Tests/CompanionKitTests/AcknowledgementTests.swift
   s_bc4901dd49a7dc::t_41c502c15cec3d 156-165
 scripts/package-app.sh
   s_bc4901dd49a7dc::t_a034d55fed98e2 744-746
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_3963bdc80e19fe::t_0c4e67488f98d1 607
+shell/Tests/CompanionKitTests/PageMarkdownPreviewTests.swift
+  s_3963bdc80e19fe::t_71607d0e559237 1113-1114
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.6",
   "base_commit_sha": "58bbb81631475b762cf3bf2adb7563214046d542",
   "prompts": {},
+  "humans": {
+    "h_c08d886a405493": {
+      "author": "delano <delano@onetimesecret.com>"
+    }
+  },
   "sessions": {
+    "s_3963bdc80e19fe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c99c3bdb-1bca-4f31-b0ce-5ed35443dfce",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_3d79d3b0538ab2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22d94-0632-7171-a391-dbeef37f0615",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_555e9e680dc5be": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "47ce91a9-c4c2-4e2d-ab0f-b7babfc584ad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_65a58cc39298c9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "29086594-873e-4b9f-9c89-fc2a261cb5b8",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_983a82fb90aa6b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6147d13a-5eea-4287-af63-a3838955a80d",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_9c08511da44f38": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2346756c-579a-4c26-8b60-a195f76e69f1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
     "s_bc4901dd49a7dc": {
       "agent_id": {
         "tool": "claude",
