@@ -1,47 +1,67 @@
-shell/Sources/CompanionKit/SettingsSections.swift
-  s_bc4901dd49a7dc::t_15d856d4e0c633 424-430
-  s_bc4901dd49a7dc::t_bb0eccbd7f4284 423
-shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
-  s_bc4901dd49a7dc::t_15d856d4e0c633 704,1446
-shell/Tests/CompanionKitTests/EditorCalculationTests.swift
-  s_bc4901dd49a7dc::t_15d856d4e0c633 489-501,535-572
-shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
-  s_bc4901dd49a7dc::t_15d856d4e0c633 706,1444
-shell/Sources/CompanionKit/CommandPalette.swift
-  s_bc4901dd49a7dc::t_15d856d4e0c633 59,136-137
-shell/Sources/CompanionKit/Keymap/CommandID.swift
-  s_bc4901dd49a7dc::t_15d856d4e0c633 100-101,161
-shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
-  s_bc4901dd49a7dc::t_15d856d4e0c633 704,1446
-shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
-  s_bc4901dd49a7dc::t_15d856d4e0c633 704,1446
 CHANGELOG.md
-  s_bc4901dd49a7dc::t_15d856d4e0c633 826-829
-  s_bc4901dd49a7dc::t_88328ade390c03 24-29,830
-shell/Sources/CompanionKit/PageModel.swift
-  s_bc4901dd49a7dc::t_15d856d4e0c633 877-885,1902
+  s_8f1fb808c57ac4::t_979c8fa5616cb9 826-830
+  s_8f1fb808c57ac4::t_9a642af9d2a42f 24-29
+shell/Tests/CompanionKitTests/EditorCalculationTests.swift
+  s_6335ceae7bc0f6::t_ca99553801a7ee 489-501
+  s_6335ceae7bc0f6::t_81a495b8f89757 535-572
+shell/Sources/CompanionKit/CommandPalette.swift
+  s_8f1fb808c57ac4::t_149cc637e4f22c 59,136-137
+shell/Sources/CompanionKit/Keymap/CommandID.swift
+  s_8f1fb808c57ac4::t_cbeb31afc734a2 100-101,161
 shell/Sources/CompanionKit/Keymap/KeymapRegistry.swift
-  s_bc4901dd49a7dc::t_15d856d4e0c633 122
+  s_8f1fb808c57ac4::t_dacfcfe2de8d0e 122
+shell/Sources/CompanionKit/PageModel.swift
+  s_7b6dbbd101c9eb::t_803f7be0ef8812 877-885,1902
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_b6cb3d17f94eb9 706,1444
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_fe5db9c085349f 704,1446
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_9981863cf6dce9 704,1446
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_c38b584da25a54 704,1446
 shell/Sources/CompanionKit/ScratchpadSurface.swift
-  s_bc4901dd49a7dc::t_15d856d4e0c633 79,102
+  s_12247f0fcbae58::t_00ae317c9d4452 79,102
+shell/Sources/CompanionKit/SettingsSections.swift
+  s_12247f0fcbae58::t_06a2ceaaed85b0 423-430
 shell/Tests/CompanionKitTests/CommandPaletteTests.swift
-  s_bc4901dd49a7dc::t_15d856d4e0c633 38
-shell/Sources/CompanionKit/EditorCalculations.swift
-  s_bc4901dd49a7dc::t_15d856d4e0c633 312-322,324,339-340
-shell/Sources/CompanionKit/InkEditorView.swift
-  s_bc4901dd49a7dc::t_15d856d4e0c633 216,535,1073,2114,2140-2145,6413-6418,8855-8856
+  s_8f1fb808c57ac4::t_3b4232d86e9813 38
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.6",
+  "git_ai_version": "1.7.8",
   "base_commit_sha": "b87c4fec52d30087c0581d85aa98728ff47f66c0",
   "prompts": {},
   "sessions": {
-    "s_bc4901dd49a7dc": {
+    "s_12247f0fcbae58": {
       "agent_id": {
         "tool": "claude",
-        "id": "6188c749-8f1a-4381-a855-7a15e3ade753",
+        "id": "ef3961d6-aef4-41e5-8c1f-64d27f7ab615",
         "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_6335ceae7bc0f6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "071dca45-c2b1-4ab1-8278-75cbae6a4c7e",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_8f1fb808c57ac4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27ae5-bc58-7022-a1c6-77d2bb7023f5",
+        "model": "gpt-6.2-sol"
       },
       "human_author": "delano <delano@onetimesecret.com>"
     }
