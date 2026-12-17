@@ -1,0 +1,160 @@
+crates/transport/src/image.rs
+  s_9a153467a99cc3::t_4af3d56e245f91 13
+  s_9a153467a99cc3::t_4f414efa807671 93-113,142,148,156,176-177,182-183,374,417,432,461,477
+CHANGELOG.md
+  s_8f1fb808c57ac4::t_54e61457b83326 63-74
+Cargo.lock
+  s_555e9e680dc5be::t_84883b75c1ccf2 243-257,266
+Cargo.toml
+  s_555e9e680dc5be::t_aae62e28465447 16,63-64
+crates/core/src/scratchpad.rs
+  s_6335ceae7bc0f6::t_a3bf2a9df26ece 107-111
+crates/egress/Cargo.toml
+  s_9a153467a99cc3::t_54db9b4cc64f52 1-32
+crates/egress/build.rs
+  s_9a153467a99cc3::t_ca5e88d9fc5bb5 1-11
+crates/egress/src/client.rs
+  s_555e9e680dc5be::t_9f75ffe15a4d9d 1-319
+crates/egress/src/lib.rs
+  s_555e9e680dc5be::t_16ea8fe6a248b6 1-243
+crates/egress/src/reply.c
+  s_9a153467a99cc3::t_784a96ccd62b5b 1-8
+crates/egress/src/service.rs
+  s_555e9e680dc5be::t_40017c653f67d0 1-379
+crates/egress/src/tests.rs
+  s_313c4d381e3c8d::t_ed9c40818e2385 1-254
+crates/egress/src/wire.rs
+  s_555e9e680dc5be::t_10542275df203f 1-95
+crates/egress/src/xpc.rs
+  s_9a153467a99cc3::t_1cc944863cf073 1-493
+crates/ffi/Cargo.toml
+  s_555e9e680dc5be::t_6d190125fc4811 28-29
+crates/ffi/include/companion_ffi.h
+  s_7b6dbbd101c9eb::t_c271a0d1c18bf7 1356-1357,1664,2428-2434
+crates/ffi/src/conceal.rs
+  s_9a153467a99cc3::t_225470bae87e42 4,131,137-138
+crates/ffi/src/files.rs
+  s_555e9e680dc5be::t_e27763ff675fb2 1682,1691,1702
+crates/ffi/src/lib.rs
+  s_6335ceae7bc0f6::t_140a533c1ee16e 220-223,431-435,692-699,706,715,726,730-747,815-817,830-832,841-843,4242-4251,4255,4304,4995,5004,5015
+crates/ffi/src/network_log.rs
+  s_9a153467a99cc3::t_9d2f1c80ce428b 12,265-266
+crates/ffi/src/sync_driver.rs
+  s_555e9e680dc5be::t_0b43cd2b5ba412 14,68-69,91,231,237-238,240,244-259,270,479,604,719,1303,1325,1426,1464,2134,2148,2213,2268-2293,2437,2461,2476,2486,2504,2521,2526,2533,2539,2546,2562-2566,2568,2603,2627,2654,2656,2722,2779,5462,5897,5998-6002
+crates/sync/src/loopback.rs
+  s_555e9e680dc5be::t_a5b4dc455e8f26 16
+crates/transport/Cargo.toml
+  s_9a153467a99cc3::t_8019eb234cdc0c 14-17
+crates/transport/src/lib.rs
+  s_313c4d381e3c8d::t_9d6ced93a7fe77 22-24,52,90,105,112-113,121-122,124-130,188,191,351,356,362-363,370-371,385-387,392,404-406,445,467-468
+docs/adr/0081-a-sandboxed-egress-service-is-the-only-process-with-network-client.md
+  s_28bfd4fb8b61b1::t_0b6559d5147d22 2,46-47,50-78,80-82,84-113,173-179,202-207
+scripts/Companion.entitlements
+  s_9a153467a99cc3::t_653a538ab93ce2 4-6
+scripts/EgressService.entitlements
+  s_9a153467a99cc3::t_06d0662acee0b7 1-16
+scripts/build-core.sh
+  s_7b6dbbd101c9eb::t_e4cab4bf4d6b33 59
+scripts/check-network-egress.py
+  s_313c4d381e3c8d::t_b0f2d9bf890815 31
+scripts/ci/check-egress-symbols.py
+  s_9a153467a99cc3::t_d6ca3d190892e0 11-12,48-50
+scripts/package-app.sh
+  s_555e9e680dc5be::t_5e38e4d87c42af 681-689,768-771,934-940,962-980,1050,1067-1100,1212,1216-1217
+scripts/tests/test_app_localizations.py
+  s_9a153467a99cc3::t_b920dc165c7fa4 23-24,32
+scripts/tests/test_app_store_entitlements.py
+  s_9a153467a99cc3::t_3508695aa61a7e 17,25-26,145,148-161
+scripts/tests/test_check_egress_symbols.py
+  s_9a153467a99cc3::t_0d6c1119143c77 48-53
+shell/EgressService-Info.plist
+  s_9a153467a99cc3::t_a65624580f8f4b 1-23
+shell/Package.swift
+  s_555e9e680dc5be::t_38d6167eb22d18 48-58
+shell/Sources/CompanionKit/NetworkActivity.swift
+  s_9a153467a99cc3::t_10ee941da762d9 8-9,16-17,111-112
+shell/Sources/CompanionKit/NetworkActivityPanel.swift
+  s_7b6dbbd101c9eb::t_2d9311dde1d552 13,31
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_07b71c552dee72 1529,1542
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_ad59eb38a65a32 1531,1544
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_65985690598008 1531,1544
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_71b2a3f3f90d38 1531,1544
+shell/Sources/CompanionKit/SyncController.swift
+  s_9a153467a99cc3::t_5979e3a63ea4be 95,268,270-271,274-292,295,301,343-344
+shell/Sources/CompanionKit/SyncSettingsSection.swift
+  s_9a153467a99cc3::t_1df4f38002ecc8 40,52
+shell/Sources/EgressService/main.swift
+  s_9a153467a99cc3::t_261f70ceb68b0f 1-6
+shell/Tests/CompanionKitTests/BundleDeclarationTests.swift
+  s_9a153467a99cc3::t_ef1205acb64c80 45-60,62-67,113,119-120
+shell/Tests/CompanionKitTests/SyncCeremonyTests.swift
+  s_9a153467a99cc3::t_a5cb6c117c5f3e 56,71,99,120-131
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1631925c979d8609b054a1fadcca24cb0e857430",
+  "prompts": {},
+  "sessions": {
+    "s_28bfd4fb8b61b1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6bde7e7a-ced2-4901-9dd6-92ead12f1b70",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_313c4d381e3c8d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e196a135-9f72-427e-b776-eecc8350800a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_555e9e680dc5be": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "47ce91a9-c4c2-4e2d-ab0f-b7babfc584ad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_6335ceae7bc0f6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "071dca45-c2b1-4ab1-8278-75cbae6a4c7e",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_8f1fb808c57ac4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27ae5-bc58-7022-a1c6-77d2bb7023f5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_9a153467a99cc3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5c0c4867-ae39-41bb-a961-d2fb1f7c2a4a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
