@@ -1,30 +1,27 @@
 shell/Sources/CompanionKit/Editor/InkTextView.swift
-  s_89a0fab4e857c2::t_1f40da84334072 9
-shell/Sources/CompanionKit/EditorCalculations.swift
-  s_89a0fab4e857c2::t_1f40da84334072 10-17,19-105,127-142,146-149,157-158,212-213,218-219,222,227-241,245-251,289,292-295,299,301-308,311-324,327-329,338-339,351,353-354,363,367-368,387-388,392-395,403-407,409,411-414,416-418,420,422-446,448-451,455-456,458-462,465-466
-  s_89a0fab4e857c2::t_009a922fdd22a2 18
-  s_89a0fab4e857c2::t_348a55eee4b992 447
-  s_89a0fab4e857c2::t_5f99a4e7f51282 452-454,457
-shell/Sources/CompanionKit/EditStamps.swift
-  s_89a0fab4e857c2::t_1f40da84334072 110,113-118,122,222-223,242-244,246-247
-shell/Sources/CompanionKit/Editor/LineAnnotations.swift
-  s_89a0fab4e857c2::t_3d35fabaf636be 1-47
+  s_9a153467a99cc3::t_347cdce348149c 9
 shell/Tests/CompanionKitTests/EditorCalculationTests.swift
-  s_89a0fab4e857c2::t_0c789b3d60cb83 63-146
-shell/Sources/CompanionKit/Theme.swift
-  s_89a0fab4e857c2::t_eb1fde27e0b421 162-167
+  s_6335ceae7bc0f6::t_45beff81e3e604 63-146
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.6",
+  "git_ai_version": "1.7.8",
   "base_commit_sha": "0ad1fcd50f0f13ad8c44cdadf8ad6989696c1b90",
   "prompts": {},
   "sessions": {
-    "s_89a0fab4e857c2": {
+    "s_6335ceae7bc0f6": {
       "agent_id": {
         "tool": "claude",
-        "id": "cda7f9be-b290-442c-94f7-b56a4c40134c",
+        "id": "071dca45-c2b1-4ab1-8278-75cbae6a4c7e",
         "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_9a153467a99cc3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5c0c4867-ae39-41bb-a961-d2fb1f7c2a4a",
+        "model": "claude-opus-5-5"
       },
       "human_author": "delano <delano@onetimesecret.com>"
     }
