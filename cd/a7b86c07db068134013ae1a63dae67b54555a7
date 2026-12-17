@@ -1,25 +1,29 @@
 docs/adr/0072-a-notebook-link-borrows-a-locally-owned-credential.md
-  s_0dfd17a7c52051::t_39a495e4ec07f8 25
+  s_4a7aa8f2a38fc0::t_e151e02ae3b38e 25
 docs/adr/0073-copying-a-notebook-link-transfers-its-reference.md
-  s_0dfd17a7c52051::t_51ee3efbb8fa15 19,21
-  s_0dfd17a7c52051::t_39a495e4ec07f8 20
+  s_4a7aa8f2a38fc0::t_756151733e375e 19-21
 docs/qa/notebook-shared-reference-cases.md
-  s_0dfd17a7c52051::t_528f9a1bc870cc 19,21
-  s_0dfd17a7c52051::t_1361547fd1fceb 27
-  s_0dfd17a7c52051::t_39a495e4ec07f8 15-16,23-24
-  s_0dfd17a7c52051::t_51ee3efbb8fa15 22
+  s_889230ea2d96cb::t_ca44e6c458ae13 15-16,19,21-24,27
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.6",
+  "git_ai_version": "1.7.8",
   "base_commit_sha": "cda7b86c07db068134013ae1a63dae67b54555a7",
   "prompts": {},
   "sessions": {
-    "s_0dfd17a7c52051": {
+    "s_4a7aa8f2a38fc0": {
       "agent_id": {
         "tool": "codex",
-        "id": "01a1f127-10dc-72f3-8001-d26b5fa69583",
+        "id": "01a1f515-e843-79b1-bae3-10f2cac9ff7f",
         "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_889230ea2d96cb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f5f5-1347-7e10-bcde-4f43942ca7f7",
+        "model": "gpt-6.2-astra"
       },
       "human_author": "delano <delano@onetimesecret.com>"
     }
