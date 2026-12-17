@@ -1,0 +1,45 @@
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_7b6dbbd101c9eb::t_664d06983e81da 463-476,481,484,487-488,498,506,523-524,527,543,546
+  s_7b6dbbd101c9eb::t_a51c697faa00b7 462
+  s_7b6dbbd101c9eb::t_e9a69ed2ceac6a 477-480
+  s_7b6dbbd101c9eb::t_6829c7a2cbe6c0 482-483
+  s_7b6dbbd101c9eb::t_5ada2ac1e992dd 485-486
+  s_7b6dbbd101c9eb::t_f031c040adcba0 489-491,495-497
+  s_7b6dbbd101c9eb::t_a8cb9d0d8147e9 499-501,503-505
+  s_7b6dbbd101c9eb::t_4be315b2fced7b 507-509,520-522
+  s_7b6dbbd101c9eb::t_a1d62b23825979 525-526
+  s_7b6dbbd101c9eb::t_3c9c266c119245 528-530,540-542
+  s_7b6dbbd101c9eb::t_82b0510ea58b27 544-545
+  s_7b6dbbd101c9eb::t_81031581803ff8 547-549
+  s_7b6dbbd101c9eb::t_025aa1191b1356 492-494,502,510-519,531-539,550-551
+docs/spec/design/operational-notebook/sidebar-information-architecture.md
+  s_7b6dbbd101c9eb::t_127ad20213ee96 217-220
+shell/Sources/CompanionKit/OnetimePadAccessibilityID.swift
+  s_7b6dbbd101c9eb::t_7a68510b1fd23d 8
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_7b6dbbd101c9eb::t_cbdacc3e69146c 24-27,33-95
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_d245a096749952 1646
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_5ff3cbec85e309 1648
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_c350fb3e73d97d 1648
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_9b5882362250d5 1648
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2991756c19bc03d20ea9661a5bee815afab8112a",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
