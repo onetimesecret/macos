@@ -1,23 +1,28 @@
-shell/Tests/CompanionKitTests/SealedNameFieldTests.swift
-  s_539575b4d79690::t_881e954b3f10c5 80,86
-  s_539575b4d79690::t_d5e6f532f7291f 87
-shell/Sources/CompanionKit/InkEditorView.swift
-  s_539575b4d79690::t_657339f34d95f4 7635-7637,7639-7640,7682
 shell/Tests/CompanionKitTests/MarkdownPreviewRenderingTests.swift
-  s_539575b4d79690::t_864b0505b59780 872
+  s_6335ceae7bc0f6::t_63a0d5f52560be 872
 shell/Tests/CompanionKitTests/SealedBlockTests.swift
-  s_539575b4d79690::t_ffc0a48750bd7d 332
+  s_889230ea2d96cb::t_81ec935ce8e04b 332
+shell/Tests/CompanionKitTests/SealedNameFieldTests.swift
+  s_6335ceae7bc0f6::t_b1f07a26b5473e 80,86-87
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.6",
+  "git_ai_version": "1.7.8",
   "base_commit_sha": "9a15c678c17eb754cdf28018648e1dfb95b74b5e",
   "prompts": {},
   "sessions": {
-    "s_539575b4d79690": {
+    "s_6335ceae7bc0f6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "071dca45-c2b1-4ab1-8278-75cbae6a4c7e",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_889230ea2d96cb": {
       "agent_id": {
         "tool": "codex",
-        "id": "01a1f5be-176d-7972-9d40-91c6d732227f",
+        "id": "01a1f5f5-1347-7e10-bcde-4f43942ca7f7",
         "model": "gpt-6.2-astra"
       },
       "human_author": "delano <delano@onetimesecret.com>"
