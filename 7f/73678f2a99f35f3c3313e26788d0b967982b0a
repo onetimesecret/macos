@@ -1,0 +1,28 @@
+crates/egress/src/service.rs
+  s_9a153467a99cc3::t_b02c986b2d8c77 56-66,79-80,82-89,324,329
+  s_9a153467a99cc3::t_c7f0233e0bbbea 325-328
+crates/egress/src/tests.rs
+  s_9a153467a99cc3::t_4d03d73333dce6 206-228
+crates/ffi/src/lib.rs
+  s_9a153467a99cc3::t_b02c986b2d8c77 739-740
+crates/egress/src/client.rs
+  s_9a153467a99cc3::t_b02c986b2d8c77 26-29,155-158,166-173,175-176,181-184,186-204
+docs/adr/0081-a-sandboxed-egress-service-is-the-only-process-with-network-client.md
+  s_9a153467a99cc3::t_b02c986b2d8c77 94-98
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7f73678f2a99f35f3c3313e26788d0b967982b0a",
+  "prompts": {},
+  "sessions": {
+    "s_9a153467a99cc3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5c0c4867-ae39-41bb-a961-d2fb1f7c2a4a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
