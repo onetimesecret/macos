@@ -1,0 +1,19 @@
+crates/egress/src/lib.rs
+  s_9a153467a99cc3::t_16c4c03135eb82 28,43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1b74fb211e65acf934d1e4785123e846097e1307",
+  "prompts": {},
+  "sessions": {
+    "s_9a153467a99cc3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5c0c4867-ae39-41bb-a961-d2fb1f7c2a4a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
