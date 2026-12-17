@@ -1,0 +1,45 @@
+docs/plans/notebook-ux.md
+  s_7b6dbbd101c9eb::t_ea039855e8a4a3 13
+docs/qa/markdown-preview-performance.md
+  s_7b6dbbd101c9eb::t_457048d94d1bb3 70-87
+docs/spec/feature/primary-editor/README.md
+  s_7b6dbbd101c9eb::t_9db5eb08560ed4 114-118
+scripts/tests/test_app_store_build_number.py
+  s_7b6dbbd101c9eb::t_5d59b31f982ef2 114-115
+shell/Sources/CompanionKit/OnetimePadAccessibilityID.swift
+  s_7b6dbbd101c9eb::t_f5584538b877a7 27-28
+shell/Sources/CompanionKit/Preview/Markdown/MarkdownPreviewRenderer.swift
+  s_7b6dbbd101c9eb::t_f893468d0fb884 169,175-187,198,329-333,335,337,727,731,747-748,759-765
+shell/Sources/CompanionKit/ProjectExplorer.swift
+  s_7b6dbbd101c9eb::t_3b1f2aa7f5ead0 146,226,369,393,421-423,436,445,447-448
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_7b6dbbd101c9eb::t_c4dde40e6e991d 221-224,368-370,372-384,388-421,476-477,494-497,622,821,1127-1136,1433,1435,1608,1610,1614-1617
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_52363cbd546b9f 95-97
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_ba727627572176 96-98
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_5d0b2a33f1ceac 96-98
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_eaabcec683b381 96-98
+shell/Tests/CompanionKitTests/MarkdownIntegrationPerformanceTests.swift
+  s_7b6dbbd101c9eb::t_bda1f6c1d56226 20-53,56,87
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_7b6dbbd101c9eb::t_3530b39703a1b4 1619-1777
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "97a538daea9daf0eed7b382dd3e45d6a1914276d",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
