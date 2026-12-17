@@ -1,0 +1,45 @@
+shell/Tests/LayoutHarnessTests/References/manifest.json
+  s_ef2d860bc8e9d0::t_b18aebda17e857 3
+.gitlab-ci.yml
+  s_ef2d860bc8e9d0::t_b565ee616ec9db 5-9,28,44
+.gitlab/ci/build.yml
+  s_8f1fb808c57ac4::t_897a84684fe75b 140-177
+docs/development/gitlab-ci.md
+  s_7b6dbbd101c9eb::t_ab07f879ef0862 56-64
+shell/Tests/LayoutHarnessTests/LayoutSnapshotTests.swift
+  s_ef2d860bc8e9d0::t_180ec0191f80fd 16,19
+shell/Tests/LayoutHarnessTests/ResizeTests.swift
+  s_7b6dbbd101c9eb::t_43b554053a7f57 15-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "34de8c58ebce9855ae9a953828e03534248c66cc",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_8f1fb808c57ac4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27ae5-bc58-7022-a1c6-77d2bb7023f5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_ef2d860bc8e9d0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d1f8bb14-8f4a-4ec6-b2fe-d06a09479953",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
