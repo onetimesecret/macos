@@ -1,0 +1,29 @@
+docs/spec/design/operational-notebook/sidebar-information-architecture.md
+  s_7b6dbbd101c9eb::t_d787eaf8b39844 217-218
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_7b6dbbd101c9eb::t_6bff0597e323b1 1110
+  s_7b6dbbd101c9eb::t_0cae6bdc086519 1112-1116
+  s_7b6dbbd101c9eb::t_9ea762400ad194 1107-1109
+  s_7b6dbbd101c9eb::t_8674763cc16128 1111
+  s_7b6dbbd101c9eb::t_cd7560243c09be 1117-1119
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_7b6dbbd101c9eb::t_c0769a1b5b1b49 1187
+  s_7b6dbbd101c9eb::t_20c134ae2907e4 1184-1186
+  s_7b6dbbd101c9eb::t_b75b5f03129001 1188-1190
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c40dc95c293223e4c643e924433a7a3514ffb641",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
