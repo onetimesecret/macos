@@ -9,6 +9,8 @@ crates/egress/src/client.rs
   s_9a153467a99cc3::t_b02c986b2d8c77 26-29,155-158,166-173,175-176,181-184,186-204
 docs/adr/0081-a-sandboxed-egress-service-is-the-only-process-with-network-client.md
   s_9a153467a99cc3::t_b02c986b2d8c77 94-98
+shell/Tests/OnetimePadTests/PrimaryEditorWindowControllerTests.swift
+  s_14764818c16ebb::t_acbacc04e8f2f9 91-92
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -16,6 +18,14 @@ docs/adr/0081-a-sandboxed-egress-service-is-the-only-process-with-network-client
   "base_commit_sha": "7f73678f2a99f35f3c3313e26788d0b967982b0a",
   "prompts": {},
   "sessions": {
+    "s_14764818c16ebb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2474d-6a83-7ef1-b9fc-cb04007f98ab",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
     "s_9a153467a99cc3": {
       "agent_id": {
         "tool": "claude",

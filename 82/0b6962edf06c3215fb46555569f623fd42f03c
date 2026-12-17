@@ -103,6 +103,10 @@ Cargo.lock
   s_9a153467a99cc3::t_0ed60d6e25cb27 243-255,264
 crates/transport/src/lib.rs
   s_9a153467a99cc3::t_36d7dd40184e83 22-24,52,90,105,112-113,121-122,124-130,188,191,351,356,362-363,370-371,385-387,392,404-406,445,467-468
+crates/core/src/scratchpad.rs
+  s_14764818c16ebb::t_bd674e13174557 94,96-97
+shell/Tests/OnetimePadTests/PrimaryEditorWindowControllerTests.swift
+  s_14764818c16ebb::t_8ef0e698376b17 91-92
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -110,6 +114,14 @@ crates/transport/src/lib.rs
   "base_commit_sha": "820b6962edf06c3215fb46555569f623fd42f03c",
   "prompts": {},
   "sessions": {
+    "s_14764818c16ebb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2474d-6a83-7ef1-b9fc-cb04007f98ab",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
     "s_9a153467a99cc3": {
       "agent_id": {
         "tool": "claude",
