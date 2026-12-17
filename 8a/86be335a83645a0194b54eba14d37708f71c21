@@ -2,8 +2,12 @@ shell/Sources/OnetimePad/CommandPaletteController.swift
   s_a7df2914c66b7a::t_35235c2a89f11f 1334
   s_a7df2914c66b7a::t_30fd7f4f6027b5 1332-1333
   s_a7df2914c66b7a::t_283fc688c0afa5 1341
+  s_a7df2914c66b7a::t_bcc853c9d90d30 1413
 shell/Tests/OnetimePadTests/CommandPaletteHelpTests.swift
   s_a7df2914c66b7a::t_2ab7edb64d04a7 38-55
+  s_a7df2914c66b7a::t_d7fe2fdad4a367 45
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_a7df2914c66b7a::t_0764d8f68e9779 1151
 ---
 {
   "schema_version": "authorship/3.0.0",
