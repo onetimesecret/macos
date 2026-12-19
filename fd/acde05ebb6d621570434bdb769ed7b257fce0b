@@ -1,0 +1,49 @@
+crates/ffi/include/companion_ffi.h
+  s_12a3dc9c33c879::t_19c6e776223e1d 887-891
+crates/ffi/src/files.rs
+  s_12a3dc9c33c879::t_19c6e776223e1d 1694
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_12a3dc9c33c879::t_634acaeba8ae70 1860-1864
+shell/Sources/CompanionKit/PageModel.swift
+  s_12a3dc9c33c879::t_e87d25ca7ed75e 1003,2435-2456,4214,4679,7449,7540,7596,7644
+shell/Tests/CompanionKitTests/ScratchpadLongPageTests.swift
+  s_12a3dc9c33c879::t_3dd340d45fdae0 760-829
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_12a3dc9c33c879::t_634acaeba8ae70 1862-1866
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_12a3dc9c33c879::t_634acaeba8ae70 1862-1866
+shell/Sources/CompanionKit/OutlineView.swift
+  s_12a3dc9c33c879::t_e87d25ca7ed75e 212-213,237-244,251-296
+  s_12a3dc9c33c879::t_fab986a381bb93 297
+shell/Sources/CompanionKit/OutlineStore.swift
+  s_12a3dc9c33c879::t_e87d25ca7ed75e 12,132,150-151
+crates/ffi/src/sync_driver.rs
+  s_12a3dc9c33c879::t_19c6e776223e1d 2725
+crates/ffi/src/scratch_references.rs
+  s_12a3dc9c33c879::t_8bc3e259042b98 1-10,16-36,38,55,77-90,118-119
+  s_12a3dc9c33c879::t_0e82379eaa4233 37
+  s_12a3dc9c33c879::t_509f70082f67c4 11-15,39-54,56-76,91-117
+crates/ffi/src/lib.rs
+  s_12a3dc9c33c879::t_19c6e776223e1d 207,749,5039
+  s_12a3dc9c33c879::t_509f70082f67c4 19
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_12a3dc9c33c879::t_e87d25ca7ed75e 1616-1641
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_12a3dc9c33c879::t_634acaeba8ae70 1862-1866
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fdacde05ebb6d621570434bdb769ed7b257fce0b",
+  "prompts": {},
+  "sessions": {
+    "s_12a3dc9c33c879": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28fce-12c4-71b2-a6ea-3a9bccffd755",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
