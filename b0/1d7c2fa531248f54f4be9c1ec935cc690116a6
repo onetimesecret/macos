@@ -1,0 +1,23 @@
+shell/Sources/CompanionKit/VaultSidebar.swift
+  s_b014a597f5d561::t_a3c7be3fce32cd 321-322
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_b014a597f5d561::t_a3c7be3fce32cd 1015
+  s_b014a597f5d561::t_31b1bdb88584ab 1704-1737
+  s_b014a597f5d561::t_174606cd4a2ca4 1016
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b01d7c2fa531248f54f4be9c1ec935cc690116a6",
+  "prompts": {},
+  "sessions": {
+    "s_b014a597f5d561": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d25-b8a4-7a82-bb11-a759207ec9ed",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
