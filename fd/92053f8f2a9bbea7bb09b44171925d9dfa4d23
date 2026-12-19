@@ -1,0 +1,19 @@
+docs/plans/notebook-ux.md
+  s_c56e972ad9335f::t_1d1c6c789d8495 10,14,18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fd92053f8f2a9bbea7bb09b44171925d9dfa4d23",
+  "prompts": {},
+  "sessions": {
+    "s_c56e972ad9335f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28f6b-0e41-75c3-8483-34f4ba7607cb",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
