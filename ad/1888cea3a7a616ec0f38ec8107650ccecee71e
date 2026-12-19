@@ -1,0 +1,19 @@
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_32ecb8e4695502::t_f227e78ba11954 1027-1029,2315-2316,2318-2321,2323-2326,2328-2329,2941-2945,2951-2962,2970,2972
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ad1888cea3a7a616ec0f38ec8107650ccecee71e",
+  "prompts": {},
+  "sessions": {
+    "s_32ecb8e4695502": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28ed2-a49b-7332-8026-8a9419fce9ce",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
