@@ -10,6 +10,7 @@ docs/spec/design/operational-notebook/sidebar-information-architecture.md
   s_b50b5773e1058c::t_359fd5ba91ab4c 163-174
 docs/spec/design/operational-notebook/scratchpad-capture.md
   s_b50b5773e1058c::t_359fd5ba91ab4c 63-68
+  s_12a3dc9c33c879::t_35d0548739c7ac 115-116
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -17,6 +18,14 @@ docs/spec/design/operational-notebook/scratchpad-capture.md
   "base_commit_sha": "1d1ef8f2f205d9a08e4fbc9fb56ac9db0bac1fc3",
   "prompts": {},
   "sessions": {
+    "s_12a3dc9c33c879": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28fce-12c4-71b2-a6ea-3a9bccffd755",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
     "s_b50b5773e1058c": {
       "agent_id": {
         "tool": "codex",
