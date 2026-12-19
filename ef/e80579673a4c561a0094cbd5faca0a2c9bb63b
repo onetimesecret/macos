@@ -1,0 +1,21 @@
+docs/spec/design/operational-notebook/scratchpad-capture.md
+  s_12a3dc9c33c879::t_ef5f7dae8c08ff 104-121
+docs/mockups/sidebar-information-architecture/2026-12-19/scratchpad/index.html
+  s_12a3dc9c33c879::t_9f218507089cee 44,67,81,86,118,134-137,142,150,159,161
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "efe80579673a4c561a0094cbd5faca0a2c9bb63b",
+  "prompts": {},
+  "sessions": {
+    "s_12a3dc9c33c879": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28fce-12c4-71b2-a6ea-3a9bccffd755",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
