@@ -1,0 +1,21 @@
+docs/mockups/sidebar-information-architecture/2026-12-19/scratchpad/index.html
+  s_12a3dc9c33c879::t_dd7c45d21cceba 81,88-91,126,147-149,155,166
+docs/spec/design/operational-notebook/sidebar-information-architecture.md
+  s_12a3dc9c33c879::t_5c5d7e3f72ea63 57-63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c32b8554c41c0446342ce8f201c098e6c4d5cf75",
+  "prompts": {},
+  "sessions": {
+    "s_12a3dc9c33c879": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28fce-12c4-71b2-a6ea-3a9bccffd755",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
