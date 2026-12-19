@@ -1,0 +1,31 @@
+CHANGELOG.md
+  s_3a6dcaf10a712a::t_2c810da1a5c399 12-23,762-764
+  s_3a6dcaf10a712a::t_455d916a8c141a 24
+  s_3a6dcaf10a712a::t_57d192d7787192 765
+shell/OnetimePad-Info.plist
+  s_3a6dcaf10a712a::t_455d916a8c141a 108
+crates/core/Cargo.toml
+  s_3a6dcaf10a712a::t_de2d355d4ac4bc 3
+Cargo.lock
+  s_3a6dcaf10a712a::t_5dfdf599bbb3ae 153,182,205
+crates/ffi/Cargo.toml
+  s_3a6dcaf10a712a::t_559ce49b27cd41 3
+crates/markdown/Cargo.toml
+  s_3a6dcaf10a712a::t_603e07c38f2b55 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "11a150da521eed34b02bbe19250fa71ce4ceed5d",
+  "prompts": {},
+  "sessions": {
+    "s_3a6dcaf10a712a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f0a8-d589-7b43-bda7-987c1c970c70",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

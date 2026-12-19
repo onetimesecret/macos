@@ -1,0 +1,56 @@
+shell/Sources/CompanionKit/Resources/default-keymap.json
+  s_3a6dcaf10a712a::t_89dfdb47848d0f 117-118
+shell/Sources/CompanionKit/Keymap/CommandID.swift
+  s_3a6dcaf10a712a::t_89dfdb47848d0f 97-98,141
+shell/Tests/CompanionKitTests/DocumentOpsTests.swift
+  s_3a6dcaf10a712a::t_cfb11512f5fb50 386-387,392-403,405-412
+  s_3a6dcaf10a712a::t_409e22f1e01a4a 413-432,437-438
+  s_3a6dcaf10a712a::t_f2f6b6904de7c9 433-436
+  s_3a6dcaf10a712a::t_4a5c4e7c35ff90 369-384,388-391,439-440,457-476
+  s_3a6dcaf10a712a::t_2c6cd31b89e46e 385,404
+  s_3a6dcaf10a712a::t_45a29c3a0865fb 441-456
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_3a6dcaf10a712a::t_c0c7c82d41c7ce 5993-5995,6000-6005,6008,6013,6023-6031,6034-6038,6040-6045,6047-6051,6053-6060,6062,6064-6072,6074-6078,6200,6205,6244,6291,6375,6468,6680,6682-6683
+  s_3a6dcaf10a712a::t_8e4ccceb0010eb 5942,6652
+  s_3a6dcaf10a712a::t_409e22f1e01a4a 2703-2704,5816,5944-5955,5957,5960,5962,5996-5999,6650-6651,6653,8172-8173
+  s_3a6dcaf10a712a::t_117e5915bc301b 2747-2748,3114,3132,5819,6312
+  s_3a6dcaf10a712a::t_7d6cd58e6c1c52 4310,5812-5814,5882,5965,5967-5981,5983-5985,5987-5990,5992,6006-6007,6009-6012,6016-6022,6046,6052,8181
+  s_3a6dcaf10a712a::t_f2f6b6904de7c9 5639-5643,5931-5937,5966
+  s_3a6dcaf10a712a::t_7d4d9882cc17c5 2369,5881,5883,5885,5887-5891,5895-5898,5901-5902,5916,5956,5986,5991,6015,6716
+  s_3a6dcaf10a712a::t_2c6cd31b89e46e 883,5243,5865,5875,5884,5886,5892-5894,5899-5900,5903-5915,5917-5930,5938-5941,5943,5958-5959,5961,5963-5964,5982,6014,6032-6033,6039,6061,6063,6073,6290,6499,6681,6726,6735-6738,8182
+  s_1daf71ffa8f462::t_eabc2e3cec0840 8178
+shell/Tests/CompanionKitTests/BundledKeymapTests.swift
+  s_3a6dcaf10a712a::t_89dfdb47848d0f 60-61
+  s_3a6dcaf10a712a::t_c0c7c82d41c7ce 158
+shell/Sources/CompanionKit/CommandPalette.swift
+  s_3a6dcaf10a712a::t_89dfdb47848d0f 113-114
+  s_1daf71ffa8f462::t_f261cbd52defd7 55
+shell/Sources/CompanionKit/Keymap/KeymapRegistry.swift
+  s_1daf71ffa8f462::t_7d7ab1e884d98b 105
+shell/Tests/CompanionKitTests/CommandPaletteTests.swift
+  s_1daf71ffa8f462::t_6baf223fa6c26f 34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "30853c549b46cd36c18f3218db99adbc5d775885",
+  "prompts": {},
+  "sessions": {
+    "s_1daf71ffa8f462": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f0b6-6a7d-72b3-86f1-212333f31009",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_3a6dcaf10a712a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f0a8-d589-7b43-bda7-987c1c970c70",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

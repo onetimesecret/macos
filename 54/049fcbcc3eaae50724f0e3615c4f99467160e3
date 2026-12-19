@@ -1,0 +1,32 @@
+tools/markdown-renderer-probe/sdk-document.patch
+  s_91e44ca45338b8::t_c5da51ceb0beec 1-4,6-7,9-14,16-17
+  s_91e44ca45338b8::t_fb863fc85988fd 5,8,15
+tools/markdown-renderer-probe/capture.sh
+  s_91e44ca45338b8::t_960609d50afdf5 9
+  s_91e44ca45338b8::t_fb863fc85988fd 10
+  s_91e44ca45338b8::t_71833df872102d 1-8,11-12
+tools/markdown-renderer-probe/Sources/Probe/main.swift
+  s_91e44ca45338b8::t_c5da51ceb0beec 1-94
+tools/markdown-renderer-probe/Package.resolved
+  s_91e44ca45338b8::t_c5da51ceb0beec 1-42
+tools/markdown-renderer-probe/Package.swift
+  s_91e44ca45338b8::t_c5da51ceb0beec 1-15
+tools/markdown-renderer-probe/WorkbookBaseline.swift.inc
+  s_91e44ca45338b8::t_4ff1f32fea508c 1-64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "54049fcbcc3eaae50724f0e3615c4f99467160e3",
+  "prompts": {},
+  "sessions": {
+    "s_91e44ca45338b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a200c6-5b2d-7930-864c-18e376a0ce82",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+docs/spec/feature/dock-terminal/01-overview.md
+  s_d10e5e241ed51b::t_3c998eb13f3018 145,154
+  s_d10e5e241ed51b::t_d360650c9a8e00 62
+docs/spec/feature/dock-terminal/probe/README.md
+  s_ed22eca4e07345::t_9bb8758e6aee5f 24
+  s_d10e5e241ed51b::t_5649995b020189 19
+  s_d10e5e241ed51b::t_d360650c9a8e00 17,23
+  s_9a153467a99cc3::t_1bd26df61b4a4e 18
+docs/spec/feature/dock-terminal/probe/Sources/Probe/CheckedExec.swift
+  s_d10e5e241ed51b::t_7449bfec51e373 1-77
+docs/spec/feature/dock-terminal/probe/Sources/Probe/main.swift
+  s_d10e5e241ed51b::t_e4f96b85b93c7e 72-76,78-79,82,123-129,132,149-151,171,175,233
+  s_ed22eca4e07345::t_5b2dfe057101f9 70,77
+  s_d10e5e241ed51b::t_a6c5ffb72e735e 80,234
+  s_d10e5e241ed51b::t_80e1bb9e963fa1 81
+docs/spec/feature/dock-terminal/probe/Sources/Probe/PTYDiagnostics.swift
+  s_d10e5e241ed51b::t_206da1724cb859 14-16
+  s_d10e5e241ed51b::t_393f90fe4273b0 1-13,17-30
+docs/spec/feature/dock-terminal/probe/run.py
+  s_d10e5e241ed51b::t_294061619857aa 4,96-100
+  s_d10e5e241ed51b::t_393f90fe4273b0 101-104,136-137
+  s_d10e5e241ed51b::t_206da1724cb859 32,50,56,124-125,139-146
+  s_d10e5e241ed51b::t_a9860491853aef 64,66-78
+docs/spec/feature/dock-terminal/02-implementation-brief.md
+  s_d10e5e241ed51b::t_6c66729825d8d0 29
+  s_d10e5e241ed51b::t_3c998eb13f3018 46-48
+  s_d10e5e241ed51b::t_d360650c9a8e00 31-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "57f0e1bb8bb8a5f2ab71fafad5c5334fa8d87462",
+  "prompts": {},
+  "sessions": {
+    "s_9a153467a99cc3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5c0c4867-ae39-41bb-a961-d2fb1f7c2a4a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_d10e5e241ed51b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20468-025b-7b90-be37-99b91e4c3ad7",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_ed22eca4e07345": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a202aa-64fb-7a92-8ef9-2256ea61ac70",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

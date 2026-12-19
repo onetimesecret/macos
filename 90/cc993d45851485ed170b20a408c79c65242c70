@@ -1,0 +1,25 @@
+scripts/isolated-demo.py
+  s_7b6dbbd101c9eb::t_4955b721b3148a 1-116
+scripts/tests/test_isolated_demo.py
+  s_7b6dbbd101c9eb::t_ea80c9199e1022 1-65
+tools/isolated-demo/IsolatedDemo.swift
+  s_7b6dbbd101c9eb::t_c0aa013bc27b62 1-108
+tools/isolated-demo/README.md
+  s_7b6dbbd101c9eb::t_3a3e9e7a10e7c4 1-47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "90cc993d45851485ed170b20a408c79c65242c70",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

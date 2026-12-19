@@ -1,0 +1,28 @@
+shell/Sources/CompanionKit/PageSearch.swift
+  s_7b6dbbd101c9eb::t_34f42464282f89 90,94-95,108-113,115-116,121,134-145
+  s_7b6dbbd101c9eb::t_74fab3fa537b2a 57,93,99,101-102
+shell/Tests/CompanionKitTests/PageSearchTests.swift
+  s_7b6dbbd101c9eb::t_2d4c6a07832e4f 80-87
+docs/spec/design/command-palette/README.md
+  s_7b6dbbd101c9eb::t_74fab3fa537b2a 35
+  s_7b6dbbd101c9eb::t_34f42464282f89 36-38
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_7b6dbbd101c9eb::t_280245fb33d1ad 2131-2137,2141-2148,2150-2166
+  s_7b6dbbd101c9eb::t_74fab3fa537b2a 2138-2140,2149
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "eee1c82788ae4828a876a02ee6204281bc3cf606",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

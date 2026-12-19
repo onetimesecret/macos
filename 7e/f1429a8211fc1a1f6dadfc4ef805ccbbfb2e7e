@@ -1,0 +1,23 @@
+.gitlab/ci/build.yml
+  s_313c4d381e3c8d::t_37c56fe73c07c4 53,146,154
+.gitlab/ci/claude.yml
+  s_313c4d381e3c8d::t_d7d43fb2e3ad05 4
+.gitlab/ci/github-macos.yml
+  s_313c4d381e3c8d::t_8b5617e134850d 4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7ef1429a8211fc1a1f6dadfc4ef805ccbbfb2e7e",
+  "prompts": {},
+  "sessions": {
+    "s_313c4d381e3c8d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e196a135-9f72-427e-b776-eecc8350800a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+docs/qa/notebook-shared-reference-cases.md
+  s_58986b24abb259::t_feaf77056847c2 3
+crates/core/src/files.rs
+  s_58986b24abb259::t_af7abfdf9c56ca 487-490,920-956,1608-1616,1618-1619,1630-1633
+  s_58986b24abb259::t_6d4db557781f5a 1617
+crates/markdown/src/lib.rs
+  s_58986b24abb259::t_af7abfdf9c56ca 141-163,165-178
+  s_58986b24abb259::t_460a950365b113 164
+docs/plans/operational-notebook.md
+  s_58986b24abb259::t_feaf77056847c2 114-116
+docs/qa/notebook-p3-prototype.md
+  s_58986b24abb259::t_738216a85a166a 1-24
+  s_58986b24abb259::t_feaf77056847c2 25-30,33-34,36-81
+  s_58986b24abb259::t_38cab08c67388d 31-32
+  s_58986b24abb259::t_b69bd2ff49816e 35
+crates/core/src/notebook_p3.rs
+  s_58986b24abb259::t_af7abfdf9c56ca 1-82,84-158
+  s_58986b24abb259::t_3facfc3ae0c0b6 83
+crates/core/src/lib.rs
+  s_58986b24abb259::t_af7abfdf9c56ca 23-24
+crates/ffi/include/companion_ffi.h
+  s_58986b24abb259::t_b20b3209d792ec 254-259
+crates/ffi/src/lib.rs
+  s_58986b24abb259::t_2a3c4cf013ce6a 11-12
+crates/ffi/src/notebook_p3.rs
+  s_58986b24abb259::t_0a954666ccb093 1-223
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_58986b24abb259::t_d67adc7efe0896 5845-5850,5900-5908
+shell/Sources/CompanionKit/PageModel.swift
+  s_58986b24abb259::t_2b530e81085554 1456,1676,7279-7286
+shell/Sources/CompanionKit/PreviewComposer.swift
+  s_58986b24abb259::t_a4f51011f7e9ec 298,384,440-451
+shell/Tests/CompanionKitTests/NotebookP3Harness.swift
+  s_58986b24abb259::t_dbf308ea15b474 1-331
+shell/Tests/CompanionKitTests/NotebookP3Tests.swift
+  s_58986b24abb259::t_658a40e46d408f 1-405
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "bf66fb3a7843c7f13c60c2d18b3dd7609efd4c6c",
+  "prompts": {},
+  "sessions": {
+    "s_58986b24abb259": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2c9-c629-72c1-a224-725d9b6a62fd",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

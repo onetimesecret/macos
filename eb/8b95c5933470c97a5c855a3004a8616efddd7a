@@ -1,0 +1,23 @@
+docs/spec/design/operational-notebook/baseline-inventory.md
+  s_71257e5723474c::t_b2dc531156bc47 519
+  s_71257e5723474c::t_83076cce0bd10d 174
+  s_71257e5723474c::t_bf5766b4d76805 169
+  s_71257e5723474c::t_761f1d7d9c421f 549
+  s_71257e5723474c::t_e8ca7c114e5f05 474
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "eb8b95c5933470c97a5c855a3004a8616efddd7a",
+  "prompts": {},
+  "sessions": {
+    "s_71257e5723474c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "87e64c04-450c-48ff-9270-97b116c23e66",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

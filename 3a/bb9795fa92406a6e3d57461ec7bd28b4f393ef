@@ -1,0 +1,19 @@
+tools/content-tagging/Tests/ContentTaggingTests/EvaluationTests.swift
+  s_8b3c05fd89ba58::t_b1f7869df83548 50-54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3abb9795fa92406a6e3d57461ec7bd28b4f393ef",
+  "prompts": {},
+  "sessions": {
+    "s_8b3c05fd89ba58": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2f2-978c-7e30-ae3b-7523a3db66eb",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

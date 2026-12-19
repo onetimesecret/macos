@@ -1,0 +1,21 @@
+scripts/tests/test_app_localizations.py
+  s_5569eaa8470d35::t_5abd8a31fbf959 26-31
+scripts/tests/test_terminal_pty.py
+  s_5569eaa8470d35::t_f69cb1f6ac0795 5,14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9cae04e8f16083ed8be6740f0170bbf6b0c9c4e9",
+  "prompts": {},
+  "sessions": {
+    "s_5569eaa8470d35": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2097b-97da-7093-bc8d-be2e9edc29df",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

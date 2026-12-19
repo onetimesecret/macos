@@ -1,0 +1,21 @@
+shell/Sources/CompanionKit/PageRefusalBanner.swift
+  s_a7df2914c66b7a::t_9113423ea3a7f0 49-53
+  s_a7df2914c66b7a::t_ee91a7f037e1fd 140-158
+  s_a7df2914c66b7a::t_afbc3183ccece4 47-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "981651251ddfc62b4dde0f52e50b8d7d7063e2fe",
+  "prompts": {},
+  "sessions": {
+    "s_a7df2914c66b7a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "03f3697a-64a0-4214-8afc-b9308f034a6a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

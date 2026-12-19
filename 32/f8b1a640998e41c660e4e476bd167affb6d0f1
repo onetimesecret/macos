@@ -1,0 +1,19 @@
+shell/Tests/CompanionKitTests/SealedNameFieldTests.swift
+  s_8c996e3f2a4eab::t_f9545383abb4ba 84-86
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "32f8b1a640998e41c660e4e476bd167affb6d0f1",
+  "prompts": {},
+  "sessions": {
+    "s_8c996e3f2a4eab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f55a-623c-7682-bf60-68bee6996237",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

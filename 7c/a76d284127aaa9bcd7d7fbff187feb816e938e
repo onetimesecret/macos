@@ -1,0 +1,19 @@
+shell/Tests/OnetimePadTests/ApplicationLifecycleTests.swift
+  s_6335ceae7bc0f6::t_193937be358e4f 1046
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7ca76d284127aaa9bcd7d7fbff187feb816e938e",
+  "prompts": {},
+  "sessions": {
+    "s_6335ceae7bc0f6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "071dca45-c2b1-4ab1-8278-75cbae6a4c7e",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

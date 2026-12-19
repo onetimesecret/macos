@@ -1,0 +1,30 @@
+shell/Tests/CompanionKitTests/CommandPaletteTests.swift
+  s_de5b1a0f619231::t_c015bf843b9849 38
+  s_de5b1a0f619231::t_e87ae32f2f6aa7 30,32
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_de5b1a0f619231::t_8518fac8938fde 190,225-228,230,234-235,243-245
+  s_de5b1a0f619231::t_44122da9a2ca79 207-210
+  s_de5b1a0f619231::t_dc01cd1d64a895 189,191-206,211-224,229,236-242
+  s_de5b1a0f619231::t_a494ca4b6825e8 231-233
+shell/Sources/CompanionKit/CommandPalette.swift
+  s_de5b1a0f619231::t_122ebfbeefc1b2 51,53,92
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  s_de5b1a0f619231::t_10332d478d1254 722-723
+  s_de5b1a0f619231::t_6bee8c1c94fd94 521
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8686af4e7a776e6418708e87840f0ab1745eccc4",
+  "prompts": {},
+  "sessions": {
+    "s_de5b1a0f619231": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e873-5062-78d3-b870-03ccf4cc86ae",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

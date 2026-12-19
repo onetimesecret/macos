@@ -1,0 +1,36 @@
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_98f3004dbb9307 99-100
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_98f3004dbb9307 98-99
+shell/Sources/CompanionKit/OnetimePadAccessibilityID.swift
+  s_7b6dbbd101c9eb::t_98f3004dbb9307 61-66
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_98f3004dbb9307 99-100
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_7b6dbbd101c9eb::t_98f3004dbb9307 1744-1792
+  s_7b6dbbd101c9eb::t_763e9e6c313bbe 1662-1743
+shell/Sources/CompanionKit/ProjectExplorer.swift
+  s_7b6dbbd101c9eb::t_98f3004dbb9307 452-457
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_7b6dbbd101c9eb::t_98f3004dbb9307 225-230,511-516,744,756-769,790-791,848-849,1104,1155-1167,1271
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_98f3004dbb9307 99-100
+docs/spec/feature/primary-editor/README.md
+  s_7b6dbbd101c9eb::t_98f3004dbb9307 119-122
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fa6c5e441e7148fe799b4f3e0b781b1b57cb5570",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

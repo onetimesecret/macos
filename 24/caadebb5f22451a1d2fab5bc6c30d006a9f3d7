@@ -1,0 +1,25 @@
+shell/Tests/CompanionKitTests/ProjectSwitcherTests.swift
+  s_1f593ecfeefdf5::t_6597fcd150864f 30-57
+shell/Sources/CompanionKit/ProjectSwitcherView.swift
+  s_1f593ecfeefdf5::t_011abb9416eb7a 137,158-159,161-162,177-180,182
+docs/plans/notebook-ux.md
+  s_1f593ecfeefdf5::t_0d75b23bf9c6b5 15-16
+  s_1f593ecfeefdf5::t_fc1197c23a3c47 21,116-117,1078-1092
+  s_1f593ecfeefdf5::t_464e9d909c93b0 1073-1077
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "24caadebb5f22451a1d2fab5bc6c30d006a9f3d7",
+  "prompts": {},
+  "sessions": {
+    "s_1f593ecfeefdf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bdb-d4a9-7f81-aeef-3a59f8518247",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

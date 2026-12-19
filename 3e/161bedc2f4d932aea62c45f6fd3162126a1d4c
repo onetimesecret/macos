@@ -1,0 +1,39 @@
+docs/mockups/editor-window-drawers-tabs-r3-compact.svg
+  s_13c9eb8ef432ca::t_afa5fad15e428a 1-101
+docs/mockups/editor-window-drawers-tabs-r3-search.svg
+  s_13c9eb8ef432ca::t_dfb00326531bc8 1,4-186,207-208,210
+  s_13c9eb8ef432ca::t_26d8d271351cbd 2-3,187-206,209
+docs/mockups/editor-window-drawers-tabs-r2-compact.svg
+  s_13c9eb8ef432ca::t_b250d890c4b2f1 1-70
+docs/mockups/editor-window-drawers-tabs-notes.md
+  s_13c9eb8ef432ca::t_b1c6fe994ad1f2 3-9,11
+  s_13c9eb8ef432ca::t_1906388ef2f2a5 10
+  s_13c9eb8ef432ca::t_1e65a317176ea1 1-2,12-36
+docs/mockups/editor-window-drawers-tabs.svg
+  s_13c9eb8ef432ca::t_d80c5c60d078da 1-179
+docs/mockups/editor-window-drawers-tabs-r2.svg
+  s_13c9eb8ef432ca::t_f1cbc706327fbe 1,4-42,44-48,50-60,62-66,69-85,89-91,94-129,131-181,183-185,187
+  s_13c9eb8ef432ca::t_47561ef840a15c 2-3,43,49,61,67-68,86-88,92-93,130,182,186
+docs/mockups/editor-window-drawers-tabs-r3.svg
+  s_13c9eb8ef432ca::t_8fbf9e1bbb0934 1,4-48,50-102,104,115-122,124-125,127-130,132-188,190
+  s_13c9eb8ef432ca::t_e0c0dd27bddccc 2-3,49,103,105-114,123,126,131,189
+docs/mockups/editor-window-drawers-tabs-r1.svg
+  s_13c9eb8ef432ca::t_334d534da76d59 1,4-8,10-52,54-61,63-80,82-100,102-104,106-127,129-150,157-163,165-166,168-170,172-180,182-184,186
+  s_13c9eb8ef432ca::t_6e9b4b8a028616 2-3,9,53,62,81,101,105,128,151-156,164,167,171,181,185
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3e161bedc2f4d932aea62c45f6fd3162126a1d4c",
+  "prompts": {},
+  "sessions": {
+    "s_13c9eb8ef432ca": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20c47-78d5-78e2-b3e6-627ec1d55874",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

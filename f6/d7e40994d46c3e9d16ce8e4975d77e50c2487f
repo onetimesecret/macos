@@ -1,0 +1,32 @@
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  s_7b6dbbd101c9eb::t_5e051f734c765f 147-152,459,800-802,875,1189-1191,1214-1217,1219-1223
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_5e051f734c765f 277-278
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_5e051f734c765f 277-278
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_7b6dbbd101c9eb::t_5e051f734c765f 1736-1737,1739-1740,1742-1743,1750-1753,1762-1765,1768,1771-1772
+  s_7b6dbbd101c9eb::t_38f7321e424da8 1720-1735,1738,1741,1744-1749,1754-1761,1766-1767,1769-1770,1773-1774
+docs/spec/design/command-palette/README.md
+  s_7b6dbbd101c9eb::t_38f7321e424da8 39-40
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_5e051f734c765f 277-278
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_5e051f734c765f 277-278
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f6d7e40994d46c3e9d16ce8e4975d77e50c2487f",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+shell/Tests/OnetimePadTests/TerminalAuditSessionTests.swift
+  s_7b6dbbd101c9eb::t_e51b3465be9f85 280-293
+  s_7b6dbbd101c9eb::t_1b84a8f80893c9 305-308
+crates/ffi/src/terminal_audit.rs
+  s_7b6dbbd101c9eb::t_e51b3465be9f85 209-213,501,1062-1064,1071
+shell/Sources/OnetimePad/TerminalAuditSessionControls.swift
+  s_7b6dbbd101c9eb::t_1b84a8f80893c9 45-46
+crates/ffi/include/companion_ffi.h
+  s_7b6dbbd101c9eb::t_e51b3465be9f85 67
+shell/Sources/CompanionKit/TerminalAuditStorage.swift
+  s_7b6dbbd101c9eb::t_e51b3465be9f85 92-99,104-105
+shell/Sources/OnetimePad/TerminalAuditView.swift
+  s_7b6dbbd101c9eb::t_e51b3465be9f85 198,201-206,550-551,560,564-566,579-580,582-585
+  s_7b6dbbd101c9eb::t_a55191e9beac04 561,567
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ea97747729cb757e7a4325c1de3177bc81b2816f",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

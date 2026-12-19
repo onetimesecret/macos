@@ -1,0 +1,23 @@
+shell/Sources/CompanionKit/LineNumberRuler.swift
+  s_1e0013c6395cf4::t_76d10b64a2c418 182-194
+shell/Tests/CompanionKitTests/LineNumberRulerTests.swift
+  s_1e0013c6395cf4::t_5e09197aac0654 50-52
+  s_1e0013c6395cf4::t_dda8b68b7cdaf2 13-15
+  s_1e0013c6395cf4::t_3e06b118e71410 145-165
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3c271a8ebb45b3fca449bc6aff82004bd290b099",
+  "prompts": {},
+  "sessions": {
+    "s_1e0013c6395cf4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "777903ae-cbec-4540-b7ed-9d0acd6a8989",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

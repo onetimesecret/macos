@@ -1,0 +1,21 @@
+docs/mockups/operational-notebook/README.md
+  s_806e64271705a9::t_8863fc5127d728 73-77
+docs/adr/0071-a-gutter-numbers-lines-and-edit-stamps-show-at-the-line-end.md
+  s_806e64271705a9::t_e7c3edd7564a5e 37-39,47-49,54,59-61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "393d3886b7fb0724f19c1428697cd1e4d12d7ce8",
+  "prompts": {},
+  "sessions": {
+    "s_806e64271705a9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8184f8f8-0688-4554-ad17-489816914099",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

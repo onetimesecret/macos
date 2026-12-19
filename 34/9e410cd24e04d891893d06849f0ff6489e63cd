@@ -1,0 +1,20 @@
+docs/plans/notebook-ux.md
+  h_c08d886a405493 10
+docs/spec/design/operational-notebook/sidebar-information-architecture.md
+  h_c08d886a405493 70-74
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  h_c08d886a405493 1754,1852,1883-1895,1984
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  h_c08d886a405493 691-767
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "349e410cd24e04d891893d06849f0ff6489e63cd",
+  "prompts": {},
+  "humans": {
+    "h_c08d886a405493": {
+      "author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+CHANGELOG.md
+  s_8f1fb808c57ac4::t_0d516c59411665 10-26
+shell/Sources/CompanionKit/Editor/InkTextView.swift
+  s_9a153467a99cc3::t_3654b3c7e92902 9
+shell/Sources/CompanionKit/ProjectSwitcherView.swift
+  s_8f1fb808c57ac4::t_040380b03c235d 4,6-7,23,39,54-58,60,65
+shell/Sources/OnetimePad/PrimaryEditorWindowController.swift
+  s_7b6dbbd101c9eb::t_7289bea3a0d8f8 336-337,748,864-867,876-877
+shell/Tests/CompanionKitTests/EditorCalculationTests.swift
+  s_6335ceae7bc0f6::t_2051f79987abf0 53-56,59,63-207,267-288
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_7b6dbbd101c9eb::t_c4a4f72df8279d 607,879
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "84e574277291afd9f11557b8be7fd9ade39ec84e",
+  "prompts": {},
+  "sessions": {
+    "s_6335ceae7bc0f6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "071dca45-c2b1-4ab1-8278-75cbae6a4c7e",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_8f1fb808c57ac4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27ae5-bc58-7022-a1c6-77d2bb7023f5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_9a153467a99cc3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5c0c4867-ae39-41bb-a961-d2fb1f7c2a4a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

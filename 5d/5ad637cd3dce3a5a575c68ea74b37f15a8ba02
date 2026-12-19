@@ -1,0 +1,66 @@
+shell/Tests/CompanionKitTests/PreviewProviderTests.swift
+  s_decda1644bede6::t_47da682fd219b6 306-335
+shell/Sources/CompanionKit/Preview/HTML/HTMLPreviewAssets.swift
+  s_decda1644bede6::t_47da682fd219b6 61
+  s_decda1644bede6::t_f794f5de8732d6 4,21-24,26,32,38-39,42-43,49,54-56,64
+shell/Sources/CompanionKit/FileCoordinator.swift
+  s_decda1644bede6::t_f794f5de8732d6 2,4,97,105,112,119-143
+  s_decda1644bede6::t_47da682fd219b6 144-145
+  s_c58acd54de17f9::t_771a3e880caf4a 146-147
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5d5ad637cd3dce3a5a575c68ea74b37f15a8ba02",
+  "prompts": {},
+  "sessions": {
+    "s_9a153467a99cc3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5c0c4867-ae39-41bb-a961-d2fb1f7c2a4a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_a9133cb90d7958": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2046c-ee2b-70c0-a531-d1e8ecc082e8",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_c58acd54de17f9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20467-7837-7481-9eb1-273669563f93",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_c7ed9de5848ec4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a202c2-4390-7e80-9363-f1200d0a78b5",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_d10e5e241ed51b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20468-025b-7b90-be37-99b91e4c3ad7",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_decda1644bede6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2017a-feff-7221-8de1-fb55a43ab746",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

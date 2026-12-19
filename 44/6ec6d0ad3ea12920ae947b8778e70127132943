@@ -1,0 +1,21 @@
+docs/spec/design/README.md
+  s_de5b1a0f619231::t_6680c6da3e8479 14-20
+docs/spec/design/command-palette/README.md
+  s_de5b1a0f619231::t_6680c6da3e8479 1-47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "446ec6d0ad3ea12920ae947b8778e70127132943",
+  "prompts": {},
+  "sessions": {
+    "s_de5b1a0f619231": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e873-5062-78d3-b870-03ccf4cc86ae",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

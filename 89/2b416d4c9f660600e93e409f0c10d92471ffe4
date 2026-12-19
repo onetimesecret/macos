@@ -1,0 +1,40 @@
+crates/ffi/src/lib.rs
+  s_b54eb3ddd9ba0a::t_4be2edf1445bd0 817
+crates/core/src/store.rs
+  s_b54eb3ddd9ba0a::t_289d874f55d464 614-615
+crates/wipe/src/read.rs
+  s_b54eb3ddd9ba0a::t_8fbff7ce349b39 1
+  s_b54eb3ddd9ba0a::t_936c8e1d649b71 9-10
+crates/ffi/src/edit_wire.rs
+  s_b54eb3ddd9ba0a::t_d5a362e2b7332e 123
+crates/pasteboard/src/macos.rs
+  s_b54eb3ddd9ba0a::t_c96f1e9cf9e315 298
+crates/sync/tests/wipe.rs
+  s_b54eb3ddd9ba0a::t_c4c66777e213f8 56-57
+  s_b54eb3ddd9ba0a::t_9a1a67ed8a456f 1-2
+crates/wipe/src/lossy.rs
+  s_b54eb3ddd9ba0a::t_804fef2f7eb8d7 12,17-18
+crates/wipe/src/json.rs
+  s_b54eb3ddd9ba0a::t_1b70a744c80d0c 5-6
+  s_b54eb3ddd9ba0a::t_03800615d7b5ce 18
+crates/pasteboard/tests/wipe.rs
+  s_b54eb3ddd9ba0a::t_ae4d065f69274c 1-2
+crates/wipe/src/lib.rs
+  s_b54eb3ddd9ba0a::t_1a2884a3d1899e 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "892b416d4c9f660600e93e409f0c10d92471ffe4",
+  "prompts": {},
+  "sessions": {
+    "s_b54eb3ddd9ba0a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "332597e3-e213-4539-bd14-7bebc6c4c507",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

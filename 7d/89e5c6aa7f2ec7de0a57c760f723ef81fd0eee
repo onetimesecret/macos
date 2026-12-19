@@ -1,0 +1,21 @@
+shell/Sources/OnetimePad/PrimaryEditorWindowController.swift
+  s_25e2b75972ecc2::t_99da9bb63f631b 592-593,595,597
+shell/Sources/OnetimePad/Views/BackdropRootView.swift
+  s_25e2b75972ecc2::t_b99c74468e3a8e 657,659
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7d89e5c6aa7f2ec7de0a57c760f723ef81fd0eee",
+  "prompts": {},
+  "sessions": {
+    "s_25e2b75972ecc2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "28586af9-49c1-4e8b-832b-d5cddd0f2c99",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

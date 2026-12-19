@@ -1,0 +1,55 @@
+shell/Tests/CompanionKitTests/ScratchpadLongPageTests.swift
+  s_a6df396b424ce1::t_863d6ea78ee763 81-92,97-100,102-117,125-128,148-179,181-201
+  s_a6df396b424ce1::t_b9e838aaee90e4 1-80,93-96,101,180,202-203
+  s_a6df396b424ce1::t_ee1331a5a1735a 118-124,129-147
+shell/Sources/CompanionKit/ContinuousPadDocument.swift
+  s_a6df396b424ce1::t_16b17dd9c7eb5d 265
+  s_a6df396b424ce1::t_f872479be034b6 174,176,251,277-278,312-313
+  s_a6df396b424ce1::t_c66564269d21f3 1-65,67-173,175,177-250,252-264,266-276,279-311,314-355
+  s_a6df396b424ce1::t_8abc6b1dab6820 66
+shell/Sources/CompanionKit/TabDropTarget.swift
+  s_a6df396b424ce1::t_21e08d81a083d7 96-100,138-154,220-226
+  s_a6df396b424ce1::t_864b474c09f751 227
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_a6df396b424ce1::t_16b17dd9c7eb5d 1389-1393
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_a6df396b424ce1::t_16b17dd9c7eb5d 1391-1395
+shell/Sources/CompanionKit/ScratchpadSurface.swift
+  s_a6df396b424ce1::t_a5fd60dac04af7 22,26-104,106-141,143-219,221-252,254,257-258,260,265-266,268,270-279,288-296,312-313
+  s_a6df396b424ce1::t_5c6432ad6506fd 105,253,255-256,259,261-264,267,269
+  s_a6df396b424ce1::t_367795abb4696d 220
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_a6df396b424ce1::t_16b17dd9c7eb5d 1391-1395
+shell/Sources/CompanionKit/ContinuousDocumentProjection.swift
+  s_a6df396b424ce1::t_f872479be034b6 46-47
+  s_a6df396b424ce1::t_c66564269d21f3 1-45,48-188
+shell/Tests/CompanionKitTests/CompanionClientTests.swift
+  s_a6df396b424ce1::t_d31a4eaa13f7bf 3
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_a6df396b424ce1::t_16b17dd9c7eb5d 1391-1395
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_a6df396b424ce1::t_21e08d81a083d7 568,588,594,884-887,895-897,1062,1070-1078,1088-1091,1100,1245-1247,1262,1391-1397,1797-1798,1842-1846,2537-2538,2637-2639,2801,2815,2854,2858-2860,2862-2865,2867-2871,2885-2890,3183-3194,3204-3206,3216-3219,3227-3237,3253-3263,3284-3299,3353-3359,3397-3399,3415,3417-3426,3441,3458-3468,3593-3594,3730-3731,3855-3856,4631-4636,4638,6556,6596
+  s_a6df396b424ce1::t_16b17dd9c7eb5d 2861,2866
+  s_a6df396b424ce1::t_5afe5391a40798 4637
+shell/Sources/CompanionKit/PageModel.swift
+  s_a6df396b424ce1::t_21e08d81a083d7 30,1475,3666,3786,3792-3793,4053-4062,4069,4086,7553-7557,7589-7592,7607-7609,7741-7742,7752,7760,7768,7777,7837,7845,7849-7864
+  s_a6df396b424ce1::t_e38bdfd6293749 2024-2087,6903,7865
+  s_a6df396b424ce1::t_2fe92a02f6a4e7 6209,6224-6229,6387-6388
+  s_a6df396b424ce1::t_dc0892b669bf7f 7866
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "65be5bca4d86bef1d34d1df7a6af26cb0e4c785f",
+  "prompts": {},
+  "sessions": {
+    "s_a6df396b424ce1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "89e5abd5-0fca-4a3b-a590-57a0d3bab06e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

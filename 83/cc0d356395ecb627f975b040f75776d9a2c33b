@@ -1,0 +1,20 @@
+shell/Sources/CompanionKit/Preview/Markdown/PreviewComposer.swift
+  s_decda1644bede6::t_f74f02104989b5 339-340,364,390-396,412-424
+  s_decda1644bede6::t_933b48c0e11029 425
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "83cc0d356395ecb627f975b040f75776d9a2c33b",
+  "prompts": {},
+  "sessions": {
+    "s_decda1644bede6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2017a-feff-7221-8de1-fb55a43ab746",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

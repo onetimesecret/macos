@@ -1,0 +1,29 @@
+shell/Tests/CompanionKitTests/ScratchpadLongPageTests.swift
+  s_9c08511da44f38::t_c371eb9456a758 500-501
+  s_9c08511da44f38::t_e3d3d2e7197d7b 502,511-516
+  s_9c08511da44f38::t_ba54881e659dff 484,493-496,498,506,509,574-603
+  s_9c08511da44f38::t_5b0d3f4daa4fa1 459-483,485-492,499,503-505,507-508,510,517-540
+  s_9c08511da44f38::t_62e41f969b3d19 497
+  s_9c08511da44f38::t_fb1d0bc20be02c 604
+shell/Sources/CompanionKit/ScratchpadSurface.swift
+  s_9c08511da44f38::t_e3d3d2e7197d7b 248
+  s_9c08511da44f38::t_62e41f969b3d19 243-244
+docs/adr/0079-the-scratchpad-is-one-editable-page-over-its-unexpired-sections.md
+  s_9c08511da44f38::t_8bd541cb611fd1 62-63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "641da8401e718e55a64a5c622855e83e25a8158e",
+  "prompts": {},
+  "sessions": {
+    "s_9c08511da44f38": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2346756c-579a-4c26-8b60-a195f76e69f1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

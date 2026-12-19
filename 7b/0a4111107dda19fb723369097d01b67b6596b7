@@ -1,0 +1,21 @@
+docs/spec/feature/dock-terminal/probe/IntegratedHost.swift
+  s_5569eaa8470d35::t_6a6957b5b28915 23-24,133-138,145-165,170
+shell/Sources/TerminalService/main.swift
+  s_5569eaa8470d35::t_6c0b2efbdcecdb 16-21,114-115,120,122,125,127-132,224,227,232-236
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7b0a4111107dda19fb723369097d01b67b6596b7",
+  "prompts": {},
+  "sessions": {
+    "s_5569eaa8470d35": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2097b-97da-7093-bc8d-be2e9edc29df",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

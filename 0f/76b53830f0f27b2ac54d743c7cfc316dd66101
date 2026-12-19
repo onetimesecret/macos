@@ -1,0 +1,32 @@
+docs/development/content-buffer-handling.md
+  s_b54eb3ddd9ba0a::t_c4301b5fbc28b1 434-445
+  s_b54eb3ddd9ba0a::t_690aa5aa7bd957 166
+  s_b54eb3ddd9ba0a::t_6e730adb28f4fd 366
+  s_b54eb3ddd9ba0a::t_487402de7faffe 514-517
+  s_b54eb3ddd9ba0a::t_535b7c8d863e53 483-486
+  s_b54eb3ddd9ba0a::t_2b144d361fea75 369
+  s_b54eb3ddd9ba0a::t_e9632506d12df5 153
+  s_b54eb3ddd9ba0a::t_ad6df436e41825 371
+  s_b54eb3ddd9ba0a::t_d3617b655fb76c 333,339-347
+  s_b54eb3ddd9ba0a::t_e28ff2767691ef 348
+docs/law/0004-secret-plaintext-never-reallocates.md
+  s_b54eb3ddd9ba0a::t_1aa72f66f3e712 111
+CHANGELOG.md
+  s_b54eb3ddd9ba0a::t_ae66be5722a49c 798-802
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0f76b53830f0f27b2ac54d743c7cfc316dd66101",
+  "prompts": {},
+  "sessions": {
+    "s_b54eb3ddd9ba0a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "332597e3-e213-4539-bd14-7bebc6c4c507",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

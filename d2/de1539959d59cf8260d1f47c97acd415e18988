@@ -1,0 +1,21 @@
+docs/adr/0080-network-activity-is-recorded-inside-the-one-transport.md
+  s_82f2bf06db9b1f::t_6b52fc6d4247d8 73-76,96-98,136,140-150,173-176
+docs/adr/0081-a-sandboxed-egress-service-is-the-only-process-with-network-client.md
+  s_82f2bf06db9b1f::t_8eefe0f1deb6e5 25-28,30-32,53-58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d2de1539959d59cf8260d1f47c97acd415e18988",
+  "prompts": {},
+  "sessions": {
+    "s_82f2bf06db9b1f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "039800a5-8a11-4308-bf53-f62a95b73f26",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+scripts/ci/github_macos.py
+  s_1f593ecfeefdf5::t_cf4bb05872c618 26,139-143,157,161
+.github/workflows/gitlab-macos-controller.yml
+  s_1f593ecfeefdf5::t_cf4bb05872c618 5-6
+scripts/tests/test_github_macos.py
+  s_1f593ecfeefdf5::t_cf4bb05872c618 178-201,318,324
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3462d515a1c350e71cb799e54872fd32951eefc8",
+  "prompts": {},
+  "sessions": {
+    "s_1f593ecfeefdf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bdb-d4a9-7f81-aeef-3a59f8518247",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

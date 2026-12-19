@@ -1,0 +1,25 @@
+shell/Sources/CompanionKit/MarkdownPreviewView.swift
+  s_3a6dcaf10a712a::t_25a8a975240bf3 1368
+shell/Tests/CompanionKitTests/PageMarkdownPreviewTests.swift
+  s_3a6dcaf10a712a::t_d3eec7ad32ad50 528-542
+shell/Sources/CompanionKit/WorkbookControls.swift
+  s_3a6dcaf10a712a::t_d3eec7ad32ad50 5,144,146-151,172-173
+scripts/tests/test_verify_vendored_comrak.py
+  s_3a6dcaf10a712a::t_90845b46823edd 53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2698db741c0ace163b3cfe0c165783b148924fa3",
+  "prompts": {},
+  "sessions": {
+    "s_3a6dcaf10a712a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f0a8-d589-7b43-bda7-987c1c970c70",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

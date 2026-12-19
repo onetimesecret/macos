@@ -1,0 +1,41 @@
+crates/ffi/include/companion_ffi.h
+  s_7b6dbbd101c9eb::t_0639df488ab6f7 816-817
+crates/ffi/src/lib.rs
+  s_6335ceae7bc0f6::t_0ecb41087083d0 1542-1609
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_7b6dbbd101c9eb::t_d613859e783458 1413-1421
+crates/core/src/workbook_reference.rs
+  s_1871b601995d65::t_aa869e44635718 26-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c9655088e8a7cd07368832154568d78f0477364b",
+  "prompts": {},
+  "sessions": {
+    "s_1871b601995d65": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a204b1-cb77-7e53-b5c0-1d93b4dbc3d7",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_6335ceae7bc0f6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "071dca45-c2b1-4ab1-8278-75cbae6a4c7e",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

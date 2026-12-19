@@ -1,0 +1,60 @@
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_82f2bf06db9b1f::t_2b56c21e2dcc6b 28
+  s_82f2bf06db9b1f::t_d617d365a8001b 42-45
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_82f2bf06db9b1f::t_2b56c21e2dcc6b 30
+  s_82f2bf06db9b1f::t_d617d365a8001b 44-47
+shell/Tests/CompanionKitTests/PreviewImageControlsTests.swift
+  s_82f2bf06db9b1f::t_2b56c21e2dcc6b 1015
+shell/Sources/CompanionKit/FormFactor.swift
+  s_82f2bf06db9b1f::t_5bea01baeff5b5 81-89
+shell/Tests/CompanionKitTests/NetworkActivityTests.swift
+  s_82f2bf06db9b1f::t_f76af13f7e7268 219,228-235
+  s_82f2bf06db9b1f::t_c275306768688a 308-312,314
+  s_82f2bf06db9b1f::t_8f20c1376dd7d5 2,304-307,313,315,317-362
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_82f2bf06db9b1f::t_d617d365a8001b 44-47
+  s_82f2bf06db9b1f::t_2b56c21e2dcc6b 30
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_82f2bf06db9b1f::t_5821bb03750046 2261
+  s_82f2bf06db9b1f::t_f76af13f7e7268 2268-2273
+  s_82f2bf06db9b1f::t_1f967a5c6b9ce9 2252-2260,2262-2267,2274-2311,2845-2852
+shell/Sources/CompanionKit/Preview/PreviewImageControls.swift
+  s_82f2bf06db9b1f::t_9520b78f3620e6 135
+shell/Sources/CompanionKit/Preview/PreviewImageLoader.swift
+  s_82f2bf06db9b1f::t_6f13b508e88c2d 2,73-90,104-107,113-115,118-122,124-125,132,134,180-182,184-186,190-195,198-199,205,207-209,212,216,220,223,225-229,231-233
+  s_82f2bf06db9b1f::t_2b56c21e2dcc6b 26
+shell/Sources/CompanionKit/PageModel.swift
+  s_82f2bf06db9b1f::t_96464c6f9d5b02 1634-1636,1910-1911,1923,2303-2309,2828-2829
+  s_82f2bf06db9b1f::t_fd670875078d45 2827
+  s_82f2bf06db9b1f::t_9520b78f3620e6 1928-1929
+  s_82f2bf06db9b1f::t_f76af13f7e7268 2027,6229-6235
+  s_82f2bf06db9b1f::t_eee7d5a6eae8ec 2830,6228,6236-6239
+shell/Tests/CompanionKitTests/PreviewImageNetworkTests.swift
+  s_82f2bf06db9b1f::t_928861b32024a3 2,19,26
+  s_82f2bf06db9b1f::t_d6254382db8b2f 8,15-17,20-24,30-33
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_82f2bf06db9b1f::t_2b56c21e2dcc6b 30
+  s_82f2bf06db9b1f::t_d617d365a8001b 44-47
+shell/Sources/CompanionKit/NetworkActivityStore.swift
+  s_82f2bf06db9b1f::t_f76af13f7e7268 52-53,116
+shell/Tests/CompanionKitTests/PreviewImageLoaderTests.swift
+  s_82f2bf06db9b1f::t_8f207a32da3ea6 2,8-9,21-28,82-90,94-105,108-121,124-134,137-142,214-215,217-220,222-226,231-232,235-244
+  s_82f2bf06db9b1f::t_1253d37defa031 216,221
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4370e97666cf763b4d0d17004d8b82d1f76ef588",
+  "prompts": {},
+  "sessions": {
+    "s_82f2bf06db9b1f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "039800a5-8a11-4308-bf53-f62a95b73f26",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

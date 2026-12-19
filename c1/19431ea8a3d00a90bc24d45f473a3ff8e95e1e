@@ -1,0 +1,19 @@
+shell/OnetimePad-Info.plist
+  s_1a8b696d9cf60d::t_e9b076183c1f2d 115
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c119431ea8a3d00a90bc24d45f473a3ff8e95e1e",
+  "prompts": {},
+  "sessions": {
+    "s_1a8b696d9cf60d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23793-fa0a-70c3-98c6-13437b30cd47",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+docs/plans/notebook-ux.md
+  h_c08d886a405493 10,14-15
+docs/spec/feature/document-window/README.md
+  h_c08d886a405493 36,84
+shell/Sources/CompanionKit/OnetimePadAccessibilityID.swift
+  h_c08d886a405493 43
+shell/Sources/CompanionKit/PageModel.swift
+  h_c08d886a405493 4103
+shell/Sources/CompanionKit/ProjectExplorer.swift
+  h_c08d886a405493 128,140,169-172,181,228,238,361-365,397-405,408-409,415,428,509,516,528,572,583,589-590,602-604,627,707-708,789
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  h_c08d886a405493 232,474-475,489-491,502,524,607,626,681,971,1181,1220-1222,1328-1333,1392-1393,1395,1610,1642,1654-1655,1662-1663,1674-1679,1687,1691,1696,1699-1701,1721,1760,1845-1850,1855-1869,1962-1963,2017-2027,2029-2030
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  h_c08d886a405493 109
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  h_c08d886a405493 110
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  h_c08d886a405493 110
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  h_c08d886a405493 110
+shell/Sources/CompanionKit/ScratchpadSidebarRows.swift
+  h_c08d886a405493 12-13,31-34,37-39,42-44,46-48,57,61-62
+shell/Tests/CompanionKitTests/ProjectExplorerAccessibilityTests.swift
+  h_c08d886a405493 54
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  h_c08d886a405493 198-279,1158,2394,2398,2748-2751,2753-2754,2965-3094,3288
+shell/Tests/CompanionKitTests/ScratchpadSidebarRowsTests.swift
+  h_c08d886a405493 9-10,116-118,121-122,128-130,132
+shell/Tests/LayoutHarnessTests/RowLayoutTests.swift
+  h_c08d886a405493 132-179
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "cbb5a878ef297b70af50f9ddb7027c9d658a4c6f",
+  "prompts": {},
+  "humans": {
+    "h_c08d886a405493": {
+      "author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+shell/Sources/CompanionKit/PageModel.swift
+  s_e8f73dbcc3da53::t_0c3776d60163de 1328,1333-1334,1338,1340-1341,1343-1346
+  s_e8f73dbcc3da53::t_242c87a14285c5 3684,3690,3706-3708,3713
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_e8f73dbcc3da53::t_0c3776d60163de 1226-1228
+  s_e8f73dbcc3da53::t_1313fe1c01fc36 1205-1206,1209,1211-1212,3404-3411,3413-3414
+crates/core/src/files.rs
+  s_e8f73dbcc3da53::t_daff83848d12d6 806-834
+crates/ffi/include/companion_ffi.h
+  s_e8f73dbcc3da53::t_a593ab3f147219 808-822
+crates/ffi/src/lib.rs
+  s_e8f73dbcc3da53::t_e0b37060423c4f 1617-1619,1674-1683,1691-1717,6065-6068,6070-6094,6108-6109,6111
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_e8f73dbcc3da53::t_5a3a279572d4ec 1480-1485,1488,1490
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_e8f73dbcc3da53::t_f6f06faf5b8938 374-401
+shell/Sources/CompanionKit/WorkbookReferenceControls.swift
+  s_e8f73dbcc3da53::t_a4c21b2e8e6986 11,18,354-356,453-462
+shell/Tests/CompanionKitTests/NotebookP3Tests.swift
+  s_e8f73dbcc3da53::t_0027bbe7fe9c1f 122
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "819817b4e822567da50ccf6542c920ae47e2ae68",
+  "prompts": {},
+  "sessions": {
+    "s_e8f73dbcc3da53": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f606-7701-73b1-9ba5-38c61c166384",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

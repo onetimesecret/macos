@@ -1,0 +1,19 @@
+scripts/codex-file-handler.py
+  s_1fe88a5b2307df::t_609c50e41e99c8 30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "bf0ec87eca32b6dba3fc93c0203759257ca4018d",
+  "prompts": {},
+  "sessions": {
+    "s_1fe88a5b2307df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27aea-7e9b-7c80-b334-6f70977a2451",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

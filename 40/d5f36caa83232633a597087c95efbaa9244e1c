@@ -1,0 +1,63 @@
+docs/plans/notebook-ux.md
+  s_7b6dbbd101c9eb::t_0cd8fd06606050 9,13-18
+docs/spec/feature/document-window/README.md
+  s_7b6dbbd101c9eb::t_7eac5a6e0dcef8 63-67
+docs/spec/feature/primary-editor/README.md
+  s_7b6dbbd101c9eb::t_334088f7fb66bd 104-113
+shell/Sources/CompanionKit/CommandPalette.swift
+  s_7b6dbbd101c9eb::t_500a8afacadfe3 55,127
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_7b6dbbd101c9eb::t_52cf8da7ebcdbd 139
+shell/Sources/CompanionKit/EditorDocumentTabsView.swift
+  s_7b6dbbd101c9eb::t_9b139fb7969d48 58,153,180
+shell/Sources/CompanionKit/FileSurface.swift
+  s_7b6dbbd101c9eb::t_3fdbe8cf1c1e5e 299
+shell/Sources/CompanionKit/Keymap/CommandID.swift
+  s_7b6dbbd101c9eb::t_f3fe2d473832fe 59
+shell/Sources/CompanionKit/Keymap/KeymapRegistry.swift
+  s_7b6dbbd101c9eb::t_5e400c943008c1 56-57
+shell/Sources/CompanionKit/PageModel.swift
+  s_7b6dbbd101c9eb::t_e037a82adbb8fb 589-606
+shell/Sources/CompanionKit/ProjectExplorer.swift
+  s_7b6dbbd101c9eb::t_51588f92b7ae67 651,656
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_7b6dbbd101c9eb::t_0b6ca1a5eac9e5 364-396,399-405,443,569,582,1169-1172,1380-1381,1389-1390,1593-1594,1596-1598
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_ad873dbfd4dd5c 93-95,153
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_a4d2852a9ade16 94-96,154
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_c51a3090098c25 94-96,154
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_8acb9df8fac366 94-96,154
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  s_7b6dbbd101c9eb::t_6cdeb07476a851 1551-1553
+shell/Sources/OnetimePad/MainMenuController.swift
+  s_7b6dbbd101c9eb::t_9a84a9c72f34f7 118-121
+shell/Tests/CompanionKitTests/CommandPaletteTests.swift
+  s_7b6dbbd101c9eb::t_23395038ae5664 34
+shell/Tests/CompanionKitTests/KeymapDispatchTests.swift
+  s_7b6dbbd101c9eb::t_8ec5a90d65ca30 44-47
+shell/Tests/CompanionKitTests/ProjectExplorerActionTests.swift
+  s_7b6dbbd101c9eb::t_f40af254e5564b 318-357
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_7b6dbbd101c9eb::t_196913103592c7 1391-1502
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_7b6dbbd101c9eb::t_6b7496b99f42fd 67-68,85-86,272-304
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "40d5f36caa83232633a597087c95efbaa9244e1c",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

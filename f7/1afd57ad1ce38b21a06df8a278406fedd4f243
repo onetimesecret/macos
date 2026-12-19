@@ -1,0 +1,35 @@
+docs/spec/feature/primary-editor/README.md
+  s_7b6dbbd101c9eb::t_113733a5926956 210-216
+shell/Sources/CompanionKit/Preview/DocumentPreviewView.swift
+  s_7b6dbbd101c9eb::t_90f1743ea8e42c 44,62-65,115-119,126,836-857,859-868,910,942-944
+shell/Sources/CompanionKit/Preview/PreviewTableColumnReadout.swift
+  s_7b6dbbd101c9eb::t_ae2022391f028e 1-83
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_4d38e1b16031e0 484-485
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_edf024c7d8378a 482-483
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_8c563dc2050bb1 482-483
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_09e7505a9578ff 482-483
+shell/Tests/CompanionKitTests/MarkdownPreviewRenderingTests.swift
+  s_7b6dbbd101c9eb::t_435a568d93962d 779-802
+shell/Tests/CompanionKitTests/PagePreviewSurfaceTests.swift
+  s_7b6dbbd101c9eb::t_6795bc5de63064 235-313
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f71afd57ad1ce38b21a06df8a278406fedd4f243",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

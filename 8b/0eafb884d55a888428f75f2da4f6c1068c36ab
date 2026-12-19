@@ -1,0 +1,33 @@
+docs/spec/feature/operational-terminal-audit/README.md
+  s_7b6dbbd101c9eb::t_d0162c90f2bf74 13-20
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_59587703ffb255 1664-1665
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_bdb2b1f1b2aa43 1666-1667
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_c5b90e0d86bce5 1666-1667
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_f98e97ab2062bc 1666-1667
+shell/Sources/CompanionKit/TerminalAuditStorage.swift
+  s_7b6dbbd101c9eb::t_f75f4fa1c45d2b 77-90
+shell/Sources/OnetimePad/TerminalAuditView.swift
+  s_7b6dbbd101c9eb::t_016f17cf5496d5 134,152-171,200-215,311-320,531-534
+shell/Tests/OnetimePadTests/TerminalAuditSessionTests.swift
+  s_7b6dbbd101c9eb::t_8768eeac7adbda 240-280
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8b0eafb884d55a888428f75f2da4f6c1068c36ab",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

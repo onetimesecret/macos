@@ -1,0 +1,140 @@
+docs/adr/0072-a-notebook-link-borrows-a-locally-owned-credential.md
+  s_8c996e3f2a4eab::t_e94929422d1317 21
+shell/Tests/CompanionKitTests/SealedMoveHandleTests.swift
+  s_8c996e3f2a4eab::t_e94929422d1317 30,145,151-154,175,177,180,184-188,192,200-202,216,402-403,419,422,424,435-436,439,463-464,477-478,480,582,599,622
+shell/Tests/CompanionKitTests/SealedUXIntegrationTests.swift
+  s_8c996e3f2a4eab::t_e94929422d1317 104,143
+crates/ffi/src/workbook_links.rs
+  s_8c996e3f2a4eab::t_e94929422d1317 1-164
+shell/Tests/CompanionKitTests/SealedDragTests.swift
+  s_8c996e3f2a4eab::t_e94929422d1317 37
+shell/Tests/CompanionKitTests/SealedNoteTests.swift
+  s_8c996e3f2a4eab::t_e94929422d1317 281,293-296
+shell/Sources/CompanionKit/Preview/DocumentPreviewProvider.swift
+  s_8c996e3f2a4eab::t_79aca236e48fe4 39,41,46-53
+  s_8c996e3f2a4eab::t_d83c02624b85cf 54-55
+shell/Sources/CompanionKit/Preview/Markdown/MarkdownPreviewRenderer.swift
+  s_8c996e3f2a4eab::t_79aca236e48fe4 9-10,13-14,21,24
+  s_8c996e3f2a4eab::t_e94929422d1317 106-107,140,158,171,185-189,207,211-247,655,657-662,664-666,718-720
+crates/ffi/src/lib.rs
+  s_8c996e3f2a4eab::t_e94929422d1317 13,5347,9916,9958,10000
+shell/Sources/CompanionKit/PageModel.swift
+  s_8c996e3f2a4eab::t_e94929422d1317 1315,3982,6422,6429,6436,6443,6867,6870,6900-6901
+docs/qa/notebook-shared-reference-cases.md
+  s_8c996e3f2a4eab::t_e94929422d1317 19,25
+shell/Sources/CompanionKit/SealedBlockLayout.swift
+  s_8c996e3f2a4eab::t_e94929422d1317 35,37-43,45,48-50
+shell/Tests/CompanionKitTests/TabDropTests.swift
+  s_8c996e3f2a4eab::t_e94929422d1317 22
+shell/Sources/CompanionKit/Preview/Markdown/MarkdownParser.swift
+  s_8c996e3f2a4eab::t_e94929422d1317 111-113
+  s_8c996e3f2a4eab::t_79aca236e48fe4 110
+crates/markdown/src/tests/html.rs
+  s_8c996e3f2a4eab::t_e94929422d1317 224-226
+crates/core/src/fragment.rs
+  s_8c996e3f2a4eab::t_e94929422d1317 111,115,267,271,293-294,325,330-331,333-335,337,342,503,532,538-539,568,716
+shell/Sources/CompanionKit/Preview/PagePreviewView.swift
+  s_8c996e3f2a4eab::t_e94929422d1317 273,286,290-291,296
+docs/spec/feature/sealed-content/sealed-content.md
+  s_8c996e3f2a4eab::t_e94929422d1317 48,71,78,135
+docs/qa/verification-procedures/sealed-fragment.md
+  s_8c996e3f2a4eab::t_e94929422d1317 49,60,181,221,252,257,285,296,387,415,487
+shell/Tests/CompanionKitTests/MarkdownParserTests.swift
+  s_8c996e3f2a4eab::t_e94929422d1317 357
+shell/Sources/CompanionKit/Preview/Markdown/PreviewComposer.swift
+  s_8c996e3f2a4eab::t_e94929422d1317 23,31,160,169-170,180-181,235,291,295,499
+crates/ffi/include/companion_ffi.h
+  s_8c996e3f2a4eab::t_e94929422d1317 254-256,937,985-989
+crates/ffi/src/notebook_p3.rs
+  s_8c996e3f2a4eab::t_e94929422d1317 8,13,44,63-65,67-68,81-83,127
+shell/Sources/CompanionKit/WorkbookReferenceControls.swift
+  s_8c996e3f2a4eab::t_e94929422d1317 1-22,24-39,41-432
+  s_8c996e3f2a4eab::t_79aca236e48fe4 23,40
+shell/Tests/CompanionKitTests/SealedDecryptedDragTests.swift
+  s_8c996e3f2a4eab::t_e94929422d1317 158-160,211,217,230,233,235,577
+shell/Sources/CompanionKit/Preview/PlainPreviewRenderer.swift
+  s_8c996e3f2a4eab::t_79aca236e48fe4 7,18
+shell/Tests/CompanionKitTests/PreviewProviderTests.swift
+  s_8c996e3f2a4eab::t_79aca236e48fe4 329,341
+shell/Tests/CompanionKitTests/SealedFragmentSeamTests.swift
+  s_8c996e3f2a4eab::t_e94929422d1317 34
+shell/Tests/CompanionKitTests/NotebookP3Harness.swift
+  s_8c996e3f2a4eab::t_e94929422d1317 49,81,90-91,111-117,124-127,144,193-205,251,275-287,293-303,333
+shell/Tests/CompanionKitTests/NotebookP3Tests.swift
+  s_8c996e3f2a4eab::t_e94929422d1317 335-383,385-567,569,571-578,580-587,643-645,648-651,653-656,664-667,669,678,682,689-691,698-713,715-728
+  s_8c996e3f2a4eab::t_79aca236e48fe4 384,568,570,579,652,714
+shell/Tests/CompanionKitTests/PageMarkdownPreviewTests.swift
+  s_8c996e3f2a4eab::t_e94929422d1317 338-339,346-348,422,990,1011,1124
+docs/qa/notebook-p3-prototype.md
+  s_8c996e3f2a4eab::t_e94929422d1317 8,31-33,65-90,96,108-110,112-114
+shell/Tests/CompanionKitTests/FileDocumentTests.swift
+  s_8c996e3f2a4eab::t_e94929422d1317 603
+shell/Tests/CompanionKitTests/SealedCapsuleTests.swift
+  s_8c996e3f2a4eab::t_e94929422d1317 223
+shell/Tests/CompanionKitTests/SealedNameFieldTests.swift
+  s_8c996e3f2a4eab::t_e94929422d1317 80
+shell/Sources/CompanionKit/Preview/WorkbookControls.swift
+  s_8c996e3f2a4eab::t_e94929422d1317 51-53,56-57,62-64,71,76,84-85,102-108,115-120,122-123,136-142,163-173
+docs/mockups/sealed-content/human-feedback-2026-11-19.md
+  s_8c996e3f2a4eab::t_e94929422d1317 1-26
+shell/Sources/CompanionKit/Preview/DocumentPreviewView.swift
+  s_8c996e3f2a4eab::t_79aca236e48fe4 6,12,15-22,28,109,118,134-151,155-206,214-218,229-238,244,247-254,269-273,300,302-306,408-411,417,420-433,453,474,508-532,534-535,548,560,567,596-604,618,625,639-657,676,678,706-728,731,766,777,783,790-791,806-808
+  s_8c996e3f2a4eab::t_6a2aec6a48c901 809
+crates/markdown/src/walker.rs
+  s_8c996e3f2a4eab::t_e94929422d1317 498,508-516
+docs/spec/feature/file-editing/README.md
+  s_8c996e3f2a4eab::t_e94929422d1317 227
+crates/core/src/workbook_reference.rs
+  s_8c996e3f2a4eab::t_e94929422d1317 1-27
+crates/markdown/src/document.rs
+  s_8c996e3f2a4eab::t_e94929422d1317 189-191
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_8c996e3f2a4eab::t_e94929422d1317 23,356-368
+shell/Sources/CompanionKit/WorkbookReference.swift
+  s_8c996e3f2a4eab::t_e94929422d1317 1-20,22-54,56-202,204-214
+  s_8c996e3f2a4eab::t_79aca236e48fe4 21,55,203
+docs/adr/0073-copying-a-notebook-link-transfers-its-reference.md
+  s_8c996e3f2a4eab::t_e94929422d1317 25
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_8c996e3f2a4eab::t_e94929422d1317 2947,2949,2962,2967-2968,2970-2978,3025,3031,3380,3385,3403,4734,4841-4853,5061,5063-5067,5076-5077,5094-5112,5137,5150,5153-5156,5177,5186-5187,5205-5211,5213-5214,5246-5250,5315,5325-5343,5370-5371,6867-6870,7212,7217,7289,7312,7335-7337,7360-7361,7386-7390,7392-7393,7412,7418,7423,7429,7431,7452-7459,7462-7469,7473-7475,7490,7501-7502,7507,7614,7621,7625,7627-7629,7631-7636,7645,7665,7667-7668,7685-7692,7704
+shell/Tests/CompanionKitTests/SealedFragmentEditorTests.swift
+  s_8c996e3f2a4eab::t_e94929422d1317 47,901,912,1163,1174,1186,1485
+docs/adr/0068-a-notebook-is-a-markdown-file-that-links-to-sealed-values.md
+  s_8c996e3f2a4eab::t_e94929422d1317 84-87,123,151-152
+crates/markdown/src/tests/mod.rs
+  s_8c996e3f2a4eab::t_e94929422d1317 109,183-185
+shell/Tests/CompanionKitTests/PageSearchTests.swift
+  s_8c996e3f2a4eab::t_e94929422d1317 121,123
+crates/core/src/lib.rs
+  s_8c996e3f2a4eab::t_e94929422d1317 30
+docs/development/sealed-objects-core-interface.md
+  s_8c996e3f2a4eab::t_e94929422d1317 282
+docs/mockups/sealed-content/2026-11-19-sealed-content-designs.html
+  s_8c996e3f2a4eab::t_e94929422d1317 1-3488
+crates/core/src/transfer.rs
+  s_8c996e3f2a4eab::t_e94929422d1317 13,60,62,64,66,810,879,892,897-902,1703,1717,1903,1999,2326,2432,2456,2483,2626-2632,2638-2644,2648,2707,2767,3272,3358
+crates/markdown/src/lib.rs
+  s_8c996e3f2a4eab::t_e94929422d1317 146-156,158,160-165,168-198
+shell/Tests/CompanionKitTests/SealedBlockTests.swift
+  s_8c996e3f2a4eab::t_e94929422d1317 43,50-53,62-64,71,100,102-106,111,113,210,217-220,300,306,322,333,354,361
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_8c996e3f2a4eab::t_e94929422d1317 534
+shell/Sources/CompanionKit/Preview/PreviewImageControls.swift
+  s_8c996e3f2a4eab::t_e94929422d1317 103
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2134295026892aca200d23044c6df725272a9348",
+  "prompts": {},
+  "sessions": {
+    "s_8c996e3f2a4eab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f55a-623c-7682-bf60-68bee6996237",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

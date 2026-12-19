@@ -1,0 +1,27 @@
+shell/Sources/TerminalService/main.swift
+  s_5569eaa8470d35::t_893eb78db0c519 204,218,221
+shell/Sources/TerminalPTY/TerminalPTY.c
+  s_5569eaa8470d35::t_9ef053cd2203c0 163,166-176,181
+shell/Tests/TerminalPTYTests/TerminalPTYProbe.c
+  s_5569eaa8470d35::t_893eb78db0c519 237,241,244-245,251-253
+  s_5569eaa8470d35::t_22892ead3fc666 5,10,54,57,69-82,86-88,240,242-243,254
+  s_5569eaa8470d35::t_667bc4f9aebc4c 231-235
+  s_5569eaa8470d35::t_80bb081447a044 83-85
+  s_5569eaa8470d35::t_f0ce389c4573b7 89-90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4e081c0d166d4705502bf34696d0dc616c58a045",
+  "prompts": {},
+  "sessions": {
+    "s_5569eaa8470d35": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2097b-97da-7093-bc8d-be2e9edc29df",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

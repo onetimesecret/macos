@@ -1,0 +1,27 @@
+crates/ffi/src/lib.rs
+  s_82f2bf06db9b1f::t_30733e727381af 13,218
+crates/ffi/include/companion_ffi.h
+  s_82f2bf06db9b1f::t_81e82d94104477 1342-1343
+  s_82f2bf06db9b1f::t_61aad581796e83 1264-1341,1344-1370
+crates/ffi/src/network_log.rs
+  s_82f2bf06db9b1f::t_9196ebb282b086 1-364,378,385,434,464,508,525-526
+  s_82f2bf06db9b1f::t_8de55a4aa7d972 365-377,379-384,386-433,435-463,465-507,509-524
+crates/ffi/src/persist.rs
+  s_82f2bf06db9b1f::t_dea5b6f2667929 39-44,487-511
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3d691886b1261d60ec9a6ba914ce7ef5fb997b95",
+  "prompts": {},
+  "sessions": {
+    "s_82f2bf06db9b1f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "039800a5-8a11-4308-bf53-f62a95b73f26",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

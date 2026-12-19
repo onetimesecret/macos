@@ -1,0 +1,65 @@
+shell/Sources/CompanionKit/Preview/PreviewImageControls.swift
+  s_a592f1f2a1fbee::t_f918af5b5267bf 454
+  s_a592f1f2a1fbee::t_7090ca9b877108 158
+  s_a592f1f2a1fbee::t_8ed22eccc8aff5 405
+shell/Sources/CompanionKit/LineNumberRuler.swift
+  s_a592f1f2a1fbee::t_65327a36c0e17d 146
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  s_a592f1f2a1fbee::t_3d76c9f852e79c 1246
+  s_a592f1f2a1fbee::t_c2ed234f845b9f 1227
+  s_a592f1f2a1fbee::t_9106cd20215d9a 1141
+  s_a592f1f2a1fbee::t_596dbd7620b1e5 192
+  s_a592f1f2a1fbee::t_323042830347f0 1222
+  s_a592f1f2a1fbee::t_e92e6a7cfa2c51 1224
+CHANGELOG.md
+  s_a592f1f2a1fbee::t_c7978bb51bc628 774-780
+shell/Sources/OnetimePad/BackdropApp.swift
+  s_a592f1f2a1fbee::t_2a47495986101b 1117
+  s_a592f1f2a1fbee::t_cf8c1e26f71693 1137
+  s_a592f1f2a1fbee::t_eafcd21431d9ad 950
+  s_a592f1f2a1fbee::t_e7e87bfb751da9 958
+shell/Tests/CompanionKitTests/SystemFaceTests.swift
+  s_a592f1f2a1fbee::t_5975b3036cbdab 1-158
+shell/Sources/CompanionKit/Preview/Markdown/MarkdownPreviewRenderer.swift
+  s_a592f1f2a1fbee::t_1698103fa01f1a 232
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_a592f1f2a1fbee::t_5a87f47977a13d 627
+  s_a592f1f2a1fbee::t_4342de92d06d63 745
+  s_a592f1f2a1fbee::t_9d694ba8af7c3b 750
+shell/Sources/CompanionKit/EditStamps.swift
+  s_a592f1f2a1fbee::t_4b4beb165c92a2 22
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_a592f1f2a1fbee::t_4bc7854646524c 7293
+  s_a592f1f2a1fbee::t_40e03346002742 7521
+  s_a592f1f2a1fbee::t_3f62dd906bd2de 7800,7807
+  s_a592f1f2a1fbee::t_196a60b41f2a8f 7420
+  s_a592f1f2a1fbee::t_66353cd17f3933 7533
+shell/Sources/CompanionKit/SealedNotePopover.swift
+  s_a592f1f2a1fbee::t_294d17c2ddbcd0 235-236
+  s_a592f1f2a1fbee::t_01c5219e1a8a2d 107
+  s_a592f1f2a1fbee::t_5e9306217de0de 110
+shell/Sources/CompanionKit/SystemFace.swift
+  s_a592f1f2a1fbee::t_b552e2e5878332 1-68
+shell/Sources/CompanionKit/SealedNameField.swift
+  s_a592f1f2a1fbee::t_582274b83de4e2 217
+  s_a592f1f2a1fbee::t_c8adc81b233983 278
+  s_a592f1f2a1fbee::t_73b0f9288dfd14 215
+shell/Sources/OnetimePad/KeychainIntroduction.swift
+  s_a592f1f2a1fbee::t_bb6d0866ee22a6 30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "03bcab741ebc9c412c7e04126452cb5c4e2f6ae5",
+  "prompts": {},
+  "sessions": {
+    "s_a592f1f2a1fbee": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "94ab6b3c-8a19-490d-99d7-e4e4c382e3bc",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

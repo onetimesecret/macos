@@ -1,0 +1,50 @@
+shell/Sources/CompanionKit/LineNumberRuler.swift
+  s_0e276122e148b1::t_fa33945666394d 146
+shell/Sources/CompanionKit/SealedNotePopover.swift
+  s_0e276122e148b1::t_fa33945666394d 107,110,235-236
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_0e276122e148b1::t_fa33945666394d 233,571,577,706,714,821,841,866,871,883,1157,1167,1169,1180,1372,1379,1565-1580,1583,1640,1657,1664,1704,1712,1720,1756,1762,1872,1900,1919,1939,1953,1967,1969
+  s_0e276122e148b1::t_90be468b32294e 1563-1564
+  s_0e276122e148b1::t_fbc544be241fa7 1780,1787,1808,1841
+shell/Sources/OnetimePad/BackdropApp.swift
+  s_0e276122e148b1::t_fa33945666394d 950,958,1117,1137
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_0e276122e148b1::t_fa33945666394d 7293,7420,7521,7533,7800,7807
+shell/Sources/CompanionKit/SealedNameField.swift
+  s_0e276122e148b1::t_fa33945666394d 215,217,278
+shell/Sources/CompanionKit/EditStamps.swift
+  s_0e276122e148b1::t_fa33945666394d 22
+shell/Sources/CompanionKit/SystemFace.swift
+  s_0e276122e148b1::t_fa33945666394d 1-87
+shell/Sources/CompanionKit/Preview/Markdown/MarkdownPreviewRenderer.swift
+  s_0e276122e148b1::t_fa33945666394d 232
+CHANGELOG.md
+  s_0e276122e148b1::t_fa33945666394d 783-791
+  s_0e276122e148b1::t_7d19059873e091 792
+shell/Sources/CompanionKit/Preview/PreviewImageControls.swift
+  s_0e276122e148b1::t_fa33945666394d 158,405,454
+shell/Sources/OnetimePad/KeychainIntroduction.swift
+  s_0e276122e148b1::t_fa33945666394d 30
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  s_0e276122e148b1::t_fa33945666394d 193,1149,1230,1232,1235,1254
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_0e276122e148b1::t_fa33945666394d 627,745,750
+shell/Tests/CompanionKitTests/SystemFaceTests.swift
+  s_0e276122e148b1::t_fa33945666394d 1-231
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d146ee5808f0e5be1a72d62e24758cf6c1955b3e",
+  "prompts": {},
+  "sessions": {
+    "s_0e276122e148b1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6d69087e-0e48-40b2-9a81-68604e67122b",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

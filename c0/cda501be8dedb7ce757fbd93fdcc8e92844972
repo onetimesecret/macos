@@ -1,0 +1,193 @@
+scripts/tests/test_check_network_egress.py
+  s_6f4a09f0169cac::t_9e8f73ca89acd7 40-48
+shell/Tests/LayoutHarnessTests/SilentTerminalService.swift
+  s_6f4a09f0169cac::t_ebffaf6dd45145 16-18
+shell/Tests/CompanionKitTests/TerminalAuditPolicyTests.swift
+  s_6f4a09f0169cac::t_6d198cf13a34e3 1-40,42-50
+  s_6f4a09f0169cac::t_90211f41d96bc8 41
+shell/Sources/CompanionKit/Resources/terminal-audit-policy.json
+  s_6f4a09f0169cac::t_4376a2d108f673 1-22
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_6f4a09f0169cac::t_7c86d35e140cdd 1756-1761
+  s_6f4a09f0169cac::t_b6f0c0aaf43b94 1657-1735
+  s_6f4a09f0169cac::t_f74c04cd28ae37 1753
+  s_6f4a09f0169cac::t_e16fde77ee8201 1744-1752
+  s_6f4a09f0169cac::t_50690a6bafc287 1762
+  s_6f4a09f0169cac::t_43a2e4a6168cf9 1763
+  s_6f4a09f0169cac::t_9108feccfaf8b9 1754-1755
+  s_6f4a09f0169cac::t_451da33227de83 1513,1736-1743
+shell/Sources/TerminalService/ZshCommandObserver.swift
+  s_6f4a09f0169cac::t_de8073447afff8 28,94,117-118,225-226,230
+  s_6f4a09f0169cac::t_b82e63beeb740e 1-13,15-27,29-35,37-52,54-60,65-66,69-78,90-93,95-103,106,110-116,119-190,192-193,197-202,205-214,222-224,227-229,231-256,260-262
+  s_6f4a09f0169cac::t_798cbb3b337467 36
+  s_6f4a09f0169cac::t_7996da94d35c5a 53,67-68,104-105
+  s_6f4a09f0169cac::t_90ba3cea5784ab 107-109,191,194-196
+  s_6f4a09f0169cac::t_b8bdc5aa6a8266 14,61-64,79-89,203-204,215-221,257-259
+shell/Tests/OnetimePadTests/TerminalAuditSessionTests.swift
+  s_6f4a09f0169cac::t_bfbe94d21baec5 88-92,166-167
+  s_6f4a09f0169cac::t_2d9973dda5ac30 1-57,59-61,65-87,129,137,145,149,153,156-159,161,168-190
+  s_6f4a09f0169cac::t_4fe184eb91f807 58,62-64,100,148
+  s_6f4a09f0169cac::t_946c6d12bab8b5 131-136
+  s_6f4a09f0169cac::t_b53b45db32872e 93-99,101-128,164-165
+  s_6f4a09f0169cac::t_0714dbd992eeb1 130,138-144,146-147,150-152,154-155,160,162-163
+shell/Tests/OnetimePadTests/TerminalSessionsTests.swift
+  s_6f4a09f0169cac::t_5a78d7c350670d 543-550,605
+  s_6f4a09f0169cac::t_5c33e9f635c59d 599
+shell/Sources/TerminalService/TerminalFlowObserver.swift
+  s_6f4a09f0169cac::t_455546a107f6c4 1-23,31-56,60-76,79-85,91,108-110
+  s_6f4a09f0169cac::t_9542c2e8def841 24-30,57-59,77-78,86-90,92-107
+shell/Sources/TerminalProtocol/TerminalXPCProtocol.swift
+  s_6f4a09f0169cac::t_ebffaf6dd45145 4
+  s_6f4a09f0169cac::t_4b2be884ba85c0 5-8,27-28,31,42-49
+  s_14764818c16ebb::t_d6edd0f514575a 50
+shell/Sources/OnetimePad/TerminalDockView.swift
+  s_6f4a09f0169cac::t_ca318f5496d587 45
+  s_6f4a09f0169cac::t_6b63d39e95a22f 64,67-68
+  s_6f4a09f0169cac::t_f7d7fc3493f888 65
+  s_6f4a09f0169cac::t_ba68f8bd796cee 12,66
+shell/Sources/OnetimePad/BackdropApp.swift
+  s_6f4a09f0169cac::t_ba68f8bd796cee 834-839
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_6f4a09f0169cac::t_f74c04cd28ae37 1753
+  s_6f4a09f0169cac::t_9108feccfaf8b9 1754-1755
+  s_6f4a09f0169cac::t_e16fde77ee8201 1744-1752
+  s_6f4a09f0169cac::t_7c86d35e140cdd 1756-1761
+  s_6f4a09f0169cac::t_b6f0c0aaf43b94 1657-1735
+  s_6f4a09f0169cac::t_50690a6bafc287 1762
+  s_6f4a09f0169cac::t_43a2e4a6168cf9 1763
+  s_6f4a09f0169cac::t_5ab8adc286454c 1513,1736-1743
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_6f4a09f0169cac::t_b6f0c0aaf43b94 1655-1733
+  s_6f4a09f0169cac::t_e16fde77ee8201 1742-1750
+  s_6f4a09f0169cac::t_f74c04cd28ae37 1751
+  s_6f4a09f0169cac::t_7c86d35e140cdd 1754-1759
+  s_6f4a09f0169cac::t_50690a6bafc287 1760
+  s_6f4a09f0169cac::t_43a2e4a6168cf9 1761
+  s_6f4a09f0169cac::t_9108feccfaf8b9 1752-1753
+  s_6f4a09f0169cac::t_6f8f7bf14aa0e0 1511,1734-1741
+shell/Sources/CompanionKit/TerminalAuditPolicy.swift
+  s_6f4a09f0169cac::t_b67d89c0e19a44 13-18,23,27,30
+  s_6f4a09f0169cac::t_b41d3bad8d7768 1-12,19-22,24-26,31-67
+  s_6f4a09f0169cac::t_90211f41d96bc8 28-29
+shell/Sources/CompanionKit/Resources/terminal-audit-policy.schema.json
+  s_6f4a09f0169cac::t_4376a2d108f673 1-115
+shell/Sources/OnetimePad/PrimaryEditorWindowController.swift
+  s_6f4a09f0169cac::t_5c33e9f635c59d 59,462,826
+  s_6f4a09f0169cac::t_ba68f8bd796cee 216-222,282
+  s_6f4a09f0169cac::t_ca318f5496d587 205-206,211-212,463,790
+shell/Sources/CompanionKit/TerminalAudit.swift
+  s_6f4a09f0169cac::t_4fe184eb91f807 15-16,52,57
+  s_6f4a09f0169cac::t_f7d7fc3493f888 6,10,40-41,76,86,113-117
+  s_6f4a09f0169cac::t_1abd914ca6388d 1-5,7,30-39,42-44,53-54,56,58-75,77,79-85,87-96,98-112,123-132,138-139,157-161,163-164
+  s_6f4a09f0169cac::t_ca318f5496d587 45-46,55,118-122
+  s_6f4a09f0169cac::t_2bb0601f607fa5 11-13,17-29,51,78,133-137,140-142
+  s_6f4a09f0169cac::t_cce782f835abe4 9,47-50,97,143-156,162
+  s_6f4a09f0169cac::t_bf2e442a420f21 8,14
+shell/Sources/TerminalPTY/include/TerminalPTY.h
+  s_6f4a09f0169cac::t_ebffaf6dd45145 6-21
+shell/Sources/TerminalService/main.swift
+  s_6f4a09f0169cac::t_39210ee49497e5 387-389,391-393,518
+  s_6f4a09f0169cac::t_df2396fece4a44 26-27,48-49,51-52,61-62,68-69,74-75,332,366,368-371,382-386,394,460-461,468-474,512-513,650
+  s_6f4a09f0169cac::t_1e23f5e2674115 67,70-73,356,390,395-397,444,446,449,451,516,519-523
+shell/Tests/TerminalServiceTests/ZshCommandObserverTests.swift
+  s_6f4a09f0169cac::t_ffabfdfe69752e 117,161-187
+  s_6f4a09f0169cac::t_62b78c59025c2a 77-79
+  s_6f4a09f0169cac::t_5e83857f9059d5 52,64-65,84-109,111
+  s_6f4a09f0169cac::t_2d5170231e756e 16,57,114,118,137,140-141,154,188-209
+  s_6f4a09f0169cac::t_0b86d1fced57b3 124-126
+  s_6f4a09f0169cac::t_2db1728d2119f7 13-15
+  s_6f4a09f0169cac::t_c0334e27d1650b 17-19,49-51
+  s_6f4a09f0169cac::t_199b3dcd6c015f 53-56
+  s_6f4a09f0169cac::t_27131983edbb46 58-63
+  s_6f4a09f0169cac::t_3a726e3740a926 66-68,74-76
+  s_6f4a09f0169cac::t_c6887911b4394d 80-83
+  s_6f4a09f0169cac::t_d5deecd8b6de0a 110
+  s_6f4a09f0169cac::t_1b9ca46edc07c9 112-113
+  s_6f4a09f0169cac::t_eb6ec90e86bd5f 115-116
+  s_6f4a09f0169cac::t_6220c7535b14b9 119-123
+  s_6f4a09f0169cac::t_25187c40e1dc47 127-129,134-136
+  s_6f4a09f0169cac::t_bb33c767a1a952 138-139
+  s_6f4a09f0169cac::t_0b8284a7528952 142-144,151-153
+  s_6f4a09f0169cac::t_7ef6fc443b85c1 155-160
+  s_6f4a09f0169cac::t_07a19e06e49e01 210
+  s_a6b3c670a3d6dc::t_6340b45378f647 1-12,20-48,69-73,130-133,145-150
+shell/Sources/OnetimePad/MainMenuController.swift
+  s_6f4a09f0169cac::t_ba68f8bd796cee 288-291
+scripts/check-network-egress.py
+  s_6f4a09f0169cac::t_dbf3989f258751 55-56,174-175
+shell/Sources/TerminalPTY/TerminalSockets.c
+  s_6f4a09f0169cac::t_d722a0bc7dd9f8 1-115
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_6f4a09f0169cac::t_5586d050bc0bae 952-960
+scripts/package-app.sh
+  s_6f4a09f0169cac::t_f5d3a3059fc178 756
+shell/Sources/CompanionKit/PageModel.swift
+  s_6f4a09f0169cac::t_5586d050bc0bae 1832,2127-2131
+shell/Sources/OnetimePad/TerminalSessions.swift
+  s_6f4a09f0169cac::t_c66e674f12f1a1 573,585-588
+  s_6f4a09f0169cac::t_213246c596ca76 362-368
+  s_6f4a09f0169cac::t_ca318f5496d587 8-13,95-96,101-103,107,332,444,480-482,719
+  s_6f4a09f0169cac::t_2d9973dda5ac30 46,53,60-68,313
+  s_6f4a09f0169cac::t_5a78d7c350670d 49,94,100,114-115,119,310,316,336-337,346-347,356,360-361,369,383,389-393,395-398,404-409,415-420,423-426,464-465,467-472,479,483-485,517,561,572,720-721,980-989,991
+  s_6f4a09f0169cac::t_5c33e9f635c59d 51-52,54,56-58,104-106,108-113,331,338-345,348-355,357-359,421-422,427-434,436-443,458-463,466,723,971-979
+  s_6f4a09f0169cac::t_4fe184eb91f807 370-382,387-388,394,399-403,410-414,435,445-457,475,477-478,722
+  s_6f4a09f0169cac::t_c5cb066ece2791 473-474,476,680
+  s_6f4a09f0169cac::t_8c2494b76c1c21 59,384-386
+shell/Package.swift
+  s_6f4a09f0169cac::t_404703c5d80f30 61
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_6f4a09f0169cac::t_43a2e4a6168cf9 1763
+  s_6f4a09f0169cac::t_f74c04cd28ae37 1753
+  s_6f4a09f0169cac::t_b6f0c0aaf43b94 1657-1735
+  s_6f4a09f0169cac::t_9108feccfaf8b9 1754-1755
+  s_6f4a09f0169cac::t_e16fde77ee8201 1744-1752
+  s_6f4a09f0169cac::t_7c86d35e140cdd 1756-1761
+  s_6f4a09f0169cac::t_50690a6bafc287 1762
+  s_6f4a09f0169cac::t_e96126f706bca7 1513,1736-1743
+shell/Sources/OnetimePad/TerminalAuditView.swift
+  s_6f4a09f0169cac::t_ba68f8bd796cee 19
+  s_6f4a09f0169cac::t_213246c596ca76 434,476-484
+  s_6f4a09f0169cac::t_c66e674f12f1a1 129,265-266,423-427,444-447
+  s_6f4a09f0169cac::t_3628e012c0a69f 135,153-158,325-326,328,332,337,340,421
+  s_6f4a09f0169cac::t_6b63d39e95a22f 1-7,9-11,13-14,21-26,28-36,38-39,42,46,48-50,52-58,69,79-82,87,89,97-98,101,108,110,112-121,123-124,126-128,130-134,136-138,152,159-164,166,168-169,171-174,178,183,185,189,191-206,208-209,211,218,220-221,223-233,240-242,244-245,247,255,257-259,261-264,267-268,270-273,277-278,286,289-295,301-309,314-322,341-342,345-352,390,401,404-420,422,428,430-433,435-438,442-443,448-459,462-464,467-470,485-496,500-522,525-529,541-543
+  s_6f4a09f0169cac::t_4fe184eb91f807 27,41,86,274-276,461
+  s_6f4a09f0169cac::t_ca318f5496d587 12,15-18,45,85,90,92,95,102-107,109,111,186,188,213-216,287-288,471-475,499,530-540
+  s_6f4a09f0169cac::t_f7d7fc3493f888 8,122,175-177,179-181,234-239,279-285,296-300,323-324,327,329-331,333-336,338-339,497-498,523-524
+  s_6f4a09f0169cac::t_c6d9599b5e1651 20,44,59-68,70-78,125,139-151,243,246,248-253,311-312,353-389,391-400,402-403,429
+  s_6f4a09f0169cac::t_469ea364002308 37,40,43,47,51,83-84,88,91,93-94,96,99-100,165,167,170,184,187,190,207,210,212,217,219,222,254,256,260,269,310,313,343-344,439-441,460,465-466
+  s_6f4a09f0169cac::t_81b43a4e9f9dba 182
+shell/Sources/CompanionKit/TerminalAuditStorage.swift
+  s_6f4a09f0169cac::t_589a4e94ec8275 1-89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c0cda501be8dedb7ce757fbd93fdcc8e92844972",
+  "prompts": {},
+  "sessions": {
+    "s_14764818c16ebb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2474d-6a83-7ef1-b9fc-cb04007f98ab",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_6f4a09f0169cac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a74-6d89-78e3-a2c8-d599b9a81924",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_a6b3c670a3d6dc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24cf8-c099-7bc3-bc18-935cccaf2bed",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

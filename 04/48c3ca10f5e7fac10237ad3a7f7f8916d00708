@@ -1,0 +1,31 @@
+docs/plans/notebook-ux.md
+  s_1f593ecfeefdf5::t_d61bf6f5f40acb 15,74-75,342-363
+shell/Tests/OnetimePadTests/WorkspaceScenarioTests.swift
+  s_1f593ecfeefdf5::t_5b523a056e9649 14,29
+  s_1f593ecfeefdf5::t_2654ce1922ac65 1-13,15-22,24-28,30-32
+  s_1f593ecfeefdf5::t_e609dd76c5bfba 23
+shell/Tests/OnetimePadTests/WorkspaceScenario.swift
+  s_1f593ecfeefdf5::t_5b523a056e9649 88-90,93-105,107-109
+  s_1f593ecfeefdf5::t_e609dd76c5bfba 144,146-149,151-155
+  s_1f593ecfeefdf5::t_6407e07670fb24 9,11-19,27,64,142-143
+  s_1f593ecfeefdf5::t_e3cd35094b829a 138,145
+  s_1f593ecfeefdf5::t_b80a3e41ab5056 86,141,150,156
+  s_1f593ecfeefdf5::t_476ee523cfef20 49,127-132
+  s_1f593ecfeefdf5::t_fc66f3b1a7882c 1-8,10,20-26,28-48,50-63,65-85,87,91-92,106,110-126,133-137,139-140,157-158
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0448c3ca10f5e7fac10237ad3a7f7f8916d00708",
+  "prompts": {},
+  "sessions": {
+    "s_1f593ecfeefdf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bdb-d4a9-7f81-aeef-3a59f8518247",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

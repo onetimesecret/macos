@@ -1,0 +1,33 @@
+shell/Tests/CompanionKitTests/PagePreviewSurfaceTests.swift
+  s_82539fe1b81ee0::t_c6e30b45ea3082 146,158,160,162
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_82539fe1b81ee0::t_c6e30b45ea3082 613,643,645-652
+shell/Sources/CompanionKit/PageSurface.swift
+  s_82539fe1b81ee0::t_3194543774ba58 140-145
+shell/Tests/CompanionKitTests/FileMarkdownPreviewTests.swift
+  s_82539fe1b81ee0::t_c6e30b45ea3082 1-107,110,113-123,138-140
+  s_82539fe1b81ee0::t_cab6e3949bec82 108-109,111-112,124-137
+shell/Sources/CompanionKit/PageModel.swift
+  s_82539fe1b81ee0::t_3194543774ba58 566,883-887,894,897,903-912,914,918,920-922,3626,3854-3855
+  s_82539fe1b81ee0::t_be7e5737e69cfc 927,933
+shell/Sources/CompanionKit/PagePreviewView.swift
+  s_82539fe1b81ee0::t_3194543774ba58 89
+shell/Tests/OnetimePadTests/ViewMenuTests.swift
+  s_82539fe1b81ee0::t_c6e30b45ea3082 9,68,84-91,93
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f27ffadf2598cf246b543cbc29bb5fa4a039b0d4",
+  "prompts": {},
+  "sessions": {
+    "s_82539fe1b81ee0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e7f5-6c9b-7b11-a9e9-3e043fb0a469",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

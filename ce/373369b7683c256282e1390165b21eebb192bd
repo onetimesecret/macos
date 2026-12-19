@@ -1,0 +1,24 @@
+docs/development/gitlab-ci.md
+  s_1014b77d6d2e2b::t_833bc7b560b002 181-182
+scripts/tests/test_github_macos.py
+  s_1014b77d6d2e2b::t_72f04a04977670 322,336,345,350,358,362-404
+  s_1014b77d6d2e2b::t_aa4d710b39e6bc 405-406
+scripts/ci/github_macos.py
+  s_1014b77d6d2e2b::t_833bc7b560b002 28,319-325,330-339,341-345,351,353-355,378-379
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ce373369b7683c256282e1390165b21eebb192bd",
+  "prompts": {},
+  "sessions": {
+    "s_1014b77d6d2e2b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27b3c-c8ea-7912-819a-b58035099b8e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

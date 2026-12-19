@@ -1,0 +1,39 @@
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_939adc4fbbb90c::t_e8de62f3f877f1 304
+shell/Tests/CompanionKitTests/ProjectExplorerAccessibilityTests.swift
+  s_939adc4fbbb90c::t_e8de62f3f877f1 65-86
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_939adc4fbbb90c::t_e8de62f3f877f1 17,45,112,651,692,725,787
+shell/Tests/CompanionKitTests/EditorMinimapTests.swift
+  s_939adc4fbbb90c::t_e8de62f3f877f1 122,443
+shell/Tests/CompanionKitTests/EditorFactoryTests.swift
+  s_939adc4fbbb90c::t_e8de62f3f877f1 61
+shell/Sources/CompanionKit/OnetimePadAccessibilityID.swift
+  s_939adc4fbbb90c::t_505bfa61f97a37 25
+  s_939adc4fbbb90c::t_4dcd201c0d724f 11
+  s_939adc4fbbb90c::t_e8de62f3f877f1 1-10,12-24,26-50
+shell/Sources/CompanionKit/EditorMinimap.swift
+  s_939adc4fbbb90c::t_e8de62f3f877f1 340,344
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_939adc4fbbb90c::t_e8de62f3f877f1 258
+shell/Sources/CompanionKit/ProjectInspectorView.swift
+  s_939adc4fbbb90c::t_4dcd201c0d724f 156
+shell/Sources/CompanionKit/ProjectSwitcherView.swift
+  s_939adc4fbbb90c::t_e8de62f3f877f1 50,78,97,113
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "de5b44d344f9cca6feef1a06ca3b88145ada014a",
+  "prompts": {},
+  "sessions": {
+    "s_939adc4fbbb90c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e7c3-9600-7ef3-8c40-2801bac2f2cc",
+        "model": "gpt-daybreak-blue-latest"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

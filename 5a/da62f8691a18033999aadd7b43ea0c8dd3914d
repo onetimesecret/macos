@@ -1,0 +1,33 @@
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_6fba1eb61e87e5 1647-1650
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_6fba1eb61e87e5 1649-1652
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_6fba1eb61e87e5 1649-1652
+shell/Sources/CompanionKit/VaultSidebar.swift
+  s_7b6dbbd101c9eb::t_6fba1eb61e87e5 284-288,316-319,321,323-329
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_7b6dbbd101c9eb::t_6fba1eb61e87e5 1265,1285
+  s_7b6dbbd101c9eb::t_6c9fdc7113f698 30-31,34-50,1236-1264,1266-1284,1286-1304
+  s_7b6dbbd101c9eb::t_c3a5e2bb0ddd98 1305-1306
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_6fba1eb61e87e5 1649-1652
+docs/spec/design/operational-notebook/sidebar-information-architecture.md
+  s_7b6dbbd101c9eb::t_6fba1eb61e87e5 226-232
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5ada62f8691a18033999aadd7b43ea0c8dd3914d",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

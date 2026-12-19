@@ -1,0 +1,24 @@
+scripts/tests/test_check_egress_symbols.py
+  s_82f2bf06db9b1f::t_12ac276b1359c6 13-14,59-68
+  s_82f2bf06db9b1f::t_a38c1c8ccb395e 69
+scripts/tests/fixtures/egress-symbols-onetimepad.nm
+  s_82f2bf06db9b1f::t_12ac276b1359c6 1-2,15,19-20
+scripts/ci/check-egress-symbols.py
+  s_82f2bf06db9b1f::t_12ac276b1359c6 11-12,35-39,44-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ebfcc00caa28ca54f90b82f4365aca9bc9d24478",
+  "prompts": {},
+  "sessions": {
+    "s_82f2bf06db9b1f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "039800a5-8a11-4308-bf53-f62a95b73f26",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

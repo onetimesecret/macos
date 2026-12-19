@@ -1,0 +1,25 @@
+docs/mockups/dock-terminal/terminal-dock-mockup.html
+  s_5569eaa8470d35::t_feeb5c0e00d477 1-3296
+docs/mockups/dock-terminal/README.md
+  s_5569eaa8470d35::t_570ce40f8f66c4 1-13
+docs/README.md
+  s_5569eaa8470d35::t_570ce40f8f66c4 84-87
+docs/mockups/dock-terminal/terminal-dock-mockup.fragment.html
+  s_5569eaa8470d35::t_d588a42943ad4a 1-409
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7b75a3a83729aa4da50e18cc7446ab08ff0ffd1d",
+  "prompts": {},
+  "sessions": {
+    "s_5569eaa8470d35": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2097b-97da-7093-bc8d-be2e9edc29df",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

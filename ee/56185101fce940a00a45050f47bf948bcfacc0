@@ -1,0 +1,41 @@
+crates/egress/src/tests.rs
+  s_9a153467a99cc3::t_853fd5aab3b958 201-205
+crates/egress/src/lib.rs
+  s_9a153467a99cc3::t_e7996256de0e31 35-43,45-52,80
+crates/egress/Cargo.toml
+  s_9a153467a99cc3::t_e7996256de0e31 24-27
+scripts/package-app.sh
+  s_9a153467a99cc3::t_e7996256de0e31 934-937,1072-1073
+docs/adr/0081-a-sandboxed-egress-service-is-the-only-process-with-network-client.md
+  s_9a153467a99cc3::t_13bf8a1b7ed02b 54-57
+crates/egress/src/xpc.rs
+  s_9a153467a99cc3::t_e7996256de0e31 418-455
+shell/EgressService-Info.plist
+  s_9a153467a99cc3::t_e7996256de0e31 6
+Cargo.lock
+  s_555e9e680dc5be::t_3eee3ca6586ec2 249
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ee56185101fce940a00a45050f47bf948bcfacc0",
+  "prompts": {},
+  "sessions": {
+    "s_555e9e680dc5be": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "47ce91a9-c4c2-4e2d-ab0f-b7babfc584ad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_9a153467a99cc3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5c0c4867-ae39-41bb-a961-d2fb1f7c2a4a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

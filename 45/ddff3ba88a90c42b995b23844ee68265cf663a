@@ -1,0 +1,44 @@
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_0358e4d7206e9f 509
+  s_7b6dbbd101c9eb::t_3ae503d25dffd0 510-511
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_0358e4d7206e9f 509
+  s_7b6dbbd101c9eb::t_c4239ba4d64f56 510-511
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_0358e4d7206e9f 511
+  s_7b6dbbd101c9eb::t_9cc1295f582027 512-513
+shell/Sources/CompanionKit/VaultSidebar.swift
+  s_7b6dbbd101c9eb::t_0358e4d7206e9f 60-61,65,99,101,105-110,119-125,137,162,272-287,323-332
+  s_7b6dbbd101c9eb::t_f9a861e810350b 62-64,129-132,134-136,140-161,270,333
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_0358e4d7206e9f 509
+  s_7b6dbbd101c9eb::t_4085f0a0dfe519 510-511
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_7b6dbbd101c9eb::t_0358e4d7206e9f 1000
+docs/spec/feature/primary-editor/README.md
+  s_3deec73e02bcdd::t_59747559eb4cb8 104-114
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "45ddff3ba88a90c42b995b23844ee68265cf663a",
+  "prompts": {},
+  "sessions": {
+    "s_3deec73e02bcdd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e1b2ca8c-25ee-4d71-b611-52509c62ba18",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

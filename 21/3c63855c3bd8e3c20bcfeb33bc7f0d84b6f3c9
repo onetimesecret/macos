@@ -1,0 +1,71 @@
+docs/mockups/sidebar-information-architecture/2026-12-19/README.md
+  s_118e7ddd8a3109::t_f415f5beebd309 1-39
+docs/mockups/sidebar-information-architecture/2026-12-19/scratchpad/index.html
+  s_118e7ddd8a3109::t_bbb142e4999095 118,187
+  s_118e7ddd8a3109::t_b6b8e2a5e51b6c 1-51,53-117,119-166,169-186,188-214
+  s_118e7ddd8a3109::t_70d95b2bf3c7c9 52,167-168
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/index.html
+  s_118e7ddd8a3109::t_b6b8e2a5e51b6c 1-205
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/at-120.txt
+  s_118e7ddd8a3109::t_1846f82b055d53 1-29
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/at-130.txt
+  s_118e7ddd8a3109::t_bb4b8208929c27 1-29
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/at-140.txt
+  s_118e7ddd8a3109::t_025e3f5472dc51 1-29
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/at-150.txt
+  s_118e7ddd8a3109::t_109c05cbdb7607 1-29
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/at-160.txt
+  s_118e7ddd8a3109::t_213910b25c9e07 1-29
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/at-170.txt
+  s_118e7ddd8a3109::t_a0495d887587b5 1-29
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/at-174.txt
+  s_118e7ddd8a3109::t_6d57a26f3c7853 1-29
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/at-175.txt
+  s_118e7ddd8a3109::t_e0fc1057643e1d 1-31
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/at-180.txt
+  s_118e7ddd8a3109::t_29c8169d745b53 1-31
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/at-190.txt
+  s_118e7ddd8a3109::t_29ce29dea9c651 1-31
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/at-200.txt
+  s_118e7ddd8a3109::t_d3892ea6938284 1-31
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/at-202.txt
+  s_118e7ddd8a3109::t_f8f20a0ee6bff3 1-31
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/at-210.txt
+  s_118e7ddd8a3109::t_16a7f86d97d2fd 1-31
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/at-220.txt
+  s_118e7ddd8a3109::t_c24a8cc89e1345 1-31
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/collapsed.txt
+  s_118e7ddd8a3109::t_79d33782f56c9c 1-15
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/compact.txt
+  s_118e7ddd8a3109::t_3f16c1b4749da3 1-29
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/empty.txt
+  s_118e7ddd8a3109::t_ea1c34cdf23c91 1-11
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/filter.txt
+  s_118e7ddd8a3109::t_f9200b23eb6919 1-17
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/project.txt
+  s_118e7ddd8a3109::t_c4c3b5791cf89a 1-31
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/returned.txt
+  s_118e7ddd8a3109::t_97a906834a0a59 1-31
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/root-closed.txt
+  s_118e7ddd8a3109::t_04ebb057345f5e 1-22
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/short.txt
+  s_118e7ddd8a3109::t_4e701e4079111e 1-31
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/switched.txt
+  s_118e7ddd8a3109::t_57e6da754980a6 1-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "213c63855c3bd8e3c20bcfeb33bc7f0d84b6f3c9",
+  "prompts": {},
+  "sessions": {
+    "s_118e7ddd8a3109": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d68-460a-7f32-8457-54bfed4b3e60",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

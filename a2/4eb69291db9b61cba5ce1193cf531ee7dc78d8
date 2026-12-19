@@ -1,0 +1,21 @@
+docs/qa/editor-command-research.md
+  s_3a6dcaf10a712a::t_1b7072a6cb6ea7 1-9,12-19,21-27
+  s_3a6dcaf10a712a::t_62cd64cc950641 11
+  s_3a6dcaf10a712a::t_84b9322379c0ef 10,20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a24eb69291db9b61cba5ce1193cf531ee7dc78d8",
+  "prompts": {},
+  "sessions": {
+    "s_3a6dcaf10a712a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f0a8-d589-7b43-bda7-987c1c970c70",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

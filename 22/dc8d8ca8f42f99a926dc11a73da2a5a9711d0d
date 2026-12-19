@@ -1,0 +1,40 @@
+shell/Tests/LayoutHarnessTests/SilentTerminalService.swift
+  s_25e2b75972ecc2::t_8f23b958bc5a42 1-12
+shell/Package.swift
+  s_25e2b75972ecc2::t_aa74a573da34d9 85-92
+shell/Tests/LayoutHarnessTests/MainQueueDrain.swift
+  s_25e2b75972ecc2::t_e7ffdd4ce36e57 1-29
+shell/Tests/LayoutHarnessTests/LayoutSnapshotTests.swift
+  s_25e2b75972ecc2::t_692cc49030c00a 1-131
+shell/Tests/LayoutHarnessTests/LayoutFixture.swift
+  s_25e2b75972ecc2::t_470457f758572a 46,59
+  s_25e2b75972ecc2::t_70a73a78d2e3c1 1-45,48-58,60-65,68-95,97,100-101,103-104
+  s_25e2b75972ecc2::t_1a104fc70b0d29 47
+  s_25e2b75972ecc2::t_c1d4a5bbe35f20 66-67
+  s_25e2b75972ecc2::t_31827d71459043 96,98-99,102
+shell/Tests/LayoutHarnessTests/LayoutHarness.swift
+  s_25e2b75972ecc2::t_90ab7d7d8fa75e 1-68,70-73,95-213
+  s_25e2b75972ecc2::t_0e156b88259c69 69
+  s_25e2b75972ecc2::t_9ab113b085bf57 77-92
+  s_25e2b75972ecc2::t_c99b45a9c0cd03 74-76,93-94
+shell/Tests/LayoutHarnessTests/IsolatedDefaults.swift
+  s_25e2b75972ecc2::t_e7ffdd4ce36e57 1-42
+shell/README.md
+  s_25e2b75972ecc2::t_2e3baf94018022 64-80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "22dc8d8ca8f42f99a926dc11a73da2a5a9711d0d",
+  "prompts": {},
+  "sessions": {
+    "s_25e2b75972ecc2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "28586af9-49c1-4e8b-832b-d5cddd0f2c99",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+docs/plans/notebook-ux.md
+  s_7b6dbbd101c9eb::t_49c89faef74735 14-15,20,94-116,846-1071
+shell/Sources/CompanionKit/EditorDocumentTabsView.swift
+  s_7b6dbbd101c9eb::t_b002ca9a369a2f 86,97,160-180,182
+shell/Sources/CompanionKit/FileSurface.swift
+  s_1f593ecfeefdf5::t_a636a40434b5d8 443,447-450,452,476-480,482,484,504-519,521-532,539
+shell/Sources/CompanionKit/PageModel.swift
+  s_7b6dbbd101c9eb::t_7da33bad3a7f8f 2,4542-4543,4555,4558,5234,5328-5343,5411
+shell/Sources/CompanionKit/PageSurface.swift
+  s_1f593ecfeefdf5::t_d649fb21200314 166
+shell/Sources/CompanionKit/ProjectExplorer.swift
+  s_ef2d860bc8e9d0::t_b28cd16738bdb4 558-559
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_7b6dbbd101c9eb::t_c691fd016ecf2b 332-333,336-345,738
+shell/Tests/CompanionKitTests/FileDocumentTests.swift
+  s_1f593ecfeefdf5::t_a8927ffe1d682e 976-998
+shell/Tests/CompanionKitTests/FileSurfaceTests.swift
+  s_1f593ecfeefdf5::t_f651b3b9813a2b 233-245
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_7b6dbbd101c9eb::t_470ccd034ef576 940-997
+shell/Tests/OnetimePadTests/WorkspaceScenario.swift
+  s_7b6dbbd101c9eb::t_88c46f9982b501 32,57,65-69
+shell/Tests/OnetimePadTests/WorkspaceScenarioTests.swift
+  s_7b6dbbd101c9eb::t_ea917a1f56b610 91-441,529-560,571,583-584,589,594-612,744-751,776-784,786,792-812
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c29e25212704722ebe7aad72fc3f71bc2e308147",
+  "prompts": {},
+  "sessions": {
+    "s_1f593ecfeefdf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bdb-d4a9-7f81-aeef-3a59f8518247",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_ef2d860bc8e9d0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d1f8bb14-8f4a-4ec6-b2fe-d06a09479953",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

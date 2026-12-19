@@ -1,0 +1,23 @@
+shell/Sources/OnetimePad/TerminalSessions.swift
+  s_82f2bf06db9b1f::t_76e15414f5b127 38-39,499-504
+shell/Sources/OnetimePad/BackdropApp.swift
+  s_82f2bf06db9b1f::t_76e15414f5b127 301
+shell/Tests/OnetimePadTests/TerminalSessionsTests.swift
+  s_82f2bf06db9b1f::t_f0c2ff97da28dd 2,14-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6b552fbb0946d891c2b5af36c3a466bb23616b88",
+  "prompts": {},
+  "sessions": {
+    "s_82f2bf06db9b1f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "039800a5-8a11-4308-bf53-f62a95b73f26",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

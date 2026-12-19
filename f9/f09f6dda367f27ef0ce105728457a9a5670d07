@@ -1,0 +1,25 @@
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  s_0e276122e148b1::t_8e5def77078e34 758
+  s_0e276122e148b1::t_4ff100ae4eabfe 968
+  s_0e276122e148b1::t_8a120cfcc6efa4 969
+  s_0e276122e148b1::t_4002e805483c22 945-949
+  s_0e276122e148b1::t_e7d5bfa0e97bb0 116-117
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_0e276122e148b1::t_e003cb19a57e2d 2004-2056
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f9f09f6dda367f27ef0ce105728457a9a5670d07",
+  "prompts": {},
+  "sessions": {
+    "s_0e276122e148b1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6d69087e-0e48-40b2-9a81-68604e67122b",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

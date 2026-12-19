@@ -1,0 +1,99 @@
+docs/adr/0081-a-sandboxed-egress-service-is-the-only-process-with-network-client.md
+  s_28bfd4fb8b61b1::t_7bc56f496b95f6 79-85,117-119,154-177,222-224
+scripts/sandbox-network-probe.sh
+  s_313c4d381e3c8d::t_ff1fe31f9ec6a1 23-24,61-73
+scripts/sandbox-network-probe.swift
+  s_313c4d381e3c8d::t_86e48443719a29 15,125-190
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_1f593ecfeefdf5::t_58469b7836a30b 596
+  s_42ca2b29aa0efc::t_67af6667dedcf2 597-598
+  s_1f593ecfeefdf5::t_77b6764982acd2 597-598
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6b71bd6c626ec34e72f9e6a2e2c44e405c4978c6",
+  "prompts": {},
+  "sessions": {
+    "s_0bb841341afc6a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bde-5f06-7f40-acd2-fc81eeadbeb9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_1cf2904c8c39b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a262b7-8201-7721-8e4a-bb677c404731",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_1f593ecfeefdf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bdb-d4a9-7f81-aeef-3a59f8518247",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_28bfd4fb8b61b1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6bde7e7a-ced2-4901-9dd6-92ead12f1b70",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_2f75540f624dfb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a262f1-9343-7970-9027-c10daeff3230",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_313c4d381e3c8d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e196a135-9f72-427e-b776-eecc8350800a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_42ca2b29aa0efc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2044b-c1ed-7901-bf19-60ecb61b36db",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_6f4a09f0169cac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a74-6d89-78e3-a2c8-d599b9a81924",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_97ee477c3e174e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bd9-5a3e-7240-b498-e9afaf7de2eb",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_fc5437de86b637": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bdf-dcab-7333-95b5-40021cd738b3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

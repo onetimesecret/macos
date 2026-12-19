@@ -1,0 +1,32 @@
+crates/wipe-probe/src/lib.rs
+  s_b54eb3ddd9ba0a::t_9114e80169aa61 22-23
+  s_b54eb3ddd9ba0a::t_48f9e453c7edc6 42-45,48,54-55
+  s_b54eb3ddd9ba0a::t_7607cbc8afcaf8 94-103,105,107
+crates/sync/Cargo.toml
+  s_b54eb3ddd9ba0a::t_da671d33e9f32c 23-26
+crates/sync/tests/wipe.rs
+  s_b54eb3ddd9ba0a::t_a1f821b563d4bb 1-76
+  s_b54eb3ddd9ba0a::t_5fb490239b9a84 77-79
+crates/wipe-probe/tests/probe.rs
+  s_b54eb3ddd9ba0a::t_49584064a4d504 52-60
+  s_b54eb3ddd9ba0a::t_3cc298741db926 6
+  s_b54eb3ddd9ba0a::t_4021792f96c1a3 51
+Cargo.lock
+  s_b54eb3ddd9ba0a::t_152bbfe806cfa8 235
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "55abbb5835c502f60e5f8d57e73dc1cff8cc6d9c",
+  "prompts": {},
+  "sessions": {
+    "s_b54eb3ddd9ba0a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "332597e3-e213-4539-bd14-7bebc6c4c507",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

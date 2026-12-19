@@ -1,0 +1,43 @@
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_1a8b696d9cf60d::t_3203fdb9386f5b 570-572,576,905
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_1a8b696d9cf60d::t_3203fdb9386f5b 570-572,576,905
+shell/Sources/CompanionKit/FileSurface.swift
+  s_1a8b696d9cf60d::t_d38e3f363aeb2c 208
+  s_1a8b696d9cf60d::t_3ded2610f790ae 230
+  s_1a8b696d9cf60d::t_4ab304a24a4714 204-205
+  s_1a8b696d9cf60d::t_bb46cd2df656b6 4,176,189-195
+  s_1a8b696d9cf60d::t_3203fdb9386f5b 5,187-188,199-203,206-207,209,211,213,215-229,231-250
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_1a8b696d9cf60d::t_3203fdb9386f5b 572-574,578,907
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_1a8b696d9cf60d::t_3203fdb9386f5b 570-572,576,905
+shell/Tests/CompanionKitTests/FileDocumentTests.swift
+  s_1a8b696d9cf60d::t_4ab304a24a4714 423-429,445-462,465,467-473,486
+  s_1a8b696d9cf60d::t_84cb0d4ef61c0a 433
+  s_1a8b696d9cf60d::t_d38e3f363aeb2c 463-464,466
+  s_1a8b696d9cf60d::t_3ded2610f790ae 475-485
+  s_1a8b696d9cf60d::t_88c0b41687e35f 361,373-374,378-379,430-432,434-444,595-599
+  s_1a8b696d9cf60d::t_12a3453eaa3ceb 380
+  s_1a8b696d9cf60d::t_f16b54d3166e73 474
+  s_1a8b696d9cf60d::t_43c09368260598 487
+shell/Sources/CompanionKit/PageModel.swift
+  s_1a8b696d9cf60d::t_bb46cd2df656b6 523-526
+  s_1a8b696d9cf60d::t_2a64715e83c0db 600-630,633,4401-4404
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7634fb417672c461992cae3c0e4fadf61b525e7a",
+  "prompts": {},
+  "sessions": {
+    "s_1a8b696d9cf60d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23793-fa0a-70c3-98c6-13437b30cd47",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

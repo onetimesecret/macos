@@ -1,0 +1,22 @@
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_25e2b75972ecc2::t_278a60b35f7f89 538-541
+shell/Sources/OnetimePad/PrimaryEditorWindowController.swift
+  s_25e2b75972ecc2::t_6efaba4950a35b 580-583
+  s_25e2b75972ecc2::t_472f566370a6c9 597,600-601
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "64a9ca3609d0d934d60e13ba49a0bb37523646b8",
+  "prompts": {},
+  "sessions": {
+    "s_25e2b75972ecc2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "28586af9-49c1-4e8b-832b-d5cddd0f2c99",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

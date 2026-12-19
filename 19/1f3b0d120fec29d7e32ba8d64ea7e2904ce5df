@@ -1,0 +1,24 @@
+shell/Tests/CompanionKitTests/NotebookP3Tests.swift
+  s_8b3c05fd89ba58::t_9a91820b098e9d 228-245
+crates/core/src/files.rs
+  s_8b3c05fd89ba58::t_9a91820b098e9d 932-935
+  s_8b3c05fd89ba58::t_7262f88d1c7a72 936
+crates/ffi/src/notebook_p3.rs
+  s_8b3c05fd89ba58::t_9a91820b098e9d 9,181-184,190-192
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "191f3b0d120fec29d7e32ba8d64ea7e2904ce5df",
+  "prompts": {},
+  "sessions": {
+    "s_8b3c05fd89ba58": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2f2-978c-7e30-ae3b-7523a3db66eb",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

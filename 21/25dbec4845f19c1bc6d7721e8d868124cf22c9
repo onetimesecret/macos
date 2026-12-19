@@ -1,0 +1,41 @@
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_34ccdd38be1b33::t_92f1b69cf0a697 664,682
+shell/Tests/CompanionKitTests/ProjectExplorerActionTests.swift
+  s_34ccdd38be1b33::t_bf00a746052fab 298-316,357,359-360,367
+shell/Sources/CompanionKit/Resources/default-keymap.json
+  s_34ccdd38be1b33::t_92f1b69cf0a697 144,146
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_34ccdd38be1b33::t_92f1b69cf0a697 114,124
+shell/Sources/CompanionKit/Keymap/CommandID.swift
+  s_34ccdd38be1b33::t_92f1b69cf0a697 61
+shell/Sources/OnetimePad/MainMenuController.swift
+  s_34ccdd38be1b33::t_92f1b69cf0a697 119
+shell/Sources/CompanionKit/ProjectExplorer.swift
+  s_34ccdd38be1b33::t_92f1b69cf0a697 483-488,526-537,540
+  s_34ccdd38be1b33::t_8d61803abcf9ef 472,541-542
+shell/Sources/CompanionKit/CommandPalette.swift
+  s_34ccdd38be1b33::t_92f1b69cf0a697 50,91
+shell/Sources/CompanionKit/Keymap/KeymapRegistry.swift
+  s_34ccdd38be1b33::t_92f1b69cf0a697 69-70
+shell/Tests/CompanionKitTests/BundledKeymapTests.swift
+  s_34ccdd38be1b33::t_bf00a746052fab 76,266-270
+  s_34ccdd38be1b33::t_9a3c9405287814 271-272
+shell/Tests/CompanionKitTests/CommandPaletteTests.swift
+  s_34ccdd38be1b33::t_bf00a746052fab 29,62,67,70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2125dbec4845f19c1bc6d7721e8d868124cf22c9",
+  "prompts": {},
+  "sessions": {
+    "s_34ccdd38be1b33": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ff0b-a0c9-7791-b436-f5fa3c2566c6",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

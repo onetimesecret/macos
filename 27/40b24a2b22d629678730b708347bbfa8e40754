@@ -1,0 +1,26 @@
+shell/README.md
+  s_5569eaa8470d35::t_fb3f1a220c7f60 63-68
+scripts/tests/test_terminal_service_packaging.py
+  s_5569eaa8470d35::t_637ef5874ee682 1,36-66,83,144,155-177
+scripts/package-app.sh
+  s_5569eaa8470d35::t_c61cbf33c4367f 134-144,147,678,754,937,939-943
+  s_5569eaa8470d35::t_dcfa760fd0c055 1023,1031-1044,1063-1073
+scripts/tests/test_app_localizations.py
+  s_5569eaa8470d35::t_637ef5874ee682 30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2740b24a2b22d629678730b708347bbfa8e40754",
+  "prompts": {},
+  "sessions": {
+    "s_5569eaa8470d35": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2097b-97da-7093-bc8d-be2e9edc29df",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

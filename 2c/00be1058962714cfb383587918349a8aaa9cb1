@@ -1,0 +1,110 @@
+shell/Sources/CompanionKit/SyncSettingsSection.swift
+  s_25e2b75972ecc2::t_6941135a111f07 56,59
+  s_25e2b75972ecc2::t_db898d50a5f13a 20
+  s_25e2b75972ecc2::t_e40b03029b2197 63
+  s_25e2b75972ecc2::t_d8bade8e990276 236-237
+  s_25e2b75972ecc2::t_acc295b5b3dc1f 267
+  s_25e2b75972ecc2::t_eafaace38d3392 29
+  s_25e2b75972ecc2::t_5325939d7fea97 92-93
+  s_25e2b75972ecc2::t_08b6a01432b42a 248
+  s_25e2b75972ecc2::t_082950f903433c 257
+  s_25e2b75972ecc2::t_9081a6e8c70cfa 233
+  s_25e2b75972ecc2::t_70ec65a54049a1 81
+  s_25e2b75972ecc2::t_3af61133e71723 52
+  s_25e2b75972ecc2::t_45f700ce310327 154,157,160
+  s_25e2b75972ecc2::t_d24aa3faa33a96 35-36
+  s_25e2b75972ecc2::t_932b6abb068b12 147
+  s_25e2b75972ecc2::t_ef2e3c6c1cda17 226
+shell/Sources/CompanionKit/ProjectSwitcherView.swift
+  s_25e2b75972ecc2::t_ade56db7e32d26 25
+shell/Sources/CompanionKit/FileSurface.swift
+  s_25e2b75972ecc2::t_aacbcc56d7a779 458,461-462
+  s_25e2b75972ecc2::t_63706d6444a649 187
+  s_25e2b75972ecc2::t_fba8b2cb06e60b 190
+  s_25e2b75972ecc2::t_2fd998afb4eac3 200-201
+  s_25e2b75972ecc2::t_f840bd01b17620 219
+  s_25e2b75972ecc2::t_8bbb22b64d0cb0 471,474-476
+  s_25e2b75972ecc2::t_674b3bcff17334 538-539
+  s_25e2b75972ecc2::t_ee44dbe67d6280 195-196
+  s_25e2b75972ecc2::t_c1ee1599ec4411 206
+  s_25e2b75972ecc2::t_63e0d7baa1190b 433,436-437,439,442-443,445,448-449
+  s_25e2b75972ecc2::t_929bcfd1520c8a 535
+shell/Sources/CompanionKit/ConcealView.swift
+  s_25e2b75972ecc2::t_d006a40060acbb 185
+  s_25e2b75972ecc2::t_7114d57bf5faae 175
+  s_25e2b75972ecc2::t_a979516d957ab9 134
+  s_25e2b75972ecc2::t_f4507e87b9e75d 137
+  s_25e2b75972ecc2::t_aac00fb9aca9a9 150-151
+  s_25e2b75972ecc2::t_0eaeaf532ef9e4 190
+  s_25e2b75972ecc2::t_ec58795d16b245 156-157
+shell/Sources/CompanionKit/PageRefusalBanner.swift
+  s_25e2b75972ecc2::t_4578e1ddfab6f4 46
+  s_25e2b75972ecc2::t_77f05f6c13d959 67
+  s_25e2b75972ecc2::t_e10d7b444ff617 49
+  s_25e2b75972ecc2::t_a50f0ac95fcd34 64
+  s_25e2b75972ecc2::t_68e3c78ad8fe4e 75
+  s_25e2b75972ecc2::t_6c8156868e485f 54
+  s_25e2b75972ecc2::t_c60068012782e4 61
+  s_25e2b75972ecc2::t_5ddfc5abf176c6 69
+  s_25e2b75972ecc2::t_4119c3eb5b3d9a 89
+shell/Sources/CompanionKit/SheetTab.swift
+  s_25e2b75972ecc2::t_88d93461f57c3c 83
+  s_25e2b75972ecc2::t_502a044033d0d4 147,172
+  s_25e2b75972ecc2::t_53b3247e1f6be2 185-186
+  s_25e2b75972ecc2::t_318c748d6bf053 299-300
+  s_25e2b75972ecc2::t_8169a1576804d6 146,151
+shell/Sources/CompanionKit/SettingsSections.swift
+  s_25e2b75972ecc2::t_57670ce55ccc3c 223
+  s_25e2b75972ecc2::t_25352544ea6793 390,392
+  s_25e2b75972ecc2::t_b1a4d7af6cf60f 203
+  s_25e2b75972ecc2::t_8e04365369cc41 154,156
+  s_25e2b75972ecc2::t_9dcdd176221ebb 505-506
+  s_25e2b75972ecc2::t_28bc9e8a8283ca 411
+  s_25e2b75972ecc2::t_aeea1aadd334f3 431-434
+  s_25e2b75972ecc2::t_0f6f60002d076d 511-512,514
+  s_25e2b75972ecc2::t_cbc45f90f87166 183
+  s_25e2b75972ecc2::t_d5012860e9101e 530
+  s_25e2b75972ecc2::t_afc02cc759c1bf 541
+  s_25e2b75972ecc2::t_8592bbb3f7dbd0 419-421
+  s_25e2b75972ecc2::t_496f959b3eaf01 148,151
+  s_25e2b75972ecc2::t_08f734611750b4 176
+  s_25e2b75972ecc2::t_791ee837db3889 230
+  s_25e2b75972ecc2::t_dab0c9c61f02b7 270
+  s_25e2b75972ecc2::t_fa14f17929bcda 263
+  s_25e2b75972ecc2::t_380e33a3240ffd 237
+  s_25e2b75972ecc2::t_2fd4e956b2bc7e 142
+  s_25e2b75972ecc2::t_26b2dd656cf314 276-277,279
+  s_25e2b75972ecc2::t_8c3be39411a6d6 445,447,452
+  s_25e2b75972ecc2::t_2da5f596b32df7 244
+  s_25e2b75972ecc2::t_9ca58788e7a89a 255
+  s_25e2b75972ecc2::t_098b91d7d78bbb 520-521
+  s_25e2b75972ecc2::t_961cbd8048b68e 210-213,215
+shell/Sources/CompanionKit/PageSurface.swift
+  s_25e2b75972ecc2::t_21373fe2357b45 370
+  s_25e2b75972ecc2::t_cea5cef576426c 224
+  s_25e2b75972ecc2::t_b9ea8e7638ee2a 314
+  s_25e2b75972ecc2::t_636400303df2ca 373
+  s_25e2b75972ecc2::t_0537401ab4c2de 320
+shell/Sources/CompanionKit/LedgerView.swift
+  s_25e2b75972ecc2::t_afebc1bc626fb7 23
+shell/Sources/CompanionKit/ProjectInspectorView.swift
+  s_25e2b75972ecc2::t_cc277784407235 39
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_25e2b75972ecc2::t_f0fc9372ea708e 542-919
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2c00be1058962714cfb383587918349a8aaa9cb1",
+  "prompts": {},
+  "sessions": {
+    "s_25e2b75972ecc2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "28586af9-49c1-4e8b-832b-d5cddd0f2c99",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

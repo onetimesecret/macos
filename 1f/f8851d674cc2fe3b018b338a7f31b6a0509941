@@ -1,0 +1,19 @@
+crates/ffi/src/calculations.rs
+  s_ccadc5b19a71fe::t_8eb7f9d4582876 313-330,344
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "1ff8851d674cc2fe3b018b338a7f31b6a0509941",
+  "prompts": {},
+  "sessions": {
+    "s_ccadc5b19a71fe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "af62d99f-e764-43df-ae65-a5a76c1312c3",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

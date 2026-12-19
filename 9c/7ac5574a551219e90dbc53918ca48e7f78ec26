@@ -1,0 +1,18 @@
+.claude/CLAUDE.md
+  h_c08d886a405493 11
+.codex/config.toml
+  h_c08d886a405493 5
+.vscode/mcp.json
+  h_c08d886a405493 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9c7ac5574a551219e90dbc53918ca48e7f78ec26",
+  "prompts": {},
+  "humans": {
+    "h_c08d886a405493": {
+      "author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

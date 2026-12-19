@@ -1,0 +1,33 @@
+crates/sync/Cargo.toml
+  s_b54eb3ddd9ba0a::t_b748488af10992 3
+CHANGELOG.md
+  s_b54eb3ddd9ba0a::t_f0d3d53d021104 773-801
+shell/OnetimePad-Info.plist
+  s_b54eb3ddd9ba0a::t_93a0bbb34292a1 108
+crates/ffi/Cargo.toml
+  s_b54eb3ddd9ba0a::t_f2435e3259f69d 3
+crates/transport/Cargo.toml
+  s_b54eb3ddd9ba0a::t_6707f14efebf18 3
+crates/pasteboard/Cargo.toml
+  s_b54eb3ddd9ba0a::t_9d642d9fccaad5 3
+crates/core/Cargo.toml
+  s_b54eb3ddd9ba0a::t_6d89ed6c3c25b3 3
+Cargo.lock
+  s_b54eb3ddd9ba0a::t_cc89318475109e 153,184,221,233,245
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5d046bff8ad6cbb878e5c5883207f4c61d659d87",
+  "prompts": {},
+  "sessions": {
+    "s_b54eb3ddd9ba0a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "332597e3-e213-4539-bd14-7bebc6c4c507",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

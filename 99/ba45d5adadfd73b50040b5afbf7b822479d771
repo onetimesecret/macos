@@ -1,0 +1,45 @@
+shell/Sources/CompanionKit/Editor/InkLayoutManager.swift
+  s_3963bdc80e19fe::t_39e131473b0caf 233
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_3963bdc80e19fe::t_39e131473b0caf 212,4046,4048
+shell/Sources/CompanionKit/ScratchpadSurface.swift
+  s_3963bdc80e19fe::t_39e131473b0caf 76
+shell/Sources/CompanionKit/Editor/InkTextContainer.swift
+  s_3963bdc80e19fe::t_39e131473b0caf 11
+shell/Sources/CompanionKit/Editor/EditorLayoutMetrics.swift
+  s_3963bdc80e19fe::t_39e131473b0caf 1-16
+shell/Sources/CompanionKit/EditStamps.swift
+  s_3963bdc80e19fe::t_39e131473b0caf 114
+shell/Sources/CompanionKit/GlanceView.swift
+  s_3963bdc80e19fe::t_39e131473b0caf 83
+shell/Tests/CompanionKitTests/DocumentOpsTests.swift
+  s_3963bdc80e19fe::t_39e131473b0caf 1208
+shell/Sources/CompanionKit/Editor/ChipAttachment.swift
+  s_3963bdc80e19fe::t_39e131473b0caf 439
+shell/Tests/CompanionKitTests/EditorFactoryTests.swift
+  s_3963bdc80e19fe::t_39e131473b0caf 97
+shell/Sources/CompanionKit/EditorMinimap.swift
+  s_3963bdc80e19fe::t_39e131473b0caf 96
+shell/Tests/CompanionKitTests/PreviewRenderingScopeTests.swift
+  s_3963bdc80e19fe::t_39e131473b0caf 260
+shell/Sources/CompanionKit/Preview/DocumentPreviewView.swift
+  s_3963bdc80e19fe::t_39e131473b0caf 95
+shell/Tests/CompanionKitTests/MarkdownPreviewRenderingTests.swift
+  s_3963bdc80e19fe::t_39e131473b0caf 804
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "99ba45d5adadfd73b50040b5afbf7b822479d771",
+  "prompts": {},
+  "sessions": {
+    "s_3963bdc80e19fe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c99c3bdb-1bca-4f31-b0ce-5ed35443dfce",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

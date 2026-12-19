@@ -1,0 +1,71 @@
+docs/qa/notebook-p3-prototype.md
+  s_889230ea2d96cb::t_3d0feed8009e72 67,77-80
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_5b25387c8a7061 279-282,292,332
+shell/Sources/CompanionKit/WorkbookReference.swift
+  s_555e9e680dc5be::t_b4de6525928b12 41-52
+shell/Sources/CompanionKit/WorkbookReferenceControls.swift
+  s_555e9e680dc5be::t_5083bad82e5cb2 11,17-18,188-193,203,264-266,287-295,309-311,345-350,394,402-404,463-511
+shell/Tests/CompanionKitTests/DocumentOpsTests.swift
+  s_6335ceae7bc0f6::t_283ffd7e4a745a 941,947,961
+shell/Tests/CompanionKitTests/NotebookP3Harness.swift
+  s_555e9e680dc5be::t_15788dbb460dab 280-281
+shell/Tests/CompanionKitTests/NotebookP3Tests.swift
+  s_6335ceae7bc0f6::t_a40da33c097e91 9,12-15,17,20,27,37-116,760
+shell/Tests/CompanionKitTests/SealedCapsuleTests.swift
+  s_6335ceae7bc0f6::t_aa17b66aee7b74 83
+shell/Tests/CompanionKitTests/SealedDecryptedDragTests.swift
+  s_6335ceae7bc0f6::t_03e4ce3ca38c81 453,459,464,513
+shell/Tests/CompanionKitTests/SealedMoveHandleTests.swift
+  s_6335ceae7bc0f6::t_a6e5f31a3ee89a 435
+crates/core/src/workbook_reference.rs
+  s_1871b601995d65::t_6e92e348295228 26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7ea20f4fa000b8448f902fcdc3a2dc32786500fa",
+  "prompts": {},
+  "sessions": {
+    "s_1871b601995d65": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a204b1-cb77-7e53-b5c0-1d93b4dbc3d7",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_555e9e680dc5be": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "47ce91a9-c4c2-4e2d-ab0f-b7babfc584ad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_6335ceae7bc0f6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "071dca45-c2b1-4ab1-8278-75cbae6a4c7e",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_889230ea2d96cb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f5f5-1347-7e10-bcde-4f43942ca7f7",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
