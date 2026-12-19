@@ -1,0 +1,19 @@
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_069144cf77e39f::t_4b273c14a8e73b 152
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "95fe4ee52e78696efbd999290eb39dbb0df017c8",
+  "prompts": {},
+  "sessions": {
+    "s_069144cf77e39f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28f71-7603-7f22-b6ad-463a049ead05",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
