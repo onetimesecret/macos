@@ -1,0 +1,21 @@
+shell/Tests/OnetimePadTests/CommandPaletteHelpTests.swift
+  s_a7df2914c66b7a::t_d7fe2fdad4a367 45-46
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  s_a7df2914c66b7a::t_2b46480634e309 1354-1357,1361-1362
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "1a9f5bdaea76d8c02ba837993333325c26a55963",
+  "prompts": {},
+  "sessions": {
+    "s_a7df2914c66b7a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "03f3697a-64a0-4214-8afc-b9308f034a6a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

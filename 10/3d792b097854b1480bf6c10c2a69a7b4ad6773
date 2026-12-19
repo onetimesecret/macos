@@ -1,0 +1,21 @@
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_7398e05d04d8f2 511
+shell/Sources/CompanionKit/VaultSidebar.swift
+  s_7b6dbbd101c9eb::t_c0b27e8aaebb4e 157,159
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "103d792b097854b1480bf6c10c2a69a7b4ad6773",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

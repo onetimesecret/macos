@@ -1,0 +1,19 @@
+.gitignore
+  s_1e0013c6395cf4::t_87c3b85f580e79 35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4d99554d4cf949e5f47078bf27fcf9a5c61201d7",
+  "prompts": {},
+  "sessions": {
+    "s_1e0013c6395cf4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "777903ae-cbec-4540-b7ed-9d0acd6a8989",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

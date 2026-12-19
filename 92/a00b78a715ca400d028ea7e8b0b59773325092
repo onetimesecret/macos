@@ -1,0 +1,21 @@
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_2a7218d54be421::t_9d6eaef42d3362 2802-2807,2810-2856,2858-2871
+  s_2a7218d54be421::t_3ed8a1beb825a5 2808-2809
+  s_2a7218d54be421::t_67487486dd0506 2857
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "92a00b78a715ca400d028ea7e8b0b59773325092",
+  "prompts": {},
+  "sessions": {
+    "s_2a7218d54be421": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28df5-18ad-71a3-b180-faf2f4d8bae2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

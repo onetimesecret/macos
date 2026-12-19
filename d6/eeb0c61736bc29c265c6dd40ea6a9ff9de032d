@@ -1,0 +1,20 @@
+docs/adr/0076-notebook-vault-values-live-in-keychain.md
+  s_b6906e8c72ba71::t_a07169a61139f1 13,37,39
+  s_b6906e8c72ba71::t_378a1c7a6661d0 1-12,14-36,38,40-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d6eeb0c61736bc29c265c6dd40ea6a9ff9de032d",
+  "prompts": {},
+  "sessions": {
+    "s_b6906e8c72ba71": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a202c9-c108-7db3-8151-f191d437dec8",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

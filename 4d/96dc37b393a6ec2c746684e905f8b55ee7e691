@@ -1,0 +1,33 @@
+crates/wipe/src/json.rs
+  s_b54eb3ddd9ba0a::t_ecd55333df8ed9 127-134,138-150,152-154,160-168
+  s_b54eb3ddd9ba0a::t_fb8858c88f9192 200-205
+  s_3f612468931b36::t_2d25379bf72903 206
+crates/ffi/src/edit_wire.rs
+  s_b54eb3ddd9ba0a::t_d4dd9887a3ede7 98-105
+  s_b54eb3ddd9ba0a::t_b2705fb571ee30 229-234
+  s_b54eb3ddd9ba0a::t_f76d6365c7435f 155-166,168
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4d96dc37b393a6ec2c746684e905f8b55ee7e691",
+  "prompts": {},
+  "sessions": {
+    "s_3f612468931b36": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a9754276-1585-42b5-a979-00ce572316f9",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_b54eb3ddd9ba0a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "332597e3-e213-4539-bd14-7bebc6c4c507",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

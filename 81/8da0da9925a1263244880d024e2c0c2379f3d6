@@ -1,0 +1,34 @@
+shell/Sources/CompanionKit/Editor/EditorMarkdownStyler.swift
+  s_3963bdc80e19fe::t_afffb0a94da88a 1-393
+shell/Tests/CompanionKitTests/CodeDirectionTests.swift
+  s_3963bdc80e19fe::t_655fe8d12d894a 195
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_3963bdc80e19fe::t_afffb0a94da88a 4121,4173,4197,4227,4253,4271,4305,4310-4317
+shell/Tests/CompanionKitTests/ScratchpadLongPageTests.swift
+  s_3963bdc80e19fe::t_655fe8d12d894a 430
+  s_3963bdc80e19fe::t_fe7750f1dc04b2 434-473
+shell/Tests/CompanionKitTests/MarkdownFenceTests.swift
+  s_3963bdc80e19fe::t_655fe8d12d894a 416,427,442,452
+shell/Tests/CompanionKitTests/EditorCalculationTests.swift
+  s_3963bdc80e19fe::t_655fe8d12d894a 223,289,398,400,403,405-406,484
+shell/Tests/CompanionKitTests/PreviewRenderingScopeTests.swift
+  s_3963bdc80e19fe::t_fe7750f1dc04b2 161-200
+shell/Sources/CompanionKit/PageModel.swift
+  s_3963bdc80e19fe::t_655fe8d12d894a 4057
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "818da0da9925a1263244880d024e2c0c2379f3d6",
+  "prompts": {},
+  "sessions": {
+    "s_3963bdc80e19fe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c99c3bdb-1bca-4f31-b0ce-5ed35443dfce",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

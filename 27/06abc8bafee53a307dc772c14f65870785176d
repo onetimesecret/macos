@@ -1,0 +1,29 @@
+shell/Sources/CompanionKit/ScratchpadSidebarRows.swift
+  s_90cf76dfa478cd::t_6e50636c34835a 31-34
+  s_90cf76dfa478cd::t_14aaffbfe1a6cd 37-39
+shell/Tests/CompanionKitTests/ScratchpadSidebarRowsTests.swift
+  s_90cf76dfa478cd::t_6e50636c34835a 116-118,121-122,128-130,132
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_90cf76dfa478cd::t_6e50636c34835a 1749,1854-1856,1861-1862,1933-1934,1988-1991
+  s_90cf76dfa478cd::t_14aaffbfe1a6cd 1995
+docs/spec/feature/document-window/README.md
+  s_90cf76dfa478cd::t_6e50636c34835a 83
+shell/Tests/LayoutHarnessTests/RowLayoutTests.swift
+  s_90cf76dfa478cd::t_6e50636c34835a 132-179
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2706abc8bafee53a307dc772c14f65870785176d",
+  "prompts": {},
+  "sessions": {
+    "s_90cf76dfa478cd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28dc3-3048-7c71-98a5-d233f227ba16",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

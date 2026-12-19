@@ -1,0 +1,51 @@
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_a7359b28a3238f::t_8d899870760594 706,1416
+shell/Sources/CompanionKit/Keymap/CommandID.swift
+  s_a7359b28a3238f::t_92ed6ac054c8ad 99-100,158
+shell/Sources/CompanionKit/SettingsSections.swift
+  s_a7359b28a3238f::t_0e031cdebee6e9 424-430
+  s_a7359b28a3238f::t_b63e4b508dd0c5 423
+shell/Tests/CompanionKitTests/EditorCalculationTests.swift
+  s_a7359b28a3238f::t_5c7e4cc1da8fd8 535-537,539-572
+  s_a7359b28a3238f::t_41c7b87f02d868 538
+shell/Sources/CompanionKit/CommandPalette.swift
+  s_a7359b28a3238f::t_92ed6ac054c8ad 59,132-133
+shell/Sources/CompanionKit/Keymap/KeymapRegistry.swift
+  s_a7359b28a3238f::t_92ed6ac054c8ad 122
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_a7359b28a3238f::t_8d899870760594 704,1418
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_a7359b28a3238f::t_667a98b3576094 6411-6416,8853-8854
+  s_a7359b28a3238f::t_8286de055b8b36 216,535,1073,2114,2140-2142
+  s_a7359b28a3238f::t_6c4c9298d3e773 2143-2145
+shell/Sources/CompanionKit/ScratchpadSurface.swift
+  s_a7359b28a3238f::t_8286de055b8b36 79,102
+shell/Sources/CompanionKit/PageModel.swift
+  s_a7359b28a3238f::t_c3e55b12eceb0a 877-885,1902
+shell/Tests/CompanionKitTests/CommandPaletteTests.swift
+  s_a7359b28a3238f::t_92ed6ac054c8ad 38
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_a7359b28a3238f::t_8d899870760594 704,1418
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_a7359b28a3238f::t_8d899870760594 704,1418
+CHANGELOG.md
+  s_a7359b28a3238f::t_0d7190dd58856b 17-22
+shell/OnetimePad-Info.plist
+  s_a7359b28a3238f::t_235786ea5e0f7f 115
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "994454a0611fc96b6f45d18839a3c9b9faef46ba",
+  "prompts": {},
+  "sessions": {
+    "s_a7359b28a3238f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "42ab585b-376a-451f-8372-62f59d837f9a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

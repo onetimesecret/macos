@@ -1,0 +1,29 @@
+shell/Sources/CompanionKit/Preview/PagePreviewView.swift
+  s_7b6dbbd101c9eb::t_909e3203a3c7d8 48-53
+shell/Tests/CompanionKitTests/PagePreviewSurfaceTests.swift
+  s_6335ceae7bc0f6::t_f792d293aa19ed 314-334
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7ec6518bbdf21e1cd8c7a5b02bd9e4b47933dacf",
+  "prompts": {},
+  "sessions": {
+    "s_6335ceae7bc0f6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "071dca45-c2b1-4ab1-8278-75cbae6a4c7e",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

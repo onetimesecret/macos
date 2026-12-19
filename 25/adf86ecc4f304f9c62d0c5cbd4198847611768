@@ -1,0 +1,19 @@
+scripts/install.sh
+  s_20d50a117ea313::t_0f09759e699379 104-107
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "25adf86ecc4f304f9c62d0c5cbd4198847611768",
+  "prompts": {},
+  "sessions": {
+    "s_20d50a117ea313": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ef7571dd-1580-4a91-93ad-ebb82231799b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

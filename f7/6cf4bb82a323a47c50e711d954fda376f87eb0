@@ -1,0 +1,31 @@
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_b8c5c2a23b8703 1395
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_2e8eca5a50f99f 1395
+shell/Tests/CompanionKitTests/ScratchpadSidebarRowsTests.swift
+  s_6335ceae7bc0f6::t_fe9bebd0201872 32-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f76cf4bb82a323a47c50e711d954fda376f87eb0",
+  "prompts": {},
+  "sessions": {
+    "s_6335ceae7bc0f6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "071dca45-c2b1-4ab1-8278-75cbae6a4c7e",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

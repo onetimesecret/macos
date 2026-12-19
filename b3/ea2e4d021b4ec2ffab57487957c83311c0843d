@@ -1,0 +1,24 @@
+shell/Tests/LayoutHarnessTests/QuitWarningTests.swift
+  s_7b6dbbd101c9eb::t_c169a4955ac2f6 14-56,61
+  s_7b6dbbd101c9eb::t_4ee95b54722090 1-13,57-60,62
+docs/spec/feature/file-editing/README.md
+  s_7b6dbbd101c9eb::t_08b830f61d4c20 274-277
+shell/Sources/CompanionKit/PageRefusalBanner.swift
+  s_7b6dbbd101c9eb::t_943882a41f77fc 52-64,75,77,129-160
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b3ea2e4d021b4ec2ffab57487957c83311c0843d",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

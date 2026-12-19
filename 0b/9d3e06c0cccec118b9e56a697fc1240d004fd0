@@ -1,0 +1,41 @@
+shell/Tests/CompanionKitTests/ProjectWorkspaceTests.swift
+  s_2f75540f624dfb::t_9afbec97dbd253 288-289,297-299
+  s_2f75540f624dfb::t_e337a593ec126d 293-294,490,494-495
+  s_2f75540f624dfb::t_21c0fa43fc036e 263-287,290,292,295-296,300-302,433-483,496
+  s_2f75540f624dfb::t_05eb12a9f44067 484-486,489,492-493
+  s_2f75540f624dfb::t_e1c090506565fa 291,487-488,491
+  s_fc5437de86b637::t_320c742e55e85c 497
+shell/Sources/CompanionKit/ProjectInspectorView.swift
+  s_2f75540f624dfb::t_d1be40fe7c8aa8 12,36,41,160,175-176,178
+  s_2f75540f624dfb::t_e337a593ec126d 37-40
+  s_2f75540f624dfb::t_93bb060fcc150d 79-80,161,179-183,218,272
+shell/Sources/CompanionKit/ProjectWorkspaceView.swift
+  s_2f75540f624dfb::t_93bb060fcc150d 118,178-184,191,197
+  s_2f75540f624dfb::t_23ef580134e312 185-190,195-196
+  s_2f75540f624dfb::t_e1c090506565fa 192-194
+  s_fc5437de86b637::t_006765fe8b3212 198-199
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0b9d3e06c0cccec118b9e56a697fc1240d004fd0",
+  "prompts": {},
+  "sessions": {
+    "s_2f75540f624dfb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a262f1-9343-7970-9027-c10daeff3230",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_fc5437de86b637": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bdf-dcab-7333-95b5-40021cd738b3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

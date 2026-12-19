@@ -1,0 +1,20 @@
+shell/Tests/TerminalPTYTests/TerminalPTYProbe.c
+  s_5569eaa8470d35::t_851646bc6ebf99 58-66,207,209-212,214-216,218-220
+  s_5569eaa8470d35::t_896e0db99d9c1e 208,213,217,221-223
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "80cb03187a14feba05a5902446f5b3683fd4c414",
+  "prompts": {},
+  "sessions": {
+    "s_5569eaa8470d35": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2097b-97da-7093-bc8d-be2e9edc29df",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

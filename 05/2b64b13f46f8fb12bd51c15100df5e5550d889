@@ -1,0 +1,19 @@
+docs/adr/0081-a-sandboxed-egress-service-is-the-only-process-with-network-client.md
+  s_1955d8196ddcf2::t_24c2216e397092 102-111
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "052b64b13f46f8fb12bd51c15100df5e5550d889",
+  "prompts": {},
+  "sessions": {
+    "s_1955d8196ddcf2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ac4d7dcf-e870-4cce-b976-d607d61c2b38",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

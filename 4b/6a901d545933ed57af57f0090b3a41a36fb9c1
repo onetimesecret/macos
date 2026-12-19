@@ -1,0 +1,21 @@
+shell/Sources/OnetimePad/PrimaryEditorWindowController.swift
+  s_a7df2914c66b7a::t_395804abcf9459 613-615
+shell/Sources/OnetimePad/KeychainIntroduction.swift
+  s_a7df2914c66b7a::t_afce971ca17b09 38-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4b6a901d545933ed57af57f0090b3a41a36fb9c1",
+  "prompts": {},
+  "sessions": {
+    "s_a7df2914c66b7a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "03f3697a-64a0-4214-8afc-b9308f034a6a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+crates/ffi/include/companion_ffi.h
+  s_7b6dbbd101c9eb::t_cebddcabafaa99 905
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_cebddcabafaa99 1656-1659
+shell/Sources/CompanionKit/PageModel.swift
+  s_7b6dbbd101c9eb::t_cebddcabafaa99 1719-1724
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_7b6dbbd101c9eb::t_cebddcabafaa99 1580-1583
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_cebddcabafaa99 1656-1659
+shell/Sources/CompanionKit/VaultSidebar.swift
+  s_7b6dbbd101c9eb::t_cebddcabafaa99 288-292,319-322,324,326-336
+crates/ffi/src/vault_organization.rs
+  s_7b6dbbd101c9eb::t_cebddcabafaa99 51-62,472-488,547-564
+  s_7b6dbbd101c9eb::t_09e22b59dbf4dd 565
+docs/spec/design/operational-notebook/sidebar-information-architecture.md
+  s_7b6dbbd101c9eb::t_cebddcabafaa99 234-241
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_cebddcabafaa99 1656-1659
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_7b6dbbd101c9eb::t_cebddcabafaa99 30-31,34-50,1480-1586
+  s_7b6dbbd101c9eb::t_c2dd63696ed875 1587
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_cebddcabafaa99 1654-1657
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c74557d143bddb6786005642b2890d3e5c2cde91",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

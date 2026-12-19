@@ -1,0 +1,22 @@
+crates/core/src/transfer.rs
+  s_b54eb3ddd9ba0a::t_857aa443b22aaa 253,557
+crates/core/src/fragment.rs
+  s_b54eb3ddd9ba0a::t_857aa443b22aaa 8,10,178,190-191,195,203-211,219-227,316,384-385,388,393,396,398,401,404,406,410-439,442-445,767,890-1118,1120-1135
+  s_b54eb3ddd9ba0a::t_3736593d67c0b2 1119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f482a799314f152a4c3dfb807d70f6054d68c3e3",
+  "prompts": {},
+  "sessions": {
+    "s_b54eb3ddd9ba0a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "332597e3-e213-4539-bd14-7bebc6c4c507",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

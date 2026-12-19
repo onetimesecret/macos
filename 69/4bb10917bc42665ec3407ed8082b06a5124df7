@@ -1,0 +1,21 @@
+scripts/ci/watch_github_macos.py
+  s_1f593ecfeefdf5::t_d2e000326f079b 45,61,74
+scripts/tests/test_watch_github_macos.py
+  s_1f593ecfeefdf5::t_3c109c7da204aa 78-82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "694bb10917bc42665ec3407ed8082b06a5124df7",
+  "prompts": {},
+  "sessions": {
+    "s_1f593ecfeefdf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bdb-d4a9-7f81-aeef-3a59f8518247",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+shell/Tests/OnetimePadTests/ApplicationLifecycleTests.swift
+  s_2145957d45f70b::t_681363c02789f2 489-493,497,502,508,514,523
+  s_2145957d45f70b::t_34be92963336e6 474-487,494-496,498-501,503-507,509-513,515-517,519-522,524-525,527-531
+  s_2145957d45f70b::t_77a2297eaa4da5 488,518,526
+shell/Sources/OnetimePad/TerminalSessions.swift
+  s_2145957d45f70b::t_a4105590d890da 507-512,519,552-554
+  s_2145957d45f70b::t_04fddacf2200d0 555-557
+  s_2145957d45f70b::t_83b4227a8fa3e6 428,500,558
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "cba6bb4b7604637ad7838649d8a6436a462bfe85",
+  "prompts": {},
+  "sessions": {
+    "s_2145957d45f70b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a229b1-7072-7533-9fe2-59876d6e306b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

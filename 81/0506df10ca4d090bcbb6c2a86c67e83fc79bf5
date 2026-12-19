@@ -1,0 +1,28 @@
+CHANGELOG.md
+  s_89a0fab4e857c2::t_e5d22e1a1e44c8 35-41
+shell/Sources/CompanionKit/Editor/InkEditorCoordinator.swift
+  s_89a0fab4e857c2::t_f9ee46f37524ac 220-231,235-237,1786-1788,1797-1803,1807
+shell/Sources/CompanionKit/EditorCalculations.swift
+  s_89a0fab4e857c2::t_11042da3434131 131-133,149,215,225,232,236-238,332,339-383,393,595-605,610-612
+shell/Tests/CompanionKitTests/EditorCalculationTests.swift
+  s_89a0fab4e857c2::t_aab2e82335bf72 370-371
+  s_89a0fab4e857c2::t_c51c586c876742 21-25,149-150,295,299-300,303-308,311-366,368,372,374-392,543,589
+  s_89a0fab4e857c2::t_d9e3e9b680afca 369
+  s_89a0fab4e857c2::t_235c3d1f444914 367
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "810506df10ca4d090bcbb6c2a86c67e83fc79bf5",
+  "prompts": {},
+  "sessions": {
+    "s_89a0fab4e857c2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cda7f9be-b290-442c-94f7-b56a4c40134c",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

@@ -1,0 +1,205 @@
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_de5b1a0f619231::t_db0b35b6725454 1985
+docs/spec/design/command-palette/mockup.html
+  s_de5b1a0f619231::t_95f4b61f804ea2 136-137,142,215-216
+  s_de5b1a0f619231::t_2e0c66b6192263 121,160,248
+shell/Sources/CompanionKit/CommandPaletteMatch.swift
+  s_de5b1a0f619231::t_71439b702b46b4 53,55-57,59-61,78-80
+  s_de5b1a0f619231::t_140b4d52fc74f2 15-17,19-22,24-40,42-45
+  s_de5b1a0f619231::t_1f6313ce6f7547 1-14,18,23,41,46-52,54,58,62-77,81-94
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_de5b1a0f619231::t_a5692ece7dcb2f 715-731
+  s_de5b1a0f619231::t_dfbc80d32b2d8f 1024-1026
+  s_de5b1a0f619231::t_8518fac8938fde 190,225-228,230,234-235,243-245
+  s_de5b1a0f619231::t_8af767ac99ff0d 1659-1663
+  s_de5b1a0f619231::t_31e71824a1f070 1670,1679-1680,1693,1705
+  s_de5b1a0f619231::t_55cbbb24e93de7 1552-1573,1577-1581,1585-1592
+  s_de5b1a0f619231::t_c4d470fafe4616 1027-1028
+  s_de5b1a0f619231::t_43f5534b7676a2 60,77,1001-1022
+  s_de5b1a0f619231::t_44122da9a2ca79 207-210
+  s_de5b1a0f619231::t_dc01cd1d64a895 189,191-206,211-224,229,236-242
+  s_de5b1a0f619231::t_03e98478e878d2 1516,1523,1525,1551,1574-1576,1582-1584,1672,1684
+  s_de5b1a0f619231::t_619a64fb955ab9 1648-1649
+  s_de5b1a0f619231::t_f7ffc5ea8595d1 1602,1604-1611,1626,1628,1642-1644,1647
+  s_de5b1a0f619231::t_c2e2109e552190 1410
+  s_de5b1a0f619231::t_8fc5894baa1d72 308-311,315-318,633,672-673,677,698,884,1381-1408
+  s_de5b1a0f619231::t_9c04ff248e99c5 1593-1601,1603,1612-1625,1627,1629-1641,1645-1646,1650-1658,1664-1665
+  s_de5b1a0f619231::t_e160d7c1270751 702-705
+  s_de5b1a0f619231::t_12cc0c8577e419 1409,1449,1456,1463-1467,1472-1475,1499-1515,1517-1522,1524,1526-1550,1666-1669,1671,1673-1678,1681-1683,1685-1692,1694-1704,1706-1714
+  s_de5b1a0f619231::t_138a679c9ac0f5 674,684-686,709-711
+  s_de5b1a0f619231::t_7d3d55bc4518fe 364,1367,1489
+  s_de5b1a0f619231::t_31ec688ec7df00 1023
+  s_de5b1a0f619231::t_a494ca4b6825e8 231-233
+shell/Sources/CompanionKit/PageSurface.swift
+  s_de5b1a0f619231::t_cbebffe75a7cf9 72
+shell/Tests/CompanionKitTests/CommandPaletteTests.swift
+  s_de5b1a0f619231::t_c015bf843b9849 38
+  s_de5b1a0f619231::t_e87ae32f2f6aa7 30,32
+shell/Sources/CompanionKit/ProjectWorkspaceView.swift
+  s_de5b1a0f619231::t_312aac0ea9d440 14-17,66-76
+  s_e53b9a7a785ec8::t_b9cfa59b5da482 77-78
+shell/Tests/CompanionKitTests/EditorMinimapTests.swift
+  s_de5b1a0f619231::t_ca30a3b1a288a0 306,379,381
+shell/Tests/CompanionKitTests/DocumentChromeTests.swift
+  s_de5b1a0f619231::t_1ed4eb10ebd6ce 93-115,125,129-136,140-141,143-144
+  s_de5b1a0f619231::t_d7cc65f6e9a13b 116-124,126-128,137-139,142
+  s_de5b1a0f619231::t_d7f27be7f86c26 49-74
+shell/Tests/CompanionKitTests/ProjectWorkspaceTests.swift
+  s_de5b1a0f619231::t_eaf18a2b8a968e 155-167
+shell/Sources/CompanionKit/PageModel.swift
+  s_de5b1a0f619231::t_f6d9c405964c0c 449,3364,3372,3382
+  s_de5b1a0f619231::t_6035b38f8aecba 1266-1275
+shell/Tests/CompanionKitTests/CommandPaletteMatchTests.swift
+  s_de5b1a0f619231::t_f4b619861b73ca 43-49
+  s_de5b1a0f619231::t_a207a9f44edbc8 29-31,35-36
+  s_de5b1a0f619231::t_1f6313ce6f7547 1-28,32-34,37-42,50
+shell/Sources/CompanionKit/CommandPalette.swift
+  s_de5b1a0f619231::t_122ebfbeefc1b2 51,53,92
+  s_de5b1a0f619231::t_7a0409fd408bc6 104
+docs/spec/design/command-palette/README.md
+  s_de5b1a0f619231::t_afb7ee7dd8e87a 9
+  s_de5b1a0f619231::t_d17ad7a2c3016a 10
+  s_de5b1a0f619231::t_b70849601060eb 11,27,45-46
+shell/Sources/CompanionKit/CommandPaletteDocument.swift
+  s_2f2ff26b52be50::t_1a2db60b239295 99-103
+  s_de5b1a0f619231::t_6ba7c547ebc6dd 2-5,8-14,25,33,38-40,81-86,90-91,95-96,104-117,119,139,142,145-146,157,159-160,185-186,190-191,193-196
+  s_de5b1a0f619231::t_c5014924471388 7,93,187-189,192
+  s_de5b1a0f619231::t_0b551baf9e5d4a 6,34-37,87-89,92
+  s_de5b1a0f619231::t_1afd59699017f0 41-43,59,129-135,137-138,140
+  s_de5b1a0f619231::t_0610a01b84cc2a 1
+  s_de5b1a0f619231::t_f07da9a7dbba73 56,61,97-98,120-128,143-144,148,150-151
+  s_de5b1a0f619231::t_52dcc79a1e9a6e 15-24,26-32,44-55,57-58,60,62-80,94,118,136,141,147,149,152-156,158,161-184
+shell/Tests/CompanionKitTests/CommandPaletteDocumentTests.swift
+  s_de5b1a0f619231::t_81c673e127867f 25-28,38-40,44,46-59,112,119-123,125-134
+  s_de5b1a0f619231::t_821a5538c01d98 34-36,45,98
+  s_de5b1a0f619231::t_d062c3026674f4 62,81-84,86-87,89-90,92-97,108,118,124,142-143,150-187,193-194,212-213,241-258
+  s_de5b1a0f619231::t_2b2b6731c95c65 188-192,195-211
+  s_2f2ff26b52be50::t_d0b0ab6ab470b4 214-240
+  s_de5b1a0f619231::t_5f0a6cc28cfac3 1-24,29-33,37,41-43,60-61,63-80,85,88,91,99-107,109-111,113-117,135-141,144-149,259-260
+shell/Sources/CompanionKit/ProjectSwitcherView.swift
+  s_de5b1a0f619231::t_e9447a2a639013 34,44-49
+shell/Tests/OnetimePadTests/CommandPaletteHelpTests.swift
+  s_de5b1a0f619231::t_f75aa208b3bd3b 41
+  s_de5b1a0f619231::t_baa705ef59edbb 46-47
+  s_de5b1a0f619231::t_886c6648603525 1-39,42-44,48-52,54-60,63-66,100-116,119-129,131-143
+  s_de5b1a0f619231::t_f1c7bf4aca1bd3 91-93,95
+  s_de5b1a0f619231::t_16ff6bf022b0fc 40,45,53,61-62,67-90,94,96-99,117-118,130
+shell/Sources/OnetimePad/PrimaryEditorWindowController.swift
+  s_de5b1a0f619231::t_6b2532fe107e00 406
+shell/Sources/CompanionKit/DocumentMetadataView.swift
+  s_de5b1a0f619231::t_8647b238ad317c 15-16,44-53
+  s_e53b9a7a785ec8::t_081dc6630e31d2 54
+  s_de5b1a0f619231::t_db0b35b6725454 23-29
+  s_e53b9a7a785ec8::t_524038f8f35392 30-36
+CHANGELOG.md
+  s_8f1fb808c57ac4::t_1c15bc9754fb8a 118-122
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_de5b1a0f619231::t_8c68c6a30f98ee 178-179
+  s_de5b1a0f619231::t_e4bc18384e89e3 192
+  s_2f2ff26b52be50::t_fb2b443b5aa007 155
+  s_de5b1a0f619231::t_3fa31212950dda 238,241
+  s_de5b1a0f619231::t_0543f8e0ada854 191,203-204,211,220-226,234-237,239-240
+  s_de5b1a0f619231::t_1286dc8ecc1521 193-201
+  s_de5b1a0f619231::t_7a0409fd408bc6 187,190,202,205-207,214,216,218-219,256
+  s_de5b1a0f619231::t_9807f89dae598a 227-233
+  s_2f2ff26b52be50::t_1a2db60b239295 343
+  s_de5b1a0f619231::t_1afd59699017f0 217
+shell/Tests/OnetimePadTests/PrimaryEditorWindowControllerTests.swift
+  s_de5b1a0f619231::t_7aa24ab5395722 52,55
+shell/Sources/CompanionKit/ProjectCatalog.swift
+  s_de5b1a0f619231::t_0d670b55a41fb2 273-276,279-280,282
+shell/Sources/CompanionKit/OnetimePadAccessibilityID.swift
+  s_de5b1a0f619231::t_db0b35b6725454 15
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  s_de5b1a0f619231::t_756473e7511ee1 649
+  s_de5b1a0f619231::t_0b544e84e9adfc 439
+  s_de5b1a0f619231::t_71ba628ec838c0 153,440-441,443-444,465-467,469,489-495,499-500,503-505,508,511-514,516-518,545-547,549-553,555-557,571,573-575,601,606-609,611-613
+  s_de5b1a0f619231::t_46b3539a4b9dd3 1139
+  s_de5b1a0f619231::t_e174829b22cdd5 187,950,959,1013,1028-1030
+  s_de5b1a0f619231::t_7b3a9e566dc57a 114,156,363,442,477,485,554,610,1081,1089-1091
+  s_de5b1a0f619231::t_79f03adb1d1c7a 526,538,548,745-748
+  s_de5b1a0f619231::t_54324d4d900721 359-361
+  s_de5b1a0f619231::t_1afd59699017f0 788,790,793-799,802-803,890
+  s_de5b1a0f619231::t_2056ad7938f6be 118-120,122,132,170,189,370-371,375
+  s_de5b1a0f619231::t_32c101d0e3ad44 130-131,178-179,181-186,188,372-374,858-862,901-913,1025-1027,1031-1037
+  s_de5b1a0f619231::t_578cd16c4cb863 866-869
+  s_de5b1a0f619231::t_2eb80833cfe1da 51,172-173,427-429,438,688,690-693,706,708,744,791,804,895,1092,1130-1137
+  s_de5b1a0f619231::t_2756640d46ce89 634,636-637,650-653,666,671,674,676,678-679,686-687,694-695,703,709-711,713,728-736,739,741,749-750,767-774,784,805,857,871-872,874-875,878-881,884,896-899,1138
+  s_de5b1a0f619231::t_1a4cee1a1c5314 638-644,785-787,789
+  s_de5b1a0f619231::t_0b522236f5fe94 9-16,26-27,30-31,33-40,42-50,97-100,103,117,121,123,142,154,157,198,220-222,286,289,354-358
+  s_de5b1a0f619231::t_0079133473a3d5 712
+  s_de5b1a0f619231::t_4cf3d6a89a754b 855
+  s_de5b1a0f619231::t_a5d570bb498952 278,431-434,488,528-529,630,716-721,724-727,737-738,980,1001-1004
+  s_de5b1a0f619231::t_10332d478d1254 722-723
+  s_de5b1a0f619231::t_6b0a8f71241e7b 645-647
+  s_de5b1a0f619231::t_9d5b2635c0b6bb 362,648,680-683,685,689,714-715,740,742-743,751-766,775-783,807-854,856
+  s_de5b1a0f619231::t_d64df0b4986d9e 426
+  s_de5b1a0f619231::t_348538d5f0755e 425
+  s_de5b1a0f619231::t_37d9db85ea9280 876
+  s_de5b1a0f619231::t_b6850f62a95c3a 863-865,870,873,877,882-883,885-888,891-894,914-926,941-949,951-958,960-961,1009-1012,1016-1019,1021-1024,1038-1041,1045-1051
+  s_de5b1a0f619231::t_28ed6ebfaf7e37 927-940
+  s_de5b1a0f619231::t_bf25b2822bac49 79
+  s_de5b1a0f619231::t_6bee8c1c94fd94 521
+  s_de5b1a0f619231::t_1f496da38d66cb 205
+  s_e8b0354f32eb63::t_255a666db61df0 206,792,800-801,889
+  s_de5b1a0f619231::t_a0b636dcb813b3 17-25,32,41,101-102,104-113
+  s_7b6dbbd101c9eb::t_cd38e262719cec 806,900
+shell/Sources/CompanionKit/EditorMinimap.swift
+  s_de5b1a0f619231::t_db0b35b6725454 428-429,513-514,524
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "eeba48785de0f7eba1f0a67f88a616548a8d3050",
+  "prompts": {},
+  "sessions": {
+    "s_2f2ff26b52be50": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ee1b-9222-7bf0-ac83-3f1398406916",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_8f1fb808c57ac4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27ae5-bc58-7022-a1c6-77d2bb7023f5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_de5b1a0f619231": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e873-5062-78d3-b870-03ccf4cc86ae",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_e53b9a7a785ec8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0505e213-693b-4819-b2c6-43148728f9a3",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_e8b0354f32eb63": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed10-0a31-76a3-b14d-71d6bdb3e669",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

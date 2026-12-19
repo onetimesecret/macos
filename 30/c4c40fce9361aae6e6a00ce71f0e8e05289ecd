@@ -1,0 +1,56 @@
+shell/Sources/OnetimePad/FeedbackWindowController.swift
+  s_25e2b75972ecc2::t_6bb03ca9a185d7 159-160
+  s_25e2b75972ecc2::t_0586e4c8c34a28 197,199-201
+  s_25e2b75972ecc2::t_263dae82cd5301 171-173
+  s_25e2b75972ecc2::t_22ebaf40ee3e87 211,213
+  s_25e2b75972ecc2::t_eb17de42ab4b7f 164,166
+  s_25e2b75972ecc2::t_e97cbfa5aaca39 224,228
+  s_25e2b75972ecc2::t_c4a505cddb15e4 175-176,178
+  s_25e2b75972ecc2::t_e8aea739079012 183,185-186
+shell/Sources/OnetimePad/Views/BackdropRootView.swift
+  s_25e2b75972ecc2::t_010c940d8db235 588,591-592,594,597-598,600,603-604
+  s_25e2b75972ecc2::t_06e942cdf64a60 253
+  s_25e2b75972ecc2::t_d2c60d15e65e83 432-433
+  s_25e2b75972ecc2::t_e3e251ed2eeaa7 663
+  s_25e2b75972ecc2::t_2e61d761454b5e 572,575-576,578,581-582
+  s_25e2b75972ecc2::t_90632a822c905c 417-418
+  s_25e2b75972ecc2::t_534fb4b2ef6894 657
+shell/Sources/OnetimePad/SideTabSettingsView.swift
+  s_25e2b75972ecc2::t_04b6f1568a5bc8 44-46,48
+  s_25e2b75972ecc2::t_1da80b2255452e 25-26
+  s_25e2b75972ecc2::t_ede60ebd2a3343 2
+  s_25e2b75972ecc2::t_861a698af278ca 53
+  s_25e2b75972ecc2::t_fcf2a540ba5a7b 10
+  s_25e2b75972ecc2::t_505eada647826b 31,34-36,39
+shell/Sources/OnetimePad/TerminalDockView.swift
+  s_25e2b75972ecc2::t_6a9685847cb4bc 143,145
+  s_25e2b75972ecc2::t_9801d712a018f8 77
+  s_25e2b75972ecc2::t_542f041e8656a5 138
+  s_25e2b75972ecc2::t_aea93c7af60d84 237,240
+  s_25e2b75972ecc2::t_c51833a3462172 151-152
+  s_25e2b75972ecc2::t_a77fcc69c9b461 246
+  s_25e2b75972ecc2::t_a2823a01a410b0 185-186
+  s_25e2b75972ecc2::t_ce5bda1169b8c6 243
+  s_25e2b75972ecc2::t_0300714a08b4f5 206,208,213
+  s_25e2b75972ecc2::t_dfc4fbe91314c3 134-135
+  s_25e2b75972ecc2::t_656be56f09929c 234
+  s_25e2b75972ecc2::t_9b68a6dd0c548a 60
+  s_25e2b75972ecc2::t_5d036633d32870 121
+  s_25e2b75972ecc2::t_7eb5f566f87bbb 105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "30c4c40fce9361aae6e6a00ce71f0e8e05289ecd",
+  "prompts": {},
+  "sessions": {
+    "s_25e2b75972ecc2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "28586af9-49c1-4e8b-832b-d5cddd0f2c99",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

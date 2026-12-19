@@ -1,0 +1,94 @@
+shell/Tests/CompanionKitTests/CommandPaletteTests.swift
+  s_6335ceae7bc0f6::t_33001f95d29be0 96-139
+shell/Tests/OnetimePadTests/PrimaryEditorWindowControllerTests.swift
+  s_6335ceae7bc0f6::t_33001f95d29be0 112-173
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_6335ceae7bc0f6::t_33001f95d29be0 1406
+.gitlab/ci/github-macos.yml
+  s_6335ceae7bc0f6::t_33001f95d29be0 4-5
+crates/ffi/include/companion_ffi.h
+  s_6335ceae7bc0f6::t_33001f95d29be0 386
+shell/Sources/OnetimePad/PrimaryEditorWindowController.swift
+  s_6335ceae7bc0f6::t_33001f95d29be0 126,129-130,151-152,154-159,176,183
+shell/Tests/OnetimePadTests/ApplicationLifecycleTests.swift
+  s_6335ceae7bc0f6::t_33001f95d29be0 11,57-58,976-1073
+  s_6335ceae7bc0f6::t_d29c1edf6730b2 1074
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_6335ceae7bc0f6::t_33001f95d29be0 1404
+shell/Tests/CompanionKitTests/AuditLogTests.swift
+  s_6335ceae7bc0f6::t_33001f95d29be0 109-194,196,201,208,210,214
+shell/Tests/CompanionKitTests/KeymapEventTests.swift
+  s_6335ceae7bc0f6::t_33001f95d29be0 279-304,407-412
+shell/Sources/CompanionKit/PageSurface.swift
+  s_6335ceae7bc0f6::t_33001f95d29be0 449,459-473,538,545-555
+  s_6335ceae7bc0f6::t_7cfa62f18aa1d2 556
+shell/Sources/CompanionKit/Keymap/Keymap.swift
+  s_6335ceae7bc0f6::t_33001f95d29be0 155-160,196,241-288,472-477,480,542,548-549,555-563,566,611-629
+  s_6335ceae7bc0f6::t_7fdd23004c4877 630
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_6335ceae7bc0f6::t_33001f95d29be0 218
+docs/spec/design/operational-notebook/sidebar-information-architecture.md
+  s_6335ceae7bc0f6::t_33001f95d29be0 84
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  s_6335ceae7bc0f6::t_33001f95d29be0 81,202,317
+crates/ffi/src/lib.rs
+  s_6335ceae7bc0f6::t_33001f95d29be0 844,5762-5764,5770-5775
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_6335ceae7bc0f6::t_33001f95d29be0 1406
+shell/Tests/CompanionKitTests/KeymapValidationTests.swift
+  s_6335ceae7bc0f6::t_33001f95d29be0 232-423,581-623
+  s_6335ceae7bc0f6::t_c417768ac1b4b3 624
+shell/Sources/OnetimePad/MainMenuController.swift
+  s_6335ceae7bc0f6::t_33001f95d29be0 119,122,356,451,476,497
+shell/Sources/CompanionKit/PageModel.swift
+  s_6335ceae7bc0f6::t_33001f95d29be0 1785-1786,1979-1980,2014,2036,2178,2281,2287-2288,2296,2420,2543,3785,4098-4102,4105,9246-9247,9262,9289,9295-9296,9299
+docs/development/keymap-format-and-dispatch.md
+  s_6335ceae7bc0f6::t_33001f95d29be0 52-68,75-82,98-114,167-173
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_6335ceae7bc0f6::t_33001f95d29be0 1406
+shell/Sources/CompanionKit/CommandPalette.swift
+  s_6335ceae7bc0f6::t_33001f95d29be0 68
+shell/Sources/OnetimePad/TerminalSessions.swift
+  s_6335ceae7bc0f6::t_33001f95d29be0 880
+docs/development/gitlab-ci.md
+  s_6335ceae7bc0f6::t_33001f95d29be0 3-14,21-22
+shell/Sources/CompanionKit/ScratchpadSidebarRows.swift
+  s_6335ceae7bc0f6::t_33001f95d29be0 9,44-46,98-105
+  s_6335ceae7bc0f6::t_304f204436c41d 106-107
+shell/Sources/CompanionKit/Keymap/CommandID.swift
+  s_6335ceae7bc0f6::t_33001f95d29be0 213-231
+shell/Tests/CompanionKitTests/ScratchpadSidebarRowsTests.swift
+  s_6335ceae7bc0f6::t_33001f95d29be0 45,55-101
+  s_6335ceae7bc0f6::t_605c396788b619 102
+CHANGELOG.md
+  s_6335ceae7bc0f6::t_33001f95d29be0 102,133-142,149-190
+  s_6335ceae7bc0f6::t_bc3ad2235a6dfc 191
+.gitlab-ci.yml
+  s_6335ceae7bc0f6::t_33001f95d29be0 3,17
+shell/Sources/CompanionKit/Resources/default-keymap.json
+  s_6335ceae7bc0f6::t_33001f95d29be0 22-26
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_6335ceae7bc0f6::t_33001f95d29be0 1040
+crates/core/src/scratchpad.rs
+  s_6335ceae7bc0f6::t_33001f95d29be0 98,100-102,119,121-129,133-137,139-142,317-318,350-351,357,369-523
+docs/spec/feature/document-window/README.md
+  s_6335ceae7bc0f6::t_33001f95d29be0 7,9
+shell/Sources/OnetimePad/BackdropApp.swift
+  s_6335ceae7bc0f6::t_33001f95d29be0 102-103,116-117,121-124,126-127,153-154,182,212-221,326,547,827,829,831-833
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9ad3d722867d7bd46cbfdf5ee0ca1ef95825452c",
+  "prompts": {},
+  "sessions": {
+    "s_6335ceae7bc0f6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "071dca45-c2b1-4ab1-8278-75cbae6a4c7e",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

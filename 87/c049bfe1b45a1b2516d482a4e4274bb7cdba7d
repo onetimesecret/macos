@@ -1,0 +1,21 @@
+scripts/tests/test_github_macos.py
+  s_1f593ecfeefdf5::t_79b74d3517db14 318-333,340-341
+scripts/ci/github_macos.py
+  s_1f593ecfeefdf5::t_6d3ef10a1a62cd 27,321,333-334,336-338
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "87c049bfe1b45a1b2516d482a4e4274bb7cdba7d",
+  "prompts": {},
+  "sessions": {
+    "s_1f593ecfeefdf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bdb-d4a9-7f81-aeef-3a59f8518247",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

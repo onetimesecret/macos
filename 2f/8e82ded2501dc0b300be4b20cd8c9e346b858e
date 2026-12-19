@@ -1,0 +1,21 @@
+.gitlab/ci/build.yml
+  s_559926edb77124::t_80bfe79cda4e50 194
+.gitlab/ci/github-macos.yml
+  s_559926edb77124::t_80bfe79cda4e50 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2f8e82ded2501dc0b300be4b20cd8c9e346b858e",
+  "prompts": {},
+  "sessions": {
+    "s_559926edb77124": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2785d-50b5-72b0-b6bb-4e4ae223f1d0",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

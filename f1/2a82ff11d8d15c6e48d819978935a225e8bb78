@@ -1,0 +1,26 @@
+scripts/check-test-desktop.py
+  s_41f726c225e92b::t_88fd28f9b643c9 23
+  s_41f726c225e92b::t_751acf6161861b 21-22,24-29,33,36,48,55
+shell/Tests/CompanionKitTests/NotebookP3Tests.swift
+  s_41f726c225e92b::t_88fd28f9b643c9 2,113,155
+scripts/tests/test_check_test_desktop.py
+  s_41f726c225e92b::t_751acf6161861b 13-14,44-53
+  s_41f726c225e92b::t_88fd28f9b643c9 15
+  s_41f726c225e92b::t_dca099f00b6fd2 54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f12a82ff11d8d15c6e48d819978935a225e8bb78",
+  "prompts": {},
+  "sessions": {
+    "s_41f726c225e92b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26c47-40fc-7e42-a94f-0afa8b08efa8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

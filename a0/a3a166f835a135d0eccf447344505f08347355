@@ -1,0 +1,23 @@
+shell/Tests/CompanionKitTests/KeymapDispatchTests.swift
+  s_82f2bf06db9b1f::t_bd9a723e884ed5 172
+shell/README.md
+  s_82f2bf06db9b1f::t_bd9a723e884ed5 102
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_82f2bf06db9b1f::t_bd9a723e884ed5 2217
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a0a3a166f835a135d0eccf447344505f08347355",
+  "prompts": {},
+  "sessions": {
+    "s_82f2bf06db9b1f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "039800a5-8a11-4308-bf53-f62a95b73f26",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

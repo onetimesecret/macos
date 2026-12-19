@@ -1,0 +1,26 @@
+scripts/sandbox-network-probe.sh
+  s_2ec1df0f891c0b::t_ef9af018b8bd3f 12-13,21-22,48-49,68-80,139,141-144
+scripts/sandbox-network-probe.swift
+  s_2ec1df0f891c0b::t_06c7449667da96 11,74
+scripts/tests/test_sandbox_network_probe.py
+  s_2ec1df0f891c0b::t_46f9c0f6e87cfd 1-59
+docs/adr/0081-a-sandboxed-egress-service-is-the-only-process-with-network-client.md
+  s_2ec1df0f891c0b::t_756a51ae01dd81 50-52,70-71,74-80,90-95,107-109,114-115,117,122,125-126,129,135-142,144-145,149-151
+  s_2ec1df0f891c0b::t_2fb2b2f1064eea 72-73,127-128,172-174,189-190
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f71140ad27e9739648a2fd2de5824a678339face",
+  "prompts": {},
+  "sessions": {
+    "s_2ec1df0f891c0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a248ca-fc78-7123-9b29-aa9743e04db5",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

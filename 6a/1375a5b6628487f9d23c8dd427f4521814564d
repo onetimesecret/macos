@@ -1,0 +1,85 @@
+CHANGELOG.md
+  s_8f1fb808c57ac4::t_478d7fca8fb13a 12-20,76-78
+crates/ffi/include/companion_ffi.h
+  s_7b6dbbd101c9eb::t_1b7b2152a634eb 640
+crates/ffi/src/continuous.rs
+  s_8f1fb808c57ac4::t_15de89f07c223e 144-191
+docs/spec/feature/document-window/README.md
+  s_7b6dbbd101c9eb::t_764ebd5b31ad5b 49-51
+shell/Sources/CompanionKit/CommandPalette.swift
+  s_8f1fb808c57ac4::t_46f3de0a9d502e 52,104
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_7b6dbbd101c9eb::t_8ed85b0b5da9a7 1304-1317
+shell/Sources/CompanionKit/DocumentMetadataView.swift
+  s_8f1fb808c57ac4::t_563577d4f3971a 100,121-133
+shell/Sources/CompanionKit/DocumentOutline.swift
+  s_8f1fb808c57ac4::t_d3d24d3d21bebd 1-185
+shell/Sources/CompanionKit/Keymap/CommandID.swift
+  s_8f1fb808c57ac4::t_0d2e3012994c21 82-84
+shell/Sources/CompanionKit/Keymap/KeymapRegistry.swift
+  s_8f1fb808c57ac4::t_a704f7700adc90 134-135
+shell/Sources/CompanionKit/LedgerView.swift
+  s_8f1fb808c57ac4::t_8f421242d9cd15 115-127
+shell/Sources/CompanionKit/OnetimePadAccessibilityID.swift
+  s_8f1fb808c57ac4::t_b06e8dbca4c1ec 11-13,22
+shell/Sources/CompanionKit/OutlineStore.swift
+  s_8f1fb808c57ac4::t_ec7259b2269c95 1-177
+shell/Sources/CompanionKit/OutlineView.swift
+  s_7b6dbbd101c9eb::t_0432e241296b3d 1-272
+shell/Sources/CompanionKit/PageModel+Outline.swift
+  s_8f1fb808c57ac4::t_e3ee076e48a33d 1-66
+shell/Sources/CompanionKit/PageModel.swift
+  s_7b6dbbd101c9eb::t_d43973f5061088 1447-1473,1537,2150-2151,6471-6475,6481,6483,6498,6730-6734,6954,6962,7180-7183
+shell/Sources/CompanionKit/Preview/Markdown/MarkdownParser.swift
+  s_8f1fb808c57ac4::t_59ae5337f0fe90 14-27
+shell/Sources/CompanionKit/Preview/Markdown/MarkdownPreviewRenderer.swift
+  s_8f1fb808c57ac4::t_3bba71db385c34 123,541
+shell/Sources/CompanionKit/ProjectInspectorView.swift
+  s_7b6dbbd101c9eb::t_6d63a3e60bf4c5 47
+shell/Sources/CompanionKit/ProjectSwitcherView.swift
+  s_8f1fb808c57ac4::t_bc225b2290dd9a 116,119
+shell/Sources/CompanionKit/ProjectWorkspaceView.swift
+  s_7b6dbbd101c9eb::t_8683053dc21e4e 86,106,148-165
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_999d2984439749 1799-1816
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_fd2dc6b505bf16 1801-1818
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_b069a97ed0f46f 1801-1818
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_11f0b7a4dd6f2d 1801-1818
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  s_7b6dbbd101c9eb::t_bdfd2d6f1badd9 995-996,1338
+shell/Sources/OnetimePad/MainMenuController.swift
+  s_8f1fb808c57ac4::t_8d4fb1511f7be5 15,248-253,369
+shell/Sources/OnetimePad/PrimaryEditorWindowController.swift
+  s_7b6dbbd101c9eb::t_078325c59135b1 987-990
+shell/Tests/CompanionKitTests/CommandPaletteTests.swift
+  s_8f1fb808c57ac4::t_3fb3949e5ad1ce 31
+shell/Tests/CompanionKitTests/OutlineTests.swift
+  s_8f1fb808c57ac4::t_7c40f9299fa9ff 1-417
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6a1375a5b6628487f9d23c8dd427f4521814564d",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_8f1fb808c57ac4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27ae5-bc58-7022-a1c6-77d2bb7023f5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

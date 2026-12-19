@@ -1,0 +1,36 @@
+shell/Tests/LayoutHarnessTests/ResizeTests.swift
+  s_7b6dbbd101c9eb::t_5b537807b71aea 81-89
+  s_7b6dbbd101c9eb::t_b24ddb30ebac05 78-80
+docs/spec/feature/file-editing/README.md
+  s_7b6dbbd101c9eb::t_0bb4a9325ec546 454-455
+shell/Sources/CompanionKit/NetworkActivityPanel.swift
+  s_7b6dbbd101c9eb::t_4a63c9dd6b4650 158-165,167-174,176,178-192,194-198,207-218
+shell/Sources/CompanionKit/PageModel.swift
+  s_7b6dbbd101c9eb::t_dcb49342da2399 6548,6551-6552,6555,6559
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_723f3165f8f641 662
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_70e299f97bcf2d 660
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_8b291d578b5047 660
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_29326139962628 660
+shell/Tests/LayoutHarnessTests/RecoveryDiscardTests.swift
+  s_7b6dbbd101c9eb::t_d42324566e5144 216-239
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5e5b9f86af80bf22f345916125177b5c4436a8a6",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

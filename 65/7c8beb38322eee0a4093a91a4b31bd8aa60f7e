@@ -1,0 +1,20 @@
+docs/spec/feature/json5-settings/assessment.md
+  s_a7df2914c66b7a::t_4bcb766fae2697 107
+  s_a7df2914c66b7a::t_00bb3eac847e11 69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "657c8beb38322eee0a4093a91a4b31bd8aa60f7e",
+  "prompts": {},
+  "sessions": {
+    "s_a7df2914c66b7a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "03f3697a-64a0-4214-8afc-b9308f034a6a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

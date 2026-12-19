@@ -1,0 +1,29 @@
+docs/mockups/operational-notebook/working-page.html
+  s_3a6dcaf10a712a::t_1a2babe0d5b2aa 424
+docs/mockups/operational-notebook/README.md
+  s_0dfd17a7c52051::t_6a29bf6c7771d2 57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "07cd3ace051ab511ac3e1ca84d1c5f4b0e6c0088",
+  "prompts": {},
+  "sessions": {
+    "s_0dfd17a7c52051": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f127-10dc-72f3-8001-d26b5fa69583",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_3a6dcaf10a712a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f0a8-d589-7b43-bda7-987c1c970c70",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

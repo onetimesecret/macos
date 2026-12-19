@@ -1,0 +1,95 @@
+docs/spec/feature/dock-terminal/01-overview.md
+  s_9a153467a99cc3::t_baf13203f06965 1-171
+docs/spec/feature/dock-terminal/02-implementation-brief.md
+  s_c7ed9de5848ec4::t_0c43439a32c5fb 1-87
+docs/spec/feature/dock-terminal/03-stdin-stdout.md
+  s_d10e5e241ed51b::t_8e231d370a603f 1-74
+docs/spec/feature/dock-terminal/README.md
+  s_c7ed9de5848ec4::t_97978cc4422a0b 1-15
+docs/spec/feature/dock-terminal/evidence/2026-11-22/README.md
+  s_a9133cb90d7958::t_768bdbccf4e8f0 1-16
+docs/spec/feature/dock-terminal/evidence/2026-11-22/child-commands-bare-path.log
+  s_d10e5e241ed51b::t_5c292f82cd090e 1-18
+docs/spec/feature/dock-terminal/evidence/2026-11-22/child-commands-bookmark.log
+  s_d10e5e241ed51b::t_249cae5df93f68 1-18
+docs/spec/feature/dock-terminal/evidence/2026-11-22/child-commands-folder.log
+  s_d10e5e241ed51b::t_03ee304a18b252 1-18
+docs/spec/feature/dock-terminal/evidence/2026-11-22/folder-bare-path.log
+  s_d10e5e241ed51b::t_4cfe2d1bc6bd15 1-9
+docs/spec/feature/dock-terminal/evidence/2026-11-22/folder-bookmark.log
+  s_d10e5e241ed51b::t_f247d00269731a 1-9
+docs/spec/feature/dock-terminal/evidence/2026-11-22/folder-picker.log
+  s_d10e5e241ed51b::t_0dc1ae23bad513 1-9
+docs/spec/feature/dock-terminal/evidence/2026-11-22/sandbox-entitlements.plist
+  s_d10e5e241ed51b::t_a7d998c10bb682 1
+docs/spec/feature/dock-terminal/evidence/2026-11-22/sandbox-interaction.log
+  s_d10e5e241ed51b::t_99ec6a72b5a326 1-13
+docs/spec/feature/dock-terminal/evidence/2026-11-22/sandbox-invalid-shell.log
+  s_d10e5e241ed51b::t_2415738289d5c7 1-2
+docs/spec/feature/dock-terminal/evidence/2026-11-22/sealed-pipe-entitlements.plist
+  s_d10e5e241ed51b::t_dd8f9657c9c0f0 1
+docs/spec/feature/dock-terminal/evidence/2026-11-22/sealed-pipe-initial-setup.stderr
+  s_d10e5e241ed51b::t_a3a3bbf288ff37 1
+docs/spec/feature/dock-terminal/evidence/2026-11-22/sealed-pipe-results.json
+  s_d10e5e241ed51b::t_ce89ffd2d97bce 1-23
+docs/spec/feature/dock-terminal/evidence/2026-11-22/unsandboxed-interaction.log
+  s_d10e5e241ed51b::t_f8cecf17e7beea 1-12
+docs/spec/feature/dock-terminal/probe/Package.resolved
+  s_d10e5e241ed51b::t_7e7ff7f9819e9f 1-41
+docs/spec/feature/dock-terminal/probe/Package.swift
+  s_d10e5e241ed51b::t_696d5d729704e0 1-16
+docs/spec/feature/dock-terminal/probe/README.md
+  s_9a153467a99cc3::t_2dae713cf7ccc8 1-23
+docs/spec/feature/dock-terminal/probe/Sources/Probe/main.swift
+  s_d10e5e241ed51b::t_290549012e53a7 1-231
+docs/spec/feature/dock-terminal/probe/run.py
+  s_d10e5e241ed51b::t_924bce34ec84ce 1-127
+docs/spec/feature/dock-terminal/probe/sealed-pipe/Package.resolved
+  s_d10e5e241ed51b::t_2a0c1950b43a03 1-41
+docs/spec/feature/dock-terminal/probe/sealed-pipe/Package.swift
+  s_d10e5e241ed51b::t_3484d2fd8a4c95 1-21
+docs/spec/feature/dock-terminal/probe/sealed-pipe/main.swift
+  s_d10e5e241ed51b::t_93a570b6ff4722 1-82
+docs/spec/feature/dock-terminal/probe/sealed_pipe.py
+  s_d10e5e241ed51b::t_f09012b74c24b0 1-119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "079ce2d51b7739b3650ad79826e11e938ba2c38c",
+  "prompts": {},
+  "sessions": {
+    "s_9a153467a99cc3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5c0c4867-ae39-41bb-a961-d2fb1f7c2a4a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_a9133cb90d7958": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2046c-ee2b-70c0-a531-d1e8ecc082e8",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_c7ed9de5848ec4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a202c2-4390-7e80-9363-f1200d0a78b5",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_d10e5e241ed51b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20468-025b-7b90-be37-99b91e4c3ad7",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+docs/plans/notebook-ux.md
+  h_c08d886a405493 9,13-18
+docs/spec/feature/primary-editor/README.md
+  h_c08d886a405493 104-113
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  h_c08d886a405493 364-396,399-405,443,569,582,1169-1172,1380-1381,1389-1390,1593-1594,1596-1598
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  h_c08d886a405493 93-95
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  h_c08d886a405493 94-96
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  h_c08d886a405493 94-96
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  h_c08d886a405493 94-96
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  h_c08d886a405493 1391-1502
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9eef5dd16cb8b05417965f677f99b98b640fe753",
+  "prompts": {},
+  "humans": {
+    "h_c08d886a405493": {
+      "author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

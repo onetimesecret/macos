@@ -1,0 +1,39 @@
+AGENTS.md
+  s_7b6dbbd101c9eb::t_a3bd0431f2c974 42-43
+scripts/isolated-demo.py
+  s_7b6dbbd101c9eb::t_a3bd0431f2c974 1-123
+docs/plans/notebook-ux.md
+  s_7b6dbbd101c9eb::t_a3bd0431f2c974 9
+shell/Sources/CompanionKit/Preview/Markdown/MarkdownPreviewRenderer.swift
+  s_7b6dbbd101c9eb::t_a3bd0431f2c974 169,175-187,198,329-333,335,337,727,731,747-748,759-765
+tools/isolated-demo/IsolatedDemo.swift
+  s_7b6dbbd101c9eb::t_a3bd0431f2c974 1-108
+scripts/tests/test_isolated_demo.py
+  s_7b6dbbd101c9eb::t_a3bd0431f2c974 1-109
+shell/Tests/CompanionKitTests/MarkdownIntegrationPerformanceTests.swift
+  s_7b6dbbd101c9eb::t_a3bd0431f2c974 20-53,56,87
+tools/isolated-demo/README.md
+  s_7b6dbbd101c9eb::t_a3bd0431f2c974 1-49
+shell/README.md
+  s_7b6dbbd101c9eb::t_a3bd0431f2c974 37
+docs/qa/markdown-preview-performance.md
+  s_7b6dbbd101c9eb::t_a3bd0431f2c974 70-87
+scripts/tests/test_app_store_build_number.py
+  s_7b6dbbd101c9eb::t_a3bd0431f2c974 114-115
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4c7e597b29488c8a140d40ef51468cb751c0c484",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

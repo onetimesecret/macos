@@ -1,0 +1,155 @@
+THIRD_PARTY_NOTICES.md
+  s_bc4901dd49a7dc::t_67befd4702642e 3-5,22-56
+docs/spec/feature/dock-terminal/probe/README.md
+  s_9a153467a99cc3::t_93c0274db52f55 15-16,31-32
+environments/example/.env.example
+  s_5569eaa8470d35::t_3d644e1bb5231b 10-11,25,36-38
+scripts/build-lanes.sh
+  s_5569eaa8470d35::t_bb5b81ba761ece 24,31,35,82,88,112-118
+scripts/package-app.sh
+  s_555e9e680dc5be::t_f1a22856e0af09 4-5,13-14,34-35,45-47,75,78,87-89,111-115,128-129,136-138,156-165,186-190,667-675,743-748,900-902,926-930,946-954,1008-1048
+scripts/tests/test_app_localizations.py
+  s_9a153467a99cc3::t_0381006a20e5f8 26-31
+scripts/tests/test_app_store_quarantine.py
+  s_5569eaa8470d35::t_03c2c6585e72c8 44-45
+scripts/tests/test_build_lanes.py
+  s_5569eaa8470d35::t_17544e370f9d60 16,63,78,92,123,147,210
+scripts/tests/test_terminal_pty.py
+  s_5569eaa8470d35::t_095673fd55af26 1-42
+scripts/tests/test_terminal_service_packaging.py
+  s_5569eaa8470d35::t_79999b88949ea4 1-206
+shell/Package.resolved
+  s_5569eaa8470d35::t_ef6e4df95277f7 1-41
+shell/Package.swift
+  s_555e9e680dc5be::t_ad8918b6d07496 11-16,40-47,68-72,82
+shell/README.md
+  s_30d1bfbbe0e67f::t_27c323fd473434 3-7,23,26-31,38-40
+shell/Sources/CompanionKit/CommandPalette.swift
+  s_8f1fb808c57ac4::t_ab593b075ed161 52-53,100-102
+shell/Sources/CompanionKit/DocumentMetadataView.swift
+  s_8f1fb808c57ac4::t_668b4950ae4052 6,8,11,85
+shell/Sources/CompanionKit/FormFactor.swift
+  s_12247f0fcbae58::t_13871a1c7b56d1 199-202,218
+shell/Sources/CompanionKit/Keymap/CommandID.swift
+  s_8f1fb808c57ac4::t_d4591f6cc6c314 21-23,154-155
+shell/Sources/CompanionKit/Keymap/KeymapRegistry.swift
+  s_8f1fb808c57ac4::t_4e0377fafe64dc 120-121
+shell/Sources/CompanionKit/ModalSession.swift
+  s_5569eaa8470d35::t_93efd03ff24f54 7-8
+shell/Sources/CompanionKit/ProjectWorkspaceView.swift
+  s_7b6dbbd101c9eb::t_8674d91593b936 34-35,40-42,47-48,106,109
+shell/Sources/OnetimePad/AppLaunchIdentity.swift
+  s_5569eaa8470d35::t_7a3b5497ecd14a 8
+shell/Sources/OnetimePad/BackdropApp.swift
+  s_7b6dbbd101c9eb::t_df1cc998fa9230 122,128-133,506,515,517-543,790-810
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  s_7b6dbbd101c9eb::t_9bab954a42413b 76,160,164,1215-1217
+shell/Sources/OnetimePad/MainMenuController.swift
+  s_8f1fb808c57ac4::t_79d32365461b88 101,104-107,240-252,301-302
+shell/Sources/OnetimePad/PrimaryEditorWindowController.swift
+  s_7b6dbbd101c9eb::t_8f55eebb2af5cb 42-45,64-199,226-228,276-282,295-302,406,410,477-496,531-537,540-563,565-567
+shell/Sources/TerminalPTY/TerminalPTY.c
+  s_2b0b29804041a4::t_2f9a892ef2f41b 1-209
+shell/TerminalService-Info.plist
+  s_5569eaa8470d35::t_4ab4298d0cd30c 1-19
+shell/Tests/CompanionKitTests/BundleDeclarationTests.swift
+  s_9a153467a99cc3::t_c1c5fefd3bdaaf 94-97,100-101,106-108
+shell/Tests/CompanionKitTests/BundledKeymapTests.swift
+  s_9a153467a99cc3::t_65792952d057ed 38,229-237
+shell/Tests/CompanionKitTests/CommandPaletteTests.swift
+  s_8f1fb808c57ac4::t_6e935c2bf3e139 31-32,42-43
+shell/Tests/CompanionKitTests/FormFactorTests.swift
+  s_5569eaa8470d35::t_8f30faf9dd7bc4 65,73,76,241-247
+shell/Tests/CompanionKitTests/ModalSessionTests.swift
+  s_6335ceae7bc0f6::t_17793a64e66811 118-123
+shell/Tests/OnetimePadTests/ApplicationLifecycleTests.swift
+  s_7b6dbbd101c9eb::t_255d8214846392 65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ccb3db1037e77150adbce7e8e9e7b397b691a9b2",
+  "prompts": {},
+  "sessions": {
+    "s_12247f0fcbae58": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ef3961d6-aef4-41e5-8c1f-64d27f7ab615",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_2b0b29804041a4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24959-231b-7f40-b228-b03594fd13e4",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_30d1bfbbe0e67f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "36a22570-a8de-4e33-9a69-1565473e8b2f",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_555e9e680dc5be": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "47ce91a9-c4c2-4e2d-ab0f-b7babfc584ad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_5569eaa8470d35": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2097b-97da-7093-bc8d-be2e9edc29df",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_6335ceae7bc0f6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "071dca45-c2b1-4ab1-8278-75cbae6a4c7e",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_8f1fb808c57ac4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27ae5-bc58-7022-a1c6-77d2bb7023f5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_9a153467a99cc3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5c0c4867-ae39-41bb-a961-d2fb1f7c2a4a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_bc4901dd49a7dc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6188c749-8f1a-4381-a855-7a15e3ade753",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

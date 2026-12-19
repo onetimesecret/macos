@@ -1,0 +1,22 @@
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_e2cf4d876af888::t_7f9f11559c6c85 285-286,288-294,299-302,311
+  s_e2cf4d876af888::t_4a60e235dd8c8a 295-298
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_e2cf4d876af888::t_f9ef566701a3c4 36-38,43,481
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6c2f9998073bb27581d875d6063df5507f0a2e2c",
+  "prompts": {},
+  "sessions": {
+    "s_e2cf4d876af888": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2255b-5b3c-7cd3-b7f7-3e9cbcde7bf0",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

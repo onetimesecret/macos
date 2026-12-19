@@ -1,0 +1,19 @@
+shell/Tests/CompanionKitTests/EditorCalculationTests.swift
+  s_6335ceae7bc0f6::t_b64f35ed81b373 502-535
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "588e27e931794badbbdba5f6c8ad42b5925f2b1e",
+  "prompts": {},
+  "sessions": {
+    "s_6335ceae7bc0f6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "071dca45-c2b1-4ab1-8278-75cbae6a4c7e",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

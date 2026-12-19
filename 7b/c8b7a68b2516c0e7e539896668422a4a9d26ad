@@ -1,0 +1,35 @@
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_34ccdd38be1b33::t_30b6c8bbd21bff 122
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_34ccdd38be1b33::t_f4612dd739cf24 494,501
+  s_34ccdd38be1b33::t_31a613a727846c 480-481,502-503
+  s_34ccdd38be1b33::t_bf52ae521cdf7a 484-486
+  s_34ccdd38be1b33::t_f6ca7fd73f373d 464,467,470-479,482-483,487,553
+  s_34ccdd38be1b33::t_30b6c8bbd21bff 443,445,455,458,460
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_34ccdd38be1b33::t_9b6ca04fa9379d 502,514,517
+  s_34ccdd38be1b33::t_30b6c8bbd21bff 465-466,480,503
+  s_34ccdd38be1b33::t_06c25941e98fdc 415,417-430,433-443,453,457-458,461-464,467-478,481-486,490-493,498-499,513
+  s_34ccdd38be1b33::t_bf52ae521cdf7a 444,479
+  s_34ccdd38be1b33::t_6a875e3a32d115 445-447
+  s_34ccdd38be1b33::t_ba71bc455e826c 454-456
+  s_34ccdd38be1b33::t_4d5fb1a7629459 500-501
+  s_34ccdd38be1b33::t_57ce307fcf754d 512
+  s_34ccdd38be1b33::t_39fd5d599d71c1 408,505-507,520
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7bc8b7a68b2516c0e7e539896668422a4a9d26ad",
+  "prompts": {},
+  "sessions": {
+    "s_34ccdd38be1b33": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ff0b-a0c9-7791-b436-f5fa3c2566c6",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

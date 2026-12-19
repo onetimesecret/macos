@@ -1,0 +1,299 @@
+shell/Sources/CompanionKit/SealedNotePopover.swift
+  s_29c91b972f802d::t_bd40d398a842eb 284,286
+shell/Sources/CompanionKit/Preview/Markdown/PreviewComposer.swift
+  s_29c91b972f802d::t_9acac1d5423bbf 5,9,32,38,44,51,58,70,78-88,90-114,116-136,155,502,530-531,539-540,551-552
+  s_8c996e3f2a4eab::t_e94929422d1317 23-31,160-499
+  s_decda1644bede6::t_b72ef4dcff9c39 2,89,115,147
+shell/Tests/CompanionKitTests/CommandPaletteTests.swift
+  s_8f1fb808c57ac4::t_7a781549de445f 32
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  s_7b6dbbd101c9eb::t_8140cbffd626e1 289,616,827,833-834,847,1038-1039,1072,1092,1115
+shell/Sources/CompanionKit/Preview/Markdown/MarkdownParser.swift
+  s_29c91b972f802d::t_1d3e9687c48616 7,11,21-109,120
+  s_8f1fb808c57ac4::t_c3d510b5eb24b0 20,110,114
+  s_8c996e3f2a4eab::t_e94929422d1317 17,111-113,119
+shell/Tests/CompanionKitTests/MarkdownPreviewCompositionTests.swift
+  s_29c91b972f802d::t_afa191027742e0 10
+  s_21a15e5354f497::t_3a1c9ddab9b45c 121,129,143
+  s_29c91b972f802d::t_c459723bdf2f2d 11,112,133,147,217,273,298,312,403,413,415
+  s_29c91b972f802d::t_146a5024162ced 284,442
+  s_29c91b972f802d::t_76a3ffe862ed15 282,440
+shell/Tests/CompanionKitTests/MarkdownParserTests.swift
+  s_decda1644bede6::t_52065ee527ad62 30,52,79,125,159,200,217,243,258,342,399,420,439
+shell/Sources/CompanionKit/CommandPalette.swift
+  s_8f1fb808c57ac4::t_a9e3c94b7ecdd1 53,106-107
+shell/Sources/CompanionKit/Preview/Markdown/MarkdownPreviewProvider.swift
+  s_d10e5e241ed51b::t_d69ebb77340186 1-13
+shell/Sources/CompanionKit/SettingsSections.swift
+  s_12247f0fcbae58::t_8babadc6164847 396-397
+shell/Sources/CompanionKit/Preview/PagePreviewView.swift
+  s_29c91b972f802d::t_2b1bbd28b62918 257-258,346
+  s_29c91b972f802d::t_12d7a2df255775 271
+  s_7b6dbbd101c9eb::t_5976ebb23d9bf3 4-256,261,266,269,273,304,311,315-316,332,335-336,341,353-354
+  s_8c996e3f2a4eab::t_e94929422d1317 279-302
+shell/Sources/CompanionKit/Preview/PreviewImageControls.swift
+  s_29c91b972f802d::t_6f6be5a59a19d4 3,6-102,104-117,119-133,137,141,149,165,169,187,189,193,202,208,210,216,223,225,232,234,243,252,266,287-288,290,298,304,310,318-319,326,331,355,357,361,371,376,378,383,388,396,407,409,413,424,426,429,437-438,447-448,474-475,489,495,506,514-515,519-521
+  s_8c996e3f2a4eab::t_e94929422d1317 103
+  s_12247f0fcbae58::t_911ccd17471236 5,118,134
+shell/Sources/CompanionKit/Preview/WorkbookControls.swift
+  s_555e9e680dc5be::t_9941b3f5ef188c 216
+  s_8c996e3f2a4eab::t_e94929422d1317 21,23,29,46,51-173,181,187,192,196-197,199,215,217
+shell/Tests/CompanionKitTests/PageMarkdownPreviewTests.swift
+  s_6335ceae7bc0f6::t_1a534228762b07 67,109-110,116,118-119,128,134,165,183,187,198,222,225-226,247,279,437,462,464,472,480,492,507,521,539,559,564,566,570,572,592,594,600,631,634,655,659-660,677,679,685,687,693,712,717,720,729-731,733,735,737-740,797,832,908,1090,1153
+shell/Sources/CompanionKit/PageSurface.swift
+  s_1f593ecfeefdf5::t_2c68b82fe7eb6f 73,76,80,112-119,123,175,183-184
+docs/development/document-previews.md
+  s_313c4d381e3c8d::t_6f11845ebc7bad 1-120
+shell/Tests/CompanionKitTests/FileMarkdownPreviewTests.swift
+  s_6335ceae7bc0f6::t_5c2c1701254723 72,74,83,99,102-103,105,113-114,116-117,119,121,128,130,150,152,158,166,168
+shell/Sources/CompanionKit/Preview/DocumentPreviewProvider.swift
+  s_d10e5e241ed51b::t_5750f2668d26bb 1-67
+shell/Tests/CompanionKitTests/MarkdownDialectSettingTests.swift
+  s_6335ceae7bc0f6::t_2ba94602f4bf99 30,35-36,47,70-72,75,89,97,116
+shell/Tests/OnetimePadTests/CommandPaletteHelpTests.swift
+  s_555e9e680dc5be::t_672c34fb31762c 103
+shell/OnetimePad-Info.plist
+  s_29c91b972f802d::t_52495f50749f47 108
+shell/Sources/OnetimePad/MainMenuController.swift
+  s_8f1fb808c57ac4::t_31d27db4427c06 14,213-216,218,220-221,280
+shell/Tests/CompanionKitTests/MarkdownDeferredRenderingTests.swift
+  s_7b6dbbd101c9eb::t_02a2a1e69b7fb3 10,22,30,43,47-48,52,54,67,70,73,78-79,85,87,93,106,108,110,120,131-132,139-140,142,152,154,161,173,176,182,185,187,194,199,201,204,206,208,221-222,229-230,256
+shell/Tests/CompanionKitTests/MarkdownSealedAtomTests.swift
+  s_29c91b972f802d::t_1e316c4a006ed0 434
+  s_29c91b972f802d::t_65b9eb4f3a6ef9 432
+  s_29c91b972f802d::t_69b9768a2103a7 28,67
+  s_29c91b972f802d::t_fa71f2579a99c3 72
+  s_21a15e5354f497::t_933016d2f42cec 143,179,225,249,262,284,299,467,478,502,543,592,603,618,638,684,719,752
+shell/Sources/CompanionKit/Preview/PreviewImageLoader.swift
+  s_d25e456ed23d2d::t_f140137c42147c 7-17,69,90,161,170,292
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_4fef7922511e3a 163,177-179,226,241,349-351
+  s_7b6dbbd101c9eb::t_e2fb515f038df5 352
+shell/Tests/CompanionKitTests/DocumentChromeTests.swift
+  s_ef2d860bc8e9d0::t_76488812caca2b 135,140
+shell/Tests/CompanionKitTests/MarkdownPreviewRenderingTests.swift
+  s_6335ceae7bc0f6::t_f52192d4c36cb2 9,151,155,165,167,190,194,212,217,234,237,246,249,261,265,298,306,336,384,430,509,518,645,649,658,669,672,686,702,704,709,732,735,738,779,785,812,825,856,863,885,922,1054,1067
+  s_313c4d381e3c8d::t_ae39487c898a55 891,929,959,979,1004,1022,1042,1056,1059,1062,1069,1074,1077,1080
+shell/Sources/CompanionKit/Keymap/KeymapRegistry.swift
+  s_8f1fb808c57ac4::t_262d13b9c28eec 101-102
+shell/Sources/CompanionKit/WorkbookReference.swift
+  s_555e9e680dc5be::t_4fcb2c14c3a6c9 21,55,203
+shell/Tests/CompanionKitTests/PreviewImageControlsTests.swift
+  s_6335ceae7bc0f6::t_0bf21aefe4c82d 28,47,66,68,163,387-389,769-770,984
+shell/Sources/CompanionKit/PageModel.swift
+  s_7b6dbbd101c9eb::t_33fd92267c7d52 574-577,579,883,888,893-900,904-928,936-941,944-947,949,968,971-972,974-975,980,984-987,1231,1233-1237,1239-1240,1764,3716,5753,7972,8024,8030,8035-8045
+shell/Tests/OnetimePadTests/ViewMenuTests.swift
+  s_29c91b972f802d::t_923c45c8c30df9 8
+  s_29c91b972f802d::t_fdf8c6ffea9f8f 46,56,73
+shell/Sources/CompanionKit/Preview/PlainPreviewRenderer.swift
+  s_b6906e8c72ba71::t_3e58866b30fd82 1-38
+shell/Sources/CompanionKit/Preview/DocumentPreviewView.swift
+  s_7b6dbbd101c9eb::t_68eb8d9431ae89 1-822
+  s_7b6dbbd101c9eb::t_98d0ff095d8eed 823
+shell/Tests/CompanionKitTests/PreviewProviderTests.swift
+  s_269acc366049eb::t_45962ce77b8513 1-397
+docs/adr/0074-one-preview-command-serves-every-format-through-a-provider-for-each.md
+  s_889230ea2d96cb::t_9b214b0408cc17 1-101
+shell/Tests/CompanionKitTests/MarkdownBridgeTests.swift
+  s_29c91b972f802d::t_f4d82a12a7f8f2 134,179,191,227
+  s_29c91b972f802d::t_54b08eca1abbe2 216,234
+  s_29c91b972f802d::t_000705b40a8580 167,182,211,228
+  s_29c91b972f802d::t_48846a9524c023 218,220,222,237
+docs/README.md
+  s_7b6dbbd101c9eb::t_758b41dda6177f 52
+shell/Tests/CompanionKitTests/MarkdownIntegrationPerformanceTests.swift
+  s_7b6dbbd101c9eb::t_87ab14168defc6 21,26,53,57,64,76
+shell/Tests/CompanionKitTests/PagePreviewChoiceTests.swift
+  s_6335ceae7bc0f6::t_11fac7768a9cea 49-50,53,55-56,59-60,74,79,81,89,100,105,116,122-123,140-141,146,149,160-161,164-166,177-178,185-190,209,223,230
+shell/Tests/CompanionKitTests/PreviewComposerTests.swift
+  s_889230ea2d96cb::t_008e21f694a477 6,51,65,163,203,434,485,520,558,732,747,793,821
+shell/Sources/CompanionKit/WorkbookReferenceControls.swift
+  s_8c996e3f2a4eab::t_e94929422d1317 23,40
+shell/Tests/CompanionKitTests/BundledKeymapTests.swift
+  s_9a153467a99cc3::t_1f6ceba5ce539d 203-207,212,214-215
+shell/Sources/CompanionKit/ProjectWorkspaceView.swift
+  s_7b6dbbd101c9eb::t_e3de6549b883b4 112-113
+shell/Tests/CompanionKitTests/SealedNameFieldTests.swift
+  s_6335ceae7bc0f6::t_36fc2882ded951 84-85
+  s_313c4d381e3c8d::t_6f78327a402102 86
+docs/adr/0075-a-preview-renders-through-an-existing-library-and-the-app-writes-the-integration.md
+  s_889230ea2d96cb::t_1e48a91394cedf 1-94
+shell/Tests/CompanionKitTests/NotebookP3Tests.swift
+  s_8c996e3f2a4eab::t_e94929422d1317 652,714
+  s_6335ceae7bc0f6::t_e3156835971bc9 270,278,384,568,570,579
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_7b6dbbd101c9eb::t_af8867a6622c6f 714-715,721,724,830,836,841,857,860,866,874,881,883-885,1807,1819-1821
+CHANGELOG.md
+  s_8f1fb808c57ac4::t_8e7990a9bca2a8 131-141
+shell/Sources/CompanionKit/Preview/ProvidedPreviewView.swift
+  s_29c91b972f802d::t_69c06570b700e9 1-27,31-40,42-67
+  s_8c996e3f2a4eab::t_1bab7cc9855f63 28-30,41
+docs/spec/design/command-palette/README.md
+  s_7b6dbbd101c9eb::t_e19df212f95d93 17,39,49
+docs/law/0001-sealed-object.md
+  s_29c91b972f802d::t_b7562c2c240e66 53
+  s_29c91b972f802d::t_c3317aa62de39c 459
+shell/Sources/CompanionKit/Preview/Markdown/MarkdownPreviewRenderer.swift
+  s_29c91b972f802d::t_86783aafdef838 1-3,8,62,64-100,102-105,108-138,141-157,159-170,172-184,190-206,208-210,248-654,656,663,667-717,721-850
+  s_8c996e3f2a4eab::t_e94929422d1317 106-107,140,158,171,185-189,207,211-247,655,657-662,664-666,718-720
+  s_29c91b972f802d::t_ae8c7a497697ce 11-12,15-16,19-20,25-26,30-33,35-61
+  s_8f1fb808c57ac4::t_08d91772f2cf2a 4-7,9-10,13-14,17-18,21-24,27-29,34,63,101,139
+shell/Sources/CompanionKit/Keymap/CommandID.swift
+  s_8f1fb808c57ac4::t_5153812fb819c4 88-90
+shell/Tests/CompanionKitTests/PagePreviewSurfaceTests.swift
+  s_6335ceae7bc0f6::t_3a5149a5380965 7,79,82,93,97,108-109,113,123,132-134,136-137,141-143,158-161,170,190,216,241,254-255,278,302,304,315,324,339,353
+shell/Tests/CompanionKitTests/CodeDirectionTests.swift
+  s_29c91b972f802d::t_8bb01d54d6603b 198
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e978cc762ef31cd01896c631289a37d48b31f2e8",
+  "prompts": {},
+  "sessions": {
+    "s_12247f0fcbae58": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ef3961d6-aef4-41e5-8c1f-64d27f7ab615",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_1f593ecfeefdf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bdb-d4a9-7f81-aeef-3a59f8518247",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_21a15e5354f497": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "agent-a489dd250a08ee05a",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_269acc366049eb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fc23214c-1032-495b-a656-7de1616b613b",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_29c91b972f802d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d7ee18b1-a3b7-41ea-8305-a60b2b58d51d",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_313c4d381e3c8d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e196a135-9f72-427e-b776-eecc8350800a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_555e9e680dc5be": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "47ce91a9-c4c2-4e2d-ab0f-b7babfc584ad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_6335ceae7bc0f6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "071dca45-c2b1-4ab1-8278-75cbae6a4c7e",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_889230ea2d96cb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f5f5-1347-7e10-bcde-4f43942ca7f7",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_8c996e3f2a4eab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f55a-623c-7682-bf60-68bee6996237",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_8f1fb808c57ac4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27ae5-bc58-7022-a1c6-77d2bb7023f5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_9a153467a99cc3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5c0c4867-ae39-41bb-a961-d2fb1f7c2a4a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_b6906e8c72ba71": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a202c9-c108-7db3-8151-f191d437dec8",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_d10e5e241ed51b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20468-025b-7b90-be37-99b91e4c3ad7",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_d25e456ed23d2d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "087eff5c-523e-4d96-8f86-0cf0132f5657",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_decda1644bede6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2017a-feff-7221-8de1-fb55a43ab746",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_ef2d860bc8e9d0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d1f8bb14-8f4a-4ec6-b2fe-d06a09479953",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

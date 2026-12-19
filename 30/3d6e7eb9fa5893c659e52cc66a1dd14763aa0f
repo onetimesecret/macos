@@ -1,0 +1,54 @@
+shell/Sources/CompanionKit/EditorCalculations.swift
+  s_4a327ffb280f43::t_76f1f8a928f56a 1-12,14-43,46-153,159-218
+  s_4a327ffb280f43::t_448b9b85b81e42 154-158,225,228-235,240-245,249
+  s_4a327ffb280f43::t_c66618b2e230d3 219-224,226-227,236-239,246-248,250-254
+  s_4a327ffb280f43::t_33656cb298f4af 13,44-45
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_4a327ffb280f43::t_c66618b2e230d3 1412-1415
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_4a327ffb280f43::t_c66618b2e230d3 1412-1415
+crates/ffi/Cargo.toml
+  s_4a327ffb280f43::t_0e0aba4d872ad2 3
+  s_4a327ffb280f43::t_ca371b81af4007 23
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_4a327ffb280f43::t_c66618b2e230d3 900,1061-1067,1769,1819,2195,2212,2447,4114-4116,4120-4121,4141,4191,4200,4224,4230-4235,4313,4325,5110,5888-5893,6114-6115,6160,7227-7229
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_4a327ffb280f43::t_c66618b2e230d3 1412-1415
+shell/Tests/CompanionKitTests/EditorCalculationTests.swift
+  s_4a327ffb280f43::t_0e0aba4d872ad2 19,25,28,33,35-135
+  s_4a327ffb280f43::t_81758e28a15fe5 16-18
+  s_4a327ffb280f43::t_60db90d8e43839 20-24
+  s_4a327ffb280f43::t_e5fee66e13be4b 26-27
+  s_4a327ffb280f43::t_4f8346ecae4077 29-32
+  s_4a327ffb280f43::t_b2d2e136519e65 34
+  s_4a327ffb280f43::t_eb99dfc5363844 136
+  s_4a327ffb280f43::t_9843a55ddf6688 1-15
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_4a327ffb280f43::t_c66618b2e230d3 1410-1413
+THIRD_PARTY_NOTICES.md
+  s_4a327ffb280f43::t_6a8a0aba315c3e 22-47
+crates/ffi/include/companion_ffi.h
+  s_4a327ffb280f43::t_b9680e3fa6e99b 162-164
+crates/ffi/src/calculations.rs
+  s_4a327ffb280f43::t_cf4bcb4da2745e 1-105
+crates/ffi/src/lib.rs
+  s_4a327ffb280f43::t_1bfb779481d3f4 6
+Cargo.lock
+  s_4a327ffb280f43::t_0892eee84e82ba 54-87,103-118,183-201,245,247,697-705,1194-1202,1209,1220,1230-1239,1661,1672,1853-1858,1995
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "303d6e7eb9fa5893c659e52cc66a1dd14763aa0f",
+  "prompts": {},
+  "sessions": {
+    "s_4a327ffb280f43": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2255f-2b8b-7482-b992-2285f2fd7329",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

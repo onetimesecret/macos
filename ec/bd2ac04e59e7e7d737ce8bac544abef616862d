@@ -1,0 +1,30 @@
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_2f2ff26b52be50::t_68a0cde1008a4e 326
+  s_2f2ff26b52be50::t_2b4917f562b7f0 82-87,314,370,372
+  s_2f2ff26b52be50::t_50b5109b1ccafd 312-313,331-339,341
+  s_2f2ff26b52be50::t_03eb28692ead94 340
+  s_2f2ff26b52be50::t_e6d5b73a48bf8f 328
+  s_2f2ff26b52be50::t_827b9a2580e93a 309-310,317-321
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_2f2ff26b52be50::t_827b9a2580e93a 43-48
+  s_2f2ff26b52be50::t_971d5b11e11ec0 62
+  s_2f2ff26b52be50::t_b834b83e485579 51-52,63,66
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_2f2ff26b52be50::t_827b9a2580e93a 79-80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ecbd2ac04e59e7e7d737ce8bac544abef616862d",
+  "prompts": {},
+  "sessions": {
+    "s_2f2ff26b52be50": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ee1b-9222-7bf0-ac83-3f1398406916",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

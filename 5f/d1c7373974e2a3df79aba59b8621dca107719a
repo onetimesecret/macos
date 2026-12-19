@@ -1,0 +1,29 @@
+CHANGELOG.md
+  s_99d99b6206f7ec::t_ee3c6b5ac0d8a0 18
+shell/Sources/CompanionKit/OutlineStore.swift
+  s_99d99b6206f7ec::t_668ed623e86ce7 43-45,59-71,106-110,112-120
+shell/Sources/CompanionKit/OutlineView.swift
+  s_99d99b6206f7ec::t_237c0241e8add7 95,99,178
+shell/Sources/CompanionKit/PageModel+Outline.swift
+  s_99d99b6206f7ec::t_9d5f52ce6643ec 23-24
+shell/Sources/CompanionKit/ProjectWorkspaceView.swift
+  s_99d99b6206f7ec::t_ec8d8695879260 154-158
+shell/Tests/CompanionKitTests/OutlineTests.swift
+  s_99d99b6206f7ec::t_12f1b9bf1792e8 29-33,38,203-224,240-258,294,297-299,311,316,346
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5fd1c7373974e2a3df79aba59b8621dca107719a",
+  "prompts": {},
+  "sessions": {
+    "s_99d99b6206f7ec": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0907da9d-94d6-4bbd-a39c-3d44cbb7d20f",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

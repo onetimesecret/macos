@@ -1,0 +1,22 @@
+shell/Tests/LayoutHarnessTests/RecoveryDiscardTests.swift
+  s_7b6dbbd101c9eb::t_6352fa9fa0f670 2-3,10-85
+  s_7b6dbbd101c9eb::t_2fa7f7abf644b0 86-92
+shell/Tests/LayoutHarnessTests/QuitWarningTests.swift
+  s_7b6dbbd101c9eb::t_78efe8b0cb2439 19-20,32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d496b6bcd2cc4f9744a65a69e8ee02e4debb568c",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

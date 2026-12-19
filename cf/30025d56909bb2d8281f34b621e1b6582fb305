@@ -1,0 +1,58 @@
+shell/Sources/CompanionKit/CommandPalette.swift
+  s_3a6dcaf10a712a::t_e4b1bd087266f3 56
+  s_3a6dcaf10a712a::t_4aafd4ba0ae057 114-115
+shell/Sources/CompanionKit/Keymap/CommandID.swift
+  s_3a6dcaf10a712a::t_4aafd4ba0ae057 99-100,143-144
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_3a6dcaf10a712a::t_0bf37d6b31b9a7 415-424,985-991,1193-1195,1407-1412,1674-1676,2302-2304
+  s_3a6dcaf10a712a::t_cc6301a00aee0d 999
+  s_3a6dcaf10a712a::t_2d6b22eb6c7d09 992
+shell/Sources/CompanionKit/Resources/default-keymap.json
+  s_3a6dcaf10a712a::t_4aafd4ba0ae057 118
+shell/Tests/CompanionKitTests/CommandPaletteTests.swift
+  s_3a6dcaf10a712a::t_4aafd4ba0ae057 35
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_3a6dcaf10a712a::t_4aafd4ba0ae057 5876,5882,5885-5886,5889-5901,5912,5927-5931,5936-5940,5945-5947,5953-5954,5958,5967,5969,6005,6013,6017-6030,6034,6055-6057
+  s_3a6dcaf10a712a::t_5a1cb58ea0a756 2251-2256,2286,2295,3362,5815-5816,5818-5820,5869-5870,5872,6967
+  s_3a6dcaf10a712a::t_235ef178a959e6 6103
+  s_3a6dcaf10a712a::t_2a14eb1a405db3 6070-6099,6104-6112,6114,6117-6118,6120-6145,6150-6153,6159-6183,6740,8273
+  s_3a6dcaf10a712a::t_7d6cd58e6c1c52 6102
+  s_3a6dcaf10a712a::t_c72aa365799d97 6498-6501,6504-6505,6507,6509,6511-6512,6514-6525,6527,6546-6547,6577-6578
+  s_3a6dcaf10a712a::t_db64fbc30e6919 5873
+  s_3a6dcaf10a712a::t_539a5f82102889 6184-6198,6320,6325,6334,6339,6344,6349,6354,6359,6587-6597,6627,6742,6773,6968,8274-8275
+shell/Tests/CompanionKitTests/FileDocumentTests.swift
+  s_3a6dcaf10a712a::t_e4b1bd087266f3 220-245,252-253
+  s_3a6dcaf10a712a::t_0a39b9d1300406 246-251
+shell/Sources/CompanionKit/Keymap/KeymapRegistry.swift
+  s_3a6dcaf10a712a::t_4aafd4ba0ae057 105-106
+shell/Tests/CompanionKitTests/DocumentOpsTests.swift
+  s_3a6dcaf10a712a::t_ca1e271fbe4e06 503,512-521,527-537
+  s_3a6dcaf10a712a::t_3a07712ef4cd3f 585-631
+  s_3a6dcaf10a712a::t_e1b463c16c0089 522-526
+  s_3a6dcaf10a712a::t_0abc8936aef960 538,560-584,632-680
+  s_3a6dcaf10a712a::t_e4b1bd087266f3 492
+  s_3a6dcaf10a712a::t_82d2d5d294ea28 539,681
+shell/Tests/CompanionKitTests/BundledKeymapTests.swift
+  s_3a6dcaf10a712a::t_4aafd4ba0ae057 61,160
+shell/Tests/CompanionKitTests/SealedNoteTests.swift
+  s_3a6dcaf10a712a::t_7ae05646810d18 197-214
+shell/Sources/CompanionKit/PageModel.swift
+  s_3a6dcaf10a712a::t_012ca64e08cffe 34-35,40-44,46-47,6455,7132-7133,7139-7142,7144,7198,7286
+  s_3a6dcaf10a712a::t_601bad183e1c19 36-37,45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "cf30025d56909bb2d8281f34b621e1b6582fb305",
+  "prompts": {},
+  "sessions": {
+    "s_3a6dcaf10a712a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f0a8-d589-7b43-bda7-987c1c970c70",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

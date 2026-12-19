@@ -1,0 +1,23 @@
+docs/spec/feature/file-editing/README.md
+  s_7b6dbbd101c9eb::t_96db209d767805 225-229
+shell/Sources/CompanionKit/PageModel.swift
+  s_7b6dbbd101c9eb::t_65e58d7a90fcaa 4581,4583-4585,5417-5418
+shell/Tests/OnetimePadTests/WorkspaceScenarioTests.swift
+  s_7b6dbbd101c9eb::t_8bbb921a92b060 386-476
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c8cb18a3ae4585513d4f58e4c63902221907960d",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

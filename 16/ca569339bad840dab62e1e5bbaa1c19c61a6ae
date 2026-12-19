@@ -1,0 +1,27 @@
+shell/Tests/CompanionKitTests/TypefaceTests.swift
+  s_a592f1f2a1fbee::t_f58454565531fb 77-130
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_a592f1f2a1fbee::t_eb374a193fe3db 7826-7845,7847-7876
+  s_a592f1f2a1fbee::t_620b4199c26ea8 7846
+  s_a592f1f2a1fbee::t_f28a03316728cf 7798,7801,7804,7809
+CHANGELOG.md
+  s_a592f1f2a1fbee::t_46bac8774f7446 773-780
+shell/OnetimePad-Info.plist
+  s_a592f1f2a1fbee::t_145e7690609bb9 108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "16ca569339bad840dab62e1e5bbaa1c19c61a6ae",
+  "prompts": {},
+  "sessions": {
+    "s_a592f1f2a1fbee": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "94ab6b3c-8a19-490d-99d7-e4e4c382e3bc",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

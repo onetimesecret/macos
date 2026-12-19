@@ -1,0 +1,19 @@
+.github/workflows/nightly-macos.yml
+  s_41f726c225e92b::t_cb8353eaf83280 1,12,14-17,20,32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ae3b99b0990757c7b940ef1d73bc364c077a065f",
+  "prompts": {},
+  "sessions": {
+    "s_41f726c225e92b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26c47-40fc-7e42-a94f-0afa8b08efa8",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+shell/Sources/CompanionKit/EditorDocumentTabsView.swift
+  s_25e2b75972ecc2::t_cb523d0387e2c3 6-10
+  s_25e2b75972ecc2::t_2d1b4a68e7c2c5 97
+shell/Tests/CompanionKitTests/KeymapDispatchTests.swift
+  s_25e2b75972ecc2::t_b620d5c0cbf9cb 252,276,293,304
+  s_25e2b75972ecc2::t_ed7b272c7ee84c 303
+  s_25e2b75972ecc2::t_c457cd17c97768 309
+  s_25e2b75972ecc2::t_568e7fc126f49a 251,275,292
+  s_25e2b75972ecc2::t_5c60adb48e6bf5 321
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0c98f1f3de80a0576765a0dd9809eb13dd1b8b3c",
+  "prompts": {},
+  "sessions": {
+    "s_25e2b75972ecc2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "28586af9-49c1-4e8b-832b-d5cddd0f2c99",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

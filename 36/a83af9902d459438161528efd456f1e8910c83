@@ -1,0 +1,22 @@
+docs/adr/0075-a-preview-renders-through-an-existing-library-and-the-app-writes-the-integration.md
+  s_29c91b972f802d::t_a10577fb058aee 56-57
+  s_29c91b972f802d::t_91284799aec9d3 1-20,25-55,58-78,80-92
+  s_29c91b972f802d::t_49a1f4fcd2bb46 21-24
+  s_29c91b972f802d::t_ff610f3b9d9e4d 79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "36a83af9902d459438161528efd456f1e8910c83",
+  "prompts": {},
+  "sessions": {
+    "s_29c91b972f802d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d7ee18b1-a3b7-41ea-8305-a60b2b58d51d",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

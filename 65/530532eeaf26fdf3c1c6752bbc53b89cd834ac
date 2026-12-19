@@ -1,0 +1,97 @@
+shell/Sources/OnetimePad/BackdropSettingsWindow.swift
+  s_6f4a09f0169cac::t_d1f815fd9433d1 10,27,38,95,231-232
+shell/Sources/CompanionKit/AccountSettingsView.swift
+  s_6f4a09f0169cac::t_d1f815fd9433d1 1-83
+docs/qa/verification-procedures/account-sign-in.md
+  s_6f4a09f0169cac::t_d1f815fd9433d1 1-29
+crates/sync/Cargo.toml
+  s_6f4a09f0169cac::t_d1f815fd9433d1 20-21,28,31
+shell/Sources/CompanionKit/BrowserHandoff.swift
+  s_6f4a09f0169cac::t_d1f815fd9433d1 14,18-25,28-30,37
+scripts/package-app.sh
+  s_6f4a09f0169cac::t_d1f815fd9433d1 731
+crates/sync/src/account/tests.rs
+  s_6f4a09f0169cac::t_d1f815fd9433d1 1-313
+crates/ffi/src/files.rs
+  s_6f4a09f0169cac::t_d1f815fd9433d1 1701
+CHANGELOG.md
+  s_6f4a09f0169cac::t_d1f815fd9433d1 12-15
+shell/Tests/OnetimePadTests/SettingsTabTests.swift
+  s_6f4a09f0169cac::t_d1f815fd9433d1 52
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_6f4a09f0169cac::t_d1f815fd9433d1 2104-2137
+scripts/test-account-browser.py
+  s_6f4a09f0169cac::t_d1f815fd9433d1 1-205
+crates/egress/src/service.rs
+  s_6f4a09f0169cac::t_d1f815fd9433d1 127-128,302,306-311
+crates/ots-client/src/route.rs
+  s_6f4a09f0169cac::t_d1f815fd9433d1 32-35,48,61-62,85-86,108-110
+crates/egress/src/client.rs
+  s_6f4a09f0169cac::t_d1f815fd9433d1 162-163,166,169-174
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_6f4a09f0169cac::t_d1f815fd9433d1 1770-1795
+crates/sync/src/account.rs
+  s_6f4a09f0169cac::t_d1f815fd9433d1 1-465
+shell/Sources/CompanionKit/Resources/Acknowledgements.json
+  s_6f4a09f0169cac::t_d1f815fd9433d1 144-188,229-251,601-621,809-831,1152-1284,1302-1347,1455-1473,1523,1525,1542-1560,2392-2410,2620-2646,2981,2983,2998-3020,3241-3259,3392-3410,3612-3628,3689-3711,3734-3783,3822-3840,3882-3919,3946-3983,4007-4086,4151,4153,4170,4172,4178-4179,4187,4192,4194,4211,4213,4215,4251,4257,4266,4269
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_6f4a09f0169cac::t_d1f815fd9433d1 1770-1795
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_6f4a09f0169cac::t_d1f815fd9433d1 1768-1793
+crates/sync/src/loopback.rs
+  s_6f4a09f0169cac::t_d1f815fd9433d1 19,25-26,33-48,50-53,109,120,144-145,147,213-241
+  s_6f4a09f0169cac::t_c7c5c2b9fcd19b 242
+shell/Tests/CompanionKitTests/AccountSettingsTests.swift
+  s_6f4a09f0169cac::t_d1f815fd9433d1 1-71
+crates/ffi/include/companion_ffi.h
+  s_6f4a09f0169cac::t_d1f815fd9433d1 260-261,1672-1682
+  s_6f4a09f0169cac::t_5ce7ce08518208 1683
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_6f4a09f0169cac::t_d1f815fd9433d1 1770-1795
+shell/Sources/CompanionKit/AccountController.swift
+  s_6f4a09f0169cac::t_d1f815fd9433d1 1-159
+crates/transport/src/lib.rs
+  s_6f4a09f0169cac::t_d1f815fd9433d1 91-113
+crates/ffi/src/sync_driver.rs
+  s_6f4a09f0169cac::t_d1f815fd9433d1 2778,5462,5898
+crates/egress/src/wire.rs
+  s_6f4a09f0169cac::t_d1f815fd9433d1 22-23
+crates/sync/src/oauth.rs
+  s_6f4a09f0169cac::t_d1f815fd9433d1 98-114,128,133,355,563
+  s_6f4a09f0169cac::t_bf3c137e045e7d 97
+shell/Sources/CompanionKit/PageModel.swift
+  s_6f4a09f0169cac::t_d1f815fd9433d1 1710,2156-2158
+crates/ffi/Cargo.toml
+  s_6f4a09f0169cac::t_d1f815fd9433d1 20
+crates/egress/src/lib.rs
+  s_6f4a09f0169cac::t_d1f815fd9433d1 146-151,155,163
+crates/egress/src/tests.rs
+  s_6f4a09f0169cac::t_d1f815fd9433d1 162-198,277,284
+  s_6f4a09f0169cac::t_2becf2e636eb21 161
+crates/ffi/src/account.rs
+  s_6f4a09f0169cac::t_d1f815fd9433d1 1-515
+crates/ffi/src/lib.rs
+  s_6f4a09f0169cac::t_d1f815fd9433d1 6,221,420-449,454-462,719,725,733-735,754,5044
+shell/Tests/CompanionKitTests/AccountBrowserRoundTripTests.swift
+  s_6f4a09f0169cac::t_d1f815fd9433d1 1-65
+crates/sync/src/lib.rs
+  s_6f4a09f0169cac::t_d1f815fd9433d1 24
+Cargo.lock
+  s_6f4a09f0169cac::t_8f1945ab957c40 103-126,149-154,204-205,234-242,304,356,358,363,470-486,583-597,672,676-686,783-865,872-892,900,941-950,962-977,1003,1005-1011,1500-1505,1519-1527,1600-1605,1614,1624,1636-1641,1648,1687,1738,1845,1847,1871-1879,2001-2011,2070-2079,2177-2182,2195,2211,2217-2228,2235-2249,2446-2451,2464-2486,2507-2527,2533-2580
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "65530532eeaf26fdf3c1c6752bbc53b89cd834ac",
+  "prompts": {},
+  "sessions": {
+    "s_6f4a09f0169cac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a74-6d89-78e3-a2c8-d599b9a81924",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

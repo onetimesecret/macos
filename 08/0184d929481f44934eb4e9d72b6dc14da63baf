@@ -1,0 +1,20 @@
+crates/ffi/src/persist.rs
+  s_b54eb3ddd9ba0a::t_59faff1742620b 19,272-293,1814-1982
+  s_b54eb3ddd9ba0a::t_b8621d28fc7815 1983
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "080184d929481f44934eb4e9d72b6dc14da63baf",
+  "prompts": {},
+  "sessions": {
+    "s_b54eb3ddd9ba0a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "332597e3-e213-4539-bd14-7bebc6c4c507",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

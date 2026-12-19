@@ -1,0 +1,67 @@
+shell/Tests/CompanionKitTests/EditorFactoryTests.swift
+  s_3963bdc80e19fe::t_ad0f996cc14676 185
+shell/Tests/CompanionKitTests/SealedCapsuleTests.swift
+  s_3963bdc80e19fe::t_ad0f996cc14676 240,569,571
+shell/Tests/CompanionKitTests/SealedRemovalTests.swift
+  s_3963bdc80e19fe::t_ad0f996cc14676 96,98
+shell/Tests/CompanionKitTests/WrappingGeometryTests.swift
+  s_3963bdc80e19fe::t_ad0f996cc14676 45,130,150,174
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_3963bdc80e19fe::t_ad0f996cc14676 43,66,104,176,211,214
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_3963bdc80e19fe::t_ad0f996cc14676 492,494,704,706,1098,1100
+shell/Tests/CompanionKitTests/SealedNoteTests.swift
+  s_3963bdc80e19fe::t_ad0f996cc14676 73,75
+shell/Tests/CompanionKitTests/ClosedPageTests.swift
+  s_3963bdc80e19fe::t_ad0f996cc14676 380,382,428,430
+shell/Sources/CompanionKit/Editor/InkTextSurface.swift
+  s_3963bdc80e19fe::t_ad0f996cc14676 1-153
+shell/Tests/CompanionKitTests/DocumentOpsTests.swift
+  s_3963bdc80e19fe::t_ad0f996cc14676 1284
+shell/Tests/CompanionKitTests/EditorHandoffTests.swift
+  s_3963bdc80e19fe::t_ad0f996cc14676 91,106
+shell/Tests/CompanionKitTests/KeyHolderTests.swift
+  s_3963bdc80e19fe::t_ad0f996cc14676 33,35
+shell/Tests/CompanionKitTests/SealedMoveHandleTests.swift
+  s_3963bdc80e19fe::t_ad0f996cc14676 67,69
+shell/Tests/CompanionKitTests/EditorCalculationTests.swift
+  s_3963bdc80e19fe::t_ad0f996cc14676 13
+shell/Sources/CompanionKit/SealedNotePopover.swift
+  s_3963bdc80e19fe::t_ad0f996cc14676 210,215
+shell/Tests/CompanionKitTests/EditorPersistenceTests.swift
+  s_3963bdc80e19fe::t_ad0f996cc14676 49
+shell/Tests/CompanionKitTests/SealedUXIntegrationTests.swift
+  s_3963bdc80e19fe::t_ad0f996cc14676 42
+shell/Tests/CompanionKitTests/TabDropTests.swift
+  s_3963bdc80e19fe::t_ad0f996cc14676 58,60
+shell/Sources/CompanionKit/ScratchpadSurface.swift
+  s_3963bdc80e19fe::t_ad0f996cc14676 42,75,77-78
+shell/Tests/CompanionKitTests/SealedDecryptedDragTests.swift
+  s_3963bdc80e19fe::t_ad0f996cc14676 107,109
+shell/Tests/CompanionKitTests/SealedDragTests.swift
+  s_3963bdc80e19fe::t_ad0f996cc14676 73,75
+shell/Tests/CompanionKitTests/SealedFragmentEditorTests.swift
+  s_3963bdc80e19fe::t_ad0f996cc14676 81,83
+shell/Tests/CompanionKitTests/SealedNameFieldTests.swift
+  s_3963bdc80e19fe::t_ad0f996cc14676 29
+shell/Tests/CompanionKitTests/PageScrollTests.swift
+  s_3963bdc80e19fe::t_ad0f996cc14676 29
+shell/Tests/CompanionKitTests/WrapTests.swift
+  s_3963bdc80e19fe::t_ad0f996cc14676 31,162,192,214,239
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a9ac521788608baecb68a6d3980241d5b7d1fcd2",
+  "prompts": {},
+  "sessions": {
+    "s_3963bdc80e19fe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c99c3bdb-1bca-4f31-b0ce-5ed35443dfce",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

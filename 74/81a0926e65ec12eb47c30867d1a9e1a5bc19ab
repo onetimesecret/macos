@@ -1,0 +1,98 @@
+crates/ffi/src/lib.rs
+  s_a6df396b424ce1::t_6c8d50b850caa4 15,3288,5440
+crates/core/src/files.rs
+  s_a6df396b424ce1::t_6c8d50b850caa4 338,396-398,405-409,687,714-756,973,1011,1045,1096,1301,1324
+shell/Sources/CompanionKit/Keymap/CommandID.swift
+  s_a6df396b424ce1::t_6c8d50b850caa4 51
+shell/Sources/CompanionKit/FileSurface.swift
+  s_a6df396b424ce1::t_6c8d50b850caa4 95-98,116
+shell/Tests/OnetimePadTests/PrimaryEditorWindowControllerTests.swift
+  s_a6df396b424ce1::t_6c8d50b850caa4 66-67,75-81
+  s_a6df396b424ce1::t_172cd24d885518 82
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_a6df396b424ce1::t_6c8d50b850caa4 1396-1411
+shell/Tests/CompanionKitTests/CommandPaletteTests.swift
+  s_a6df396b424ce1::t_6c8d50b850caa4 28,33,70,73
+crates/core/src/file_persist.rs
+  s_a6df396b424ce1::t_6c8d50b850caa4 34,60-61
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_a6df396b424ce1::t_6c8d50b850caa4 138,239,2381-2389
+crates/ffi/src/files.rs
+  s_a6df396b424ce1::t_6c8d50b850caa4 1174,1427
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_a6df396b424ce1::t_6c8d50b850caa4 36-38,43,481
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_a6df396b424ce1::t_6c8d50b850caa4 1396-1411
+shell/Sources/OnetimePad/PrimaryEditorWindowController.swift
+  s_a6df396b424ce1::t_6c8d50b850caa4 77-79,81,83,86,313-317,321-322
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_a6df396b424ce1::t_6c8d50b850caa4 29,51,189-199,207-208,232,258-259,272,283-336,345-346,348-350,507
+  s_a6df396b424ce1::t_61f9b97bd90229 219,221,234,247,274
+crates/ffi/src/project_drafts.rs
+  s_a6df396b424ce1::t_6c8d50b850caa4 1-147
+shell/Sources/CompanionKit/OnetimePadAccessibilityID.swift
+  s_a6df396b424ce1::t_6c8d50b850caa4 30-31
+shell/Tests/CompanionKitTests/BundledKeymapTests.swift
+  s_a6df396b424ce1::t_6c8d50b850caa4 30,184,188
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_a6df396b424ce1::t_6c8d50b850caa4 814,1396-1398,1407-1409,1449-1475,1480-1482,1485-1486,1503,1507-1510,1514,1528,1530-1533,1538-1539,1542-1543
+shell/Sources/OnetimePad/PresentationContentContainer.swift
+  s_a6df396b424ce1::t_6c8d50b850caa4 6,29
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_a6df396b424ce1::t_6c8d50b850caa4 1394-1409
+shell/Sources/CompanionKit/ProjectExplorer.swift
+  s_a6df396b424ce1::t_6c8d50b850caa4 129-130,172-176,228-229,335-340,342,354,384,454,461,472,507-508,517,532-537
+shell/Sources/CompanionKit/CommandPalette.swift
+  s_a6df396b424ce1::t_6c8d50b850caa4 49,54,91-92
+shell/Tests/CompanionKitTests/ProjectModelTests.swift
+  s_a6df396b424ce1::t_6c8d50b850caa4 59-229
+shell/Sources/CompanionKit/ScratchpadSurface.swift
+  s_a6df396b424ce1::t_6c8d50b850caa4 312-318
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  s_a6df396b424ce1::t_6c8d50b850caa4 676-678
+shell/Sources/OnetimePad/MainMenuController.swift
+  s_a6df396b424ce1::t_6c8d50b850caa4 69-72
+shell/Sources/CompanionKit/CommandPaletteDocument.swift
+  s_a6df396b424ce1::t_6c8d50b850caa4 92,95-97,121
+shell/Sources/CompanionKit/PageModel.swift
+  s_a6df396b424ce1::t_6c8d50b850caa4 1168-1170,1588-1589,1844,2255,2517-2524,2655-2656,2744-2749,2793,2890,3265,3430,3561,3648-3652,3667,3677,3684-3685,4199,4209,4223,4233,4637-4641,4799-4820,4822-4824,4828,4861,4896-4910,4951-4958,4986,5028-5033,5051,5081-5084,5179-5186,5190,5474,6056-6058,6226,6282-6283,6314-6315,7776,7964,8065,9043-9170
+  s_a6df396b424ce1::t_281e2154ddcf81 9171
+shell/Sources/CompanionKit/Keymap/KeymapRegistry.swift
+  s_a6df396b424ce1::t_6c8d50b850caa4 48-49
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_a6df396b424ce1::t_6c8d50b850caa4 181-185,205-209,212-214,235,239,242,250,314-316,328,338,513,532-543,764,1041,1047,1086-1091
+crates/ffi/include/companion_ffi.h
+  s_a6df396b424ce1::t_6c8d50b850caa4 1820-1824
+docs/spec/feature/document-window/README.md
+  s_a6df396b424ce1::t_6c8d50b850caa4 7-11
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_a6df396b424ce1::t_6c8d50b850caa4 1396-1411
+crates/ffi/src/persist.rs
+  s_a6df396b424ce1::t_6c8d50b850caa4 103-106,120-123
+shell/Sources/CompanionKit/ProjectDraft.swift
+  s_a6df396b424ce1::t_6c8d50b850caa4 1-35
+shell/Sources/CompanionKit/DocumentMetadataView.swift
+  s_a6df396b424ce1::t_6c8d50b850caa4 68-70,101
+shell/Tests/CompanionKitTests/ProjectExplorerActionTests.swift
+  s_a6df396b424ce1::t_6c8d50b850caa4 367
+shell/Sources/CompanionKit/Resources/default-keymap.json
+  s_a6df396b424ce1::t_6c8d50b850caa4 54
+shell/Tests/CompanionKitTests/KeymapDispatchTests.swift
+  s_a6df396b424ce1::t_6c8d50b850caa4 240
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7481a0926e65ec12eb47c30867d1a9e1a5bc19ab",
+  "prompts": {},
+  "sessions": {
+    "s_a6df396b424ce1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "89e5abd5-0fca-4a3b-a590-57a0d3bab06e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+docs/mockups/scratchpad-sidebar/README.md
+  h_c08d886a405493 1-27
+docs/mockups/scratchpad-sidebar/scratchpad-sidebar-directions.html
+  h_c08d886a405493 1-356
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "193482a5ade74dbbc5f29a663197a7c7e7bdfafb",
+  "prompts": {},
+  "humans": {
+    "h_c08d886a405493": {
+      "author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_a7df2914c66b7a::t_99485961c62c66 958-959
+  s_a7df2914c66b7a::t_a20c6c7790f577 950
+shell/Sources/CompanionKit/Theme.swift
+  s_a7df2914c66b7a::t_b9de815880fa9c 75-77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8c443b411c30bc725ce1add4c056a7ddfd4387e4",
+  "prompts": {},
+  "sessions": {
+    "s_a7df2914c66b7a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "03f3697a-64a0-4214-8afc-b9308f034a6a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

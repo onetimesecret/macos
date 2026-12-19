@@ -1,0 +1,21 @@
+shell/Tests/CompanionKitTests/TypefaceTests.swift
+  s_a592f1f2a1fbee::t_5aa3d41d13ddd6 131-170
+CHANGELOG.md
+  s_a592f1f2a1fbee::t_77115a7ea71840 773-778
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "75f35236f487f77414a1400c528bd85fd5594485",
+  "prompts": {},
+  "sessions": {
+    "s_a592f1f2a1fbee": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "94ab6b3c-8a19-490d-99d7-e4e4c382e3bc",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

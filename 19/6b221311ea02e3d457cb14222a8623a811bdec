@@ -1,0 +1,39 @@
+shell/Tests/CompanionKitTests/FileAccessTests.swift
+  s_24fd331b4d6b4e::t_7ab1709e361b0b 1660,2131,2143,2183
+  s_24fd331b4d6b4e::t_effd3c9c83d5eb 2078-2115
+shell/Sources/CompanionKit/FileSurface.swift
+  s_24fd331b4d6b4e::t_f6312220b73ec8 393,422-423,448-454,477,486,525-527
+  s_24fd331b4d6b4e::t_16612a724bacbc 367,455-459,474
+  s_24fd331b4d6b4e::t_3ae8b5375744a6 346,481-484
+shell/Sources/CompanionKit/PageModel.swift
+  s_24fd331b4d6b4e::t_7ab1709e361b0b 5333
+  s_24fd331b4d6b4e::t_525e94567a90ad 322,4446-4455,4457-4464,4466-4469,4471-4482,4797-4802,5340
+  s_24fd331b4d6b4e::t_3ae8b5375744a6 5325
+shell/Tests/CompanionKitTests/FileSurfaceTests.swift
+  s_24fd331b4d6b4e::t_7ab1709e361b0b 215,219,333,386
+shell/Sources/CompanionKit/PageSurface.swift
+  s_24fd331b4d6b4e::t_f6312220b73ec8 169
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_24fd331b4d6b4e::t_f6312220b73ec8 276
+  s_24fd331b4d6b4e::t_c4619a161fe19b 277,2479-2480
+  s_24fd331b4d6b4e::t_36833933a44752 2481-2482
+docs/spec/feature/file-editing/README.md
+  s_24fd331b4d6b4e::t_16612a724bacbc 235-239,365-368,634-635
+  s_24fd331b4d6b4e::t_cfeae00ee1af33 240-242,369,636-638
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "196b221311ea02e3d457cb14222a8623a811bdec",
+  "prompts": {},
+  "sessions": {
+    "s_24fd331b4d6b4e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2016d-ad0d-7d91-8d86-1a3b9ec8f89c",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

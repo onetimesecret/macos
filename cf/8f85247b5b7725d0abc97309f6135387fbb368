@@ -1,0 +1,21 @@
+CHANGELOG.md
+  s_b93217ec279101::t_450eb9031112ed 773-783
+shell/OnetimePad-Info.plist
+  s_b93217ec279101::t_c3306967c5b878 108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "cf8f85247b5b7725d0abc97309f6135387fbb368",
+  "prompts": {},
+  "sessions": {
+    "s_b93217ec279101": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ea3316e1-e03b-4250-a4d3-467c1fbfee66",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

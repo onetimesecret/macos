@@ -1,0 +1,27 @@
+shell/Tests/CompanionKitTests/RestoredRunTextTests.swift
+  s_b54eb3ddd9ba0a::t_2da4764ab75911 46-55,57-60,62-64
+  s_b54eb3ddd9ba0a::t_76b488e80d99b1 1-45,56,61,65-66
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_b54eb3ddd9ba0a::t_affb594ff1be04 688-692,702-704,709-712
+  s_b54eb3ddd9ba0a::t_a299768e547691 693-701,705-708
+shell/Sources/CompanionKit/PageModel.swift
+  s_b54eb3ddd9ba0a::t_2d901df556f1ab 6072
+  s_b54eb3ddd9ba0a::t_10519862b21090 6459
+  s_b54eb3ddd9ba0a::t_19ec861d79d90d 3983
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "00c839c5112f3c5b178e6130e1a17a8cb65ad687",
+  "prompts": {},
+  "sessions": {
+    "s_b54eb3ddd9ba0a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "332597e3-e213-4539-bd14-7bebc6c4c507",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

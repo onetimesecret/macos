@@ -1,0 +1,53 @@
+CHANGELOG.md
+  s_8f1fb808c57ac4::t_6fe9873a317def 12-20
+shell/Sources/CompanionKit/PageModel.swift
+  s_7b6dbbd101c9eb::t_a232ec80481bc9 1826,2030,2034-2039,6467-6472
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_7b6dbbd101c9eb::t_e92834074125b0 93,101-116,189-197,216-217,245-255,265,337,351,369-402,412-413,421,482-487,508,531-536,563-565,568-571,616,822,827-828,837-839,849-851,856-861,876-886,910-916,921,932-935,941-945,947-949,1137-1148,1200-1201,1283,1326
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_fa130ea851feaa 1387-1395
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_41e548ee328b6e 1389-1397
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_d84dbc68555543 1389-1397
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_0990a51a3c298f 1389-1397
+shell/Sources/CompanionKit/ScratchpadSidebarRows.swift
+  s_6335ceae7bc0f6::t_201db2fd73a6f5 1-93
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_7b6dbbd101c9eb::t_7ea35d082cdeda 128-129,167-174,179-183,185-235,654-656,681
+shell/Tests/CompanionKitTests/ScratchpadSidebarRowsTests.swift
+  s_6335ceae7bc0f6::t_97b299819b6934 1-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "12a410c9b36d459cf50c593c06001b5eeafc15c3",
+  "prompts": {},
+  "sessions": {
+    "s_6335ceae7bc0f6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "071dca45-c2b1-4ab1-8278-75cbae6a4c7e",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_8f1fb808c57ac4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27ae5-bc58-7022-a1c6-77d2bb7023f5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

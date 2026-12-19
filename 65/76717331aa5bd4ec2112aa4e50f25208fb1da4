@@ -1,0 +1,25 @@
+shell/Sources/CompanionKit/ProjectSwitcherView.swift
+  s_146788712a4983::t_2a0c985cf4398a 120
+  s_146788712a4983::t_6733df6712f873 119
+  s_146788712a4983::t_35c7e32a51addf 115-116,128-129
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_146788712a4983::t_35c7e32a51addf 1905-1906
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_146788712a4983::t_35c7e32a51addf 61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6576717331aa5bd4ec2112aa4e50f25208fb1da4",
+  "prompts": {},
+  "sessions": {
+    "s_146788712a4983": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2066a-b770-7623-a65c-a4b2da3fa3dc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

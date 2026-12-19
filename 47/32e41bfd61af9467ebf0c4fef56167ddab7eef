@@ -1,0 +1,28 @@
+docs/spec/design/operational-notebook/baseline-inventory.md
+  s_1e0013c6395cf4::t_bdab5a908bb800 556
+  s_1e0013c6395cf4::t_69dcc046ff9b6d 414-420
+  s_1e0013c6395cf4::t_417789fb8f6ba9 559
+  s_1e0013c6395cf4::t_70d9b28c884fb9 409-412
+  s_1e0013c6395cf4::t_15451b7312fa56 1-408,413,421-426,429-555,557-558,560-633
+  s_1e0013c6395cf4::t_70c7f7dbef9b44 427-428
+docs/spec/design/operational-notebook/transition.md
+  s_1e0013c6395cf4::t_d80d6b7679cb77 27-29
+  s_1e0013c6395cf4::t_8f2ac9b2e26e93 17
+  s_1e0013c6395cf4::t_f3dde185bceae4 30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4732e41bfd61af9467ebf0c4fef56167ddab7eef",
+  "prompts": {},
+  "sessions": {
+    "s_1e0013c6395cf4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "777903ae-cbec-4540-b7ed-9d0acd6a8989",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

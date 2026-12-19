@@ -1,0 +1,19 @@
+shell/Tests/CompanionKitTests/ProjectWorkspaceTests.swift
+  s_0bddccd24881f2::t_8f5042a0f24d0a 598-601,603-609,611,624-627,648,651,655,658,663,669,671
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ae5e712870fb43fe616d87a0f030e3c24d092ff5",
+  "prompts": {},
+  "sessions": {
+    "s_0bddccd24881f2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8373d4da-b876-40c8-b082-2f34f45afae0",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

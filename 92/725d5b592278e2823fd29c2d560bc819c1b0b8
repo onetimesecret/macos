@@ -1,0 +1,25 @@
+shell/Sources/CompanionKit/FileSurface.swift
+  s_3963bdc80e19fe::t_2a5096d39cbbd7 214
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_3963bdc80e19fe::t_2a5096d39cbbd7 682,1569,1641
+shell/Sources/CompanionKit/Editor/EditorMenuResponders.swift
+  s_3963bdc80e19fe::t_2a5096d39cbbd7 32-37
+shell/Sources/OnetimePad/MainMenuController.swift
+  s_3963bdc80e19fe::t_2a5096d39cbbd7 368
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "92725d5b592278e2823fd29c2d560bc819c1b0b8",
+  "prompts": {},
+  "sessions": {
+    "s_3963bdc80e19fe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c99c3bdb-1bca-4f31-b0ce-5ed35443dfce",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

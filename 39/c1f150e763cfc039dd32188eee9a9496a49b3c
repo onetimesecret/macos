@@ -1,0 +1,33 @@
+shell/Sources/CompanionKit/Resources/default-keymap.json
+  s_5569eaa8470d35::t_4835e14efd3363 64,68-69
+shell/Sources/OnetimePad/PrimaryEditorWindowController.swift
+  s_5569eaa8470d35::t_4835e14efd3363 76-88,297-306
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_5569eaa8470d35::t_9a83b462f7f4cf 1449,1462-1471,1473-1483,1491-1499,1501-1502,1504-1505
+  s_5569eaa8470d35::t_7e157c68edf6fb 1500
+shell/Tests/OnetimePadTests/PrimaryEditorWindowControllerTests.swift
+  s_5569eaa8470d35::t_9a83b462f7f4cf 52-80,82-84
+  s_5569eaa8470d35::t_2b9ac5b3da7d45 81
+shell/Tests/CompanionKitTests/BundledKeymapTests.swift
+  s_5569eaa8470d35::t_9a83b462f7f4cf 183-185
+docs/spec/feature/dock-terminal/01-overview.md
+  s_5569eaa8470d35::t_9a83b462f7f4cf 135
+shell/Sources/OnetimePad/PresentationContentContainer.swift
+  s_5569eaa8470d35::t_4835e14efd3363 6,29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "39c1f150e763cfc039dd32188eee9a9496a49b3c",
+  "prompts": {},
+  "sessions": {
+    "s_5569eaa8470d35": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2097b-97da-7093-bc8d-be2e9edc29df",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

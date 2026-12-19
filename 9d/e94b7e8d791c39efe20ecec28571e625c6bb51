@@ -1,0 +1,35 @@
+docs/spec/design/operational-notebook/sidebar-information-architecture.md
+  s_7b6dbbd101c9eb::t_4f25bafd196d5e 212-216
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_7b6dbbd101c9eb::t_6f6f85ee984525 1038-1043,1066-1068
+shell/Sources/CompanionKit/VaultSidebar.swift
+  s_7b6dbbd101c9eb::t_6e39667ab7efb5 69-70,74-83
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_7b6dbbd101c9eb::t_bd5bdb719dd21e 1099-1156
+shell/Tests/LayoutHarnessTests/ResizeTests.swift
+  s_1df99d17d903d0::t_0f6c21c67555bc 67-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9de94b7e8d791c39efe20ecec28571e625c6bb51",
+  "prompts": {},
+  "sessions": {
+    "s_1df99d17d903d0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f5e4a5b0-2d6e-485b-ab1c-95b02c17b71e",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

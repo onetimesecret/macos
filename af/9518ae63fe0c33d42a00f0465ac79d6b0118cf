@@ -1,0 +1,14 @@
+docs/mockups/scratchpad-calculations/babbage-integration-mockups.html
+  h_c08d886a405493 1-6111
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "af9518ae63fe0c33d42a00f0465ac79d6b0118cf",
+  "prompts": {},
+  "humans": {
+    "h_c08d886a405493": {
+      "author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

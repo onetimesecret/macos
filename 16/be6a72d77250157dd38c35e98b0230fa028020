@@ -1,0 +1,23 @@
+shell/Sources/TerminalService/ContainerRuntime.swift
+  s_2b0b29804041a4::t_ccd57a55a06c95 73-74,86,89,91-95
+shell/Tests/TerminalServiceTests/ContainerRuntimeTests.swift
+  s_2b0b29804041a4::t_ccd57a55a06c95 63-77
+shell/Sources/TerminalService/main.swift
+  s_2b0b29804041a4::t_ccd57a55a06c95 337-338,381-384,386-388,399-400,407,469,496-497,514
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "16be6a72d77250157dd38c35e98b0230fa028020",
+  "prompts": {},
+  "sessions": {
+    "s_2b0b29804041a4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24959-231b-7f40-b228-b03594fd13e4",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

@@ -1,0 +1,101 @@
+crates/core/src/terminal_audit.rs
+  s_7b6dbbd101c9eb::t_f0e62a05b68cbd 1-1283
+crates/ffi/include/companion_ffi.h
+  s_7b6dbbd101c9eb::t_968c60a1a64829 6,8,10-11,59-93
+crates/ffi/src/lib.rs
+  s_6335ceae7bc0f6::t_d4d1c6edb057ff 18-19
+crates/ffi/src/terminal_audit.rs
+  s_7b6dbbd101c9eb::t_a0878c562955c7 1-1359
+docs/adr/0081-a-sandboxed-egress-service-is-the-only-process-with-network-client.md
+  s_28bfd4fb8b61b1::t_126292915c2743 58-62,109-114
+docs/spec/feature/operational-terminal-audit/README.md
+  s_7b6dbbd101c9eb::t_891cff9fbb1c70 3-49
+scripts/check-network-egress.py
+  s_313c4d381e3c8d::t_21904ceb9c4d41 55-56,174-175
+scripts/package-app.sh
+  s_555e9e680dc5be::t_3c9777196d3603 756
+scripts/tests/test_check_network_egress.py
+  s_313c4d381e3c8d::t_f1a820bbf7dd12 40-48
+shell/Package.swift
+  s_555e9e680dc5be::t_ac77366280393d 61
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_7b6dbbd101c9eb::t_cb972e2b39f5ce 952-960
+shell/Sources/CompanionKit/PageModel.swift
+  s_7b6dbbd101c9eb::t_b44de818708784 1832,2127-2131
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_64ea3bca4fc0ea 1511,1655-1767
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_13adc62aa25ed7 1513,1657-1769
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_42cba65653a86d 1513,1657-1769
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_651c7ae35128b4 1513,1657-1769
+shell/Sources/CompanionKit/TerminalAuditStorage.swift
+  s_7b6dbbd101c9eb::t_70fdc9207ff089 1-117
+shell/Sources/OnetimePad/BackdropApp.swift
+  s_7b6dbbd101c9eb::t_ca64e6098073d6 834-838
+shell/Sources/OnetimePad/MainMenuController.swift
+  s_8f1fb808c57ac4::t_aba63106d49b67 288-290
+shell/Sources/OnetimePad/PrimaryEditorWindowController.swift
+  s_7b6dbbd101c9eb::t_e312f14d607092 59,205-206,211-212,216-219,279,459-460,787,799-801,826
+shell/Sources/OnetimePad/TerminalAuditView.swift
+  s_7b6dbbd101c9eb::t_b01e849d1d3b14 1-609
+shell/Tests/OnetimePadTests/TerminalAuditSessionTests.swift
+  s_7b6dbbd101c9eb::t_c67918bc305a7f 1-370
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6ae0ec680d39604cc4d2dd4dd26a367a828401f2",
+  "prompts": {},
+  "sessions": {
+    "s_28bfd4fb8b61b1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6bde7e7a-ced2-4901-9dd6-92ead12f1b70",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_313c4d381e3c8d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e196a135-9f72-427e-b776-eecc8350800a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_555e9e680dc5be": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "47ce91a9-c4c2-4e2d-ab0f-b7babfc584ad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_6335ceae7bc0f6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "071dca45-c2b1-4ab1-8278-75cbae6a4c7e",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_8f1fb808c57ac4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27ae5-bc58-7022-a1c6-77d2bb7023f5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

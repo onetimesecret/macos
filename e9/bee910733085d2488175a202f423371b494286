@@ -1,0 +1,21 @@
+shell/Sources/CompanionKit/Editor/EditorMarkdownSyntax.swift
+  s_3963bdc80e19fe::t_dcbb2d75cefab7 1-367
+shell/Sources/CompanionKit/Editor/InkStyle.swift
+  s_3963bdc80e19fe::t_dcbb2d75cefab7 166-167,169-170,174,216-218,221,225
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e9bee910733085d2488175a202f423371b494286",
+  "prompts": {},
+  "sessions": {
+    "s_3963bdc80e19fe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c99c3bdb-1bca-4f31-b0ce-5ed35443dfce",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

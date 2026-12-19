@@ -1,0 +1,46 @@
+docs/qa/probe-runs/2026-1129-scratchpad-calculations/babbage-evaluation.csv
+  s_a7359b28a3238f::t_ab9de6266edf2f 1-1001
+docs/qa/probe-runs/2026-1129-scratchpad-calculations/typing-after-delimiters.csv
+  s_a7359b28a3238f::t_ab9de6266edf2f 1-73
+docs/qa/probe-runs/2026-1129-scratchpad-calculations/delimiters-after.csv
+  s_a7359b28a3238f::t_ab9de6266edf2f 1-193
+docs/qa/probe-runs/2026-1129-scratchpad-calculations/delimiters-before.csv
+  s_4a327ffb280f43::t_16ec59659e310e 1-193
+docs/qa/probe-runs/2026-1129-scratchpad-calculations/README.md
+  s_a7359b28a3238f::t_6baa7b33f0c810 48
+  s_a7359b28a3238f::t_ee27abea3900c0 13-45
+docs/qa/probe-runs/2026-1129-scratchpad-calculations/Babbage429LatencyProbe.swift
+  s_5b2ed0d57845f3::t_a2189a1d15b459 7-14,51-101
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a9e306c1c92ade10d64bb65f7810de08876182ba",
+  "prompts": {},
+  "sessions": {
+    "s_4a327ffb280f43": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2255f-2b8b-7482-b992-2285f2fd7329",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_5b2ed0d57845f3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2292e-c7b5-7842-bb41-4a2d786bcbb9",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_a7359b28a3238f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "42ab585b-376a-451f-8372-62f59d837f9a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

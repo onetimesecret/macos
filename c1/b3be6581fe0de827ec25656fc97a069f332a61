@@ -1,0 +1,41 @@
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_1a8b696d9cf60d::t_ddbae570e02d3b 1393
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_1a8b696d9cf60d::t_ddbae570e02d3b 1393
+shell/Sources/CompanionKit/ScratchpadSurface.swift
+  s_1a8b696d9cf60d::t_3ea434473944b4 528-561
+  s_1a8b696d9cf60d::t_ddbae570e02d3b 514
+  s_1a8b696d9cf60d::t_948c86f59f9c69 392-395,399,496-498
+  s_1a8b696d9cf60d::t_1af59561803b8b 137-140,143,164-165,199,241,254-259,261-275,281-291,294-295,299-300,309-336,403-407,413-414,457-467,471,477,504-510,512-513,515-518,523,527,562
+  s_1a8b696d9cf60d::t_e0ee3a26dcf6a3 141,276-280,396-397
+  s_1a8b696d9cf60d::t_4f973504923452 260,292-293,296-298,301-308,346
+  s_1a8b696d9cf60d::t_06913a05a3f579 142
+  s_1a8b696d9cf60d::t_cfaf69329ba2bb 337
+  s_1a8b696d9cf60d::t_7db65edd482a81 499
+  s_1a8b696d9cf60d::t_3609f55a9996ce 563
+shell/Sources/CompanionKit/ScratchpadCheckpointGroup.swift
+  s_1a8b696d9cf60d::t_82e4950eae2017 1-5,8-11,15-16,19-26,30,32-47,49-60
+  s_1a8b696d9cf60d::t_44de6719c8220b 6-7,12-14,17-18,27-29,31,48
+shell/Sources/CompanionKit/LineNumberRuler.swift
+  s_1a8b696d9cf60d::t_ddbae570e02d3b 293,297-298,304
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_1a8b696d9cf60d::t_ddbae570e02d3b 1393
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_1a8b696d9cf60d::t_ddbae570e02d3b 1391
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c1b3be6581fe0de827ec25656fc97a069f332a61",
+  "prompts": {},
+  "sessions": {
+    "s_1a8b696d9cf60d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23793-fa0a-70c3-98c6-13437b30cd47",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

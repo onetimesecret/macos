@@ -1,0 +1,27 @@
+crates/ffi/src/calculations.rs
+  s_6960e6727e294e::t_dc6ce7112fd6f7 295-297,348-349
+  s_6960e6727e294e::t_ea2027e947bf18 15,22-43,69-111,115,134-136,170-174
+  s_6960e6727e294e::t_0a0d1da9506db0 310,313-314,318-326,339-340
+  s_6960e6727e294e::t_e2650543e13f9b 57,61,163,168-169
+  s_6960e6727e294e::t_2ffd1001e68666 327-338
+  s_6960e6727e294e::t_020433433b2ea9 8-9,116-133,206-224,315-317
+  s_6960e6727e294e::t_334dcd0665de8f 17,279-282,286-294,298-309,312
+  s_6960e6727e294e::t_9a25b7db9fb03b 137
+  s_6960e6727e294e::t_ccc10c1d50fd9e 311
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b56bc50fde95ee7e33d9b5f287d2a3f239dbd1c1",
+  "prompts": {},
+  "sessions": {
+    "s_6960e6727e294e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22d9b-658a-7282-a0aa-0315c4a3db2c",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

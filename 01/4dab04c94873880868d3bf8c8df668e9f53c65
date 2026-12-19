@@ -1,0 +1,22 @@
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_17632ce35b4b15::t_31c1a80279872f 2402
+  s_17632ce35b4b15::t_74463fb4b175de 2378
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_17632ce35b4b15::t_9cbb9d87246001 93
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "014dab04c94873880868d3bf8c8df668e9f53c65",
+  "prompts": {},
+  "sessions": {
+    "s_17632ce35b4b15": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28fa9-c619-7810-9e44-4c2b2f765a92",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

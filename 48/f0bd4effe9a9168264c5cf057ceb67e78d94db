@@ -1,0 +1,32 @@
+crates/ffi/src/sealed_pipe_probe.rs
+  s_82f2bf06db9b1f::t_24e73e45e19e28 18-19
+scripts/tests/test_check_network_egress.py
+  s_82f2bf06db9b1f::t_c80b651ff3a874 95-98,104-124
+  s_82f2bf06db9b1f::t_81ca35a559c6c3 125-126
+crates/ffi/src/persist.rs
+  s_82f2bf06db9b1f::t_24e73e45e19e28 1263-1264
+crates/ffi/src/files.rs
+  s_82f2bf06db9b1f::t_24e73e45e19e28 1482-1483,2270-2271,3326-3327
+tools/language-eval/src/main.rs
+  s_82f2bf06db9b1f::t_24e73e45e19e28 405-406
+clippy.toml
+  s_82f2bf06db9b1f::t_24e73e45e19e28 16-20
+scripts/check-network-egress.py
+  s_82f2bf06db9b1f::t_c80b651ff3a874 9-10,30-34,37-41,153-188,224-226
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "48f0bd4effe9a9168264c5cf057ceb67e78d94db",
+  "prompts": {},
+  "sessions": {
+    "s_82f2bf06db9b1f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "039800a5-8a11-4308-bf53-f62a95b73f26",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
