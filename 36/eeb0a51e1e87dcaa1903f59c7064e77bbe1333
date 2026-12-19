@@ -1,0 +1,22 @@
+docs/mockups/sidebar-information-architecture/2026-12-19/scratchpad/index.html
+  s_118e7ddd8a3109::t_7342f2a3abddb5 72-73,76-79
+  s_118e7ddd8a3109::t_473c09476862a7 74-75
+docs/mockups/sidebar-information-architecture/2026-12-19/README.md
+  s_118e7ddd8a3109::t_18df72e859f7ee 12-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "36eeb0a51e1e87dcaa1903f59c7064e77bbe1333",
+  "prompts": {},
+  "sessions": {
+    "s_118e7ddd8a3109": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d68-460a-7f32-8457-54bfed4b3e60",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
