@@ -1,0 +1,45 @@
+tools/content-tagging/Fixtures/logs/README.md
+  s_abd33a31b4aed3::t_c1436f6d06b7ec 7-8,10-12
+tools/content-tagging/Fixtures/logs/detector-comparison.md
+  s_abd33a31b4aed3::t_d1a503c0cb7fbc 1-99
+tools/content-tagging/Fixtures/logs/holdout-errors.csv
+  s_abd33a31b4aed3::t_05419395441822 1-89
+tools/content-tagging/Fixtures/logs/parser-evaluation.md
+  s_abd33a31b4aed3::t_831623c240a8fb 1-77
+tools/content-tagging/Package.swift
+  s_abd33a31b4aed3::t_bc8a24ea635685 12-13
+tools/content-tagging/Sources/ContentTagging/CLI.swift
+  s_abd33a31b4aed3::t_a983bd21115a08 64-68,77,84
+tools/content-tagging/Sources/ContentTagging/LogComparison.swift
+  s_abd33a31b4aed3::t_cdeaedb824375f 1-234
+tools/content-tagging/Tests/Probes/LogParsing/rust/Cargo.lock
+  s_abd33a31b4aed3::t_43bd764a6e2d01 1-738
+tools/content-tagging/Tests/Probes/LogParsing/rust/Cargo.toml
+  s_abd33a31b4aed3::t_5144e13f7beae4 1-14
+tools/content-tagging/Tests/Probes/LogParsing/rust/src/main.rs
+  s_abd33a31b4aed3::t_5664cd2f1f4de5 1-180
+tools/content-tagging/Tests/Probes/LogParsing/score.py
+  s_abd33a31b4aed3::t_3013df03a10dac 1-117
+tools/content-tagging/Tests/Probes/LogParsing/swift/Package.resolved
+  s_abd33a31b4aed3::t_00044a05eeff83 1-42
+tools/content-tagging/Tests/Probes/LogParsing/swift/Package.swift
+  s_abd33a31b4aed3::t_ecbcb1f3464d96 1-15
+tools/content-tagging/Tests/Probes/LogParsing/swift/Sources/LogProbe/main.swift
+  s_abd33a31b4aed3::t_cbcff66698aea4 1-122
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "79b532a6051455252f1440c5f7a0ae07815f8bdf",
+  "prompts": {},
+  "sessions": {
+    "s_abd33a31b4aed3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d62-3882-7412-8f4b-14845cd67d0e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
