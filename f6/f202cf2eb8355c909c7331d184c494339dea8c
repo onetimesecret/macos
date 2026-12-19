@@ -1,0 +1,67 @@
+docs/plans/notebook-ux.md
+  s_7b6dbbd101c9eb::t_33c3a11edfb636 9
+scripts/tests/test_app_store_build_number.py
+  s_7b6dbbd101c9eb::t_33c3a11edfb636 114-115
+shell/Sources/CompanionKit/OnetimePadAccessibilityID.swift
+  s_7b6dbbd101c9eb::t_33c3a11edfb636 8,28
+  s_7b6dbbd101c9eb::t_92b5888aa5e8cb 29
+shell/Sources/CompanionKit/Preview/PagePreviewView.swift
+  s_7b6dbbd101c9eb::t_33c3a11edfb636 183-185,246-247,261,285,314-346,350-358,360,385,412-416
+shell/Tests/CompanionKitTests/LocalizationKeyTests.swift
+  s_7b6dbbd101c9eb::t_33c3a11edfb636 27-34
+shell/Sources/CompanionKit/OutlineView.swift
+  s_7b6dbbd101c9eb::t_33c3a11edfb636 66,91-98
+  s_7b6dbbd101c9eb::t_be9405f193fb58 99-101
+shell/Sources/CompanionKit/Preview/Markdown/MarkdownPreviewRenderer.swift
+  s_7b6dbbd101c9eb::t_33c3a11edfb636 169,175-187,198,329-333,335,337,727,731,747-748,759-765
+shell/Sources/CompanionKit/ProjectExplorer.swift
+  s_7b6dbbd101c9eb::t_33c3a11edfb636 146,226,369,393,421-423,436,445,447-448
+docs/spec/design/operational-notebook/sidebar-information-architecture.md
+  s_7b6dbbd101c9eb::t_33c3a11edfb636 70-71,213-215,218-220,223-226
+docs/qa/markdown-preview-performance.md
+  s_7b6dbbd101c9eb::t_33c3a11edfb636 70-87,109-135
+  s_7b6dbbd101c9eb::t_357e664f581c6c 136
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_33c3a11edfb636 96-98,139,516-518,538,1659
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_7b6dbbd101c9eb::t_33c3a11edfb636 462-551,600-669,1197-1368,1528-1611,2008-2166,2304-2439
+  s_7b6dbbd101c9eb::t_571d00b08b9299 2440
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_33c3a11edfb636 96-98,139,516-518,538,1659
+shell/Tests/CompanionKitTests/MarkdownPreviewRenderingTests.swift
+  s_7b6dbbd101c9eb::t_33c3a11edfb636 779-921
+docs/spec/feature/primary-editor/README.md
+  s_7b6dbbd101c9eb::t_33c3a11edfb636 104-114,125-128
+  s_7b6dbbd101c9eb::t_f027ce7a10969b 129
+shell/Sources/CompanionKit/VaultSidebar.swift
+  s_7b6dbbd101c9eb::t_33c3a11edfb636 67-72,106,108,112-122,131-137,141-144,146-149,152-224,235-238,348,350-365,401-416,419-422
+shell/Sources/CompanionKit/Preview/PreviewImageControls.swift
+  s_7b6dbbd101c9eb::t_33c3a11edfb636 132
+shell/Tests/LayoutHarnessTests/RowLayoutTests.swift
+  s_7b6dbbd101c9eb::t_33c3a11edfb636 56-58,60,66,68-87
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_7b6dbbd101c9eb::t_f20ad9118058f1 1493-1494
+  s_7b6dbbd101c9eb::t_33c3a11edfb636 24-27,33-95,279-282,426-428,430-442,446-479,534-535,552-555,680,879,1141,1184-1193,1196-1199,1479,1487,1496,1506,1518-1519,1583-1584,1675,1678-1686,1689,1691,1695-1698,1701-1716,1788,1796,1807,1809-1815,1817-1818
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_33c3a11edfb636 96-98,139,516-518,538,1659
+shell/Tests/CompanionKitTests/MarkdownIntegrationPerformanceTests.swift
+  s_7b6dbbd101c9eb::t_33c3a11edfb636 20-53,56,87
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_33c3a11edfb636 95-97,138,518-520,540,1657
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f6f202cf2eb8355c909c7331d184c494339dea8c",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
