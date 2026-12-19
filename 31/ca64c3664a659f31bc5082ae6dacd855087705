@@ -1,0 +1,36 @@
+shell/Sources/CompanionKit/OnetimePadAccessibilityID.swift
+  s_b014a597f5d561::t_d7b9c329bc7707 29
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_b014a597f5d561::t_d7b9c329bc7707 199-208,294-295,955,1292-1293,1296
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_b014a597f5d561::t_d7b9c329bc7707 99
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_b014a597f5d561::t_80de11995dc355 1703-1730,1732,1734-1735,1737-1760
+  s_b014a597f5d561::t_d04481eb5e8b52 1731,1733,1736
+docs/spec/design/operational-notebook/sidebar-information-architecture.md
+  s_b014a597f5d561::t_d7b9c329bc7707 220-223
+shell/Sources/CompanionKit/VaultSidebar.swift
+  s_b014a597f5d561::t_d7b9c329bc7707 253-254,319,321-322
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_b014a597f5d561::t_d7b9c329bc7707 99
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_b014a597f5d561::t_d7b9c329bc7707 99
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_b014a597f5d561::t_d7b9c329bc7707 98
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "31ca64c3664a659f31bc5082ae6dacd855087705",
+  "prompts": {},
+  "sessions": {
+    "s_b014a597f5d561": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d25-b8a4-7a82-bb11-a759207ec9ed",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
