@@ -1,0 +1,36 @@
+docs/plans/notebook-ux.md
+  s_118e7ddd8a3109::t_fb0c93fcd846ea 10,14-15,17,21-22
+  s_118e7ddd8a3109::t_bab096dd9e6c52 16
+shell/Tests/CompanionKitTests/ProjectExplorerAccessibilityTests.swift
+  s_118e7ddd8a3109::t_bab096dd9e6c52 54,94
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_118e7ddd8a3109::t_bab096dd9e6c52 1067-1069,1194,1196-1201,2355-2356,2358-2361,2363-2366,2368-2369,2686-2688,3054-3058,3064-3075,3083,3085-3122,3169-3171,3186-3189,3199-3201,3272,3275,3279-3283,3285-3287,3352-3415,3448-3451,3498-3499,3565-3567,3625-3628
+shell/Tests/LayoutHarnessTests/SpineTests.swift
+  s_118e7ddd8a3109::t_bab096dd9e6c52 15-16,18
+docs/spec/design/operational-notebook/sidebar-information-architecture.md
+  s_118e7ddd8a3109::t_bab096dd9e6c52 220-223
+shell/Tests/LayoutHarnessTests/RowLayoutTests.swift
+  s_118e7ddd8a3109::t_bab096dd9e6c52 74,84
+shell/Sources/CompanionKit/ProjectExplorer.swift
+  s_118e7ddd8a3109::t_bab096dd9e6c52 392,408
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_118e7ddd8a3109::t_bab096dd9e6c52 196,537,543,545,547,629,636,656-668,716-717,763-764,887,899-904,932,1010-1013,1078-1079,1211-1213,1218-1220,1258,1386-1396,1956-1958
+docs/spec/feature/document-window/README.md
+  s_118e7ddd8a3109::t_bab096dd9e6c52 35-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c9662e9cd5ad114c31ec52190c2aa85e4fb7c892",
+  "prompts": {},
+  "sessions": {
+    "s_118e7ddd8a3109": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d68-460a-7f32-8457-54bfed4b3e60",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
