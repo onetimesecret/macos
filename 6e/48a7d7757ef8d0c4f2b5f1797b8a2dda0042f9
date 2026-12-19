@@ -1,0 +1,19 @@
+.gitleaksignore
+  s_e62bc54c425ea0::t_731668129cb8d8 223-244
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6e48a7d7757ef8d0c4f2b5f1797b8a2dda0042f9",
+  "prompts": {},
+  "sessions": {
+    "s_e62bc54c425ea0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28fb3-61f5-7743-86bc-26a540cb784e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
