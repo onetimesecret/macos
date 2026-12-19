@@ -1,0 +1,23 @@
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_ebe070a3e14d50::t_9d28fdcab48905 3850-3854,3858-3860
+docs/spec/design/command-palette/README.md
+  s_ebe070a3e14d50::t_cb8096209d214d 59-60
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  s_ebe070a3e14d50::t_fc4141c2e63d1b 1389-1392,1394-1395,1407,1440
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d5427169b875fae7287d808eced48d68c525ac0e",
+  "prompts": {},
+  "sessions": {
+    "s_ebe070a3e14d50": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28fe4-d54e-7270-9b14-aff8be88f4e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
