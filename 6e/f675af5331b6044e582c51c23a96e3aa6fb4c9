@@ -1,0 +1,42 @@
+docs/spec/design/operational-notebook/sidebar-information-architecture.md
+  s_118e7ddd8a3109::t_6a8d469b44019f 289-290
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_118e7ddd8a3109::t_a4291416722422 93
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_118e7ddd8a3109::t_a4291416722422 93
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_118e7ddd8a3109::t_a4291416722422 93
+shell/Tests/LayoutHarnessTests/SpineTests.swift
+  s_118e7ddd8a3109::t_a4291416722422 15-16,18
+shell/Sources/CompanionKit/ProjectExplorer.swift
+  s_118e7ddd8a3109::t_a4291416722422 392,408
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_118e7ddd8a3109::t_a4291416722422 92
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_118e7ddd8a3109::t_a4291416722422 198-237,1067-1069,1194,1196-1201,2355-2356,2358-2361,2363-2366,2368-2369,2421-2476,2686-2688,2966-2968,2977-2978,2981-2982,2989-3006,3022,3054-3058,3064-3075,3083,3085-3122,3169-3171,3186-3189,3199-3201,3272,3275,3279-3283,3285-3287,3565-3567,3625-3628
+docs/spec/feature/document-window/README.md
+  s_118e7ddd8a3109::t_6a8d469b44019f 44-50
+docs/plans/notebook-ux.md
+  s_118e7ddd8a3109::t_572ef7042cf5b6 14-15,22-23,25,27
+  s_118e7ddd8a3109::t_a4291416722422 10
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_118e7ddd8a3109::t_a4291416722422 19,103,111-113,124-125,134-159,196,537,543,545,547,629,636,656-668,716-717,763-764,887,899-904,932,1010-1013,1078-1079,1211-1213,1218-1220,1258,1386-1396
+shell/Tests/CompanionKitTests/ProjectExplorerAccessibilityTests.swift
+  s_118e7ddd8a3109::t_a4291416722422 54,94
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6ef675af5331b6044e582c51c23a96e3aa6fb4c9",
+  "prompts": {},
+  "sessions": {
+    "s_118e7ddd8a3109": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d68-460a-7f32-8457-54bfed4b3e60",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
