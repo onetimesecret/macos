@@ -1,0 +1,36 @@
+docs/spec/feature/operational-terminal-audit/README.md
+  s_118e7ddd8a3109::t_06086fcd38a1f5 39-44
+docs/spec/design/operational-notebook/sidebar-information-architecture.md
+  s_118e7ddd8a3109::t_6a6e459dc281f3 3-101,107,143-146,163-164,167,169-178,184-185,276-279,283,285-286,288-291,310-311,320-323,337-340,410-411,427-428
+  s_118e7ddd8a3109::t_d4b2fc9fb4e8a8 118,189,384-385,391-395
+docs/spec/design/operational-notebook/scratchpad-capture.md
+  s_118e7ddd8a3109::t_52e4a3ab9f7668 1-36,39-126
+  s_118e7ddd8a3109::t_d4b2fc9fb4e8a8 37-38
+docs/spec/design/operational-notebook/clipboard-provenance.md
+  s_118e7ddd8a3109::t_d4b2fc9fb4e8a8 65-66
+  s_118e7ddd8a3109::t_06086fcd38a1f5 61-64,67-76,81
+docs/spec/feature/document-window/README.md
+  s_118e7ddd8a3109::t_18b2890c4a710d 3-6,8-10,18-19,23-26,32-53,67,70,98-103,106-107,111,114-115
+docs/spec/design/operational-notebook/README.md
+  s_118e7ddd8a3109::t_06086fcd38a1f5 12-18,116-118
+docs/spec/feature/primary-editor/README.md
+  s_118e7ddd8a3109::t_06086fcd38a1f5 139-145
+docs/spec/design/command-palette/README.md
+  s_118e7ddd8a3109::t_06086fcd38a1f5 11-18,29-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3a6f8ce2b5e47e7029a8f6cc342f3cf6a4f7afa0",
+  "prompts": {},
+  "sessions": {
+    "s_118e7ddd8a3109": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d68-460a-7f32-8457-54bfed4b3e60",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

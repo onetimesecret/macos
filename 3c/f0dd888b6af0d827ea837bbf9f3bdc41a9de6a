@@ -1,0 +1,19 @@
+shell/Sources/CompanionKit/PageModel.swift
+  s_f4ea12e12c2c7e::t_67d5e77a51b052 5252-5254
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3cf0dd888b6af0d827ea837bbf9f3bdc41a9de6a",
+  "prompts": {},
+  "sessions": {
+    "s_f4ea12e12c2c7e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2923f-d10e-7030-bd9c-ae6670755f5b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+shell/Tests/CompanionKitTests/OutlineTests.swift
+  s_8f1fb808c57ac4::t_0316e8bae6cce7 70-78,173-204,226,233-236
+shell/Sources/CompanionKit/OutlineStore.swift
+  s_8f1fb808c57ac4::t_a8e706a4ac9e55 84-85
+  s_8f1fb808c57ac4::t_0316e8bae6cce7 135-138
+  s_8f1fb808c57ac4::t_a119c0b22129a7 33-34,130,133-134,139-143,145
+shell/Sources/CompanionKit/PageModel+Outline.swift
+  s_8f1fb808c57ac4::t_a8e706a4ac9e55 52-57
+crates/ffi/src/continuous.rs
+  s_8f1fb808c57ac4::t_a8e706a4ac9e55 145-146,148-159,189-190
+  s_8f1fb808c57ac4::t_2ee89196a9e7b3 144,147,160-188
+shell/Sources/CompanionKit/DocumentOutline.swift
+  s_8f1fb808c57ac4::t_a8e706a4ac9e55 46,54,65,70,73-78,85,91-120
+  s_8f1fb808c57ac4::t_dd508d321bd1ce 121-122
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_8f1fb808c57ac4::t_a8e706a4ac9e55 1312,1316-1317
+  s_8f1fb808c57ac4::t_44ae99c54f9c2f 1304-1311,1313-1315
+crates/ffi/include/companion_ffi.h
+  s_8f1fb808c57ac4::t_3af0de17976740 640
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "dbc230dc2da47cf7616c83e8e094497c5be72eee",
+  "prompts": {},
+  "sessions": {
+    "s_8f1fb808c57ac4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27ae5-bc58-7022-a1c6-77d2bb7023f5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

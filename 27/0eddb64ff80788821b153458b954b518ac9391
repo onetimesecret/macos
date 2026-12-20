@@ -1,0 +1,24 @@
+shell/Sources/CompanionKit/PageRefusalBanner.swift
+  s_25e2b75972ecc2::t_ffcf71ca774d33 30
+  s_25e2b75972ecc2::t_6964bb7a4a63e8 1-29,31-102
+shell/Sources/CompanionKit/PageSurface.swift
+  s_25e2b75972ecc2::t_38b96ea747f78b 269
+shell/Sources/CompanionKit/ProjectWorkspaceView.swift
+  s_25e2b75972ecc2::t_6ad3078713e2ff 74-75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "270eddb64ff80788821b153458b954b518ac9391",
+  "prompts": {},
+  "sessions": {
+    "s_25e2b75972ecc2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "28586af9-49c1-4e8b-832b-d5cddd0f2c99",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

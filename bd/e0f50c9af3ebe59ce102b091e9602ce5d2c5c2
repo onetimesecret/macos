@@ -1,0 +1,45 @@
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_c3d4e85bde5291 94-96
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_7b6dbbd101c9eb::t_c3d4e85bde5291 1343-1390,1441,1444,1447-1452,1456-1458,1460-1462,1465-1473,1475-1480,1482-1510,1512-1542,1544-1550
+AGENTS.md
+  s_7b6dbbd101c9eb::t_c3d4e85bde5291 42-43
+scripts/isolated-demo.py
+  s_7b6dbbd101c9eb::t_c3d4e85bde5291 1-123
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_c3d4e85bde5291 94-96
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_7b6dbbd101c9eb::t_c3d4e85bde5291 369-401,404-410,448,574,587,1174-1177,1385-1386,1394-1395,1598-1599,1601-1603
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_c3d4e85bde5291 94-96
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_c3d4e85bde5291 93-95
+tools/isolated-demo/IsolatedDemo.swift
+  s_7b6dbbd101c9eb::t_c3d4e85bde5291 1-108
+scripts/tests/test_isolated_demo.py
+  s_7b6dbbd101c9eb::t_c3d4e85bde5291 1-109
+shell/README.md
+  s_7b6dbbd101c9eb::t_c3d4e85bde5291 37
+tools/isolated-demo/README.md
+  s_7b6dbbd101c9eb::t_c3d4e85bde5291 1-49
+docs/plans/notebook-ux.md
+  s_7b6dbbd101c9eb::t_c3d4e85bde5291 9,13-18
+docs/spec/feature/primary-editor/README.md
+  s_7b6dbbd101c9eb::t_c3d4e85bde5291 96-102,111-119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "bde0f50c9af3ebe59ce102b091e9602ce5d2c5c2",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

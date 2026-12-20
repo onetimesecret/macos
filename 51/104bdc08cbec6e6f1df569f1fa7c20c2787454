@@ -1,0 +1,52 @@
+shell/Tests/CompanionKitTests/PagePreviewSurfaceTests.swift
+  s_3963bdc80e19fe::t_3fb55d48a71f4d 294-312
+  s_3963bdc80e19fe::t_9ac16efd37974b 57-59,215-217,278-280
+  s_3963bdc80e19fe::t_854c2b845cf03a 313
+shell/Tests/CompanionKitTests/MarkdownDeferredRenderingTests.swift
+  s_3963bdc80e19fe::t_9ac16efd37974b 19-20,45,65,83,106,137,150,171,197,219,253-255
+shell/Tests/CompanionKitTests/NotebookP3Tests.swift
+  s_3963bdc80e19fe::t_9ac16efd37974b 541-543,872-874
+shell/Sources/CompanionKit/Preview/ProvidedPreviewView.swift
+  s_3963bdc80e19fe::t_e1cc0853af6c15 9,15,17-18,47
+shell/Tests/CompanionKitTests/MarkdownPreviewRenderingTests.swift
+  s_3963bdc80e19fe::t_9ac16efd37974b 512,735-736,780,813,854-855,884,921,1053,1066
+shell/Tests/CompanionKitTests/PreviewImageControlsTests.swift
+  s_3963bdc80e19fe::t_809aa6a5eeedfc 27,58
+  s_3963bdc80e19fe::t_9ac16efd37974b 46-48
+shell/Sources/CompanionKit/WorkbookReferenceControls.swift
+  s_3963bdc80e19fe::t_e1cc0853af6c15 213,351,354,378,439,466,476
+shell/Sources/CompanionKit/Preview/DocumentPreviewView.swift
+  s_3963bdc80e19fe::t_e1cc0853af6c15 12,46-48,68,70-71,107-108,145,184,218,244,261,273,294-295,300,308,310-311,314-319,355-356,396-398,462,535,543,550,618,685,701,703,713,721,729,752,778,829
+shell/Tests/CompanionKitTests/MarkdownBridgeTests.swift
+  s_3963bdc80e19fe::t_9ac16efd37974b 216,234
+shell/Tests/CompanionKitTests/MarkdownSealedAtomTests.swift
+  s_3963bdc80e19fe::t_9ac16efd37974b 432
+shell/Sources/CompanionKit/Preview/PagePreviewView.swift
+  s_3963bdc80e19fe::t_809aa6a5eeedfc 34,40-52
+  s_3963bdc80e19fe::t_e1cc0853af6c15 11-12,18,27,32-33,35-39,53-55,62,70,72-73,80,110,126,137,155,172,185,187-188,223,231,253,287
+shell/Tests/CompanionKitTests/MarkdownIntegrationPerformanceTests.swift
+  s_3963bdc80e19fe::t_809aa6a5eeedfc 44,55
+shell/Tests/CompanionKitTests/MarkdownPreviewCompositionTests.swift
+  s_3963bdc80e19fe::t_9ac16efd37974b 282,440
+shell/Tests/CompanionKitTests/PageMarkdownPreviewTests.swift
+  s_3963bdc80e19fe::t_809aa6a5eeedfc 1100-1101,1114-1115
+  s_3963bdc80e19fe::t_9ac16efd37974b 52-54
+shell/Tests/CompanionKitTests/SealedMoveHandleTests.swift
+  s_3963bdc80e19fe::t_809aa6a5eeedfc 438-440
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "51104bdc08cbec6e6f1df569f1fa7c20c2787454",
+  "prompts": {},
+  "sessions": {
+    "s_3963bdc80e19fe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c99c3bdb-1bca-4f31-b0ce-5ed35443dfce",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

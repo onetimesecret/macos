@@ -1,0 +1,35 @@
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_4ceda87635f25b 94-96
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_7b6dbbd101c9eb::t_4ceda87635f25b 369-401,404-410,448,574,587,1174-1177,1385-1386,1394-1395,1598-1599,1601-1603
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_4ceda87635f25b 94-96
+docs/plans/notebook-ux.md
+  s_7b6dbbd101c9eb::t_4ceda87635f25b 9,13-18
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_4ceda87635f25b 93-95
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_4ceda87635f25b 94-96
+docs/spec/feature/primary-editor/README.md
+  s_7b6dbbd101c9eb::t_4ceda87635f25b 104-112
+  s_7b6dbbd101c9eb::t_c12807259e90e2 113
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_7b6dbbd101c9eb::t_4ceda87635f25b 1393-1502
+  s_7b6dbbd101c9eb::t_c12807259e90e2 1503-1504
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4d3b68f9632eff9a0810f25a61b08d5ef4ffb36b",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

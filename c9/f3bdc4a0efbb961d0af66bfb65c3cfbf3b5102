@@ -1,0 +1,24 @@
+shell/Tests/CompanionKitTests/EditorDocumentAddressTests.swift
+  s_3963bdc80e19fe::t_f38f74da379122 299-336
+  s_3963bdc80e19fe::t_9cf877cfca958e 205,268-298,337-339
+shell/Sources/CompanionKit/Editor/EditorDocumentAddress.swift
+  s_3963bdc80e19fe::t_a4f6017355baea 55
+shell/Sources/CompanionKit/TabDropTarget.swift
+  s_3963bdc80e19fe::t_0ff383eaf7d79c 150,224,226
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c9f3bdc4a0efbb961d0af66bfb65c3cfbf3b5102",
+  "prompts": {},
+  "sessions": {
+    "s_3963bdc80e19fe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c99c3bdb-1bca-4f31-b0ce-5ed35443dfce",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

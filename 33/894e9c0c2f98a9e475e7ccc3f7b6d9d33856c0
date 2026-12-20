@@ -1,0 +1,113 @@
+docs/adr/0025-block-revision-history.md
+  s_1e0013c6395cf4::t_60ea766dbe2da5 308
+  s_1e0013c6395cf4::t_e30d6899b47591 300
+  s_1e0013c6395cf4::t_9a8c2e80d1f9b3 307
+  s_1e0013c6395cf4::t_8d62a039f24a60 331
+  s_1e0013c6395cf4::t_90a03569067441 338
+  s_1e0013c6395cf4::t_c357b713a260a0 340
+  s_1e0013c6395cf4::t_87c19b93abd32c 317
+  s_1e0013c6395cf4::t_69917a1d513ff7 313
+  s_1e0013c6395cf4::t_1af3d68737d104 339
+  s_1e0013c6395cf4::t_5632275fc2cb59 311
+  s_1e0013c6395cf4::t_ef10df45f6f375 319
+  s_1e0013c6395cf4::t_4cc0d1dc433840 336
+  s_1e0013c6395cf4::t_2b633686103446 333
+  s_1e0013c6395cf4::t_3acf064e349bf2 335
+  s_1e0013c6395cf4::t_e67652b2df5c06 315
+  s_1e0013c6395cf4::t_f38325164ea4b8 330
+  s_1e0013c6395cf4::t_2cdf1a32b0902f 328
+  s_1e0013c6395cf4::t_cade01e909b8b6 334
+docs/plans/issue-257-sealed-object-sync.md
+  s_1e0013c6395cf4::t_d580be93ead184 54
+  s_1e0013c6395cf4::t_2d765ad0f43eaa 39
+  s_1e0013c6395cf4::t_41beaa87c62609 46,56
+  s_1e0013c6395cf4::t_937fec48ad8ec8 55
+  s_1e0013c6395cf4::t_fc1817ba9deec8 59
+  s_1e0013c6395cf4::t_1ba10ee11bb256 62
+docs/qa/verification-procedures/grace-snap-and-undo.md
+  s_1e0013c6395cf4::t_e4cd6bee5bba04 104
+  s_1e0013c6395cf4::t_c999475e424dd2 105
+  s_1e0013c6395cf4::t_79cad0d6daded2 117
+  s_1e0013c6395cf4::t_66b3c15497af59 384
+  s_1e0013c6395cf4::t_b1411822f7318e 19,143
+  s_1e0013c6395cf4::t_f75e282b590e28 116,357
+  s_1e0013c6395cf4::t_ffe49685297337 122
+  s_1e0013c6395cf4::t_eac5d5371554a8 103
+  s_1e0013c6395cf4::t_0ab2b9008c47d4 78
+  s_1e0013c6395cf4::t_599f490f162c36 11,76
+  s_1e0013c6395cf4::t_2edd9fa02645a2 124,359
+  s_1e0013c6395cf4::t_612f490b1ba9c7 17
+  s_1e0013c6395cf4::t_792b6bf80e5517 332
+  s_1e0013c6395cf4::t_2c508ca4e22f43 13,209
+  s_1e0013c6395cf4::t_20c5bc8e422714 66
+  s_1e0013c6395cf4::t_1b0fee180906e6 70
+  s_1e0013c6395cf4::t_a58eb8112c3b3a 140
+  s_1e0013c6395cf4::t_c9b5302f81b250 102
+  s_1e0013c6395cf4::t_25451632a94787 84,206,276
+  s_1e0013c6395cf4::t_9dd1d98f632050 15,278
+  s_1e0013c6395cf4::t_9fa338bc6dcb60 90
+  s_1e0013c6395cf4::t_04130aeca2b688 68
+  s_1e0013c6395cf4::t_7894d3e847eee2 107
+  s_1e0013c6395cf4::t_e15593952a5f99 110,320
+  s_1e0013c6395cf4::t_da37320501ea9a 22
+  s_1e0013c6395cf4::t_fb101dd49209de 113,323
+  s_1e0013c6395cf4::t_e3f48ac1073fcb 121,358
+  s_1e0013c6395cf4::t_abb953f3dd2f4d 325
+  s_1e0013c6395cf4::t_97d6b3e6e53585 356
+  s_1e0013c6395cf4::t_3e7f1ff3eaf666 400
+  s_1e0013c6395cf4::t_3687542923f127 87
+  s_1e0013c6395cf4::t_a264641904a413 355
+  s_1e0013c6395cf4::t_44520bde30b27b 75,138
+  s_1e0013c6395cf4::t_c94fc7a8fa0944 324
+  s_1e0013c6395cf4::t_473cc8b1ce3907 111,321
+  s_1e0013c6395cf4::t_6c83af4261e158 89,258
+docs/plans/window-roles.md
+  s_1e0013c6395cf4::t_8d0dc46266a199 44
+  s_1e0013c6395cf4::t_13dc56f82959fc 68
+  s_1e0013c6395cf4::t_aaf7326d9fcb4e 38
+  s_1e0013c6395cf4::t_f8e9892d2f5a23 36
+docs/adr/0012-framing-threat-boundary-and-persistence-model.md
+  s_1e0013c6395cf4::t_0cbc7ef123d88b 224
+docs/spec/feature/json5-settings/assessment.md
+  s_1e0013c6395cf4::t_08843930d99696 68
+  s_1e0013c6395cf4::t_0ffda1f86fe1d6 160
+  s_1e0013c6395cf4::t_957985614f0ef0 286
+  s_1e0013c6395cf4::t_ffa9119aa2e1ea 253
+  s_1e0013c6395cf4::t_0ef772e1ca252e 351
+  s_1e0013c6395cf4::t_01596a64d8ed59 408
+  s_1e0013c6395cf4::t_7b92ae8d5d2a44 409
+  s_1e0013c6395cf4::t_c5a3742fce6988 410
+  s_1e0013c6395cf4::t_66283966b289f5 63
+  s_1e0013c6395cf4::t_c916caf90e5e14 67
+  s_1e0013c6395cf4::t_5cf38baa0bc1b2 72
+  s_1e0013c6395cf4::t_266f1ef27572da 62
+  s_1e0013c6395cf4::t_3882b5752d6c9f 407
+  s_1e0013c6395cf4::t_a2881ef5ef313a 71
+  s_1e0013c6395cf4::t_242a6dec24610f 290
+  s_1e0013c6395cf4::t_5e56d417509786 66
+  s_1e0013c6395cf4::t_c62225ad6a603a 109
+docs/dogfood/potentially-quirky-behaviour.md
+  s_1e0013c6395cf4::t_0c5d28bef548fb 89
+  s_1e0013c6395cf4::t_2e239d4bd2740f 82
+  s_1e0013c6395cf4::t_cfeb004bdacf4d 83
+  s_1e0013c6395cf4::t_4e60317898333b 88
+docs/dogfood/ABERRATIONS.md
+  s_1e0013c6395cf4::t_ec39113968f966 67
+  s_1e0013c6395cf4::t_edf81c59bd0a4b 54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "33894e9c0c2f98a9e475e7ccc3f7b6d9d33856c0",
+  "prompts": {},
+  "sessions": {
+    "s_1e0013c6395cf4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "777903ae-cbec-4540-b7ed-9d0acd6a8989",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

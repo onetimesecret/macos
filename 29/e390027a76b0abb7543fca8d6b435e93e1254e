@@ -1,0 +1,41 @@
+docs/mockups/operational-notebook/README.md
+  s_2f2ff26b52be50::t_d3aef2f6cb8e5b 150-151
+  s_2f2ff26b52be50::t_6515d62233a298 31-32,142-149,152-161
+docs/plans/operational-notebook.md
+  s_2f2ff26b52be50::t_6515d62233a298 52,63-67
+docs/spec/design/operational-notebook/README.md
+  s_2f2ff26b52be50::t_6515d62233a298 180
+docs/mockups/operational-notebook/observations.md
+  s_2f2ff26b52be50::t_6515d62233a298 5,7-11,18-19,22,24-28,30,43,49,52,54-55,58
+  s_2f2ff26b52be50::t_d3aef2f6cb8e5b 13-14,34
+  s_3a6dcaf10a712a::t_4347cd8f09bd7b 60-228,230-231
+  s_3a6dcaf10a712a::t_859a490ec5f7f7 35,59
+docs/README.md
+  s_2f2ff26b52be50::t_6515d62233a298 81
+docs/mockups/operational-notebook/working-page.html
+  s_2f2ff26b52be50::t_6515d62233a298 203-209,231,491-492,572,595
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "29e390027a76b0abb7543fca8d6b435e93e1254e",
+  "prompts": {},
+  "sessions": {
+    "s_2f2ff26b52be50": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ee1b-9222-7bf0-ac83-3f1398406916",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_3a6dcaf10a712a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f0a8-d589-7b43-bda7-987c1c970c70",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

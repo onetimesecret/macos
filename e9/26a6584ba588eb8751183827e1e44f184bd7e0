@@ -1,0 +1,42 @@
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_4a327ffb280f43::t_0528cc3f0239c4 1063,4141-4142,4334,4346,5915-5920,6143-6144
+  s_4a327ffb280f43::t_01a27ef67c5f50 4126-4127,4134-4137
+shell/Tests/CompanionKitTests/EditorCalculationTests.swift
+  s_4a327ffb280f43::t_01a27ef67c5f50 33,59,75-76,80,100-103,189-197,259-269
+  s_4a327ffb280f43::t_9378c04204d561 270
+crates/ffi/include/companion_ffi.h
+  s_4a327ffb280f43::t_0528cc3f0239c4 163-164
+shell/Sources/CompanionKit/EditorCalculations.swift
+  s_4a327ffb280f43::t_f3074decd06360 32-33,164,176-180,182,196,249,285-288
+  s_4a327ffb280f43::t_0528cc3f0239c4 46-57,70,72-75,295-305,309
+crates/ffi/Cargo.toml
+  s_4a327ffb280f43::t_0528cc3f0239c4 4
+crates/ffi/src/calculations.rs
+  s_4a327ffb280f43::t_0528cc3f0239c4 53,75,81-82,89-95,98
+  s_4a327ffb280f43::t_b62840dbc3e40c 2-5,9-10,126-143,146
+  s_4a327ffb280f43::t_6fbcf41ba43324 144-145,147-153
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_4a327ffb280f43::t_87ad5c8daa06ab 1414
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_4a327ffb280f43::t_cc396ea40e40bf 1416
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_4a327ffb280f43::t_6929c4d0501ba2 1416
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_4a327ffb280f43::t_3b75fa60a394ac 1416
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e926a6584ba588eb8751183827e1e44f184bd7e0",
+  "prompts": {},
+  "sessions": {
+    "s_4a327ffb280f43": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2255f-2b8b-7482-b992-2285f2fd7329",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

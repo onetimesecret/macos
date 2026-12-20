@@ -1,0 +1,63 @@
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_b014a597f5d561::t_ed7fb0f2d03d92 1181-1187
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_b014a597f5d561::t_ed7fb0f2d03d92 282-292
+shell/Sources/CompanionKit/CommandPalette.swift
+  s_b014a597f5d561::t_ed7fb0f2d03d92 46,80
+shell/Sources/CompanionKit/Keymap/CommandID.swift
+  s_b014a597f5d561::t_ed7fb0f2d03d92 34
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_b014a597f5d561::t_3b09386ddfa0f3 608
+  s_b014a597f5d561::t_883319620b3460 596-607
+shell/Tests/CompanionKitTests/CommandPaletteTests.swift
+  s_b014a597f5d561::t_ed7fb0f2d03d92 25
+shell/Sources/CompanionKit/Editor/InkTextView.swift
+  s_b014a597f5d561::t_ed7fb0f2d03d92 723,731,762
+shell/Sources/CompanionKit/ScratchpadClipboard.swift
+  s_b014a597f5d561::t_ed7fb0f2d03d92 1-30,32-61
+  s_b014a597f5d561::t_cdb8abd0c42f6d 31
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_b014a597f5d561::t_ed7fb0f2d03d92 282-292
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_b014a597f5d561::t_ed7fb0f2d03d92 282-292
+shell/Sources/CompanionKit/PageModel.swift
+  s_b014a597f5d561::t_8eb2fed0afc407 7632-7633
+  s_b014a597f5d561::t_ed7fb0f2d03d92 874-881,2202,7535,7612-7631,7634-7674,9368,9460
+  s_b014a597f5d561::t_883319620b3460 601,1610,7476,7739,7754,7834
+  s_46866f695f8893::t_41e746cbc06038 7675
+shell/Sources/OnetimePad/MainMenuController.swift
+  s_b014a597f5d561::t_ed7fb0f2d03d92 18,237-245,386
+shell/Tests/CompanionKitTests/ScratchpadClipboardTests.swift
+  s_b014a597f5d561::t_cdb8abd0c42f6d 1-111
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_b014a597f5d561::t_ed7fb0f2d03d92 1341,1746-1782,1946-1956,1958-1960,1977-1978,2069-2074
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_b014a597f5d561::t_ed7fb0f2d03d92 282-292
+shell/Sources/CompanionKit/Keymap/KeymapRegistry.swift
+  s_b014a597f5d561::t_8eb2fed0afc407 100
+  s_b014a597f5d561::t_ed7fb0f2d03d92 99
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "17551785a48a5bb33212a49a8072ff86ab096fe7",
+  "prompts": {},
+  "sessions": {
+    "s_46866f695f8893": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2925e-ad72-7f60-b328-6a672a9b760b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_b014a597f5d561": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d25-b8a4-7a82-bb11-a759207ec9ed",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

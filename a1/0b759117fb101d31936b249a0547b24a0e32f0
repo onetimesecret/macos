@@ -1,0 +1,21 @@
+crates/ffi/src/scratch_references.rs
+  s_acaef78162592f::t_f2847f38fcd4f5 1,57-64,76
+  s_acaef78162592f::t_b58315e6d7cf51 149-166,169-192,194,196-199
+  s_acaef78162592f::t_12b58140ae7b26 167-168,193,195
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a10b759117fb101d31936b249a0547b24a0e32f0",
+  "prompts": {},
+  "sessions": {
+    "s_acaef78162592f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2920a-3fe0-74d2-b549-0fe8b27187a6",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

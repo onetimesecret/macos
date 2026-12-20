@@ -1,0 +1,30 @@
+shell/Tests/CompanionKitTests/ScratchpadSidebarRowsTests.swift
+  s_90cf76dfa478cd::t_ca6dee3eafb82e 9-10,125
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_90cf76dfa478cd::t_ca6dee3eafb82e 1219-1221,1326-1331,1639,1651-1652,1659-1660,1680,1749,1861-1864,1986-1989,1995-1996
+  s_90cf76dfa478cd::t_50d1dbc2acdb7c 1990-1993
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_90cf76dfa478cd::t_50d1dbc2acdb7c 254
+  s_90cf76dfa478cd::t_810f7c0e9ed69d 198-202,204-249,257-279
+  s_90cf76dfa478cd::t_30dc3b7cc0d26c 203,250-253,255-256
+docs/spec/feature/document-window/README.md
+  s_90cf76dfa478cd::t_ca6dee3eafb82e 83
+shell/Sources/CompanionKit/ScratchpadSidebarRows.swift
+  s_90cf76dfa478cd::t_ca6dee3eafb82e 12-13,42-44,46-48,57,61-62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3b0f0951a5e2042b44a7712229265d58d307e32e",
+  "prompts": {},
+  "sessions": {
+    "s_90cf76dfa478cd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28dc3-3048-7c71-98a5-d233f227ba16",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

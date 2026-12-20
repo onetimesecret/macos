@@ -1,0 +1,21 @@
+shell/Sources/CompanionKit/Preview/HTML/HTMLDocumentParser.swift
+  s_313c4d381e3c8d::t_7e0cc52418308d 501-503
+shell/Tests/CompanionKitTests/HTMLDocumentParserTests.swift
+  s_313c4d381e3c8d::t_dd0481eb2c0988 128-134
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6d687c6f90fedbc4c5e4a015e48c1ed39b301932",
+  "prompts": {},
+  "sessions": {
+    "s_313c4d381e3c8d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e196a135-9f72-427e-b776-eecc8350800a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

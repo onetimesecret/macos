@@ -1,0 +1,41 @@
+crates/core/src/lib.rs
+  s_b54eb3ddd9ba0a::t_4d74d3516a7de2 64
+crates/ffi/src/continuous.rs
+  s_b54eb3ddd9ba0a::t_b3140655587066 6-21,23-63,67-68,70-75,77-78,81-84
+  s_b54eb3ddd9ba0a::t_3945078c3b7de4 499-500
+  s_b54eb3ddd9ba0a::t_b5027e35bf916c 554-604
+crates/ffi/src/notebook_p3.rs
+  s_b54eb3ddd9ba0a::t_224bf0c0d4b13c 103-106
+crates/ffi/src/lib.rs
+  s_b54eb3ddd9ba0a::t_0ee8b9e475168a 31
+  s_b54eb3ddd9ba0a::t_9c53edb3c35a4c 47,49-50
+  s_b54eb3ddd9ba0a::t_8245056e0d174a 10
+  s_b54eb3ddd9ba0a::t_1f4abc47ee33ab 4196-4197
+crates/core/src/files.rs
+  s_b54eb3ddd9ba0a::t_9c7990f3773cb5 2120
+crates/ffi/src/edit_wire.rs
+  s_b54eb3ddd9ba0a::t_de10f7cd51c522 1-294
+crates/core/src/note.rs
+  s_b54eb3ddd9ba0a::t_df8a1c63b3eea5 706
+crates/core/src/store.rs
+  s_b54eb3ddd9ba0a::t_bab7273944f891 174-212
+  s_b54eb3ddd9ba0a::t_9f7206acdf055d 3006-3053
+  s_b54eb3ddd9ba0a::t_b3e60807de5bff 155
+  s_b54eb3ddd9ba0a::t_1f82372c6d36b1 2696
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8dec13b32e5f38eaf4887adcc6ccb78ce64ae8d9",
+  "prompts": {},
+  "sessions": {
+    "s_b54eb3ddd9ba0a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "332597e3-e213-4539-bd14-7bebc6c4c507",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

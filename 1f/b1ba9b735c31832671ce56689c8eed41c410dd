@@ -1,0 +1,37 @@
+CHANGELOG.md
+  s_8f1fb808c57ac4::t_979c8fa5616cb9 813-817
+shell/Tests/CompanionKitTests/EditorCalculationTests.swift
+  s_6335ceae7bc0f6::t_ca99553801a7ee 489-501
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1fb1ba9b735c31832671ce56689c8eed41c410dd",
+  "prompts": {},
+  "sessions": {
+    "s_2145957d45f70b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a229b1-7072-7533-9fe2-59876d6e306b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_6335ceae7bc0f6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "071dca45-c2b1-4ab1-8278-75cbae6a4c7e",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_8f1fb808c57ac4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27ae5-bc58-7022-a1c6-77d2bb7023f5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

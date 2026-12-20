@@ -1,0 +1,21 @@
+shell/Sources/CompanionKit/OutlineStore.swift
+  s_0bb841341afc6a::t_fa3d8c475a9b99 33-35,131
+shell/Tests/CompanionKitTests/OutlineTests.swift
+  s_0bb841341afc6a::t_cc697d6d1c4e80 267-269,272
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a88e8512fda248c3fca2990dcc55cd27e24cabff",
+  "prompts": {},
+  "sessions": {
+    "s_0bb841341afc6a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bde-5f06-7f40-acd2-fc81eeadbeb9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

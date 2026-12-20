@@ -1,0 +1,23 @@
+crates/ffi/Cargo.toml
+  s_71257e5723474c::t_9cc63028fb00f3 3
+crates/sync/Cargo.toml
+  s_71257e5723474c::t_373ba709c57a77 3
+Cargo.lock
+  s_71257e5723474c::t_7149b2d0cc3da1 184,233
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2e68932592a9e478e3009fc4250757d0b55e2af3",
+  "prompts": {},
+  "sessions": {
+    "s_71257e5723474c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "87e64c04-450c-48ff-9270-97b116c23e66",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

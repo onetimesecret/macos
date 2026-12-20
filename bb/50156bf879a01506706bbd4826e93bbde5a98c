@@ -1,0 +1,22 @@
+shell/Sources/CompanionKit/Editor/InkEditorCoordinator.swift
+  s_3963bdc80e19fe::t_8f50b981c71e17 130,247,810,814,820-821,823-838,841-844,847-849,851-853,855-857,859,866,875,878-881,884-893,896-901,903-905,1537,1646,1654,1682,1767,1847
+shell/Sources/CompanionKit/Editor/EditorEditTransactions.swift
+  s_3963bdc80e19fe::t_8f50b981c71e17 1-29,31-360
+  s_3963bdc80e19fe::t_05fba082ea5282 30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "bb50156bf879a01506706bbd4826e93bbde5a98c",
+  "prompts": {},
+  "sessions": {
+    "s_3963bdc80e19fe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c99c3bdb-1bca-4f31-b0ce-5ed35443dfce",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

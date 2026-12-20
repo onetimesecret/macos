@@ -1,0 +1,19 @@
+shell/Sources/CompanionKit/ScratchpadSurface.swift
+  s_89a0fab4e857c2::t_61f0475998b9cd 99,135-137,185-190,259-262,264-270,309,322-329,335-338,347-351
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e60720c6f0dbbec71ef161efc527a08a15021aab",
+  "prompts": {},
+  "sessions": {
+    "s_89a0fab4e857c2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cda7f9be-b290-442c-94f7-b56a4c40134c",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

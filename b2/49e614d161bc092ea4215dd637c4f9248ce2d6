@@ -1,0 +1,26 @@
+crates/core/src/store.rs
+  s_12a3dc9c33c879::t_38b1a739244dd2 2160-2167
+  s_12a3dc9c33c879::t_dd2810ee4c8d3b 2168-2171
+crates/ffi/src/lib.rs
+  s_12a3dc9c33c879::t_679a3df81fb885 2719-2724,3851,8781,8844
+  s_12a3dc9c33c879::t_cd8d74893033fe 3872,4121,4149,8772-8780,8782-8819
+  s_12a3dc9c33c879::t_b38ee546f496d5 3852-3853,3866,3869,3993-3994,4113-4120,4122-4128,8820-8843,8845-8852,8878
+docs/spec/design/operational-notebook/sealed-strings.md
+  s_12a3dc9c33c879::t_eb228fca0758c8 376-377
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b249e614d161bc092ea4215dd637c4f9248ce2d6",
+  "prompts": {},
+  "sessions": {
+    "s_12a3dc9c33c879": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28fce-12c4-71b2-a6ea-3a9bccffd755",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_34ccdd38be1b33::t_f9236070aee0e4 383-392,397-401
+  s_a1f667462c025d::t_cd405563670a18 402,682
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_34ccdd38be1b33::t_1f73a372c29975 111,123-127,136-137,172,203,212-214
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "14b794a4f1c18b3a845739f07578cfcd8c6ebf51",
+  "prompts": {},
+  "sessions": {
+    "s_34ccdd38be1b33": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ff0b-a0c9-7791-b436-f5fa3c2566c6",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_a1f667462c025d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "47e22533-f45e-49ca-9a5c-84a62a09a493",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

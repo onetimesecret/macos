@@ -1,0 +1,24 @@
+crates/core/src/files.rs
+  s_b54eb3ddd9ba0a::t_4b16f9405c060a 177-178,182,479-480,482,1465,1605,1702,1708,1765,1768,1773,1801,1803,1836,1869,1871,1914,2174-2176,2188-2190,2195-2212,2675,2841
+crates/ffi/src/files.rs
+  s_b54eb3ddd9ba0a::t_4b16f9405c060a 76,102-103,107,110,115-124,1495-1541,1545-1590
+  s_b54eb3ddd9ba0a::t_d7ec3dd32b323e 1591
+crates/core/src/file_persist.rs
+  s_b54eb3ddd9ba0a::t_4b16f9405c060a 294,303,420,474,476
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "fdaeb1a8cb927852fc6dc27a72fae32cd739fde3",
+  "prompts": {},
+  "sessions": {
+    "s_b54eb3ddd9ba0a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "332597e3-e213-4539-bd14-7bebc6c4c507",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

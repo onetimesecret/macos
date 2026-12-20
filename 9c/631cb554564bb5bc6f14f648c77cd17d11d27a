@@ -1,0 +1,33 @@
+shell/Sources/CompanionKit/EditorDocumentTabsView.swift
+  s_1f593ecfeefdf5::t_eb73de9208b64f 86-88
+shell/Tests/OnetimePadTests/WorkspaceScenarioTests.swift
+  s_1f593ecfeefdf5::t_f739fed14fede6 375-383
+  s_1f593ecfeefdf5::t_eb73de9208b64f 236
+  s_1f593ecfeefdf5::t_3638750513ce90 210-225,233,238-239,244,250-256
+  s_1f593ecfeefdf5::t_c6181dc7614b1a 226-232,234-235,237,240-243,245-249
+  s_313c4d381e3c8d::t_57006ca5ce78d7 384
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9c631cb554564bb5bc6f14f648c77cd17d11d27a",
+  "prompts": {},
+  "sessions": {
+    "s_1f593ecfeefdf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bdb-d4a9-7f81-aeef-3a59f8518247",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_313c4d381e3c8d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e196a135-9f72-427e-b776-eecc8350800a",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+docs/adr/0029-betlang-source-language-detection-behind-the-existing-c-abi.md
+  s_bc4901dd49a7dc::t_9949edffc9b0ca 188-191,237-298
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "604fd35ad94c898004593c79b9926e29ebe7bb09",
+  "prompts": {},
+  "sessions": {
+    "s_bc4901dd49a7dc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6188c749-8f1a-4381-a855-7a15e3ade753",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

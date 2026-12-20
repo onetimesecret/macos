@@ -1,0 +1,29 @@
+CHANGELOG.md
+  s_8f1fb808c57ac4::t_c22869f9962345 12-18
+shell/Sources/TerminalPTY/TerminalPTY.c
+  s_2b0b29804041a4::t_f40883397e1278 219-222
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a913ca474fd9a2913c01ca38ac7b81e5b4f207a6",
+  "prompts": {},
+  "sessions": {
+    "s_2b0b29804041a4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24959-231b-7f40-b228-b03594fd13e4",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_8f1fb808c57ac4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27ae5-bc58-7022-a1c6-77d2bb7023f5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

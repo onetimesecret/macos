@@ -1,0 +1,36 @@
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_7b6dbbd101c9eb::t_467fc15f5d2721 1721-1735,1737-1738,1740-1744,1797-1829
+  s_7b6dbbd101c9eb::t_021b7ea09e0f57 1720,1736,1739,1745-1796,3455,3476
+docs/spec/design/command-palette/README.md
+  s_7b6dbbd101c9eb::t_d70f1fc1b7a445 39-40
+shell/Sources/CompanionKit/PageModel.swift
+  s_7b6dbbd101c9eb::t_53fe196bf91ae6 7100-7113
+shell/Sources/CompanionKit/PageSearch.swift
+  s_7b6dbbd101c9eb::t_1e1d9875d07141 74,77
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_169028660930af 277-278
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_e7490cc9889e4e 277-278
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_3f173e75681a8f 277-278
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_d7e4f35fd063be 277-278
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  s_7b6dbbd101c9eb::t_9e14f8475897c7 153-173,438,465-466,623-626,819,821-862,911-912,936,966,1256,1260-1261,1286,1288-1292,1311
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "992ef5b87aaf018ac4c21ef8a0af19be45a82d46",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_ccadc5b19a71fe::t_7a47adcb6ba53f 1423-1424
+shell/Sources/CompanionKit/EditorCalculations.swift
+  s_ccadc5b19a71fe::t_7a47adcb6ba53f 28-31
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_ccadc5b19a71fe::t_7a47adcb6ba53f 1421-1422
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_ccadc5b19a71fe::t_7a47adcb6ba53f 1423-1424
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_ccadc5b19a71fe::t_7a47adcb6ba53f 1423-1424
+shell/Tests/CompanionKitTests/EditorCalculationTests.swift
+  s_ccadc5b19a71fe::t_8c9bb3455ec9ff 351-361
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "451c156d3bcb2cfac2947cadcf70ba22c94f1096",
+  "prompts": {},
+  "sessions": {
+    "s_ccadc5b19a71fe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "af62d99f-e764-43df-ae65-a5a76c1312c3",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

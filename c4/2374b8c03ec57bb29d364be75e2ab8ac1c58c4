@@ -1,0 +1,34 @@
+shell/Sources/CompanionKit/MarkdownDocument.swift
+  s_3a6dcaf10a712a::t_da96c1efbe0de3 7
+crates/markdown/src/lib.rs
+  s_3a6dcaf10a712a::t_da96c1efbe0de3 121-122,126
+crates/markdown/src/tests/tree_shapes.rs
+  s_3a6dcaf10a712a::t_da96c1efbe0de3 214,234,256
+  s_3a6dcaf10a712a::t_a7d3af7ff86f31 15,34,50,69,83,103,118,142,158,177,205
+crates/markdown/src/walker.rs
+  s_3a6dcaf10a712a::t_da96c1efbe0de3 18,37-42,130-131,134-139,153-157
+crates/markdown/src/tests/profile.rs
+  s_3a6dcaf10a712a::t_da96c1efbe0de3 53-54,58
+crates/markdown/src/document.rs
+  s_3a6dcaf10a712a::t_da96c1efbe0de3 14-16
+crates/markdown/src/tests/json.rs
+  s_3a6dcaf10a712a::t_da96c1efbe0de3 26
+crates/ffi/src/lib.rs
+  s_3a6dcaf10a712a::t_5805db7241a431 4753
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c42374b8c03ec57bb29d364be75e2ab8ac1c58c4",
+  "prompts": {},
+  "sessions": {
+    "s_3a6dcaf10a712a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f0a8-d589-7b43-bda7-987c1c970c70",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

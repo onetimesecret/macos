@@ -1,0 +1,27 @@
+shell/Tests/OnetimePadTests/WorkspaceScenario.swift
+  s_1f593ecfeefdf5::t_9cddd7195d153a 32,57
+shell/Tests/OnetimePadTests/WorkspaceScenarioTests.swift
+  s_1f593ecfeefdf5::t_03774a7d2c737b 219,221-223
+  s_1f593ecfeefdf5::t_9cddd7195d153a 91,95,114-125,161-186,192-193,195-198,200-201,203-204,207-208,210-218,220,225,229-234,236-244
+  s_1f593ecfeefdf5::t_255627d8539404 228
+  s_1f593ecfeefdf5::t_ac880051c0e01c 187-191,194,199,202,205-206,209,224,226-227,235
+docs/plans/notebook-ux.md
+  s_1f593ecfeefdf5::t_ca5a025e5975e7 15,20,110-111,952-966,968-975
+  s_1f593ecfeefdf5::t_622e68857b7050 967,976-977
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "15f0ceb16a0ebeb6ebcdafd412acf038753cfcc7",
+  "prompts": {},
+  "sessions": {
+    "s_1f593ecfeefdf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bdb-d4a9-7f81-aeef-3a59f8518247",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

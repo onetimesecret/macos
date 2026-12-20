@@ -1,0 +1,19 @@
+docs/qa/markdown-extended-view/workbook.md
+  s_91e44ca45338b8::t_dbce45e45ee588 1-27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "bfaa12f9a236e6b5ae0bd3c4ef6a12a109ce0b38",
+  "prompts": {},
+  "sessions": {
+    "s_91e44ca45338b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a200c6-5b2d-7930-864c-18e376a0ce82",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

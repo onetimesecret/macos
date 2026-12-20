@@ -1,0 +1,24 @@
+shell/Sources/CompanionKit/PageModel.swift
+  s_7b6dbbd101c9eb::t_6c9c8a2ef726aa 5422-5425
+docs/plans/notebook-ux.md
+  s_7b6dbbd101c9eb::t_928715089e1eab 1123-1126
+  s_7b6dbbd101c9eb::t_1e6a9e22dc01a5 1131-1134
+shell/Sources/CompanionKit/ProjectExplorer.swift
+  s_7b6dbbd101c9eb::t_6c9c8a2ef726aa 368-369
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "aad48d3deaf93ae90a0c1ed640e2b831ae4f5bfd",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

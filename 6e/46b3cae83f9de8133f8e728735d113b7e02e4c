@@ -1,0 +1,20 @@
+shell/Tests/CompanionKitTests/ScratchpadLongPageTests.swift
+  s_a79b265a9e192b::t_e62e4931b6388a 772,794-799,801
+  s_a79b265a9e192b::t_65faaf6e971dad 800
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6e46b3cae83f9de8133f8e728735d113b7e02e4c",
+  "prompts": {},
+  "sessions": {
+    "s_a79b265a9e192b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29130-c6bd-77d3-a181-b04756e73897",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

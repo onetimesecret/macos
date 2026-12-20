@@ -1,0 +1,98 @@
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_34ccdd38be1b33::t_615d9a43f6486b 286,288,298
+  s_34ccdd38be1b33::t_c959cdfef2850d 349,354
+  s_34ccdd38be1b33::t_1f73a372c29975 111,123-127,136-137,172,203,212-214,324,336-337,343-344,348,350-353,484
+shell/Sources/CompanionKit/VaultsView.swift
+  s_34ccdd38be1b33::t_c959cdfef2850d 10,118,239-240
+  s_34ccdd38be1b33::t_8a6b0b36c2a43b 1-9,11-34,36-72,76-101,108-117,119-238,241-257,264-266
+  s_34ccdd38be1b33::t_a71f59054bc6e3 35,73-75,102-107,258-263
+shell/Tests/CompanionKitTests/ProjectExplorerAccessibilityTests.swift
+  s_34ccdd38be1b33::t_615d9a43f6486b 54
+crates/ffi/include/companion_ffi.h
+  s_34ccdd38be1b33::t_a71f59054bc6e3 826-827
+  s_34ccdd38be1b33::t_fe756a94fdfa5b 822-825
+shell/Sources/CompanionKit/Preview/DocumentPreviewView.swift
+  s_34ccdd38be1b33::t_c959cdfef2850d 587-596
+crates/credentials/src/lib.rs
+  s_34ccdd38be1b33::t_9ee4ef22d65d5b 68-74,308-309,315,387-388,390,430,523-527,536-538,541-543,545-548,550-553,558-559,564-569
+  s_34ccdd38be1b33::t_2304faa16089c9 310-314,528-535,539-540,555-556,560-561,563
+  s_34ccdd38be1b33::t_16adfebce518f1 423,544,549,554,557,562
+  s_34ccdd38be1b33::t_a5d593ddb9f98a 316
+  s_34ccdd38be1b33::t_534c70c2a95852 389
+  s_34ccdd38be1b33::t_4392d2a64a297f 391
+  s_34ccdd38be1b33::t_89442e843e54dc 424
+  s_34ccdd38be1b33::t_966db8d1bc7187 570
+shell/Sources/CompanionKit/PageModel.swift
+  s_34ccdd38be1b33::t_16adfebce518f1 1335,1339,1348,1352-1355
+  s_34ccdd38be1b33::t_c959cdfef2850d 1358-1361
+  s_34ccdd38be1b33::t_a71f59054bc6e3 1356-1357
+  s_7b6dbbd101c9eb::t_66103e3c34c4d5 1362-1363
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_34ccdd38be1b33::t_f9236070aee0e4 73,83,258-259,273-279,388-389,393-408,413-417,447,516-517,782,847-849
+  s_a1f667462c025d::t_cd405563670a18 418,701
+shell/Sources/CompanionKit/ProjectExplorer.swift
+  s_34ccdd38be1b33::t_1f73a372c29975 444
+  s_34ccdd38be1b33::t_f9236070aee0e4 101,211,225,458-459
+shell/Sources/CompanionKit/VaultCatalog.swift
+  s_34ccdd38be1b33::t_16adfebce518f1 1-45
+shell/Sources/CompanionKit/OnetimePadAccessibilityID.swift
+  s_34ccdd38be1b33::t_f9236070aee0e4 21,44-45
+crates/ffi/src/vault_catalog.rs
+  s_34ccdd38be1b33::t_2304faa16089c9 40-42,47-51,54-57,69-74,79-82,92-97,114-119,121-123
+  s_34ccdd38be1b33::t_fe756a94fdfa5b 1-32,37-39,43-46,52-53,58-68,75-78,83-91,98-113,120,124-125,161,163
+  s_34ccdd38be1b33::t_a71f59054bc6e3 33-36,126-160,162
+shell/OnetimePad-Info.plist
+  s_34ccdd38be1b33::t_f9236070aee0e4 108
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_34ccdd38be1b33::t_f9c3eb4c82a58c 1205,1210,1219
+  s_34ccdd38be1b33::t_f9236070aee0e4 1209,1211-1218
+shell/Sources/CompanionKit/WorkbookReferenceControls.swift
+  s_34ccdd38be1b33::t_c959cdfef2850d 462
+  s_34ccdd38be1b33::t_16adfebce518f1 461
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_34ccdd38be1b33::t_c959cdfef2850d 404-407
+  s_34ccdd38be1b33::t_1f73a372c29975 83,397-403,408-412,416-421
+  s_34ccdd38be1b33::t_a71f59054bc6e3 413-415
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_34ccdd38be1b33::t_a71f59054bc6e3 1488-1491
+  s_34ccdd38be1b33::t_16adfebce518f1 1480-1487
+shell/Tests/CompanionKitTests/NotebookP3Tests.swift
+  s_34ccdd38be1b33::t_c959cdfef2850d 111-112,128-132,139-140
+  s_34ccdd38be1b33::t_615d9a43f6486b 116-118,141-142
+  s_34ccdd38be1b33::t_f9c3eb4c82a58c 121-125
+crates/ffi/src/lib.rs
+  s_34ccdd38be1b33::t_a71f59054bc6e3 6097-6108,6119-6129,6134-6137
+  s_34ccdd38be1b33::t_fe756a94fdfa5b 14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2b58325d31496215fba5cb323575b56e62080751",
+  "prompts": {},
+  "sessions": {
+    "s_34ccdd38be1b33": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ff0b-a0c9-7791-b436-f5fa3c2566c6",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_a1f667462c025d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "47e22533-f45e-49ca-9a5c-84a62a09a493",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+shell/Sources/CompanionKit/EditorDocumentTabsView.swift
+  s_25e2b75972ecc2::t_6c97077041c867 52-54
+  s_25e2b75972ecc2::t_b2a611bafc2dd1 129
+  s_25e2b75972ecc2::t_13512792bf6c87 11-12
+  s_25e2b75972ecc2::t_50df81e6d8662a 130
+  s_25e2b75972ecc2::t_32c08e64537df5 56,59
+CHANGELOG.md
+  s_25e2b75972ecc2::t_ab47ca6b13ca4f 131-135
+shell/Sources/CompanionKit/SpineProbe.swift
+  s_25e2b75972ecc2::t_bb5d2e1c389982 1-17,22-25,27-33,36-41
+  s_25e2b75972ecc2::t_bc08ab8ecf627c 18-21,26,34-35
+shell/Tests/LayoutHarnessTests/SpineTests.swift
+  s_25e2b75972ecc2::t_d5d2eb7b9ad88b 43
+  s_25e2b75972ecc2::t_ae3cc5ffb032e4 8,12-18,22-24,27,29-42,44-46,48,58-60,63-70,73-77,79
+  s_25e2b75972ecc2::t_9d636c7c901a30 56
+  s_25e2b75972ecc2::t_522d96b73e4e6a 72
+  s_25e2b75972ecc2::t_91c3ad1f38eff2 25-26
+  s_25e2b75972ecc2::t_fa2716b7659a0f 62
+  s_25e2b75972ecc2::t_020e2105accb38 19-21,28
+  s_25e2b75972ecc2::t_e7c1eeae140111 55,57
+  s_25e2b75972ecc2::t_904503dfced032 61
+shell/Sources/CompanionKit/DocumentMetadataView.swift
+  s_25e2b75972ecc2::t_1343f00251093e 92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "26fd4e14daa5744a913487bf5267ce8078512168",
+  "prompts": {},
+  "sessions": {
+    "s_25e2b75972ecc2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "28586af9-49c1-4e8b-832b-d5cddd0f2c99",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+crates/egress/src/wire.rs
+  s_bfe9a0dd76fa96::t_36a3cbdfe2d411 9-10,12-35
+crates/egress/src/lib.rs
+  s_bfe9a0dd76fa96::t_36a3cbdfe2d411 28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4122ac64aa88a006fe773dfcb9e80a7eed74c00b",
+  "prompts": {},
+  "sessions": {
+    "s_bfe9a0dd76fa96": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a71-e1c7-7d50-ad23-a41ab3034cd7",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

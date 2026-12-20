@@ -1,0 +1,24 @@
+scripts/build-core.sh
+  s_1d29411220b911::t_54388223fdd365 97-98
+  s_1d29411220b911::t_6515c395344994 81-84
+scripts/tests/test_build_tags.py
+  s_1d29411220b911::t_97abc6e3f23d41 1725-1776
+  s_1d29411220b911::t_fea23b44a5e054 78-80
+  s_1d29411220b911::t_ec5c61e0be8764 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "67563baf0913d45d174f2f5d62841ed4e9697ec9",
+  "prompts": {},
+  "sessions": {
+    "s_1d29411220b911": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2b759f10-6601-4ad0-8820-3654efbecc47",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

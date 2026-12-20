@@ -1,0 +1,31 @@
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_44aa514d0dd5d9::t_8b5253610e597c 389-442
+docs/spec/design/operational-notebook/sidebar-information-architecture.md
+  s_44aa514d0dd5d9::t_d16aadd0f4257d 219-222
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_44aa514d0dd5d9::t_3eaaaf07ea92e0 1328-1333
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_44aa514d0dd5d9::t_43489cd0dd454e 1446
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_44aa514d0dd5d9::t_8b90169fe64d54 1448
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_44aa514d0dd5d9::t_b0819cd55b325b 1448
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_44aa514d0dd5d9::t_75bd09daefa880 1448
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e4a3f54afecfd474a5fa6079999e54ce45b40854",
+  "prompts": {},
+  "sessions": {
+    "s_44aa514d0dd5d9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28f42-c316-7f33-9d14-db43cdad148f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

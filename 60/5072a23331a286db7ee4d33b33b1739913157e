@@ -1,0 +1,55 @@
+shell/Sources/OnetimePad/TerminalAuditSessionControls.swift
+  s_7b6dbbd101c9eb::t_d67f60b055219e 41-55,61-62,64
+  s_7b6dbbd101c9eb::t_9928da263461b8 26-27,58-60,63,65-88
+  s_7b6dbbd101c9eb::t_840165ec2b732f 1-25,28-40,56-57,89-98
+shell/Tests/OnetimePadTests/TerminalAuditSessionTests.swift
+  s_7b6dbbd101c9eb::t_78ce60a1a1b180 272-273,275-281,283-289,291-314,318,320-325,329-341
+  s_7b6dbbd101c9eb::t_38b6a95b35e8c0 243-245,251-253,257-260,262-263,265-271,344-401
+  s_7b6dbbd101c9eb::t_d67f60b055219e 249-250,254-256,261
+  s_fc5437de86b637::t_33739850ae9e8b 1,5,8,246-248,264,274,282,290,315-317,319,326-328,342-343,402
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_c57fcfaaaf45bf 1668
+shell/Sources/OnetimePad/TerminalAuditView.swift
+  s_7b6dbbd101c9eb::t_c57fcfaaaf45bf 132
+  s_4b19dfce871908::t_0772aa8ea2a15a 65-66,69,203-204
+docs/spec/feature/operational-terminal-audit/README.md
+  s_7b6dbbd101c9eb::t_c57fcfaaaf45bf 17-21
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_c57fcfaaaf45bf 1666
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_c57fcfaaaf45bf 1668
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_c57fcfaaaf45bf 1668
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "605072a23331a286db7ee4d33b33b1739913157e",
+  "prompts": {},
+  "sessions": {
+    "s_4b19dfce871908": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a279cb-b8ad-71a3-8bd2-1b4edcb23f43",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_fc5437de86b637": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bdf-dcab-7333-95b5-40021cd738b3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

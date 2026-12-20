@@ -1,0 +1,33 @@
+docs/spec/feature/primary-editor/README.md
+  s_7b6dbbd101c9eb::t_716835224b5d43 114-118
+shell/Sources/CompanionKit/OnetimePadAccessibilityID.swift
+  s_7b6dbbd101c9eb::t_a9cfc623ba2c47 8
+shell/Sources/CompanionKit/ProjectExplorer.swift
+  s_7b6dbbd101c9eb::t_b7d79651f4afda 146,418-420,441,443-444
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_7b6dbbd101c9eb::t_bc7e0c45b1525f 221-223,367-369,371-383,387-417,472,489-492,617,816,1122-1131,1428,1430,1603,1605,1609-1612
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_6ed23a3e1827a6 95-97
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_3fb91de3b82ae4 96-98
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_781902f7006d8a 96-98
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_7b6dbbd101c9eb::t_bb476ba6e7fd73 1503-1636
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b935b726dbd18506694c39afe75ce276653e14a6",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

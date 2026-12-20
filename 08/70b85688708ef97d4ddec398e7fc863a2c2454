@@ -1,0 +1,133 @@
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_a79b265a9e192b::t_acc7bbac9773a2 198-237,1067-1069,1194,1196-1201,2355-2356,2358-2361,2363-2366,2368-2369,2421-2476,2686-2688,2966-2968,2977-2978,2981-2982,2989-3006,3022,3054-3058,3064-3075,3083,3085-3122,3169-3171,3186-3189,3199-3201,3272,3275,3279-3283,3285-3287,3294-3347,3619-3621,3679-3682
+docs/spec/design/operational-notebook/clipboard-provenance.md
+  s_a79b265a9e192b::t_acc7bbac9773a2 61-76,81
+tools/content-tagging/Fixtures/logs/generate.py
+  s_a79b265a9e192b::t_acc7bbac9773a2 1-182
+tools/content-tagging/Fixtures/logs/holdout/debian-syslog.log
+  s_a79b265a9e192b::t_acc7bbac9773a2 1-11
+docs/mockups/sidebar-information-architecture/2026-12-19/README.md
+  s_a79b265a9e192b::t_acc7bbac9773a2 1-57
+docs/spec/design/operational-notebook/sidebar-information-architecture.md
+  s_a79b265a9e192b::t_acc7bbac9773a2 3-108,114,125,150-153,170-171,174,176-185,191-192,196,283-286,290,292-293,295-299,318-319,328-331,345-348,392-393,399-403,418-419,435-436
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_a79b265a9e192b::t_acc7bbac9773a2 92
+tools/content-tagging/Tests/Probes/LogParsing/swift/Sources/LogProbe/main.swift
+  s_a79b265a9e192b::t_acc7bbac9773a2 1-122
+tools/content-tagging/Fixtures/logs/expanded/application-json.log
+  s_a79b265a9e192b::t_acc7bbac9773a2 1-384
+docs/spec/feature/primary-editor/README.md
+  s_a79b265a9e192b::t_acc7bbac9773a2 139-145
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_a79b265a9e192b::t_acc7bbac9773a2 93
+tools/content-tagging/Fixtures/logs/README.md
+  s_a79b265a9e192b::t_acc7bbac9773a2 1-53
+tools/content-tagging/Fixtures/logs/application-json.log
+  s_a79b265a9e192b::t_acc7bbac9773a2 1-6
+docs/spec/feature/operational-terminal-audit/README.md
+  s_a79b265a9e192b::t_acc7bbac9773a2 39-44
+tools/content-tagging/Fixtures/logs/annotations.json
+  s_a79b265a9e192b::t_acc7bbac9773a2 1-293
+tools/content-tagging/Fixtures/logs/debian-syslog.log
+  s_a79b265a9e192b::t_acc7bbac9773a2 1-6
+tools/content-tagging/Fixtures/logs/holdout-errors.csv
+  s_a79b265a9e192b::t_acc7bbac9773a2 1-89
+tools/content-tagging/Tests/Probes/LogParsing/test_score.py
+  s_a79b265a9e192b::t_acc7bbac9773a2 1-17
+shell/Tests/LayoutHarnessTests/SpineTests.swift
+  s_a79b265a9e192b::t_acc7bbac9773a2 15-16,18
+tools/content-tagging/Fixtures/logs/expanded/annotations.json
+  s_a79b265a9e192b::t_acc7bbac9773a2 1-1669
+docs/spec/design/command-palette/README.md
+  s_a79b265a9e192b::t_acc7bbac9773a2 11-18,29-30
+docs/plans/notebook-ux.md
+  s_a79b265a9e192b::t_acc7bbac9773a2 10,15-30
+tools/content-tagging/Fixtures/logs/nginx-access.log
+  s_a79b265a9e192b::t_acc7bbac9773a2 1-6
+tools/content-tagging/Tests/Probes/LogParsing/swift/Package.resolved
+  s_a79b265a9e192b::t_acc7bbac9773a2 1-42
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/index.html
+  s_a79b265a9e192b::t_acc7bbac9773a2 1-205
+tools/content-tagging/Sources/ContentTagging/CLI.swift
+  s_a79b265a9e192b::t_acc7bbac9773a2 64-68,77,84
+tools/content-tagging/Tests/Probes/LogParsing/swift/Package.swift
+  s_a79b265a9e192b::t_acc7bbac9773a2 1-15
+tools/content-tagging/Fixtures/logs/holdout/postgresql.log
+  s_a79b265a9e192b::t_acc7bbac9773a2 1-14
+tools/content-tagging/Package.swift
+  s_a79b265a9e192b::t_acc7bbac9773a2 12-13
+tools/content-tagging/Fixtures/logs/postgresql.log
+  s_a79b265a9e192b::t_acc7bbac9773a2 1-9
+docs/spec/feature/document-window/README.md
+  s_a79b265a9e192b::t_acc7bbac9773a2 3-6,8-10,18-19,23-26,32-61,75,78,106-111,114-115,119,122-123
+shell/Tests/CompanionKitTests/ProjectExplorerAccessibilityTests.swift
+  s_a79b265a9e192b::t_acc7bbac9773a2 54,94
+tools/content-tagging/Fixtures/logs/apache-access.log
+  s_a79b265a9e192b::t_acc7bbac9773a2 1-4
+tools/content-tagging/Tests/Probes/LogParsing/rust/Cargo.toml
+  s_a79b265a9e192b::t_acc7bbac9773a2 1-14
+tools/content-tagging/Fixtures/logs/holdout/application-json.log
+  s_a79b265a9e192b::t_acc7bbac9773a2 1-13
+docs/mockups/sidebar-information-architecture/2026-12-19/scratchpad/index.html
+  s_a79b265a9e192b::t_acc7bbac9773a2 1-243
+tools/content-tagging/Fixtures/logs/holdout/annotations.json
+  s_a79b265a9e192b::t_acc7bbac9773a2 1-64
+tools/content-tagging/Fixtures/logs/holdout/nginx-access.log
+  s_a79b265a9e192b::t_acc7bbac9773a2 1-11
+docs/spec/design/operational-notebook/README.md
+  s_a79b265a9e192b::t_acc7bbac9773a2 12-18,116-118
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_a79b265a9e192b::t_acc7bbac9773a2 19,103,111-113,124-125,134-159,196,357,537,543,545,547,629,636,656-668,716-717,763-764,822-825,845-849,853,856,892,904-909,937,1015-1018,1083-1084,1216-1218,1223-1225,1263,1391-1401
+tools/content-tagging/Fixtures/logs/expanded/apache-access.log
+  s_a79b265a9e192b::t_acc7bbac9773a2 1-288
+shell/Sources/CompanionKit/PageModel.swift
+  s_a79b265a9e192b::t_acc7bbac9773a2 4099
+tools/content-tagging/Sources/ContentTagging/LogComparison.swift
+  s_a79b265a9e192b::t_acc7bbac9773a2 1-244
+shell/Sources/CompanionKit/ProjectExplorer.swift
+  s_a79b265a9e192b::t_acc7bbac9773a2 392,408,580,590,594,614,627
+tools/content-tagging/Tests/Probes/LogParsing/rust/src/main.rs
+  s_a79b265a9e192b::t_acc7bbac9773a2 1-180
+docs/spec/design/operational-notebook/scratchpad-capture.md
+  s_a79b265a9e192b::t_acc7bbac9773a2 1-143
+tools/content-tagging/Tests/Probes/LogParsing/score.py
+  s_a79b265a9e192b::t_acc7bbac9773a2 1-123
+tools/content-tagging/Fixtures/logs/expanded/postgresql.log
+  s_a79b265a9e192b::t_acc7bbac9773a2 1-384
+tools/content-tagging/Fixtures/logs/detector-comparison.md
+  s_a79b265a9e192b::t_acc7bbac9773a2 1-102
+tools/content-tagging/Fixtures/logs/expanded/nginx-access.log
+  s_a79b265a9e192b::t_acc7bbac9773a2 1-288
+tools/content-tagging/Tests/ContentTaggingTests/LogComparisonTests.swift
+  s_a79b265a9e192b::t_acc7bbac9773a2 1-53
+tools/content-tagging/Fixtures/logs/expanded/debian-syslog.log
+  s_a79b265a9e192b::t_acc7bbac9773a2 1-320
+tools/content-tagging/Fixtures/logs/holdout/apache-access.log
+  s_a79b265a9e192b::t_acc7bbac9773a2 1-10
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_a79b265a9e192b::t_acc7bbac9773a2 93
+.gitleaksignore
+  s_a79b265a9e192b::t_acc7bbac9773a2 223-244
+tools/content-tagging/Fixtures/logs/parser-evaluation.md
+  s_a79b265a9e192b::t_acc7bbac9773a2 1-77
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_a79b265a9e192b::t_acc7bbac9773a2 93
+tools/content-tagging/Tests/Probes/LogParsing/rust/Cargo.lock
+  s_a79b265a9e192b::t_ff5b7697b31d8a 1-738
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0870b85688708ef97d4ddec398e7fc863a2c2454",
+  "prompts": {},
+  "sessions": {
+    "s_a79b265a9e192b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29130-c6bd-77d3-a181-b04756e73897",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

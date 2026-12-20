@@ -1,0 +1,23 @@
+shell/Tests/CompanionKitTests/SealedFragmentEditorTests.swift
+  s_82f2bf06db9b1f::t_d44b6bde0d4364 436-438,565,2355
+  s_82f2bf06db9b1f::t_5ca2c9190cc456 505-520
+  s_82f2bf06db9b1f::t_bd70ec6fd630d4 521-522
+shell/Sources/CompanionKit/TextOffers.swift
+  s_82f2bf06db9b1f::t_4146504b20b24a 10-11,13,40-47,159,243-246,248,251,253,258,267,272,293-294
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "cba0f6c8406cf85db925273d9967361a87d10dda",
+  "prompts": {},
+  "sessions": {
+    "s_82f2bf06db9b1f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "039800a5-8a11-4308-bf53-f62a95b73f26",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

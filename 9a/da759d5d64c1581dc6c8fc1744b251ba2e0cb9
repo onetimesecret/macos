@@ -1,0 +1,19 @@
+shell/Tests/LayoutHarnessTests/RecoveryDiscardTests.swift
+  s_7b6dbbd101c9eb::t_bce9b0cc70c31b 44-47,50-53,58-64,66-71,74-75,80,87-88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9ada759d5d64c1581dc6c8fc1744b251ba2e0cb9",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

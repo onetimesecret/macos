@@ -1,0 +1,23 @@
+scripts/ci/check-egress-symbols.py
+  s_82f2bf06db9b1f::t_a8f539b1ea317d 13-17,42-43,70-74,90-92,95,104-105,108-109
+scripts/ci/check-bundle.sh
+  s_82f2bf06db9b1f::t_a8f539b1ea317d 33-39
+scripts/tests/test_check_egress_symbols.py
+  s_82f2bf06db9b1f::t_a8f539b1ea317d 20-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "54eb4b00b23ea14af6ca7142b69e7209550913e8",
+  "prompts": {},
+  "sessions": {
+    "s_82f2bf06db9b1f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "039800a5-8a11-4308-bf53-f62a95b73f26",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

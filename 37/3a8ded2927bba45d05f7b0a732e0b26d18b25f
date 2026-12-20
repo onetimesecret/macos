@@ -1,0 +1,29 @@
+tools/content-tagging/Fixtures/logs/detector-comparison.md
+  s_e62bc54c425ea0::t_84c36e5df605b3 101-102
+  s_e62bc54c425ea0::t_22e83da91b7ce4 75-77
+tools/content-tagging/Tests/Probes/LogParsing/score.py
+  s_e62bc54c425ea0::t_58d13af0c0fcb1 14,22-24,48-51
+tools/content-tagging/Sources/ContentTagging/LogComparison.swift
+  s_e62bc54c425ea0::t_58d13af0c0fcb1 5,29,35,50-51,61,67-106,174,177,180,185,196-199,202-203,221-223
+tools/content-tagging/Tests/Probes/LogParsing/test_score.py
+  s_e62bc54c425ea0::t_58d13af0c0fcb1 1-17
+tools/content-tagging/Tests/ContentTaggingTests/LogComparisonTests.swift
+  s_e62bc54c425ea0::t_58d13af0c0fcb1 1-35,37,43,45,53
+  s_e62bc54c425ea0::t_f3ea45bed15567 36,38-42,44,46-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "373a8ded2927bba45d05f7b0a732e0b26d18b25f",
+  "prompts": {},
+  "sessions": {
+    "s_e62bc54c425ea0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28fb3-61f5-7743-86bc-26a540cb784e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

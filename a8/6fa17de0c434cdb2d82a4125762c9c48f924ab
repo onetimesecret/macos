@@ -1,0 +1,30 @@
+shell/Tests/OnetimePadTests/WorkspaceScenario.swift
+  s_7b6dbbd101c9eb::t_aef79e70574da3 109
+  s_7b6dbbd101c9eb::t_49b9fe614f6a9a 32-33,65
+docs/spec/feature/document-window/README.md
+  s_7b6dbbd101c9eb::t_250f65daef3a08 49
+shell/Sources/CompanionKit/OutlineView.swift
+  s_7b6dbbd101c9eb::t_549911bfde833a 11-24,26-28,36,39,46,52-62
+  s_7b6dbbd101c9eb::t_7000cf7072fff2 10,35,37-38,40-45,47-50
+  s_7b6dbbd101c9eb::t_5c975e80109190 51,63-93
+shell/Tests/OnetimePadTests/InspectorHeaderTests.swift
+  s_7b6dbbd101c9eb::t_d87990d0fd916f 9-10,19-48,50-52
+  s_7b6dbbd101c9eb::t_718e3c2098dd28 17-18,49
+  s_7b6dbbd101c9eb::t_62e77d38192e41 1-8,11-16,53-55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a86fa17de0c434cdb2d82a4125762c9c48f924ab",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

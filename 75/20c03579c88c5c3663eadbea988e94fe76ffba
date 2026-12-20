@@ -1,0 +1,22 @@
+shell/Tests/CompanionKitTests/FileDocumentTests.swift
+  s_1a8b696d9cf60d::t_da68405905ecee 128-135
+  s_1a8b696d9cf60d::t_bdd47b4f7af126 795-814
+shell/Sources/CompanionKit/VaultsView.swift
+  s_1a8b696d9cf60d::t_d8d776f2abbc55 27-30,37,83,87,174
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7520c03579c88c5c3663eadbea988e94fe76ffba",
+  "prompts": {},
+  "sessions": {
+    "s_1a8b696d9cf60d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23793-fa0a-70c3-98c6-13437b30cd47",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

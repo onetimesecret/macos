@@ -1,0 +1,24 @@
+crates/markdown/src/lib.rs
+  s_8b3c05fd89ba58::t_ceed4371d0ea83 145-149
+crates/markdown/src/tests/parser.rs
+  s_8b3c05fd89ba58::t_ceed4371d0ea83 72-85
+  s_8b3c05fd89ba58::t_98ab9b3cca09a3 71
+shell/Sources/CompanionKit/PageModel.swift
+  s_8b3c05fd89ba58::t_ceed4371d0ea83 7272,7281-7282
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ca872381bc130febc344796c7ac29ea14a6c35a9",
+  "prompts": {},
+  "sessions": {
+    "s_8b3c05fd89ba58": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2f2-978c-7e30-ae3b-7523a3db66eb",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

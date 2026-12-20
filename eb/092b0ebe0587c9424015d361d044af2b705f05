@@ -1,0 +1,28 @@
+scripts/tests/test_isolated_demo.py
+  s_7b6dbbd101c9eb::t_f16bdbd279c97d 84-97
+  s_7b6dbbd101c9eb::t_713123359c88d5 26-28,43-44
+  s_7b6dbbd101c9eb::t_c3520f3c912d3a 60-83,98
+tools/isolated-demo/README.md
+  s_7b6dbbd101c9eb::t_f16bdbd279c97d 13-14
+  s_7b6dbbd101c9eb::t_c3520f3c912d3a 11-12
+scripts/isolated-demo.py
+  s_7b6dbbd101c9eb::t_c3520f3c912d3a 69-72,76,90,92-94
+  s_7b6dbbd101c9eb::t_713123359c88d5 14,57
+  s_7b6dbbd101c9eb::t_f16bdbd279c97d 89,91,95-98
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "eb092b0ebe0587c9424015d361d044af2b705f05",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

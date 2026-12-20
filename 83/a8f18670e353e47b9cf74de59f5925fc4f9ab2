@@ -1,0 +1,19 @@
+shell/Tests/CompanionKitTests/ScratchpadLongPageTests.swift
+  s_6335ceae7bc0f6::t_184a8db11a5816 309-424
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "83a8f18670e353e47b9cf74de59f5925fc4f9ab2",
+  "prompts": {},
+  "sessions": {
+    "s_6335ceae7bc0f6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "071dca45-c2b1-4ab1-8278-75cbae6a4c7e",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

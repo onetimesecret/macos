@@ -1,0 +1,25 @@
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_2e5eb6b47b24b4::t_eddef3c0db9434 1457-1460
+shell/Sources/CompanionKit/PageModel.swift
+  s_2e5eb6b47b24b4::t_eddef3c0db9434 1480
+shell/Sources/CompanionKit/PageModel+Outline.swift
+  s_2e5eb6b47b24b4::t_eddef3c0db9434 45,53-61,96
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_2e5eb6b47b24b4::t_eddef3c0db9434 227-254
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "79bf620af8dd45eb560814d120ebdbe183be6814",
+  "prompts": {},
+  "sessions": {
+    "s_2e5eb6b47b24b4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a290f9-d5a8-7f11-a274-c42f6a12fa75",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

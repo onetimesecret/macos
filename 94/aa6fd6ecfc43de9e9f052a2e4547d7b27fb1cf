@@ -1,0 +1,25 @@
+scripts/tests/test_watch_github_macos.py
+  s_1f593ecfeefdf5::t_4e427242eebf92 87,89-102
+  s_1f593ecfeefdf5::t_d4500c6b570301 88
+  s_1f593ecfeefdf5::t_006e55790135b2 1-86,103-113
+scripts/ci/watch_github_macos.py
+  s_1f593ecfeefdf5::t_006e55790135b2 1-90
+docs/development/gitlab-ci.md
+  s_1f593ecfeefdf5::t_9fb03f1ad3bdae 132-143
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "94aa6fd6ecfc43de9e9f052a2e4547d7b27fb1cf",
+  "prompts": {},
+  "sessions": {
+    "s_1f593ecfeefdf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bdb-d4a9-7f81-aeef-3a59f8518247",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

@@ -1,0 +1,89 @@
+CHANGELOG.md
+  s_8f1fb808c57ac4::t_e12b029e47777e 63-70
+docs/adr/0081-a-sandboxed-egress-service-is-the-only-process-with-network-client.md
+  s_28bfd4fb8b61b1::t_89f9db81114ee0 87-89,127-140,243-245
+docs/development/document-previews.md
+  s_313c4d381e3c8d::t_b99aebe9445f12 47-61
+scripts/check-network-egress.py
+  s_313c4d381e3c8d::t_fc9e6b2793a8da 70-71
+scripts/tests/test_check_network_egress.py
+  s_313c4d381e3c8d::t_4f4817a7f8d11a 53,136
+shell/Sources/CompanionKit/CommandPalette.swift
+  s_8f1fb808c57ac4::t_a51c97f573d56d 55,130
+shell/Sources/CompanionKit/Keymap/CommandID.swift
+  s_8f1fb808c57ac4::t_318e6d191b255b 57-58
+shell/Sources/CompanionKit/Keymap/KeymapRegistry.swift
+  s_8f1fb808c57ac4::t_8c62aa4cfc58e5 54-55
+shell/Sources/CompanionKit/PageModel.swift
+  s_7b6dbbd101c9eb::t_91e5ec8b0abfe1 1080-1094
+shell/Sources/CompanionKit/Preview/HTML/HTMLDocumentParser.swift
+  s_313c4d381e3c8d::t_89f099eac203ae 1-751
+shell/Sources/CompanionKit/Preview/HTML/HTMLPreviewProvider.swift
+  s_313c4d381e3c8d::t_aabc996a0a5355 1,3-5,14,18-21,24-25,28-29,32-35
+shell/Sources/CompanionKit/Preview/Markdown/MarkdownPreviewRenderer.swift
+  s_8f1fb808c57ac4::t_24880023ee6f6c 40,61-67,69,108,148-149,164,168-169,178-181,195-204
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_864d0a763b8ccd 217
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_f469cf9ccddb4d 217
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_120bca392843ef 217
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_6a09801f18c3bc 217
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  s_7b6dbbd101c9eb::t_add5d09f7b08d6 1272-1274
+shell/Tests/CompanionKitTests/CommandPaletteTests.swift
+  s_8f1fb808c57ac4::t_6897d4e4495fa1 34
+shell/Tests/CompanionKitTests/HTMLDocumentParserTests.swift
+  s_313c4d381e3c8d::t_8dce1d2e3274c9 1-133
+shell/Tests/CompanionKitTests/PreviewProviderTests.swift
+  s_269acc366049eb::t_5c51b1c3d7fcd7 136,154-155,162-163,165-169,178-186,188-208
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9d722d619d073ba191d2b7d7109ff7f753fa11b5",
+  "prompts": {},
+  "sessions": {
+    "s_269acc366049eb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fc23214c-1032-495b-a656-7de1616b613b",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_28bfd4fb8b61b1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6bde7e7a-ced2-4901-9dd6-92ead12f1b70",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_313c4d381e3c8d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e196a135-9f72-427e-b776-eecc8350800a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_8f1fb808c57ac4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27ae5-bc58-7022-a1c6-77d2bb7023f5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

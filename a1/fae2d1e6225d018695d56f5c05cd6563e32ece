@@ -1,0 +1,149 @@
+.gitlab/ci/build.yml
+  s_8f1fb808c57ac4::t_552c9ae5193da4 101
+Cargo.lock
+  s_555e9e680dc5be::t_432bed89cb4793 81,203-204,579-588,867-877,900-901,903,1116,1118,1126,1128,1136,1138,1146,1148,1181-1186,1206-1216,1555-1578,1624-1632,1762-1763,1765,1768-1769,1771,1885-1896
+THIRD_PARTY_NOTICES.md
+  s_bc4901dd49a7dc::t_ed079da72ad7ab 3-5,1066-1387
+crates/ffi/include/companion_ffi.h
+  s_7b6dbbd101c9eb::t_b7053b56076188 154,162-164
+crates/ffi/src/lib.rs
+  s_6335ceae7bc0f6::t_3cc972d909cff0 350-373
+crates/ffi/src/workbook_links.rs
+  s_d10e5e241ed51b::t_85250b72d89ac9 130-157
+crates/markdown/Cargo.toml
+  s_decda1644bede6::t_d084ddfb177285 4,15-16
+crates/markdown/src/autolinks.rs
+  s_decda1644bede6::t_2a52ff5fcedf3a 1-157
+crates/markdown/src/cells.rs
+  s_4a327ffb280f43::t_8cafaffe9b1ab3 1,21,57-65,69,72,106-122,366
+crates/markdown/src/html.rs
+  s_decda1644bede6::t_6134c4383e4109 1-69
+crates/markdown/src/lib.rs
+  s_d10e5e241ed51b::t_7eb3fb096a31be 1,4,7,9,15,76,94-96,121-131,141-165,167-171,191-201,204-214,216-220
+crates/markdown/src/source.rs
+  s_decda1644bede6::t_6242a9b293a1f1 1,26,31,83,90,143,154-173,181,242,247,268,298,306,369-373
+crates/markdown/src/syntax.rs
+  s_decda1644bede6::t_ffaac7a94aece7 1-190
+crates/markdown/src/tests/corpus.rs
+  s_decda1644bede6::t_15ba759a9af958 225,228
+crates/markdown/src/tests/mod.rs
+  s_decda1644bede6::t_39e0469010811f 51-54,59-85
+crates/markdown/src/tests/parser.rs
+  s_decda1644bede6::t_b9a613bacc2f05 32-33,449,456,507,703,790,794,796-804,871-904
+crates/markdown/src/tests/profile.rs
+  s_decda1644bede6::t_87848823b43502 30,34-35,40,46,51
+crates/markdown/src/tests/tree_shapes.rs
+  s_decda1644bede6::t_a98451a60e8a9b 2-26,35,37,51-52,54,56,69-70,72,86-87,89,91,102-103,105,119-120,122-123,125,137-138,140,154-155,158,160,163,176-177,179,193-194,196,198,223,225,230-231,233-234,251,253,261-262,265-272
+crates/markdown/src/walker.rs
+  s_decda1644bede6::t_bca5daebf405b8 1,4,6,10-11,20-21,23-25,32-34,38-45,47,153,158-160,224-225,228-232,235-236,251-252,255-271,274,277-289,291-325,327-331,335,337,343,346-351,355-358,361-368,371-372,375-377,387-398,401,407,409,412-433,438,440-445,447,450,452-457,459,465,467,470-487,496-497,503,505,515-517,521,528-529,531-568,570-572,574-618,623-713,716,727-741,745,870-874
+docs/qa/fixtures/markdown-preview.md
+  s_decda1644bede6::t_7af85bc35d4f80 1-23
+scripts/build-core.sh
+  s_7b6dbbd101c9eb::t_f4826140a9cebb 59
+scripts/verify-vendored-comrak.py
+  s_decda1644bede6::t_ad2073bd30425a 62,92-97,226,229-230,233
+shell/Sources/CompanionKit/Preview/Markdown/MarkdownParser.swift
+  s_8f1fb808c57ac4::t_22f3026582ecec 14-31
+shell/Sources/CompanionKit/Preview/Markdown/MarkdownPreviewProvider.swift
+  s_d10e5e241ed51b::t_fd4efdf78be620 1
+shell/Sources/CompanionKit/Preview/Markdown/MarkdownPreviewRenderer.swift
+  s_8f1fb808c57ac4::t_685e198a2b3d2e 4,65,307,493,505,507-511,522-528,568-569,611,618,622,646-665,673,679,696
+shell/Sources/CompanionKit/Preview/Markdown/PreviewComposer.swift
+  s_decda1644bede6::t_39a8ae070a4496 340,364,371-375,380,390-396,412-425,430-434,436
+shell/Sources/CompanionKit/Preview/PreviewImageControls.swift
+  s_12247f0fcbae58::t_6237fc3fb6640b 337-339,348,398-407,414
+shell/Sources/CompanionKit/Preview/WorkbookControls.swift
+  s_555e9e680dc5be::t_c33e48b1c6ccbe 195-197
+shell/Tests/CompanionKitTests/CaptureMarkdownTests.swift
+  s_decda1644bede6::t_120af5a51d1c19 1-92
+shell/Tests/CompanionKitTests/FileMarkdownPreviewTests.swift
+  s_6335ceae7bc0f6::t_d97ed822fd8e10 52-54,68,70,77,80-84,87,94-97
+shell/Tests/CompanionKitTests/MarkdownParserTests.swift
+  s_decda1644bede6::t_925e667dde324f 82-83,203,315
+shell/Tests/CompanionKitTests/MarkdownPreviewRenderingTests.swift
+  s_6335ceae7bc0f6::t_f3d2b88af16981 479-481
+shell/Tests/CompanionKitTests/NotebookP3Tests.swift
+  s_6335ceae7bc0f6::t_fa1ba673dbced2 20-22,29,37-41
+shell/Tests/CompanionKitTests/PageMarkdownPreviewTests.swift
+  s_6335ceae7bc0f6::t_de7a72da544b36 482,484,488-491,494,499-501,506,509-510
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a1fae2d1e6225d018695d56f5c05cd6563e32ece",
+  "prompts": {},
+  "sessions": {
+    "s_12247f0fcbae58": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ef3961d6-aef4-41e5-8c1f-64d27f7ab615",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_4a327ffb280f43": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2255f-2b8b-7482-b992-2285f2fd7329",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_555e9e680dc5be": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "47ce91a9-c4c2-4e2d-ab0f-b7babfc584ad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_6335ceae7bc0f6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "071dca45-c2b1-4ab1-8278-75cbae6a4c7e",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_8f1fb808c57ac4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27ae5-bc58-7022-a1c6-77d2bb7023f5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_bc4901dd49a7dc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6188c749-8f1a-4381-a855-7a15e3ade753",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_d10e5e241ed51b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20468-025b-7b90-be37-99b91e4c3ad7",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_decda1644bede6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2017a-feff-7221-8de1-fb55a43ab746",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

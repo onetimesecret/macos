@@ -1,0 +1,22 @@
+CHANGELOG.md
+  s_82f2bf06db9b1f::t_5d4d5de2745d6d 10-30,33
+  s_82f2bf06db9b1f::t_8519a7076e8b5a 34
+shell/OnetimePad-Info.plist
+  s_82f2bf06db9b1f::t_5d4d5de2745d6d 115
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e3c22156c4d541c279a07007f4f432563143b6e1",
+  "prompts": {},
+  "sessions": {
+    "s_82f2bf06db9b1f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "039800a5-8a11-4308-bf53-f62a95b73f26",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

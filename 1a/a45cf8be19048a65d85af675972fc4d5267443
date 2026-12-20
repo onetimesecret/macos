@@ -1,0 +1,128 @@
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_a79b265a9e192b::t_77ee6bec500e0e 1448-1451
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_a79b265a9e192b::t_77ee6bec500e0e 204,330,381-383,591,642,674,683,710,717-718,720,733-736,755-759,763,766,803,809-815,854-855,982-986,1127,1143,1172,1198,1280-1283,1285-1290,1292,1457-1460,1703,1708-1710,1828,1841-1866,1941-1943,1954
+tools/content-tagging/Fixtures/logs/nginx-access.log
+  s_a79b265a9e192b::t_77ee6bec500e0e 1-6
+tools/content-tagging/Fixtures/logs/parser-evaluation.md
+  s_a79b265a9e192b::t_77ee6bec500e0e 1-77
+tools/content-tagging/Fixtures/logs/expanded/nginx-access.log
+  s_a79b265a9e192b::t_77ee6bec500e0e 1-288
+shell/Sources/CompanionKit/ProjectWorkspaceView.swift
+  s_a79b265a9e192b::t_77ee6bec500e0e 61-62,156-157
+tools/content-tagging/Package.swift
+  s_a79b265a9e192b::t_77ee6bec500e0e 12-13
+tools/content-tagging/Tests/Probes/LogParsing/swift/Package.resolved
+  s_a79b265a9e192b::t_77ee6bec500e0e 1-42
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_a79b265a9e192b::t_77ee6bec500e0e 141-254,271,338,1124,2913-2914,2924-2925,2930-2931,2935-2981,2984-2995,3274-3327,3379
+tools/content-tagging/Fixtures/logs/holdout-errors.csv
+  s_a79b265a9e192b::t_77ee6bec500e0e 1-89
+tools/content-tagging/Tests/Probes/LogParsing/score.py
+  s_a79b265a9e192b::t_77ee6bec500e0e 1-123
+tools/content-tagging/Fixtures/logs/expanded/annotations.json
+  s_a79b265a9e192b::t_77ee6bec500e0e 1-1669
+tools/content-tagging/Fixtures/logs/expanded/application-json.log
+  s_a79b265a9e192b::t_77ee6bec500e0e 1-384
+docs/mockups/sidebar-information-architecture/2026-12-19/scratchpad/index.html
+  s_a79b265a9e192b::t_77ee6bec500e0e 136-142,156,158,165,169-175,178
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_a79b265a9e192b::t_77ee6bec500e0e 1448-1451
+tools/content-tagging/Tests/Probes/LogParsing/swift/Package.swift
+  s_a79b265a9e192b::t_77ee6bec500e0e 1-15
+tools/content-tagging/Tests/Probes/LogParsing/rust/src/main.rs
+  s_a79b265a9e192b::t_77ee6bec500e0e 1-180
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/index.html
+  s_a79b265a9e192b::t_77ee6bec500e0e 196,199
+tools/content-tagging/Fixtures/logs/holdout/postgresql.log
+  s_a79b265a9e192b::t_77ee6bec500e0e 1-14
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_a79b265a9e192b::t_77ee6bec500e0e 1448-1451
+tools/content-tagging/Fixtures/logs/debian-syslog.log
+  s_a79b265a9e192b::t_77ee6bec500e0e 1-6
+tools/content-tagging/Fixtures/logs/apache-access.log
+  s_a79b265a9e192b::t_77ee6bec500e0e 1-4
+shell/Tests/CompanionKitTests/OutlineTests.swift
+  s_a79b265a9e192b::t_77ee6bec500e0e 393-396
+docs/mockups/sidebar-information-architecture/2026-12-19/README.md
+  s_a79b265a9e192b::t_77ee6bec500e0e 11,15-25,42-46
+shell/Sources/CompanionKit/OutlineStore.swift
+  s_a79b265a9e192b::t_77ee6bec500e0e 39-50,96
+shell/Sources/CompanionKit/ProjectExplorer.swift
+  s_a79b265a9e192b::t_77ee6bec500e0e 580,590,594,614,627
+tools/content-tagging/Fixtures/logs/application-json.log
+  s_a79b265a9e192b::t_77ee6bec500e0e 1-6
+tools/content-tagging/Fixtures/logs/expanded/apache-access.log
+  s_a79b265a9e192b::t_77ee6bec500e0e 1-288
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_a79b265a9e192b::t_77ee6bec500e0e 1446-1449
+tools/content-tagging/Fixtures/logs/expanded/debian-syslog.log
+  s_a79b265a9e192b::t_77ee6bec500e0e 1-320
+tools/content-tagging/Fixtures/logs/holdout/application-json.log
+  s_a79b265a9e192b::t_77ee6bec500e0e 1-13
+.gitleaksignore
+  s_a79b265a9e192b::t_77ee6bec500e0e 223-244
+docs/plans/notebook-ux.md
+  s_a79b265a9e192b::t_77ee6bec500e0e 10,14,16-17,24,27
+tools/content-tagging/Fixtures/logs/detector-comparison.md
+  s_a79b265a9e192b::t_77ee6bec500e0e 1-102
+shell/Sources/CompanionKit/PageModel+Outline.swift
+  s_a79b265a9e192b::t_77ee6bec500e0e 1,21-23,31-35,43-63,66-72,96
+tools/content-tagging/Sources/ContentTagging/LogComparison.swift
+  s_a79b265a9e192b::t_77ee6bec500e0e 1-244
+tools/content-tagging/Fixtures/logs/expanded/postgresql.log
+  s_a79b265a9e192b::t_77ee6bec500e0e 1-384
+tools/content-tagging/Tests/ContentTaggingTests/LogComparisonTests.swift
+  s_a79b265a9e192b::t_77ee6bec500e0e 1-53
+tools/content-tagging/Fixtures/logs/holdout/nginx-access.log
+  s_a79b265a9e192b::t_77ee6bec500e0e 1-11
+tools/content-tagging/Tests/Probes/LogParsing/swift/Sources/LogProbe/main.swift
+  s_a79b265a9e192b::t_77ee6bec500e0e 1-122
+tools/content-tagging/Fixtures/logs/holdout/apache-access.log
+  s_a79b265a9e192b::t_77ee6bec500e0e 1-10
+tools/content-tagging/Sources/ContentTagging/CLI.swift
+  s_a79b265a9e192b::t_77ee6bec500e0e 64-68,77,84
+shell/Sources/CompanionKit/PageModel.swift
+  s_a79b265a9e192b::t_77ee6bec500e0e 1459,1473-1480,1482-1483,4129,6565,6953-6955
+tools/content-tagging/Tests/Probes/LogParsing/test_score.py
+  s_a79b265a9e192b::t_77ee6bec500e0e 1-17
+tools/content-tagging/Tests/Probes/LogParsing/rust/Cargo.toml
+  s_a79b265a9e192b::t_77ee6bec500e0e 1-14
+docs/spec/feature/document-window/README.md
+  s_a79b265a9e192b::t_77ee6bec500e0e 6-12,30,67-70
+tools/content-tagging/Fixtures/logs/postgresql.log
+  s_a79b265a9e192b::t_77ee6bec500e0e 1-9
+tools/content-tagging/Fixtures/logs/holdout/debian-syslog.log
+  s_a79b265a9e192b::t_77ee6bec500e0e 1-11
+tools/content-tagging/Fixtures/logs/annotations.json
+  s_a79b265a9e192b::t_77ee6bec500e0e 1-293
+shell/Sources/CompanionKit/ScratchpadSidebarRows.swift
+  s_a79b265a9e192b::t_77ee6bec500e0e 3,11,14-21,46-49,51,64-66
+shell/Sources/CompanionKit/OutlineView.swift
+  s_a79b265a9e192b::t_a1febdfcb61783 250
+  s_a79b265a9e192b::t_77ee6bec500e0e 108,124-144,173,175-186,200-206,255
+tools/content-tagging/Fixtures/logs/generate.py
+  s_a79b265a9e192b::t_77ee6bec500e0e 1-182
+tools/content-tagging/Fixtures/logs/README.md
+  s_a79b265a9e192b::t_77ee6bec500e0e 1-53
+tools/content-tagging/Fixtures/logs/holdout/annotations.json
+  s_a79b265a9e192b::t_77ee6bec500e0e 1-64
+tools/content-tagging/Tests/Probes/LogParsing/rust/Cargo.lock
+  s_a79b265a9e192b::t_775a12f399bdc7 1-738
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1aa45cf8be19048a65d85af675972fc4d5267443",
+  "prompts": {},
+  "sessions": {
+    "s_a79b265a9e192b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29130-c6bd-77d3-a181-b04756e73897",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

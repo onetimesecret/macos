@@ -1,0 +1,68 @@
+CONTRIBUTING.md
+  s_b54eb3ddd9ba0a::t_fdfaae58b4f13a 18-19
+docs/development/content-buffer-handling.md
+  s_b54eb3ddd9ba0a::t_6897ce78a54751 190
+  s_b54eb3ddd9ba0a::t_2144e241a25b61 225
+  s_b54eb3ddd9ba0a::t_61edff62c03b16 514
+  s_b54eb3ddd9ba0a::t_1b3702bf853713 151
+  s_b54eb3ddd9ba0a::t_401a8454206f14 192
+  s_b54eb3ddd9ba0a::t_ae18bed4455f61 194
+  s_b54eb3ddd9ba0a::t_d7ebb75c79714c 176
+  s_b54eb3ddd9ba0a::t_6bb23b1086e96c 211
+  s_b54eb3ddd9ba0a::t_a3e50486dd7d47 150
+  s_b54eb3ddd9ba0a::t_720a100d96a3ee 242,244
+  s_b54eb3ddd9ba0a::t_4e9388dbeb2257 414-423
+  s_b54eb3ddd9ba0a::t_f1affff2511005 509
+  s_b54eb3ddd9ba0a::t_1755184ee9a111 453-497
+  s_b54eb3ddd9ba0a::t_13f3cbec4c45f6 215
+  s_b54eb3ddd9ba0a::t_5774339ab59621 166
+  s_b54eb3ddd9ba0a::t_fd42c6b3ee2e54 191
+  s_b54eb3ddd9ba0a::t_f493a03aca12c8 208
+  s_b54eb3ddd9ba0a::t_f9946696c26cfc 212
+  s_b54eb3ddd9ba0a::t_decc2f2bab3b76 186
+  s_b54eb3ddd9ba0a::t_e03a82a71d1338 165
+  s_b54eb3ddd9ba0a::t_d7a181b9b2d8d0 123
+  s_b54eb3ddd9ba0a::t_a79107d00b63ec 164
+  s_b54eb3ddd9ba0a::t_a632b319117676 239-241,243,245-253
+  s_b54eb3ddd9ba0a::t_ad0a47fee268af 167
+  s_b54eb3ddd9ba0a::t_5a9c42bdcf515c 210
+  s_b54eb3ddd9ba0a::t_6a9f61a032eae7 213
+  s_b54eb3ddd9ba0a::t_71c2cabc2a3615 54-60
+  s_b54eb3ddd9ba0a::t_6df6929d3a4828 140-141
+  s_b54eb3ddd9ba0a::t_cfa65139281287 179
+  s_b54eb3ddd9ba0a::t_de8af66d20159a 214
+  s_b54eb3ddd9ba0a::t_157bb1e258ece5 111
+  s_b54eb3ddd9ba0a::t_31d4876d7f6dcf 153
+  s_b54eb3ddd9ba0a::t_0446a300101233 216
+  s_b54eb3ddd9ba0a::t_030b37914883dc 193
+  s_b54eb3ddd9ba0a::t_5c605a32f3ae97 327-365
+  s_b54eb3ddd9ba0a::t_1835515299ed98 366
+docs/law/0004-secret-plaintext-never-reallocates.md
+  s_b54eb3ddd9ba0a::t_1ade24f4d20035 19-20
+  s_b54eb3ddd9ba0a::t_cb71bc66c81a2d 278-286
+  s_b54eb3ddd9ba0a::t_82d6999c861ba4 114
+  s_b54eb3ddd9ba0a::t_459e530c6df76b 218-228
+  s_b54eb3ddd9ba0a::t_6dea14616ade0f 151-158
+  s_b54eb3ddd9ba0a::t_96633502459430 120
+  s_b54eb3ddd9ba0a::t_7c19e25a8effd4 233-237
+  s_b54eb3ddd9ba0a::t_b5d9a9daef2681 105-108
+  s_b54eb3ddd9ba0a::t_64f07b0a6c6b91 118
+  s_b54eb3ddd9ba0a::t_2032b28b954329 111
+  s_b54eb3ddd9ba0a::t_0d7bf90179b9b7 112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0b63748d5b9320f13d874073dfc840c707916a29",
+  "prompts": {},
+  "sessions": {
+    "s_b54eb3ddd9ba0a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "332597e3-e213-4539-bd14-7bebc6c4c507",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

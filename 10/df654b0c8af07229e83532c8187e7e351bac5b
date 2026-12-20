@@ -1,0 +1,37 @@
+shell/Sources/OnetimePad/TerminalAuditView.swift
+  s_6f4a09f0169cac::t_b267df89967da0 132,240-246,506
+  s_6f4a09f0169cac::t_6dd6b83c4befe0 247-253,413,419,430,530,535
+shell/Sources/CompanionKit/TerminalAudit.swift
+  s_6f4a09f0169cac::t_f5bfebdffc7c77 95-96,102-126,129,133,137,142,147,152,157,162,167,171-175,180-184,190,194
+  s_6f4a09f0169cac::t_6dd6b83c4befe0 188-189
+shell/Sources/CompanionKit/TerminalAuditStorage.swift
+  s_6f4a09f0169cac::t_6dd6b83c4befe0 8-9,48-49,54-56,61-63,94-95,103-104
+  s_6f4a09f0169cac::t_b267df89967da0 71
+  s_6f4a09f0169cac::t_f5bfebdffc7c77 105
+shell/Tests/OnetimePadTests/TerminalAuditSessionTests.swift
+  s_6f4a09f0169cac::t_8f10c067ca9fee 211-250
+  s_6f4a09f0169cac::t_6dd6b83c4befe0 121
+  s_6f4a09f0169cac::t_783c25e4e45347 251
+shell/Sources/OnetimePad/TerminalSessions.swift
+  s_6f4a09f0169cac::t_6dd6b83c4befe0 50,356,374
+crates/ffi/include/companion_ffi.h
+  s_6f4a09f0169cac::t_2426411dde9643 88
+crates/ffi/src/terminal_audit.rs
+  s_6f4a09f0169cac::t_9fd15a457a3534 839,845,1135-1170,1197,1199-1202,1204,1210
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "10df654b0c8af07229e83532c8187e7e351bac5b",
+  "prompts": {},
+  "sessions": {
+    "s_6f4a09f0169cac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a74-6d89-78e3-a2c8-d599b9a81924",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

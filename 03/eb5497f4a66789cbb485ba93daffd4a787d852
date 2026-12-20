@@ -1,0 +1,29 @@
+docs/spec/feature/document-window/README.md
+  s_83ee91720c002a::t_655e5c1bf0bff4 82
+shell/Sources/CompanionKit/DocumentMetadataView.swift
+  s_83ee91720c002a::t_f048dcac31e10e 33,349-368
+shell/Sources/OnetimePad/PrimaryEditorWindowController.swift
+  s_83ee91720c002a::t_73c3a08dfb8dd2 929,934-942,971-972,1014-1023,1068-1072
+shell/Tests/CompanionKitTests/DocumentChromeTests.swift
+  s_83ee91720c002a::t_cbf152a1b6b6af 40-41,61
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_83ee91720c002a::t_a77d0d66b06674 160-189
+shell/Tests/OnetimePadTests/PrimaryEditorWindowControllerTests.swift
+  s_83ee91720c002a::t_131e7efa5d7388 280-281
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "03eb5497f4a66789cbb485ba93daffd4a787d852",
+  "prompts": {},
+  "sessions": {
+    "s_83ee91720c002a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29165-b7ef-70e0-8367-89ea145433e7",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

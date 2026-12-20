@@ -1,0 +1,22 @@
+shell/Tests/CompanionKitTests/ScratchpadHeaderRoomTests.swift
+  s_6960e6727e294e::t_85a357593ec404 108
+shell/Sources/CompanionKit/ScratchpadSurface.swift
+  s_6960e6727e294e::t_85a357593ec404 198,201
+  s_6960e6727e294e::t_7441c048867f2d 211
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4559abbb9178dd371dc273118b11665e1fc72804",
+  "prompts": {},
+  "sessions": {
+    "s_6960e6727e294e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22d9b-658a-7282-a0aa-0315c4a3db2c",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

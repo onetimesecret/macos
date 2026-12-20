@@ -1,0 +1,59 @@
+shell/Sources/CompanionKit/CommandPalette.swift
+  s_82f2bf06db9b1f::t_bf558abe432171 80
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_82f2bf06db9b1f::t_bf558abe432171 737
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_82f2bf06db9b1f::t_bf558abe432171 50,117,129,191,360,640,709,904,1350-1351,1356-1357,1382
+shell/Sources/CompanionKit/PageModel.swift
+  s_82f2bf06db9b1f::t_bf558abe432171 1236
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_82f2bf06db9b1f::t_bf558abe432171 118,130,638,707,902,1348-1349,1351-1352,1355,1358-1359,1384
+shell/Sources/OnetimePad/KeychainIntroduction.swift
+  s_82f2bf06db9b1f::t_bf558abe432171 28
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_82f2bf06db9b1f::t_bf558abe432171 118,130,638,707,902,1348-1349,1351-1352,1355,1358-1359,1384
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_82f2bf06db9b1f::t_bf558abe432171 810,814
+shell/Tests/CompanionKitTests/DocumentChromeTests.swift
+  s_82f2bf06db9b1f::t_bf558abe432171 42
+shell/Sources/CompanionKit/SettingsSections.swift
+  s_82f2bf06db9b1f::t_bf558abe432171 278,289
+shell/Sources/OnetimePad/BackdropApp.swift
+  s_82f2bf06db9b1f::t_bf558abe432171 48
+shell/Sources/OnetimePad/MainMenuController.swift
+  s_82f2bf06db9b1f::t_bf558abe432171 34
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_82f2bf06db9b1f::t_bf558abe432171 903
+shell/Tests/CompanionKitTests/ProjectExplorerScratchTests.swift
+  s_82f2bf06db9b1f::t_bf558abe432171 24
+shell/Sources/CompanionKit/LedgerView.swift
+  s_82f2bf06db9b1f::t_bf558abe432171 19,45
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_82f2bf06db9b1f::t_bf558abe432171 118,130,638,707,902,1348-1349,1351-1352,1355,1358-1359,1384
+shell/Sources/CompanionKit/PageSurface.swift
+  s_82f2bf06db9b1f::t_bf558abe432171 283
+shell/Tests/OnetimePadTests/CloseMenuItemTests.swift
+  s_82f2bf06db9b1f::t_bf558abe432171 48
+shell/Tests/OnetimePadTests/CommandPaletteHelpTests.swift
+  s_82f2bf06db9b1f::t_bf558abe432171 78
+shell/Tests/CompanionKitTests/CommandPaletteTests.swift
+  s_82f2bf06db9b1f::t_bf558abe432171 82
+shell/Tests/CompanionKitTests/ProjectExplorerAccessibilityTests.swift
+  s_82f2bf06db9b1f::t_bf558abe432171 55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "bfca4f00210a2f247387ede1a73b8456237e1d37",
+  "prompts": {},
+  "sessions": {
+    "s_82f2bf06db9b1f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "039800a5-8a11-4308-bf53-f62a95b73f26",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

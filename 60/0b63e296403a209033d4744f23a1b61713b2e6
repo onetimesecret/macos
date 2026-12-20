@@ -1,0 +1,25 @@
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_3963bdc80e19fe::t_0c4e67488f98d1 597,599-603,606-607,892,903,1062,1074,1086,1090-1092,1096-1100,1105-1109,1254,1265,1395,1802,1848-1850,2456,2558,2657-2658,2782,2799,3193-3195,3387,3525,3650,3833-3834,3863,3955-3956,3960,3979,4180-4181
+  s_3963bdc80e19fe::t_55e743b387562d 2729,2743
+shell/Tests/CompanionKitTests/EditorDocumentAddressTests.swift
+  s_3963bdc80e19fe::t_5c2ccf4352721c 1-184,186-238
+  s_3963bdc80e19fe::t_2fb45f0b50ead5 185
+shell/Sources/CompanionKit/Editor/EditorDocumentAddress.swift
+  s_3963bdc80e19fe::t_bd13079bedadec 1-203
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "600b63e296403a209033d4744f23a1b61713b2e6",
+  "prompts": {},
+  "sessions": {
+    "s_3963bdc80e19fe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c99c3bdb-1bca-4f31-b0ce-5ed35443dfce",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+shell/Tests/OnetimePadTests/BackdropModelTests.swift
+  s_aa99192db60a9e::t_456580a7852cad 1075-1101,1129,1134
+  s_aa99192db60a9e::t_84f65a0c1637e8 989
+shell/Sources/OnetimePad/BackdropModel.swift
+  s_aa99192db60a9e::t_74aca1207eca4f 12,372,378,381,612,660-661,664-667,737
+shell/Sources/OnetimePad/PrimaryEditorWindowController.swift
+  s_aa99192db60a9e::t_74aca1207eca4f 397,519,562,571-574,577-578
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4898b010ad0e6fb2bc0784ac58659eadc0ef328a",
+  "prompts": {},
+  "sessions": {
+    "s_aa99192db60a9e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a272dd-2952-7f31-abd9-40dcc003da23",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

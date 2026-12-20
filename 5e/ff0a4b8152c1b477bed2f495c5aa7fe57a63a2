@@ -1,0 +1,21 @@
+shell/Tests/OnetimePadTests/InspectorHeaderTests.swift
+  s_7b6dbbd101c9eb::t_74a52d8a27eeef 2,62-119,121,123-137
+  s_7b6dbbd101c9eb::t_1cd41b0cb5ea71 120,122
+  s_7b6dbbd101c9eb::t_77a16c33c6a7bd 138
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5eff0a4b8152c1b477bed2f495c5aa7fe57a63a2",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

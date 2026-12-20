@@ -1,0 +1,23 @@
+docs/plans/notebook-ux.md
+  s_1f593ecfeefdf5::t_fb58f1c9380e5a 16-17,22,118-119,1095-1108
+shell/Tests/OnetimePadTests/WorkspaceScenarioTests.swift
+  s_1f593ecfeefdf5::t_950202ffa16209 268-311
+shell/Sources/CompanionKit/ProjectExplorer.swift
+  s_1f593ecfeefdf5::t_40fe27589f83cd 354-360
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "720f0ea7d46629e2addcf33f0f64e8cb9f6127c6",
+  "prompts": {},
+  "sessions": {
+    "s_1f593ecfeefdf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bdb-d4a9-7f81-aeef-3a59f8518247",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

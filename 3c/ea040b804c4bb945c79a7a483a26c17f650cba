@@ -1,0 +1,25 @@
+shell/Tests/CompanionKitTests/SystemFaceTests.swift
+  s_a592f1f2a1fbee::t_debba447d9ebcf 179-183,185,188-189,191-194,196-201
+  s_a592f1f2a1fbee::t_20de240a8a6963 184,186-187,190,195,202-205
+shell/Sources/CompanionKit/SystemFace.swift
+  s_a592f1f2a1fbee::t_5decb52cfe529e 70,75
+  s_a592f1f2a1fbee::t_0b5668de963b26 73-74,76
+  s_a592f1f2a1fbee::t_3b28be08f30aca 71-72
+  s_a592f1f2a1fbee::t_1c6f432459756d 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3cea040b804c4bb945c79a7a483a26c17f650cba",
+  "prompts": {},
+  "sessions": {
+    "s_a592f1f2a1fbee": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "94ab6b3c-8a19-490d-99d7-e4e4c382e3bc",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

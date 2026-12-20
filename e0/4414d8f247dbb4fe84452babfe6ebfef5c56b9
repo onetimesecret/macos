@@ -1,0 +1,21 @@
+shell/Tests/LayoutHarnessTests/NetworkActivityPanelTests.swift
+  s_1f593ecfeefdf5::t_18018d568598b5 159-162,196-203,205,208-211,219,225
+shell/Sources/CompanionKit/NetworkActivityPanel.swift
+  s_1f593ecfeefdf5::t_18018d568598b5 74-75,228,246-254
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e04414d8f247dbb4fe84452babfe6ebfef5c56b9",
+  "prompts": {},
+  "sessions": {
+    "s_1f593ecfeefdf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bdb-d4a9-7f81-aeef-3a59f8518247",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

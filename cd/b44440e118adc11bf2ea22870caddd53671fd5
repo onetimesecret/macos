@@ -1,0 +1,135 @@
+crates/core/src/files.rs
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 765,767,782
+crates/core/src/note.rs
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 246,260-264,834-840
+crates/core/src/store.rs
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 800,802,816,850-852,892,1029-1035,1794-1804
+shell/Sources/CompanionKit/PageModel.swift
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 34-37,40-47,3971-3974,4028,5998-5999,6021,6024-6026,6028,6032-6036,6462,7139-7140,7146-7149,7151,7205,7293
+shell/Tests/CompanionKitTests/FileDocumentTests.swift
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 220-253,2847-2869
+shell/Tests/CompanionKitTests/PageSearchTests.swift
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 196-197
+docs/qa/editor-command-research.md
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 1-27
+shell/Tests/CompanionKitTests/DocumentOpsTests.swift
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 323-736
+shell/Sources/CompanionKit/PagePreviewView.swift
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 42-43,131-132,182-186,196,204-217
+crates/ffi/Cargo.toml
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 3
+crates/markdown/src/lib.rs
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 127
+crates/markdown/src/document.rs
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 19,25-39
+crates/markdown/patches/comrak-0.57.0-vendor.json
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 10-11,31,35
+shell/Tests/CompanionKitTests/SealedDecryptedDragTests.swift
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 450-454,457-458,510-512,528
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 14,54-60,105-107,143,227-228,232,234,317-321,347,372,457,494,515-530,532-537,539-543,547-552,554-560,562-565,567,570-606,612,614,619,621,627,634-635,643-644,648,692-694,701,797,805-819,1006-1011
+shell/Sources/CompanionKit/CodeLanguageName.swift
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 47
+crates/markdown/src/tests/profile.rs
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 60
+shell/Tests/CompanionKitTests/BundledKeymapTests.swift
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 58-62,159-160
+shell/Tests/CompanionKitTests/CodeDirectionTests.swift
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 1-221
+shell/Tests/CompanionKitTests/PageMarkdownPreviewTests.swift
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 446-448,470-601
+shell/Tests/CompanionKitTests/SealedNoteTests.swift
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 197-214
+crates/ffi/src/lib.rs
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 1185-1283,4110,4116-4118,4858-4869
+crates/markdown/patches/README.md
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 15-17,30,44
+shell/OnetimePad-Info.plist
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 108
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 415-424,985-992,999,1193-1195,1407-1412,1674-1676,2302-2304
+shell/Sources/CompanionKit/WorkbookControls.swift
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 4-6,121,131,135,144,146-151,158-160,163-164,172-173,181
+crates/markdown/src/source.rs
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 29-30,80-81,116,119,124,138-140,152-171
+  s_8b3c05fd89ba58::t_77a40f03b77acc 172-173
+shell/Sources/CompanionKit/CodeDirection.swift
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 1-76
+crates/core/src/document.rs
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 77,79,81,84-90,93-95,430-457,469-479,582-599,674-686,1405-1408,1435-1442,1444,1447,2099-2132
+shell/Sources/CompanionKit/Keymap/KeymapRegistry.swift
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 104-106
+shell/Sources/OnetimePad/BackdropApp.swift
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 745
+shell/Sources/CompanionKit/EditorLineMoves.swift
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 1-91
+crates/core/src/ink.rs
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 11,19-20,29,73,81-83,103,146
+scripts/verify-vendored-comrak.py
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 28,232
+shell/Sources/CompanionKit/CommandPalette.swift
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 55-56,112-117
+shell/Sources/CompanionKit/Keymap/CommandID.swift
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 95-100,142-144
+crates/core/Cargo.toml
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 3
+shell/Sources/CompanionKit/MarkdownPreviewView.swift
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 707-708,764,777,883,888-982,984,1008-1012,1017-1018,1021-1024,1040-1056,1202,1207,1384
+CHANGELOG.md
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 12-24,762-764
+  s_8b3c05fd89ba58::t_3ea0bde11c8c8e 765
+shell/Tests/CompanionKitTests/CodeLanguageNameTests.swift
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 17,19
+crates/ffi/include/companion_ffi.h
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 627-632
+crates/markdown/src/tests/parser.rs
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 864-894
+crates/markdown/src/walker.rs
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 8,18,34-35,112-113,144-148,208-209,299-300,302-316,322-324,364-365,460,462-481,494-499,504,507,534-563,710-711
+shell/Sources/CompanionKit/MarkdownDocument.swift
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 9-17
+shell/Tests/CompanionKitTests/CommandPaletteTests.swift
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 34-35
+shell/Sources/CompanionKit/CodeInk.swift
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 71,139-143,294,394,432,442-445,528-531,552,582-586
+crates/markdown/patches/comrak-0.57.0-inline-code-offsets.patch
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 1-43
+crates/markdown/Cargo.toml
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 3
+shell/Sources/CompanionKit/PageSearch.swift
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 7,13,15,31,35,37-48,78-79
+scripts/tests/test_verify_vendored_comrak.py
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 53
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 667,883,2251-2256,2286,2295,2374,2708-2709,2752-2753,3119,3137,3362,3950,3962,3973,3977,3993,3998,4009,4011,4054-4062,4088,4097,4106-4108,4110,4142-4143,4288,4329,5262,5658-5662,5828-5834,5836,5839,5879-6212,6348,6353,6362,6367,6372,6377,6382,6387,6398,6444-6445,6466,6526-6529,6532-6533,6535,6537,6539-6540,6542-6553,6555,6574-6575,6605-6606,6615-6625,6655,6767-6771,6798-6801,6834,6844,6853-6856,6995-6996,8292-8293,8299-8304
+shell/Sources/CompanionKit/Resources/default-keymap.json
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 115-119
+shell/Tests/CompanionKitTests/CodeInkTests.swift
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 34,39
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 553,560-561,571-726,1372,1374,1378-1379,1382,1393
+crates/markdown/src/tests/json.rs
+  s_8b3c05fd89ba58::t_1d9dab60e898ea 28
+Cargo.lock
+  s_8b3c05fd89ba58::t_12057f6e71d9fc 153,182,205
+vendor/comrak/src/nodes.rs
+  s_8b3c05fd89ba58::t_51fd79efb3628d 864-869
+vendor/comrak/src/parser/inlines.rs
+  s_8b3c05fd89ba58::t_211836e9fb0331 516,528-534
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "cdb44440e118adc11bf2ea22870caddd53671fd5",
+  "prompts": {},
+  "sessions": {
+    "s_8b3c05fd89ba58": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f2f2-978c-7e30-ae3b-7523a3db66eb",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

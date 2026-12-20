@@ -1,0 +1,26 @@
+shell/Tests/LayoutHarnessTests/ResizeTests.swift
+  s_a7df2914c66b7a::t_f1801d17a82dea 44
+  s_a7df2914c66b7a::t_035570f772cac0 9-11,14-17
+  s_a7df2914c66b7a::t_a124ceb0e0ce83 58,62
+  s_a7df2914c66b7a::t_6dbdb3d9f99de3 29
+  s_a7df2914c66b7a::t_c45e42356efee6 91-92,94-95,100-102,104-105,107-123,126-127,130
+  s_a7df2914c66b7a::t_13fd11f3a3dce1 85-86
+shell/Tests/LayoutHarnessTests/LayoutHarness.swift
+  s_a7df2914c66b7a::t_782660403e2a9a 22-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4c54a3bf743a1b51ec96c7f2db05ea72764cdddd",
+  "prompts": {},
+  "sessions": {
+    "s_a7df2914c66b7a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "03f3697a-64a0-4214-8afc-b9308f034a6a",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

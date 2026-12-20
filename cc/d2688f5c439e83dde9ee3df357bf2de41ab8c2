@@ -1,0 +1,37 @@
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_a592f1f2a1fbee::t_31763fd6f11e80 1563-1580,1583
+  s_a592f1f2a1fbee::t_6788522817f3fd 871
+  s_a592f1f2a1fbee::t_03962bd84a827a 571
+  s_a592f1f2a1fbee::t_0fab031fa87550 1657
+  s_a592f1f2a1fbee::t_5f5f0672d16e2d 1892-1914
+  s_a592f1f2a1fbee::t_9be6661cdefab8 706
+  s_a592f1f2a1fbee::t_84af525c5b6f3e 821
+  s_a592f1f2a1fbee::t_6b0dc664b28a3b 1157
+  s_a592f1f2a1fbee::t_05e141761234ad 233,577,714,841,866,883,1167,1169,1180,1379,1640,1664,1704,1712,1720,1756,1762,1789,1817,1836,1856,1870,1884,1886
+  s_a592f1f2a1fbee::t_e7339d236a5922 1372
+  s_dfe358d7644459::t_e0bb9b17c24a6c 1915-1917
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ccd2688f5c439e83dde9ee3df357bf2de41ab8c2",
+  "prompts": {},
+  "sessions": {
+    "s_a592f1f2a1fbee": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "94ab6b3c-8a19-490d-99d7-e4e4c382e3bc",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_dfe358d7644459": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "eba3cbda-cb5b-43ef-9e9b-ecca2fb57188",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

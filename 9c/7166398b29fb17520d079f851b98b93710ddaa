@@ -1,0 +1,25 @@
+shell/Tests/OnetimePadTests/TerminalSessionsTests.swift
+  s_82f2bf06db9b1f::t_8f25ce3a505021 15
+  s_82f2bf06db9b1f::t_7bcb928a999fb5 2,48-62
+  s_82f2bf06db9b1f::t_69240c7d3c931d 63-64
+shell/Sources/OnetimePad/TerminalSessions.swift
+  s_82f2bf06db9b1f::t_7bcb928a999fb5 500-505,510-531
+shell/Sources/CompanionKit/BrowserHandoff.swift
+  s_82f2bf06db9b1f::t_9f8baf5226b675 5,27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9c7166398b29fb17520d079f851b98b93710ddaa",
+  "prompts": {},
+  "sessions": {
+    "s_82f2bf06db9b1f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "039800a5-8a11-4308-bf53-f62a95b73f26",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

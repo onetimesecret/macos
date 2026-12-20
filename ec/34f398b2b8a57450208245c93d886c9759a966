@@ -1,0 +1,22 @@
+shell/Tests/OnetimePadTests/WorkspaceScenarioTests.swift
+  s_1f593ecfeefdf5::t_c8e3f7cd4121ee 186-191,195,234
+  s_1f593ecfeefdf5::t_c2ccb51b0911f7 192,235
+docs/plans/notebook-ux.md
+  s_1f593ecfeefdf5::t_01940b295d529a 15,20,98-99,897-910
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ec34f398b2b8a57450208245c93d886c9759a966",
+  "prompts": {},
+  "sessions": {
+    "s_1f593ecfeefdf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bdb-d4a9-7f81-aeef-3a59f8518247",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

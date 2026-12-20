@@ -1,0 +1,19 @@
+shell/Tests/LayoutHarnessTests/QuitWarningTests.swift
+  s_7b6dbbd101c9eb::t_533bb4f95569e7 75-77,92,95,97
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "91301c7a32e502bc27c2212844907eac5c2cb001",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

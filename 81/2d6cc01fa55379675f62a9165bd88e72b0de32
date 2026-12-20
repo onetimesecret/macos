@@ -1,0 +1,16 @@
+shell/Sources/CompanionKit/Preview/Markdown/MarkdownPreviewRenderer.swift
+  h_c08d886a405493 169,175-187,198
+shell/Tests/CompanionKitTests/MarkdownIntegrationPerformanceTests.swift
+  h_c08d886a405493 20-53,56,87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "812d6cc01fa55379675f62a9165bd88e72b0de32",
+  "prompts": {},
+  "humans": {
+    "h_c08d886a405493": {
+      "author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

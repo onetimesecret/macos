@@ -1,0 +1,43 @@
+docs/plans/notebook-ux.md
+  s_7b6dbbd101c9eb::t_22740129140ae5 9,13-14
+docs/spec/feature/file-editing/README.md
+  s_7b6dbbd101c9eb::t_ae8281eb5b46ed 449-456
+shell/Sources/CompanionKit/NetworkActivityPanel.swift
+  s_7b6dbbd101c9eb::t_074a605d470111 71-72,79,82,158-192,194-198,207-218
+shell/Sources/CompanionKit/PageModel.swift
+  s_7b6dbbd101c9eb::t_4ff347c43d469d 1434,6548,6551-6552,6555,6559
+shell/Sources/CompanionKit/PageRefusalBanner.swift
+  s_7b6dbbd101c9eb::t_b83724b70dc67b 99-100,107-127,173-200,203,212,220,241,250
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_6540390b221996 663-669
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_edcc751c6c3235 661-667
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_9c6c4391abc04b 661-667
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_7b6dbbd101c9eb::t_7e7e1e1e6765e7 661-667
+shell/Sources/OnetimePad/BackdropApp.swift
+  s_7b6dbbd101c9eb::t_ba550820704506 333-337
+shell/Sources/OnetimePad/PrimaryEditorWindowController.swift
+  s_7b6dbbd101c9eb::t_5e4e1f96ebb3d7 194-199,819,875,887-888
+shell/Tests/LayoutHarnessTests/RecoveryDiscardTests.swift
+  s_7b6dbbd101c9eb::t_b9024815095687 6,90-103,161-239
+shell/Tests/LayoutHarnessTests/ResizeTests.swift
+  s_7b6dbbd101c9eb::t_bc0f14adddcf3e 78-89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d9fc580a886865793d2b387f4af43509dff465f5",
+  "prompts": {},
+  "sessions": {
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

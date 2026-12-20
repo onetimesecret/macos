@@ -1,0 +1,30 @@
+shell/Tests/OnetimePadTests/TerminalAuditWriterPolicyTests.swift
+  s_6f4a09f0169cac::t_99b48985e80c85 150-192
+shell/Sources/OnetimePad/TerminalAuditWriter.swift
+  s_6f4a09f0169cac::t_e7fa955af88fe7 54,98,109,118-122,126,131-136,138,147,257
+  s_6f4a09f0169cac::t_9ec2ab68e46bf7 40-44,51,101-108,110-117,123-125,127,129,140,146,148-150,189,191,244,246
+docs/spec/feature/dock-terminal/probe/SignedAuditTest.swift
+  s_6f4a09f0169cac::t_2579c2a489f814 151-154
+shell/Tests/OnetimePadTests/TerminalAuditSessionTests.swift
+  s_6f4a09f0169cac::t_f5713159402f99 77-78
+  s_6f4a09f0169cac::t_b4b9b9b60ded51 317-336
+  s_6f4a09f0169cac::t_c91fbec45ae1e1 337-338
+shell/Sources/CompanionKit/TerminalAudit.swift
+  s_6f4a09f0169cac::t_d738211b2f5a58 210-211
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2558e7909bdf89133c956f62d8bee516df127961",
+  "prompts": {},
+  "sessions": {
+    "s_6f4a09f0169cac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a74-6d89-78e3-a2c8-d599b9a81924",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

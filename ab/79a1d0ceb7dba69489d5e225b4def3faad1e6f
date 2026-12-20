@@ -1,0 +1,23 @@
+scripts/package-app.sh
+  s_9a153467a99cc3::t_f66ff54a490ea5 1078-1082
+crates/egress/src/service.rs
+  s_9a153467a99cc3::t_f66ff54a490ea5 311-319
+crates/egress/src/client.rs
+  s_9a153467a99cc3::t_f66ff54a490ea5 78,87,92-93
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ab79a1d0ceb7dba69489d5e225b4def3faad1e6f",
+  "prompts": {},
+  "sessions": {
+    "s_9a153467a99cc3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5c0c4867-ae39-41bb-a961-d2fb1f7c2a4a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

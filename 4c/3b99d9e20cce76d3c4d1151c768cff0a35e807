@@ -1,0 +1,63 @@
+crates/ffi/src/lib.rs
+  s_4a7aa8f2a38fc0::t_03cafacb10bf3c 5346,9915,9957,9999
+shell/Sources/CompanionKit/PreviewImageControls.swift
+  s_4a7aa8f2a38fc0::t_2f28d0189e0b31 103
+docs/qa/verification-procedures/sealed-fragment.md
+  s_4a7aa8f2a38fc0::t_03cafacb10bf3c 49,60,221,252,257,285,296
+  s_4a7aa8f2a38fc0::t_635494634029a9 181
+  s_4a7aa8f2a38fc0::t_7acfcaa766e877 415,487
+docs/spec/feature/file-editing/README.md
+  s_4a7aa8f2a38fc0::t_03cafacb10bf3c 227
+docs/spec/feature/sealed-content/sealed-content.md
+  s_4a7aa8f2a38fc0::t_03cafacb10bf3c 48
+  s_4a7aa8f2a38fc0::t_5101a2ad8ac141 78,135
+crates/core/src/fragment.rs
+  s_4a7aa8f2a38fc0::t_2f28d0189e0b31 111,115,267,271,293-294,325,330-331,333-335,337,342,532
+  s_4a7aa8f2a38fc0::t_03cafacb10bf3c 503,538-539,568,716
+shell/Tests/CompanionKitTests/FileDocumentTests.swift
+  s_4a7aa8f2a38fc0::t_03cafacb10bf3c 603
+shell/Tests/CompanionKitTests/SealedFragmentEditorTests.swift
+  s_4a7aa8f2a38fc0::t_03cafacb10bf3c 47,901,912,1163,1174,1186,1485
+shell/Tests/CompanionKitTests/SealedDragTests.swift
+  s_4a7aa8f2a38fc0::t_03cafacb10bf3c 37
+shell/Tests/CompanionKitTests/PageSearchTests.swift
+  s_4a7aa8f2a38fc0::t_03cafacb10bf3c 121,123
+crates/ffi/include/companion_ffi.h
+  s_4a7aa8f2a38fc0::t_03cafacb10bf3c 934
+  s_4a7aa8f2a38fc0::t_c87d11e8d863e1 982-986
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_4a7aa8f2a38fc0::t_2f28d0189e0b31 534
+shell/Tests/CompanionKitTests/SealedFragmentSeamTests.swift
+  s_4a7aa8f2a38fc0::t_03cafacb10bf3c 34
+docs/development/sealed-objects-core-interface.md
+  s_4a7aa8f2a38fc0::t_03cafacb10bf3c 282
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_4a7aa8f2a38fc0::t_2f28d0189e0b31 23
+shell/Tests/CompanionKitTests/TabDropTests.swift
+  s_4a7aa8f2a38fc0::t_03cafacb10bf3c 22
+crates/core/src/transfer.rs
+  s_4a7aa8f2a38fc0::t_2f28d0189e0b31 13,60,62,64,67,812,881,894,899-904
+  s_4a7aa8f2a38fc0::t_03cafacb10bf3c 1705,1719,1905,2001,2328,2434,2458,2485,2636,2694,2754,3259,3345
+shell/Sources/CompanionKit/PageModel.swift
+  s_4a7aa8f2a38fc0::t_ec0baaa91e7133 6833,6836
+shell/Tests/CompanionKitTests/PageMarkdownPreviewTests.swift
+  s_4a7aa8f2a38fc0::t_a45fb5241aa357 985,1006,1119
+shell/Tests/CompanionKitTests/SealedDecryptedDragTests.swift
+  s_4a7aa8f2a38fc0::t_5b14689e97bf50 575
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4c3b99d9e20cce76d3c4d1151c768cff0a35e807",
+  "prompts": {},
+  "sessions": {
+    "s_4a7aa8f2a38fc0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f515-e843-79b1-bae3-10f2cac9ff7f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

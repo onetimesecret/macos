@@ -1,0 +1,30 @@
+shell/Tests/CompanionKitTests/TerminalAuditPolicyTests.swift
+  s_6f4a09f0169cac::t_0c0baee7f81532 46-73
+  s_6f4a09f0169cac::t_0d4d150282d1c0 45
+crates/ffi/include/companion_ffi.h
+  s_6f4a09f0169cac::t_da344353d4d21d 61-62
+crates/ffi/src/lib.rs
+  s_6f4a09f0169cac::t_110f3e169773d6 19
+crates/ffi/src/terminal_audit_policy.rs
+  s_6f4a09f0169cac::t_0eb2e69de7a096 1-124
+shell/Sources/CompanionKit/Resources/terminal-audit-policy.schema.json
+  s_6f4a09f0169cac::t_d44a066602f965 4
+shell/Sources/CompanionKit/TerminalAuditPolicy.swift
+  s_6f4a09f0169cac::t_1118e40a834564 1,87-89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "422ca0abde34ed7387b756d5a05185b8073e9e6c",
+  "prompts": {},
+  "sessions": {
+    "s_6f4a09f0169cac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a74-6d89-78e3-a2c8-d599b9a81924",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

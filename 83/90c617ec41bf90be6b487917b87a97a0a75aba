@@ -1,0 +1,103 @@
+crates/ffi/include/companion_ffi.h
+  s_7b6dbbd101c9eb::t_c2aacb792afe09 818,820-821
+crates/ffi/src/lib.rs
+  s_6335ceae7bc0f6::t_9b21cd3128db4f 1792,1798-1821,6103-6141,6197,6213,6216
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_7b6dbbd101c9eb::t_705b3dc3736eec 1507-1511
+shell/Sources/CompanionKit/PageModel.swift
+  s_7b6dbbd101c9eb::t_dee3d0197b4f79 1361,1371-1376,8240
+shell/Sources/CompanionKit/Preview/DocumentPreviewProvider.swift
+  s_d10e5e241ed51b::t_a4d69a281e410c 29,31
+shell/Sources/CompanionKit/Preview/DocumentPreviewView.swift
+  s_7b6dbbd101c9eb::t_9f910496b1cf4e 16,434,436-437,446,453,583,588,591-623
+shell/Sources/CompanionKit/Preview/Markdown/MarkdownPreviewRenderer.swift
+  s_8f1fb808c57ac4::t_d2d90d253cac51 8,12,20,105,140,215,240,548
+shell/Sources/CompanionKit/Preview/PlainPreviewRenderer.swift
+  s_b6906e8c72ba71::t_a5ce9f6149806a 7,18
+shell/Sources/CompanionKit/WorkbookReference.swift
+  s_555e9e680dc5be::t_cc85512b9a8340 5-9,11-12,38,106,132,138,143,148,175,201
+shell/Sources/CompanionKit/WorkbookReferenceControls.swift
+  s_555e9e680dc5be::t_270c82e164f4ad 354,443-446,454,487
+shell/Tests/CompanionKitTests/NotebookP3Harness.swift
+  s_555e9e680dc5be::t_4ec923493add50 113-120,122-127
+shell/Tests/CompanionKitTests/NotebookP3Tests.swift
+  s_6335ceae7bc0f6::t_77f6eeb5b268ef 144,620-645,678,711,717
+shell/Tests/CompanionKitTests/PreviewProviderTests.swift
+  s_269acc366049eb::t_c34a4b2a12f77b 488,500
+shell/Tests/CompanionKitTests/SealedMoveHandleTests.swift
+  s_6335ceae7bc0f6::t_d512854596aa50 433,463,503
+crates/core/src/workbook_reference.rs
+  s_1871b601995d65::t_458690d859e525 29-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8390c617ec41bf90be6b487917b87a97a0a75aba",
+  "prompts": {},
+  "sessions": {
+    "s_1871b601995d65": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a204b1-cb77-7e53-b5c0-1d93b4dbc3d7",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_269acc366049eb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fc23214c-1032-495b-a656-7de1616b613b",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_555e9e680dc5be": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "47ce91a9-c4c2-4e2d-ab0f-b7babfc584ad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_6335ceae7bc0f6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "071dca45-c2b1-4ab1-8278-75cbae6a4c7e",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_7b6dbbd101c9eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_8f1fb808c57ac4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27ae5-bc58-7022-a1c6-77d2bb7023f5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_b6906e8c72ba71": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a202c9-c108-7db3-8151-f191d437dec8",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_d10e5e241ed51b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20468-025b-7b90-be37-99b91e4c3ad7",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

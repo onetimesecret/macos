@@ -1,0 +1,55 @@
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_ba1c4db855db30::t_11f67c03519315 108-109,130-132,166,168-169,174-185
+  s_14420dc5fd991d::t_ec92ad215b0b2b 186
+shell/Sources/CompanionKit/PageModel+Outline.swift
+  s_ba1c4db855db30::t_11f67c03519315 51,58-60
+  s_ba1c4db855db30::t_f080cf2506092b 50,52-54
+  s_14420dc5fd991d::t_be256a9c1bcc2a 61-62
+shell/Tests/CompanionKitTests/OutlineTests.swift
+  s_ba1c4db855db30::t_cc1752791547f4 345,350,354,359-364
+  s_ba1c4db855db30::t_ffb0491c283790 365,367-387
+  s_ba1c4db855db30::t_cb9889b3cf88b4 366
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_ba1c4db855db30::t_97c83a98f8e12f 166,168,171-173,179-181,183-184,186-188,191-193
+  s_ba1c4db855db30::t_d548a380af06ed 170,185
+  s_ba1c4db855db30::t_c2713dc9c0f323 160-165,167,169,174-178,194-195
+  s_ba1c4db855db30::t_f28d13cd68d7ad 189
+  s_ba1c4db855db30::t_11f67c03519315 182,190
+shell/Sources/CompanionKit/ProjectWorkspaceView.swift
+  s_ba1c4db855db30::t_cc1752791547f4 17,21-22,24-25,80-81
+shell/Tests/CompanionKitTests/ProjectWorkspaceTests.swift
+  s_ba1c4db855db30::t_cc1752791547f4 311,315,319,324
+shell/Sources/CompanionKit/PageModel.swift
+  s_ba1c4db855db30::t_4e80a1c1d1d509 701
+  s_ba1c4db855db30::t_11f67c03519315 1480
+shell/Sources/CompanionKit/OutlineView.swift
+  s_ba1c4db855db30::t_11f67c03519315 149-150,153-155,195
+shell/Sources/CompanionKit/ContinuousPadDocument.swift
+  s_ba1c4db855db30::t_699d7d57050d3b 88,124
+shell/Tests/CompanionKitTests/ScratchpadLongPageTests.swift
+  s_ba1c4db855db30::t_ffb0491c283790 598-623
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "32ed2e48f9e77f561eff6ace6a9829545b3b59ae",
+  "prompts": {},
+  "sessions": {
+    "s_14420dc5fd991d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2923e-d340-7c81-9c56-42e1072820ca",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_ba1c4db855db30": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2923e-97b4-79f2-ad29-012e6860992e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

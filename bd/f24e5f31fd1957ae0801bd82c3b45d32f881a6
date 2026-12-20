@@ -1,0 +1,42 @@
+shell/Sources/CompanionKit/ContinuousPadDocument.swift
+  s_4a327ffb280f43::t_d15169e21bebe2 91
+crates/ffi/src/calculations.rs
+  s_4a327ffb280f43::t_1523e3b2b88d0b 15-16,35,37-44,53-54,97-99
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_4a327ffb280f43::t_777e3308654628 261
+  s_4a327ffb280f43::t_1523e3b2b88d0b 1069-1078,4126-4132
+shell/Sources/CompanionKit/ScratchpadSurface.swift
+  s_4a327ffb280f43::t_777e3308654628 296-302
+shell/Sources/CompanionKit/EditStamps.swift
+  s_4a327ffb280f43::t_777e3308654628 220
+shell/Tests/CompanionKitTests/EditorCalculationTests.swift
+  s_4a327ffb280f43::t_496457d103de71 140-162
+  s_4a327ffb280f43::t_042fbd91124bd8 73
+  s_4a327ffb280f43::t_9f91c76c7dd382 71
+  s_4a327ffb280f43::t_2b2ba87921de5e 66-70,72,74-78,86-118,163,184-201,204,233-244
+  s_4a327ffb280f43::t_d15169e21bebe2 82-85
+  s_4a327ffb280f43::t_d802876c2e1498 79-81
+  s_4a327ffb280f43::t_6e773e4a48f5aa 164
+shell/Sources/CompanionKit/EditorCalculations.swift
+  s_4a327ffb280f43::t_8cd5e119a56cae 20,39-44,66
+  s_4a327ffb280f43::t_777e3308654628 12,34-35,76,85,105,126,185,193-204,213-215,233-243,253-260
+  s_4a327ffb280f43::t_fd9ac4fde0c64e 36,231
+  s_4a327ffb280f43::t_1523e3b2b88d0b 140,151-152,158-160,162-164,274,276,287-288,292,298-301
+  s_4a327ffb280f43::t_8ea3b64213d32d 71,81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "bdf24e5f31fd1957ae0801bd82c3b45d32f881a6",
+  "prompts": {},
+  "sessions": {
+    "s_4a327ffb280f43": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2255f-2b8b-7482-b992-2285f2fd7329",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+CHANGELOG.md
+  s_8f1fb808c57ac4::t_182181e92a7926 140-145
+crates/ffi/Cargo.toml
+  s_555e9e680dc5be::t_4e2bb83607df83 51-54
+crates/ffi/benches/babbage_evaluation.rs
+  s_a7359b28a3238f::t_dc86d2f3a82ca8 1-76
+docs/qa/probe-runs/2026-1129-scratchpad-calculations/README.md
+  s_a7359b28a3238f::t_35e0fd7eec5d85 13-45,48
+docs/qa/probe-runs/2026-1129-scratchpad-calculations/babbage-evaluation.csv
+  s_a7359b28a3238f::t_cd3ab669751f74 1-1001
+docs/qa/probe-runs/2026-1129-scratchpad-calculations/delimiters-after.csv
+  s_a7359b28a3238f::t_b6bad2f720568f 1-193
+docs/qa/probe-runs/2026-1129-scratchpad-calculations/delimiters-before.csv
+  s_a7359b28a3238f::t_4eec85a5d51289 1-193
+docs/qa/probe-runs/2026-1129-scratchpad-calculations/typing-after-delimiters.csv
+  s_a7359b28a3238f::t_d552fc5d454b8f 1-73
+shell/Tests/CompanionKitTests/EditorCalculationTests.swift
+  s_6335ceae7bc0f6::t_493d0d7776f7c8 207-309,381-410
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "60b66d0bb9c9172f59569c1478cb97c98fb95466",
+  "prompts": {},
+  "sessions": {
+    "s_555e9e680dc5be": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "47ce91a9-c4c2-4e2d-ab0f-b7babfc584ad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_6335ceae7bc0f6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "071dca45-c2b1-4ab1-8278-75cbae6a4c7e",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_8f1fb808c57ac4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27ae5-bc58-7022-a1c6-77d2bb7023f5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_a7359b28a3238f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "42ab585b-376a-451f-8372-62f59d837f9a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

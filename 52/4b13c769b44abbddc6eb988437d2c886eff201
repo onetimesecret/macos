@@ -1,0 +1,24 @@
+shell/Tests/CompanionKitTests/CommandPaletteMatchTests.swift
+  s_de5b1a0f619231::t_1f6313ce6f7547 1-28,32-34,37-43
+  s_de5b1a0f619231::t_a207a9f44edbc8 29-31,35-36
+shell/Sources/CompanionKit/CommandPaletteMatch.swift
+  s_de5b1a0f619231::t_71439b702b46b4 21,24,27,29,37,39-41,43-45,62-64
+  s_de5b1a0f619231::t_1f6313ce6f7547 1-19,22-23,25-26,28,30-36,38,42,46-61,65-78
+  s_de5b1a0f619231::t_4bfc66d3fb22ab 20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "524b13c769b44abbddc6eb988437d2c886eff201",
+  "prompts": {},
+  "sessions": {
+    "s_de5b1a0f619231": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e873-5062-78d3-b870-03ccf4cc86ae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

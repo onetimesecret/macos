@@ -1,0 +1,30 @@
+shell/Sources/CompanionKit/EditorLineMoves.swift
+  s_3a6dcaf10a712a::t_445096e3e2b69a 18-20,23-36,77-78
+  s_3a6dcaf10a712a::t_cbe1434f239647 17,21-22,37-42,44,56-59,68-70,73-74,76
+  s_3a6dcaf10a712a::t_0b5589b29633b7 79-82,85-86
+shell/Tests/CompanionKitTests/DocumentOpsTests.swift
+  s_3a6dcaf10a712a::t_54b65e7c27cdab 372,374-375,377-379
+  s_3a6dcaf10a712a::t_4372b1ffca8ea8 369-371,373,376,380-391
+  s_3a6dcaf10a712a::t_9933fc21217a06 414-423
+  s_3a6dcaf10a712a::t_5273791b1f0323 392-413
+shell/Tests/CompanionKitTests/FileDocumentTests.swift
+  s_3a6dcaf10a712a::t_f832fee40cc48a 2824,2826,2832-2833
+  s_3a6dcaf10a712a::t_0655b130f7f401 2827-2830
+  s_3a6dcaf10a712a::t_4a327337344ff6 2813-2823,2825,2831,2834-2835
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c09775bc163da59b5fd9f4761ef4d6ce71d9afb7",
+  "prompts": {},
+  "sessions": {
+    "s_3a6dcaf10a712a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f0a8-d589-7b43-bda7-987c1c970c70",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

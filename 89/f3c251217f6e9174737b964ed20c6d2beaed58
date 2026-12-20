@@ -1,0 +1,21 @@
+shell/Tests/TerminalServiceTests/TerminalFlowObservationTests.swift
+  s_6f4a09f0169cac::t_bed223c03e31dc 1-15
+shell/Sources/TerminalService/TerminalFlowObserver.swift
+  s_6f4a09f0169cac::t_af6cb57f19da96 24,30-42,101-103
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "89f3c251217f6e9174737b964ed20c6d2beaed58",
+  "prompts": {},
+  "sessions": {
+    "s_6f4a09f0169cac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a74-6d89-78e3-a2c8-d599b9a81924",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

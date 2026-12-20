@@ -1,0 +1,20 @@
+shell/Sources/CompanionKit/DocumentOutline.swift
+  h_c08d886a405493 46,51,54,64,67-68,71-86,94-95,102-106,115,129-131,134-135
+shell/Sources/CompanionKit/Preview/Markdown/MarkdownParser.swift
+  h_c08d886a405493 14-27
+shell/Sources/CompanionKit/Preview/Markdown/MarkdownPreviewRenderer.swift
+  h_c08d886a405493 123,541
+shell/Tests/CompanionKitTests/OutlineTests.swift
+  h_c08d886a405493 16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b9837d54bbaf08abe3e4032ce08f0ceb61e71c41",
+  "prompts": {},
+  "humans": {
+    "h_c08d886a405493": {
+      "author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

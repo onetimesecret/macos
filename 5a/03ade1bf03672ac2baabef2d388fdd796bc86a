@@ -1,0 +1,33 @@
+shell/Sources/CompanionKit/DocumentMetadataView.swift
+  s_6450b443d7a47f::t_8824a2e158a64a 108-110,204-205
+shell/Sources/CompanionKit/PageModel.swift
+  s_6450b443d7a47f::t_8824a2e158a64a 1381-1383
+shell/Sources/OnetimePad/PrimaryEditorWindowController.swift
+  s_6450b443d7a47f::t_8824a2e158a64a 824
+CHANGELOG.md
+  s_9a153467a99cc3::t_0a0b8d749b5618 34-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5a03ade1bf03672ac2baabef2d388fdd796bc86a",
+  "prompts": {},
+  "sessions": {
+    "s_6450b443d7a47f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c3e75b4e-b870-4126-aa52-8d3e8cc98c61",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_9a153467a99cc3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5c0c4867-ae39-41bb-a961-d2fb1f7c2a4a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

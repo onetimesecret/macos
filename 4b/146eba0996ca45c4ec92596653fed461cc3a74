@@ -1,0 +1,24 @@
+docs/spec/design/command-palette/README.md
+  s_de5b1a0f619231::t_b70849601060eb 11,27,45-46
+  s_de5b1a0f619231::t_afb7ee7dd8e87a 9
+  s_de5b1a0f619231::t_d17ad7a2c3016a 10
+docs/spec/design/command-palette/mockup.html
+  s_de5b1a0f619231::t_2e0c66b6192263 121,160,248
+  s_de5b1a0f619231::t_95f4b61f804ea2 136-137,142,215-216
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4b146eba0996ca45c4ec92596653fed461cc3a74",
+  "prompts": {},
+  "sessions": {
+    "s_de5b1a0f619231": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e873-5062-78d3-b870-03ccf4cc86ae",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

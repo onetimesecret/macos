@@ -1,0 +1,22 @@
+crates/credentials/src/lib.rs
+  s_34ccdd38be1b33::t_2304faa16089c9 310-314,528-535,539-540,555-556,560-561,563
+  s_34ccdd38be1b33::t_16adfebce518f1 423,544,549,554,557,562
+  s_34ccdd38be1b33::t_9ee4ef22d65d5b 68-74,308-309,315,387-388,390,430,523-527,536-538,541-543,545-548,550-553,558-559,564-569
+  s_34ccdd38be1b33::t_944d9cbd5f6e6b 316,389,391,424,570
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3913f61b5183122afc45c3b239552a8279c77593",
+  "prompts": {},
+  "sessions": {
+    "s_34ccdd38be1b33": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ff0b-a0c9-7791-b436-f5fa3c2566c6",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+docs/spec/feature/dock-terminal/probe/run_integrated.py
+  s_2b0b29804041a4::t_896bfcb4bddf2b 47,59,62,78,82
+shell/Sources/OnetimePad/TerminalSessions.swift
+  s_2b0b29804041a4::t_6cbb281b85f93b 37-38,71,73,78,90,98-99,207-253,276,304,441-445,477,488,502-503,519-520,529-550,585,587
+shell/Sources/TerminalProtocol/TerminalXPCProtocol.swift
+  s_2b0b29804041a4::t_aa9550ff43b886 24-27
+shell/Sources/TerminalService/main.swift
+  s_2b0b29804041a4::t_1449b51e1eef7c 25,46-47,166-170,173,176,189,199-214,354-394,400-407,409-417,440-445,460-461
+shell/Tests/LayoutHarnessTests/SilentTerminalService.swift
+  s_2b0b29804041a4::t_1c1e39d57afae9 6-14
+shell/Tests/OnetimePadTests/TerminalSessionsTests.swift
+  s_2b0b29804041a4::t_551e6a1a956eac 58-82,456-457,485-493
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1b3903c223fe7ad852d2114da41eba5f26fe509b",
+  "prompts": {},
+  "sessions": {
+    "s_2b0b29804041a4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24959-231b-7f40-b228-b03594fd13e4",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

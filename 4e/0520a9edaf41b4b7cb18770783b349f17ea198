@@ -1,0 +1,44 @@
+docs/mockups/operational-notebook/observations.md
+  s_0dfd17a7c52051::t_d12be2da37b815 242-251
+  s_0dfd17a7c52051::t_7045b6a691bc82 236-237
+  s_0dfd17a7c52051::t_6c22abefd7eb50 238-239
+  s_0dfd17a7c52051::t_ca104eb6630816 232-235,240-241
+  s_0dfd17a7c52051::t_4a7a401e0a1d45 252-257
+docs/mockups/operational-notebook/try-task-4.html
+  s_0dfd17a7c52051::t_3e9d07b6af2d3c 1-14
+docs/mockups/operational-notebook/working-page.html
+  s_0dfd17a7c52051::t_3e9d07b6af2d3c 8,197-205,207-209,212-213,215-222,228-230,236,240,242,278-281,288-289,301-302,643,858,870,1413-1417,1419-1426
+  s_0dfd17a7c52051::t_6c22abefd7eb50 214,223-224,282-287,1382-1408,1418
+  s_0dfd17a7c52051::t_4a7a401e0a1d45 234
+  s_0dfd17a7c52051::t_698dc04e79c85d 206,210-211,231-233,235,341
+  s_3a6dcaf10a712a::t_c77a8cc5f8a644 1409
+docs/mockups/operational-notebook/README.md
+  s_0dfd17a7c52051::t_6c22abefd7eb50 24
+  s_0dfd17a7c52051::t_b31a3199000625 9-10,25-26,171-174
+  s_0dfd17a7c52051::t_7045b6a691bc82 7-8,22-23,184
+  s_0dfd17a7c52051::t_698dc04e79c85d 170
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4e0520a9edaf41b4b7cb18770783b349f17ea198",
+  "prompts": {},
+  "sessions": {
+    "s_0dfd17a7c52051": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f127-10dc-72f3-8001-d26b5fa69583",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_3a6dcaf10a712a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f0a8-d589-7b43-bda7-987c1c970c70",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+shell/Sources/CompanionKit/Keymap/Keymap.swift
+  s_1df9a85188e1f7::t_09e6cc51edc0ab 192-193
+shell/Sources/OnetimePad/MainMenuController.swift
+  s_1df9a85188e1f7::t_09e6cc51edc0ab 507-508
+shell/Tests/OnetimePadTests/ApplicationLifecycleTests.swift
+  s_1df9a85188e1f7::t_e818df6348e474 878-879,906-909,952-954
+shell/Tests/CompanionKitTests/KeymapValidationTests.swift
+  s_1df9a85188e1f7::t_09e6cc51edc0ab 237,242
+docs/development/keymap-format-and-dispatch.md
+  s_1df9a85188e1f7::t_ae47c47df1fb5f 55-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f63c0f207ed4e865b2f709832a1f965b7e4538d8",
+  "prompts": {},
+  "sessions": {
+    "s_1df9a85188e1f7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a73-eac3-7301-a291-91c4f5d6943d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

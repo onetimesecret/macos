@@ -1,0 +1,21 @@
+shell/Tests/CompanionKitTests/DocumentChromeTests.swift
+  s_de5b1a0f619231::t_d7f27be7f86c26 49-74
+shell/Sources/CompanionKit/ProjectSwitcherView.swift
+  s_de5b1a0f619231::t_e9447a2a639013 34,44-49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8eae8c6a382b07ff382324c06afa611d47a0bbe8",
+  "prompts": {},
+  "sessions": {
+    "s_de5b1a0f619231": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e873-5062-78d3-b870-03ccf4cc86ae",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

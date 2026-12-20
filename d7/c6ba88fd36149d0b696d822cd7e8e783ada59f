@@ -1,0 +1,54 @@
+shell/Sources/CompanionKit/EditorLineMoves.swift
+  s_3a6dcaf10a712a::t_7d6cd58e6c1c52 1-71
+shell/Sources/CompanionKit/Resources/default-keymap.json
+  s_3a6dcaf10a712a::t_89dfdb47848d0f 115-116
+shell/Sources/CompanionKit/Keymap/KeymapRegistry.swift
+  s_3a6dcaf10a712a::t_89dfdb47848d0f 104-105
+shell/Tests/CompanionKitTests/BundledKeymapTests.swift
+  s_3a6dcaf10a712a::t_89dfdb47848d0f 58-59
+  s_c34f7b2de7f01f::t_03ce26024551fc 156
+shell/Sources/CompanionKit/CommandPalette.swift
+  s_3a6dcaf10a712a::t_89dfdb47848d0f 55,111-112
+shell/Tests/CompanionKitTests/CommandPaletteTests.swift
+  s_3a6dcaf10a712a::t_4a5c4e7c35ff90 34
+shell/Tests/CompanionKitTests/DocumentOpsTests.swift
+  s_3a6dcaf10a712a::t_409e22f1e01a4a 344,353-357
+  s_3a6dcaf10a712a::t_4a5c4e7c35ff90 323-343,345-352,358-368
+shell/Sources/CompanionKit/Keymap/CommandID.swift
+  s_3a6dcaf10a712a::t_89dfdb47848d0f 95-96,138
+  s_3a6dcaf10a712a::t_427acf75c8b5a3 139
+shell/Sources/CompanionKit/InkEditorView.swift
+  s_1daf71ffa8f462::t_725eeb9ab314c9 5799-5801,5844-5865,7943-7944
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d7c6ba88fd36149d0b696d822cd7e8e783ada59f",
+  "prompts": {},
+  "sessions": {
+    "s_1daf71ffa8f462": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f0b6-6a7d-72b3-86f1-212333f31009",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_3a6dcaf10a712a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f0a8-d589-7b43-bda7-987c1c970c70",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_c34f7b2de7f01f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f255-174c-7540-b7f5-866d29431d61",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

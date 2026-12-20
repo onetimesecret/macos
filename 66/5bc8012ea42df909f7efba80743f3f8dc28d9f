@@ -1,0 +1,25 @@
+docs/spec/design/operational-notebook/baseline-inventory.md
+  s_71257e5723474c::t_9b3d2155ba8ff8 169
+  s_71257e5723474c::t_eae3da3e3f2152 474
+  s_71257e5723474c::t_73aadbc8466ddc 549
+  s_71257e5723474c::t_87dca19329c303 519
+  s_71257e5723474c::t_f470f676623541 174
+docs/development/content-buffer-handling.md
+  s_71257e5723474c::t_d6b0b457dd6d8a 162
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "665bc8012ea42df909f7efba80743f3f8dc28d9f",
+  "prompts": {},
+  "sessions": {
+    "s_71257e5723474c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "87e64c04-450c-48ff-9270-97b116c23e66",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}

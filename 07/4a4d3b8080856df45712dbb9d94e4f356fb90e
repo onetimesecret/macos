@@ -1,0 +1,38 @@
+shell/Sources/OnetimePad/TerminalDockView.swift
+  s_13c9eb8ef432ca::t_c9389f96a38791 120-121,124
+  s_13c9eb8ef432ca::t_8d364b86a6c586 34,144-148,162-164,169-170,172-183,185-190,233,242-243
+  s_13c9eb8ef432ca::t_0591bd540c365b 150
+  s_13c9eb8ef432ca::t_4397efffd70d09 149,165-168
+shell/Sources/OnetimePad/TerminalSessions.swift
+  s_13c9eb8ef432ca::t_a594c5dc70cf48 106-113
+shell/Sources/OnetimePad/PrimaryEditorWindowController.swift
+  s_13c9eb8ef432ca::t_66ef1000f02fee 704,708
+  s_13c9eb8ef432ca::t_a594c5dc70cf48 115,126,128
+  s_13c9eb8ef432ca::t_44a8019fb5e99d 105,107-112,129,307,575,682,699-703,705-707,709
+  s_13c9eb8ef432ca::t_1719f7168c9cdd 113-114,118,122-125,127
+  s_13c9eb8ef432ca::t_a2e9102ed4bee9 625
+shell/Tests/OnetimePadTests/TerminalSessionsTests.swift
+  s_13c9eb8ef432ca::t_1eda4beb4fec03 79-104
+shell/Sources/CompanionKit/ProjectSwitcherView.swift
+  s_13c9eb8ef432ca::t_ea551d7d21c25b 72
+  s_13c9eb8ef432ca::t_a2e9102ed4bee9 4,6
+  s_13c9eb8ef432ca::t_a89c53b384f149 66
+  s_13c9eb8ef432ca::t_0f3166514c39a5 24-32,49,64,67-71,73-81,84,88,114,142,264-266,268,271,275-286
+  s_13c9eb8ef432ca::t_0e59236150fe3f 287
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "074a4d3b8080856df45712dbb9d94e4f356fb90e",
+  "prompts": {},
+  "sessions": {
+    "s_13c9eb8ef432ca": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20c47-78d5-78e2-b3e6-627ec1d55874",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
