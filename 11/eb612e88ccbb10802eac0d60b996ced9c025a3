@@ -1,0 +1,23 @@
+shell/Sources/CompanionKit/Editor/InkTextView+ClipboardAndDrags.swift
+  s_96ff2077807d7c::t_04524ce98b18de 140
+shell/Sources/CompanionKit/ScratchpadClipboard.swift
+  s_96ff2077807d7c::t_aa01824fcfd136 23-27
+shell/Tests/CompanionKitTests/PageDropRoutingTests.swift
+  s_96ff2077807d7c::t_6a366bf28385fc 235-245
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "11eb612e88ccbb10802eac0d60b996ced9c025a3",
+  "prompts": {},
+  "sessions": {
+    "s_96ff2077807d7c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29544-3523-7661-b4b7-d8244407575b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
