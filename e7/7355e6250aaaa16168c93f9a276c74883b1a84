@@ -1,0 +1,37 @@
+docs/spec/design/operational-notebook/sealed-strings.md
+  s_12a3dc9c33c879::t_ac3785a9ec3930 673-690,701
+  s_12a3dc9c33c879::t_87305aa5ca984b 648-650,691-700
+crates/core/src/references/tests.rs
+  s_12a3dc9c33c879::t_dedbd069ecbab0 304-314,323-327
+  s_12a3dc9c33c879::t_32dcf2a4a05f89 315-322
+  s_12a3dc9c33c879::t_32e9793a079efc 111,137-139
+  s_12a3dc9c33c879::t_b54fd72f44f0e5 303
+shell/Tests/CompanionKitTests/NotebookP3Tests.swift
+  s_12a3dc9c33c879::t_32e9793a079efc 11-13
+  s_12a3dc9c33c879::t_dedbd069ecbab0 19-21,26-46
+crates/ffi/src/notebook_save.rs
+  s_12a3dc9c33c879::t_dedbd069ecbab0 558-563,568-574,578-581
+  s_12a3dc9c33c879::t_32dcf2a4a05f89 564-567,575-577
+  s_12a3dc9c33c879::t_b4afa80b04a36d 557
+crates/ffi/src/workbook_header_tests.rs
+  s_12a3dc9c33c879::t_32e9793a079efc 69-75
+  s_12a3dc9c33c879::t_32dcf2a4a05f89 61-62,66-67
+shell/Tests/CompanionKitTests/FileDocumentTests.swift
+  s_12a3dc9c33c879::t_32e9793a079efc 971-977
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e77355e6250aaaa16168c93f9a276c74883b1a84",
+  "prompts": {},
+  "sessions": {
+    "s_12a3dc9c33c879": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28fce-12c4-71b2-a6ea-3a9bccffd755",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
