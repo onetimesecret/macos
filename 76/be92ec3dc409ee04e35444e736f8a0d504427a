@@ -1,0 +1,139 @@
+docs/plans/notebook-ux.md
+  s_a79b265a9e192b::t_e91f00c0d91dc7 10,15-30
+shell/Sources/CompanionKit/ProjectExplorer.swift
+  s_a79b265a9e192b::t_e91f00c0d91dc7 392,408,580,590,594,614,627
+tools/content-tagging/Sources/ContentTagging/CLI.swift
+  s_a79b265a9e192b::t_e91f00c0d91dc7 64-68,77,84
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_a79b265a9e192b::t_e91f00c0d91dc7 19,103,111-113,124-125,134-159,196,357,537,543,545,547,629,636,656-668,716-717,763-764,822-825,845-849,853,856,892,904-909,937,1015-1018,1083-1084,1216-1218,1223-1225,1263,1391-1401
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_a79b265a9e192b::t_e91f00c0d91dc7 93
+tools/content-tagging/Tests/Probes/LogParsing/swift/Package.swift
+  s_a79b265a9e192b::t_e91f00c0d91dc7 1-15
+tools/content-tagging/Tests/ContentTaggingTests/LogComparisonTests.swift
+  s_a79b265a9e192b::t_e91f00c0d91dc7 1-53
+tools/content-tagging/Fixtures/logs/detector-comparison.md
+  s_a79b265a9e192b::t_e91f00c0d91dc7 1-102
+tools/content-tagging/Fixtures/logs/README.md
+  s_a79b265a9e192b::t_e91f00c0d91dc7 7-8,10-12
+tools/content-tagging/Tests/Probes/LogParsing/score.py
+  s_a79b265a9e192b::t_e91f00c0d91dc7 1-123
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/index.html
+  s_a79b265a9e192b::t_e91f00c0d91dc7 1-205
+docs/spec/feature/primary-editor/README.md
+  s_a79b265a9e192b::t_e91f00c0d91dc7 139-145
+docs/spec/design/operational-notebook/README.md
+  s_a79b265a9e192b::t_e91f00c0d91dc7 12-18,116-118
+docs/spec/design/command-palette/README.md
+  s_a79b265a9e192b::t_e91f00c0d91dc7 11-18,29-30
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_a79b265a9e192b::t_e91f00c0d91dc7 93
+shell/Tests/CompanionKitTests/ProjectExplorerAccessibilityTests.swift
+  s_a79b265a9e192b::t_e91f00c0d91dc7 54,94
+tools/content-tagging/Tests/Probes/LogParsing/rust/src/main.rs
+  s_a79b265a9e192b::t_e91f00c0d91dc7 1-180
+tools/content-tagging/Fixtures/logs/holdout-errors.csv
+  s_a79b265a9e192b::t_e91f00c0d91dc7 1-89
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_a79b265a9e192b::t_e91f00c0d91dc7 92
+tools/content-tagging/Fixtures/logs/parser-evaluation.md
+  s_a79b265a9e192b::t_e91f00c0d91dc7 1-77
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_a79b265a9e192b::t_e91f00c0d91dc7 198-237,1067-1069,1194,1196-1201,2355-2356,2358-2361,2363-2366,2368-2369,2421-2476,2686-2688,2966-2968,2977-2978,2981-2982,2989-3006,3022,3054-3058,3064-3075,3083,3085-3122,3169-3171,3186-3189,3199-3201,3272,3275,3279-3283,3285-3287,3294-3347,3619-3621,3679-3682
+tools/content-tagging/Tests/Probes/LogParsing/swift/Sources/LogProbe/main.swift
+  s_a79b265a9e192b::t_e91f00c0d91dc7 1-122
+docs/spec/design/operational-notebook/scratchpad-capture.md
+  s_a79b265a9e192b::t_e91f00c0d91dc7 1-143
+shell/Sources/CompanionKit/PageModel.swift
+  s_a79b265a9e192b::t_e91f00c0d91dc7 4099
+shell/Tests/LayoutHarnessTests/SpineTests.swift
+  s_a79b265a9e192b::t_e91f00c0d91dc7 15-16,18
+tools/content-tagging/Tests/Probes/LogParsing/test_score.py
+  s_a79b265a9e192b::t_e91f00c0d91dc7 1-17
+docs/spec/design/operational-notebook/clipboard-provenance.md
+  s_a79b265a9e192b::t_e91f00c0d91dc7 61-76,81
+tools/content-tagging/Package.swift
+  s_a79b265a9e192b::t_e91f00c0d91dc7 12-13
+tools/content-tagging/Sources/ContentTagging/LogComparison.swift
+  s_a79b265a9e192b::t_e91f00c0d91dc7 1-244
+docs/mockups/sidebar-information-architecture/2026-12-19/scratchpad/index.html
+  s_a79b265a9e192b::t_e91f00c0d91dc7 1-243
+docs/spec/feature/document-window/README.md
+  s_a79b265a9e192b::t_e91f00c0d91dc7 3-6,8-10,18-19,23-26,32-61,75,78,106-111,114-115,119,122-123
+docs/spec/feature/operational-terminal-audit/README.md
+  s_a79b265a9e192b::t_e91f00c0d91dc7 39-44
+docs/spec/design/operational-notebook/sidebar-information-architecture.md
+  s_a79b265a9e192b::t_e91f00c0d91dc7 3-108,114,125,150-153,170-171,174,176-185,191-192,196,283-286,290,292-293,295-299,318-319,328-331,345-348,392-393,399-403,418-419,435-436
+tools/content-tagging/Tests/Probes/LogParsing/rust/Cargo.toml
+  s_a79b265a9e192b::t_e91f00c0d91dc7 1-14
+docs/mockups/sidebar-information-architecture/2026-12-19/README.md
+  s_a79b265a9e192b::t_e91f00c0d91dc7 1-57
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_a79b265a9e192b::t_e91f00c0d91dc7 93
+tools/content-tagging/Tests/Probes/LogParsing/swift/Package.resolved
+  s_a79b265a9e192b::t_e91f00c0d91dc7 1-42
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/at-120.txt
+  s_a79b265a9e192b::t_703e57ba06e4d8 1-29
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/at-130.txt
+  s_a79b265a9e192b::t_674debc3bae3ff 1-29
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/at-140.txt
+  s_a79b265a9e192b::t_fe97492ddc3997 1-29
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/at-150.txt
+  s_a79b265a9e192b::t_b8a40c2efeef84 1-29
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/at-160.txt
+  s_a79b265a9e192b::t_5fa36457bf28f1 1-29
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/at-170.txt
+  s_a79b265a9e192b::t_8102862d5dca34 1-29
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/at-174.txt
+  s_a79b265a9e192b::t_206912e98b3b97 1-29
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/at-175.txt
+  s_a79b265a9e192b::t_4411cced56d38c 1-31
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/at-180.txt
+  s_a79b265a9e192b::t_3657eaa5861864 1-31
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/at-190.txt
+  s_a79b265a9e192b::t_2db0d1b868aeda 1-31
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/at-200.txt
+  s_a79b265a9e192b::t_d95c63133a0cdf 1-31
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/at-202.txt
+  s_a79b265a9e192b::t_50de46c8762d06 1-31
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/at-210.txt
+  s_a79b265a9e192b::t_0c6308af9d3985 1-31
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/at-220.txt
+  s_a79b265a9e192b::t_3ea448d9390491 1-31
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/collapsed.txt
+  s_a79b265a9e192b::t_e5110685cbbdc3 1-15
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/compact.txt
+  s_a79b265a9e192b::t_3e71530f9d1cd5 1-29
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/empty.txt
+  s_a79b265a9e192b::t_3c7ce41bc39581 1-11
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/filter.txt
+  s_a79b265a9e192b::t_a14310c4aa0f0c 1-17
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/project.txt
+  s_a79b265a9e192b::t_824ad3d0d5fe0c 1-31
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/returned.txt
+  s_a79b265a9e192b::t_cb75bb4d1d81ed 1-31
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/root-closed.txt
+  s_a79b265a9e192b::t_acf5ca41efcf20 1-22
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/short.txt
+  s_a79b265a9e192b::t_89ad2faaafbbfa 1-31
+docs/mockups/sidebar-information-architecture/2026-12-19/sidebar/captures/switched.txt
+  s_a79b265a9e192b::t_6066c18213486a 1-19
+tools/content-tagging/Tests/Probes/LogParsing/rust/Cargo.lock
+  s_a79b265a9e192b::t_d558d0bcae76c9 1-738
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "76be92ec3dc409ee04e35444e736f8a0d504427a",
+  "prompts": {},
+  "sessions": {
+    "s_a79b265a9e192b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29130-c6bd-77d3-a181-b04756e73897",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
