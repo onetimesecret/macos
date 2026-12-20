@@ -1,0 +1,40 @@
+crates/ffi/src/vault_organization.rs
+  s_12a3dc9c33c879::t_f95d286af6cfc5 497-506,515-525
+  s_12a3dc9c33c879::t_7a5cf6112ea5b7 507-514,987-989,1017-1019
+  s_12a3dc9c33c879::t_699edd033c8f2e 973-975
+  s_12a3dc9c33c879::t_f175001b401eb0 496
+shell/Tests/CompanionKitTests/ScratchpadLongPageTests.swift
+  s_12a3dc9c33c879::t_6dd1dfa7cf58e1 819-857
+  s_12a3dc9c33c879::t_af80ce0cf42773 1383-1386,1394-1396
+  s_12a3dc9c33c879::t_3c5e65e2814fcb 1382,1387-1393
+crates/core/src/references/tests.rs
+  s_12a3dc9c33c879::t_01542b3982dc8c 45-53,77-78,96-97
+  s_12a3dc9c33c879::t_7a5cf6112ea5b7 54-76,79-95
+  s_12a3dc9c33c879::t_dd4573c939a10e 44
+crates/ffi/src/notebook_save.rs
+  s_12a3dc9c33c879::t_7476d25702670d 571,603
+  s_12a3dc9c33c879::t_699edd033c8f2e 528,530,544-545,551,599-601,604-606
+  s_12a3dc9c33c879::t_7a5cf6112ea5b7 537-543,546-550,596-598
+  s_12a3dc9c33c879::t_f82e58ad0eab67 560-562
+  s_12a3dc9c33c879::t_b4ba7721492dd7 564-570,572-591
+crates/ffi/src/scratch_references.rs
+  s_12a3dc9c33c879::t_d2e27754d4639b 250,253-256,260-265
+  s_12a3dc9c33c879::t_7be2eb5152d322 251-252,257-259
+  s_12a3dc9c33c879::t_1e26ca2a20c529 249
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ae5551a314aeb6b4dd053082097cffcf637889ad",
+  "prompts": {},
+  "sessions": {
+    "s_12a3dc9c33c879": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28fce-12c4-71b2-a6ea-3a9bccffd755",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
