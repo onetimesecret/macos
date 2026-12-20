@@ -1,0 +1,52 @@
+docs/plans/notebook-ux.md
+  h_c08d886a405493 10,21-23,31-32
+docs/spec/design/command-palette/README.md
+  h_c08d886a405493 41-45,73-74,81-82
+docs/spec/design/operational-notebook/scratchpad-capture.md
+  h_c08d886a405493 54-60
+docs/spec/feature/document-window/README.md
+  h_c08d886a405493 6-12
+shell/Sources/CompanionKit/OutlineStore.swift
+  h_c08d886a405493 38-49,95
+shell/Sources/CompanionKit/OutlineView.swift
+  h_c08d886a405493 108,124-144,173,175-186,200-206,249,254
+shell/Sources/CompanionKit/PageModel+Outline.swift
+  h_c08d886a405493 1,21-23,31-35,43-63,66-72,96
+shell/Sources/CompanionKit/PageModel.swift
+  h_c08d886a405493 1456,1470-1473,1476-1481,6535,6923-6925,7543-7567
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  h_c08d886a405493 204,332,357,382-384,592,643,675,684,711,718-719,721,804,810-816,855-856,983-987,1128,1144,1158-1165,1170-1210,1220,1246,1328-1331,1333-1338,1340,1505-1508,1519-1528,1761,1766-1768,1886,1899-1924,1999-2001,2012
+shell/Sources/CompanionKit/ProjectWorkspaceView.swift
+  h_c08d886a405493 61-62,156-157
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  h_c08d886a405493 326,1447-1450,1879-1885
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  h_c08d886a405493 326,1449-1452,1881-1887
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  h_c08d886a405493 326,1449-1452,1881-1887
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  h_c08d886a405493 326,1449-1452,1881-1887
+shell/Sources/CompanionKit/ScratchpadRowDrop.swift
+  h_c08d886a405493 1-51
+shell/Sources/CompanionKit/ScratchpadSidebarRows.swift
+  h_c08d886a405493 3,11,14-21,46-49,51,64-66
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  h_c08d886a405493 72-76,115,958-976,1047,1049-1051,1404-1405,1409-1412,1414-1415,1428,1440-1441,1466
+shell/Tests/CompanionKitTests/OutlineTests.swift
+  h_c08d886a405493 393-396
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  h_c08d886a405493 141-451,468,535,1321,3110-3111,3121-3122,3127-3128,3132-3178,3181-3192,3576
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  h_c08d886a405493 428,567-577,590-645,4000-4004,4008-4010
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3d61aec7a031cc175887326ae2eea33fdc47f25b",
+  "prompts": {},
+  "humans": {
+    "h_c08d886a405493": {
+      "author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
