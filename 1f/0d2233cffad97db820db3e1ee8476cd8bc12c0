@@ -1,0 +1,33 @@
+docs/spec/design/operational-notebook/scratchpad-capture.md
+  s_0264ff68148a0e::t_6eb0b1dcf8a1cf 54-56
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_0264ff68148a0e::t_6fb986c1b4d8c9 1174,1178-1184
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_0264ff68148a0e::t_d222c1a1d6ff4f 1884
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_0264ff68148a0e::t_8a804c3ac8853a 1886
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_0264ff68148a0e::t_a2a5d6cf9e3592 1886
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_0264ff68148a0e::t_6823e2bd0a8b2a 1886
+shell/Sources/CompanionKit/ScratchpadRowDrop.swift
+  s_0264ff68148a0e::t_05f0ab2df20a26 13-24,42,46-48
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_0264ff68148a0e::t_bc120412efa6b8 219,226,268,286,290,299-352,367-370,372,379-381
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1f0d2233cffad97db820db3e1ee8476cd8bc12c0",
+  "prompts": {},
+  "sessions": {
+    "s_0264ff68148a0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a291d4-af23-7e23-92dc-60dc73aa7876",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
