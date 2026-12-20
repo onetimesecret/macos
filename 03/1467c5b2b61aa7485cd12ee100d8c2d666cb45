@@ -1,0 +1,35 @@
+shell/Sources/CompanionKit/PageModel.swift
+  s_b014a597f5d561::t_8bdd392ab737b6 1608-1612,1616,3023,7624,7656,7674-7675
+shell/Sources/CompanionKit/VaultWorkspaceContentView.swift
+  s_b014a597f5d561::t_8bdd392ab737b6 263
+shell/Tests/CompanionKitTests/ScratchpadClipboardTests.swift
+  s_b014a597f5d561::t_1d5a0e48611899 8-9,12-14,105-110,112-144
+  s_b014a597f5d561::t_8bdd392ab737b6 111
+  s_0264ff68148a0e::t_0b6d5eed65c4d0 145
+shell/Sources/CompanionKit/WorkbookReferenceControls.swift
+  s_b014a597f5d561::t_8bdd392ab737b6 490
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "031467c5b2b61aa7485cd12ee100d8c2d666cb45",
+  "prompts": {},
+  "sessions": {
+    "s_0264ff68148a0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a291d4-af23-7e23-92dc-60dc73aa7876",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_b014a597f5d561": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d25-b8a4-7a82-bb11-a759207ec9ed",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
