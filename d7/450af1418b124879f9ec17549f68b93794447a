@@ -1,0 +1,40 @@
+crates/ffi/include/companion_ffi.h
+  s_12a3dc9c33c879::t_a19630c8954579 891-894
+crates/core/src/references.rs
+  s_12a3dc9c33c879::t_a19630c8954579 4,25-34,124-127,203,243-246,258-277,280-312,367-370
+crates/core/src/references/tests.rs
+  s_12a3dc9c33c879::t_a19630c8954579 212-223,258-284
+  s_12a3dc9c33c879::t_692978635ba285 285
+shell/Sources/CompanionKit/PageModel.swift
+  s_12a3dc9c33c879::t_a19630c8954579 2439,2441,2446-2449,5279-5280,5935,5945-5949,5964-5971,5975,5978,7066
+shell/Sources/CompanionKit/ProjectExplorer.swift
+  s_12a3dc9c33c879::t_a19630c8954579 841,851
+crates/ffi/src/scratch_references.rs
+  s_12a3dc9c33c879::t_a19630c8954579 3,144-199
+shell/Tests/CompanionKitTests/FileDocumentTests.swift
+  s_12a3dc9c33c879::t_a19630c8954579 27,40
+shell/Tests/CompanionKitTests/ScratchpadLongPageTests.swift
+  s_12a3dc9c33c879::t_a19630c8954579 843-886,1048-1134
+  s_12a3dc9c33c879::t_2fd9f942cafbed 1135
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_12a3dc9c33c879::t_a19630c8954579 1655-1662
+  s_12a3dc9c33c879::t_413fcef91d6962 1663
+shell/Sources/CompanionKit/WorkbookReference.swift
+  s_12a3dc9c33c879::t_a19630c8954579 5-15,102,145-155,166,172,236,247,249-253
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d7450af1418b124879f9ec17549f68b93794447a",
+  "prompts": {},
+  "sessions": {
+    "s_12a3dc9c33c879": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28fce-12c4-71b2-a6ea-3a9bccffd755",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
