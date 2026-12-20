@@ -1,0 +1,23 @@
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_a4766f308813cf::t_5fa32936dc78a4 4091-4100
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_a4766f308813cf::t_377c8319e80b6d 579
+docs/spec/design/operational-notebook/sidebar-information-architecture.md
+  s_a4766f308813cf::t_377c8319e80b6d 181-183
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "85237db0627761a24b4c33b9264e8c1f6112b5f4",
+  "prompts": {},
+  "sessions": {
+    "s_a4766f308813cf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2949c-a4c0-7932-b6db-98331394343e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
