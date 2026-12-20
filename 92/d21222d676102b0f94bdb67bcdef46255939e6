@@ -1,0 +1,23 @@
+crates/core/src/store.rs
+  s_12a3dc9c33c879::t_39caf8a1927fcb 1974-1977
+crates/ffi/src/notebook_save.rs
+  s_12a3dc9c33c879::t_39caf8a1927fcb 281,284,289-292,302
+crates/core/src/workbook_reference.rs
+  s_12a3dc9c33c879::t_39caf8a1927fcb 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "92d21222d676102b0f94bdb67bcdef46255939e6",
+  "prompts": {},
+  "sessions": {
+    "s_12a3dc9c33c879": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28fce-12c4-71b2-a6ea-3a9bccffd755",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
