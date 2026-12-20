@@ -1,0 +1,19 @@
+crates/ffi/src/lib.rs
+  s_0783b7296a34a2::t_13f7d95a2ff3ed 1066,1108,1135,1159,1171
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8304d98161ba227abcf4b445cf278443c5195ae2",
+  "prompts": {},
+  "sessions": {
+    "s_0783b7296a34a2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29506-66f9-7bf1-a526-6a312a27a437",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
