@@ -1,0 +1,47 @@
+crates/core/src/references.rs
+  s_12a3dc9c33c879::t_ab894d6217f874 151
+  s_12a3dc9c33c879::t_491762922195c0 150,152-158,232,243
+shell/Sources/CompanionKit/Editor/EditorSealedObjects.swift
+  s_12a3dc9c33c879::t_cfd08a110e0b78 29-33,40,44
+shell/Sources/CompanionKit/PageModel.swift
+  s_12a3dc9c33c879::t_cfd08a110e0b78 1617
+shell/Sources/CompanionKit/WorkbookHeader.swift
+  s_12a3dc9c33c879::t_9a307585fd7d31 17,31-33,38-42,44
+  s_12a3dc9c33c879::t_cfd08a110e0b78 18-27,34-36
+crates/ffi/src/lib.rs
+  s_12a3dc9c33c879::t_491762922195c0 1895
+crates/core/src/workbook_header.rs
+  s_12a3dc9c33c879::t_7e444f1bcfe32c 1-80,83-97,100-108
+  s_12a3dc9c33c879::t_ab894d6217f874 81-82,98-99
+shell/Sources/CompanionKit/WorkbookReference.swift
+  s_12a3dc9c33c879::t_cfd08a110e0b78 166-170,172,207
+crates/core/src/lib.rs
+  s_12a3dc9c33c879::t_491762922195c0 35
+crates/ffi/src/workbook_links.rs
+  s_12a3dc9c33c879::t_491762922195c0 38-43,49-51,54-59
+  s_12a3dc9c33c879::t_ab894d6217f874 37,52-53
+crates/core/Cargo.toml
+  s_12a3dc9c33c879::t_7e444f1bcfe32c 19
+crates/ffi/src/workbook_header.rs
+  s_12a3dc9c33c879::t_7e444f1bcfe32c 5,36,65
+  s_12a3dc9c33c879::t_ab894d6217f874 9-13,16-17,20-21,24-25
+  s_12a3dc9c33c879::t_491762922195c0 8,15,19,23,27,29
+Cargo.lock
+  s_12a3dc9c33c879::t_f458f17cb3b0ed 279
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a39f107421cd89f34250f8cbb7da5fb325486651",
+  "prompts": {},
+  "sessions": {
+    "s_12a3dc9c33c879": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28fce-12c4-71b2-a6ea-3a9bccffd755",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
