@@ -1,0 +1,20 @@
+crates/ffi/include/companion_ffi.h
+  h_c08d886a405493 584,591-592
+crates/ffi/src/lib.rs
+  h_c08d886a405493 1034-1044,1071,1080-1081,1091,1097-1099,1113,1137,1139-1144,1163,1170,1177,1199-1209,6973-6974,6983,6986,6988,6990-6993,6995
+shell/Sources/CompanionKit/CompanionClient.swift
+  h_c08d886a405493 1183,1185,1188,1191,1196
+shell/Sources/CompanionKit/PageModel.swift
+  h_c08d886a405493 7687,7694-7700
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "87018acbe3b90aec3f1aa47d571981b98ad08a5f",
+  "prompts": {},
+  "humans": {
+    "h_c08d886a405493": {
+      "author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
