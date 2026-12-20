@@ -1,0 +1,24 @@
+crates/ffi/src/lib.rs
+  s_b014a597f5d561::t_78448d3da5a6db 1033-1058,1074-1076,1080-1082,6797-6817,6820
+  s_b014a597f5d561::t_13694348b17a03 6818-6819,6821
+docs/spec/design/operational-notebook/scratchpad-capture.md
+  s_b014a597f5d561::t_78448d3da5a6db 43-51
+crates/ffi/include/companion_ffi.h
+  s_b014a597f5d561::t_78448d3da5a6db 576-582
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e999cabc66810ca4e145df148ec782d6ce26261d",
+  "prompts": {},
+  "sessions": {
+    "s_b014a597f5d561": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d25-b8a4-7a82-bb11-a759207ec9ed",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
