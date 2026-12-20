@@ -1,0 +1,51 @@
+shell/Sources/CompanionKit/FileCoordinator.swift
+  s_12a3dc9c33c879::t_3d518898e8ba47 19-20,33-34,533-554
+  s_12a3dc9c33c879::t_7aab8815a287bb 555
+shell/Sources/CompanionKit/Preview/DocumentPreviewView.swift
+  s_12a3dc9c33c879::t_3d518898e8ba47 473-474,484
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_12a3dc9c33c879::t_a6c98a02568c77 1923-1937
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_12a3dc9c33c879::t_a6c98a02568c77 1921-1935
+shell/Sources/CompanionKit/Editor/EditorSealedObjects.swift
+  s_12a3dc9c33c879::t_3d518898e8ba47 39-46,53
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_12a3dc9c33c879::t_a6c98a02568c77 1923-1937
+shell/Sources/CompanionKit/ItemDetails.swift
+  s_12a3dc9c33c879::t_9dc2401b3a1bfc 1-80
+shell/Sources/CompanionKit/PageModel.swift
+  s_12a3dc9c33c879::t_b2959d7559cde9 2470-2479
+  s_12a3dc9c33c879::t_3d518898e8ba47 1617-1621,5364,5373-5374,5403-5409,5430,5466,5472,5505
+  s_12a3dc9c33c879::t_46b51c0567eabc 2469
+shell/Sources/CompanionKit/VaultWorkspaceContentView.swift
+  s_12a3dc9c33c879::t_b2959d7559cde9 244-246
+shell/Sources/CompanionKit/PageSurface.swift
+  s_12a3dc9c33c879::t_3d518898e8ba47 111,113,123
+shell/Sources/CompanionKit/KindDetails.swift
+  s_12a3dc9c33c879::t_b2959d7559cde9 122-125,161
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_12a3dc9c33c879::t_b2959d7559cde9 1650-1675
+  s_12a3dc9c33c879::t_3d518898e8ba47 1555,1557-1558
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_12a3dc9c33c879::t_a6c98a02568c77 1923-1937
+shell/Sources/CompanionKit/WorkbookHeader.swift
+  s_12a3dc9c33c879::t_a881610288b071 1-87
+shell/Sources/CompanionKit/ProjectSwitcherView.swift
+  s_12a3dc9c33c879::t_3d518898e8ba47 247-249,252
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6e1be7d75612c7d1bf2e2390c627073bcfaa8e81",
+  "prompts": {},
+  "sessions": {
+    "s_12a3dc9c33c879": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28fce-12c4-71b2-a6ea-3a9bccffd755",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
