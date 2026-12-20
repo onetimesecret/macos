@@ -1,0 +1,40 @@
+crates/ffi/include/companion_ffi.h
+  h_c08d886a405493 576,580
+crates/ffi/src/lib.rs
+  h_c08d886a405493 1037,1046,1050-1059,6823,6846-6853
+docs/spec/design/operational-notebook/scratchpad-capture.md
+  h_c08d886a405493 107-115
+shell/Sources/CompanionKit/CompanionClient.swift
+  h_c08d886a405493 1181,1184
+shell/Sources/CompanionKit/Editor/EditorSealedObjects.swift
+  h_c08d886a405493 70-161
+shell/Sources/CompanionKit/Editor/InkTextView+ClipboardAndDrags.swift
+  h_c08d886a405493 9
+shell/Sources/CompanionKit/Editor/InkTextView.swift
+  h_c08d886a405493 724,906,908,912-916,930,932-937
+shell/Sources/CompanionKit/PageModel.swift
+  h_c08d886a405493 7680-7698,8272
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  h_c08d886a405493 283-290
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  h_c08d886a405493 283-290
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  h_c08d886a405493 283-290
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  h_c08d886a405493 283-290
+shell/Sources/CompanionKit/ScratchpadClipboard.swift
+  h_c08d886a405493 28-42,77-106
+shell/Tests/CompanionKitTests/ScratchpadClipboardTests.swift
+  h_c08d886a405493 146-269
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "efa139385e104fd6499a8c59f07c1fcbbb007bb1",
+  "prompts": {},
+  "humans": {
+    "h_c08d886a405493": {
+      "author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
