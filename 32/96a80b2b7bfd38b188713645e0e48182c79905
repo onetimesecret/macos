@@ -1,0 +1,56 @@
+shell/Tests/CompanionKitTests/VaultItemWorkspaceTests.swift
+  s_12a3dc9c33c879::t_b7c12a151e31d3 49,53,86,91,121,127
+shell/Tests/CompanionKitTests/NotebookP3Tests.swift
+  s_12a3dc9c33c879::t_b7c12a151e31d3 53-54,63-64,156,164-165,170,198,201,203,245,271,280,286,307,661,720,772,799,827,905,935
+  s_12a3dc9c33c879::t_2b81e88f0f9da4 10,13-51
+  s_12a3dc9c33c879::t_6a9ba097f898d5 52
+shell/Tests/CompanionKitTests/FileDocumentTests.swift
+  s_12a3dc9c33c879::t_2b81e88f0f9da4 13-14,781-797
+  s_12a3dc9c33c879::t_b38309d1bc7d6b 798-799
+crates/ffi/src/notebook_save.rs
+  s_12a3dc9c33c879::t_7edbe2f6162a84 520-531,546-551,558-569,589,595-605,611-619,623-624,629,637-641
+  s_12a3dc9c33c879::t_7b3d7b6140ddf9 532-545,552-557,570-588,590-594,606-610,620-622,625-628,630-636
+shell/Tests/CompanionKitTests/NotebookP3Harness.swift
+  s_12a3dc9c33c879::t_b7c12a151e31d3 66-67,95,144-146
+shell/Tests/CompanionKitTests/ScratchpadLongPageTests.swift
+  s_12a3dc9c33c879::t_b7c12a151e31d3 957,962
+  s_12a3dc9c33c879::t_2b81e88f0f9da4 929-951
+crates/core/src/persist.rs
+  s_12a3dc9c33c879::t_bdfb4e7a8e5817 1472-1475
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_12a3dc9c33c879::t_b7c12a151e31d3 2434,2440
+crates/ffi/src/workbook_header_tests.rs
+  s_12a3dc9c33c879::t_c82bbe93f071db 1-5,13,18-19,22-29,36-41,49-54,67-71
+  s_12a3dc9c33c879::t_7b3d7b6140ddf9 6-12,14-17,20-21,30-35,42-48,55-66
+crates/ffi/src/vault_organization.rs
+  s_12a3dc9c33c879::t_7edbe2f6162a84 967-972,974,979-981
+  s_12a3dc9c33c879::t_7b3d7b6140ddf9 993-996,1027-1030
+shell/Tests/CompanionKitTests/VaultWorkspaceNavigationTests.swift
+  s_12a3dc9c33c879::t_b7c12a151e31d3 8,136,162,195,216,231,243
+crates/core/src/references/tests.rs
+  s_12a3dc9c33c879::t_7b3d7b6140ddf9 66-69,108-115,117-120
+  s_12a3dc9c33c879::t_bdfb4e7a8e5817 45-65,70-71,80,82,116
+  s_12a3dc9c33c879::t_c5d00b6ac5d0e0 44
+shell/Tests/CompanionKitTests/ProjectWorkspaceTests.swift
+  s_12a3dc9c33c879::t_b7c12a151e31d3 111,121,171,182,207,213,237,245,267,290,303,711,720
+shell/Tests/CompanionKitTests/WorkbookReferenceNavigationTests.swift
+  s_12a3dc9c33c879::t_b7c12a151e31d3 10,85-86,136-137,143,148,158,165,198,266
+crates/ffi/src/lib.rs
+  s_12a3dc9c33c879::t_bdfb4e7a8e5817 25-26,6567-6568,6577,6704-6712,6734
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3296a80b2b7bfd38b188713645e0e48182c79905",
+  "prompts": {},
+  "sessions": {
+    "s_12a3dc9c33c879": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28fce-12c4-71b2-a6ea-3a9bccffd755",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
