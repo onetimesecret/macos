@@ -1,0 +1,44 @@
+shell/Sources/CompanionKit/Editor/InkEditorCoordinator.swift
+  s_f4ea12e12c2c7e::t_8f476c48e09c24 330-393,396
+  s_64aa6e073cf296::t_6a13b7939b00eb 394-395,397-399,512-513
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_f4ea12e12c2c7e::t_8f476c48e09c24 1889-1897
+shell/Sources/CompanionKit/PageModel.swift
+  s_f4ea12e12c2c7e::t_8f476c48e09c24 5233-5277
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_f4ea12e12c2c7e::t_8f476c48e09c24 1889-1897
+shell/Sources/CompanionKit/Editor/InkTextView.swift
+  s_f4ea12e12c2c7e::t_8f476c48e09c24 302
+shell/Tests/CompanionKitTests/ScratchpadLongPageTests.swift
+  s_f4ea12e12c2c7e::t_8f476c48e09c24 308-370
+docs/spec/design/operational-notebook/scratchpad-capture.md
+  s_f4ea12e12c2c7e::t_8f476c48e09c24 109-115
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_f4ea12e12c2c7e::t_8f476c48e09c24 1887-1895
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_64aa6e073cf296::t_89101829bded8e 1889-1897
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fd6011df5e3564d7c2f950be95b77c6a81f687a1",
+  "prompts": {},
+  "sessions": {
+    "s_64aa6e073cf296": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28cf5-3803-7831-a375-c2e59449a42b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_f4ea12e12c2c7e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2923f-d10e-7030-bd9c-ae6670755f5b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
