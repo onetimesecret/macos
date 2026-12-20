@@ -1,0 +1,50 @@
+docs/plans/notebook-ux.md
+  s_118e7ddd8a3109::t_8cca358f9ef52c 28
+shell/Sources/CompanionKit/ProjectExplorer.swift
+  s_118e7ddd8a3109::t_80e0cbe568ba65 841,851
+docs/spec/design/operational-notebook/sealed-strings.md
+  s_118e7ddd8a3109::t_3e9385defd1ecf 370-375
+crates/core/src/references.rs
+  s_118e7ddd8a3109::t_e3f240988d8f9b 128
+  s_118e7ddd8a3109::t_a152d4fc295ac2 114-115,278-279,297-300,303-305,308-317,321-322,335,338-339,345,347,374-378,423,442,468
+  s_118e7ddd8a3109::t_6ed2e1c6ee8bf1 119-127,129,133-140,301-302,306-307
+  s_118e7ddd8a3109::t_6d844d12c4823a 130-132,323-327
+  s_118e7ddd8a3109::t_7f3fdebaa2ef03 274-277,318-320
+crates/ffi/include/companion_ffi.h
+  s_118e7ddd8a3109::t_80e0cbe568ba65 893
+shell/Tests/CompanionKitTests/ScratchpadLongPageTests.swift
+  s_118e7ddd8a3109::t_cd68bdbbc60dd6 1124,1126,1129-1141,1149-1155,1158-1177
+  s_118e7ddd8a3109::t_37b1f82e3a5912 1127-1128
+  s_118e7ddd8a3109::t_dcf6682d89a17b 1143,1145
+  s_118e7ddd8a3109::t_0e74726432bbda 1125,1142,1144,1146-1148,1156-1157
+crates/ffi/src/scratch_references.rs
+  s_118e7ddd8a3109::t_7f3fdebaa2ef03 137-151,165-167,176-177,184-188
+  s_118e7ddd8a3109::t_e3f240988d8f9b 175,181-182
+  s_118e7ddd8a3109::t_1228d3854c41a8 3,133-136,152-164,168-174,183,195-198
+  s_118e7ddd8a3109::t_6d844d12c4823a 178-180,189-194
+  s_118e7ddd8a3109::t_1e7506f31c499f 199
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_118e7ddd8a3109::t_80e0cbe568ba65 1640-1643
+shell/Sources/CompanionKit/PageModel.swift
+  s_118e7ddd8a3109::t_80e0cbe568ba65 6000,6002-6007
+crates/core/src/references/tests.rs
+  s_118e7ddd8a3109::t_d0c1d56e609448 192-203,205-208,213-218
+  s_118e7ddd8a3109::t_37b1f82e3a5912 204,209-212
+  s_118e7ddd8a3109::t_a1c384e010d17e 191
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f36f3422c7c2699ee93978fe73890556878b77cb",
+  "prompts": {},
+  "sessions": {
+    "s_118e7ddd8a3109": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d68-460a-7f32-8457-54bfed4b3e60",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
