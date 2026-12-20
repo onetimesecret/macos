@@ -1,0 +1,31 @@
+tools/content-tagging/Fixtures/logs/fresh/annotations.json
+  s_e62bc54c425ea0::t_16ad96c518cfac 74
+  s_e62bc54c425ea0::t_1296441e15c34c 1-73,75-95
+tools/content-tagging/Fixtures/logs/fresh/debian-syslog.log
+  s_e62bc54c425ea0::t_1296441e15c34c 1-18
+tools/content-tagging/Fixtures/logs/fresh/application-json.log
+  s_e62bc54c425ea0::t_1296441e15c34c 1-18
+tools/content-tagging/Fixtures/logs/fresh/nginx-access.log
+  s_e62bc54c425ea0::t_1296441e15c34c 1-18
+tools/content-tagging/Fixtures/logs/fresh/apache-access.log
+  s_e62bc54c425ea0::t_1296441e15c34c 1-18
+tools/content-tagging/Fixtures/logs/fresh/postgresql.log
+  s_e62bc54c425ea0::t_16ad96c518cfac 17
+  s_e62bc54c425ea0::t_1296441e15c34c 1-16,18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0ad4ed3c9c6845b4b82bfabc517438de823ebd8c",
+  "prompts": {},
+  "sessions": {
+    "s_e62bc54c425ea0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28fb3-61f5-7743-86bc-26a540cb784e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
