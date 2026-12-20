@@ -1,0 +1,30 @@
+shell/Sources/CompanionKit/ContinuousPadDocument.swift
+  h_c08d886a405493 400,417-422,424
+shell/Sources/CompanionKit/Editor/EditorDocumentAddress.swift
+  h_c08d886a405493 321,324
+shell/Sources/CompanionKit/Editor/EditorLanguageActions.swift
+  h_c08d886a405493 104,111
+shell/Sources/CompanionKit/Editor/EditorSealedObjects.swift
+  h_c08d886a405493 70-79,143
+shell/Sources/CompanionKit/Editor/InkEditorCoordinator.swift
+  h_c08d886a405493 94-96,1039,1042,1230,1241
+shell/Sources/CompanionKit/Editor/InkTextView+ClipboardAndDrags.swift
+  h_c08d886a405493 6-8,10-11,19-52,87,93
+shell/Sources/CompanionKit/Editor/InkTextView.swift
+  h_c08d886a405493 905,929
+shell/Sources/CompanionKit/ScratchpadClipboard.swift
+  h_c08d886a405493 28,32,34-35,40
+shell/Tests/CompanionKitTests/ScratchpadClipboardTests.swift
+  h_c08d886a405493 163-211,217,307-308,319-321,325
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2b53a06c0533700b3c2494f4ca1833b4977e9f95",
+  "prompts": {},
+  "humans": {
+    "h_c08d886a405493": {
+      "author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
