@@ -1,0 +1,14 @@
+docs/plans/notebook-ux.md
+  h_c08d886a405493 10,14-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fca1bb613172064c4c41016cbaa16ed6d1572d7f",
+  "prompts": {},
+  "humans": {
+    "h_c08d886a405493": {
+      "author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
