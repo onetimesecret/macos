@@ -1,0 +1,58 @@
+shell/Tests/CompanionKitTests/FileDocumentTests.swift
+  s_14420dc5fd991d::t_7ce2f6e3989764 27,40
+shell/Tests/CompanionKitTests/ScratchpadLongPageTests.swift
+  s_14420dc5fd991d::t_7ce2f6e3989764 765-808,970-1043,1053-1056
+  s_14420dc5fd991d::t_15afe12d11bd22 1044-1052
+  s_f4ea12e12c2c7e::t_485e1653816a89 1057
+crates/ffi/src/scratch_references.rs
+  s_14420dc5fd991d::t_38def4fe0a5f92 118-120,127-129,147-148,154-159
+  s_14420dc5fd991d::t_3595e936c0e0c1 3,106-117,121-126,130-146,149-153,160-161
+shell/Sources/CompanionKit/ProjectExplorer.swift
+  s_14420dc5fd991d::t_15afe12d11bd22 851
+  s_14420dc5fd991d::t_d551a1ed98fa4f 841
+shell/Sources/CompanionKit/WorkbookReference.swift
+  s_14420dc5fd991d::t_6c28d3fa3edb51 102,145-146,153,155,166,236,247,249-253
+  s_14420dc5fd991d::t_d551a1ed98fa4f 5-15,147-152,154,172
+crates/ffi/include/companion_ffi.h
+  s_14420dc5fd991d::t_3595e936c0e0c1 891-894
+crates/core/src/references/tests.rs
+  s_14420dc5fd991d::t_985363dd78509a 190-216
+  s_14420dc5fd991d::t_017f8c9591723f 144-154
+  s_14420dc5fd991d::t_a586c7b09b3992 143,189
+shell/Sources/CompanionKit/PageModel.swift
+  s_14420dc5fd991d::t_15afe12d11bd22 5925-5929
+  s_14420dc5fd991d::t_7e34bbb00b3f76 2439,2441,2446-2449,5259-5260,5915,5945-5946,5949-5951,5955,5958,7046
+  s_14420dc5fd991d::t_d551a1ed98fa4f 5944,5947-5948
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_14420dc5fd991d::t_7e34bbb00b3f76 1636-1644
+crates/core/src/references.rs
+  s_14420dc5fd991d::t_fb54e1d1f2e3ed 4,259-277,280-297,305-308,311-312
+  s_14420dc5fd991d::t_38def4fe0a5f92 301-304,309-310,367-369
+  s_14420dc5fd991d::t_58a3b63f91b9b3 298
+  s_14420dc5fd991d::t_dc538296d61778 25-34,124-127,203,243-246,258,370
+  s_14420dc5fd991d::t_b4ea1f8cd98c86 299-300
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fa723e0c8c4e16685fdbb2a4899cd8475b921300",
+  "prompts": {},
+  "sessions": {
+    "s_14420dc5fd991d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2923e-d340-7c81-9c56-42e1072820ca",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_f4ea12e12c2c7e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2923f-d10e-7030-bd9c-ae6670755f5b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
