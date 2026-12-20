@@ -1,0 +1,25 @@
+shell/Sources/CompanionKit/Editor/InkEditorCoordinator.swift
+  s_12a3dc9c33c879::t_fd493f221c0711 1031-1034
+shell/Sources/CompanionKit/KindDetails.swift
+  s_12a3dc9c33c879::t_fd493f221c0711 111-119,128
+shell/Sources/CompanionKit/WorkbookReferenceControls.swift
+  s_12a3dc9c33c879::t_fd493f221c0711 399-400,402-405
+shell/Sources/CompanionKit/Preview/DocumentPreviewView.swift
+  s_12a3dc9c33c879::t_fd493f221c0711 786-789
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c31dfe73919afe319344c3f7f356365f384f2d10",
+  "prompts": {},
+  "sessions": {
+    "s_12a3dc9c33c879": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28fce-12c4-71b2-a6ea-3a9bccffd755",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
