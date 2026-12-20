@@ -1,0 +1,20 @@
+docs/spec/design/operational-notebook/sealed-strings.md
+  s_12a3dc9c33c879::t_36b1c9f3fad7cb 419-423
+  s_12a3dc9c33c879::t_66bfbcee594329 418,424-428
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "cc28bf1460b74c52cfc3a635290bb062784dcd7b",
+  "prompts": {},
+  "sessions": {
+    "s_12a3dc9c33c879": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28fce-12c4-71b2-a6ea-3a9bccffd755",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": null
+    }
+  }
+}
