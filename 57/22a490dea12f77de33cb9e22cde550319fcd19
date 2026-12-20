@@ -1,0 +1,56 @@
+crates/core/src/files.rs
+  h_c08d886a405493 7,9,338-351,361,509-514,553,583,611,618,623,632,719,766,1268,1782
+crates/core/src/references.rs
+  h_c08d886a405493 174,178-181,183-194,221,232-235,345
+crates/core/src/references/tests.rs
+  h_c08d886a405493 309-310,375-412
+docs/plans/notebook-ux.md
+  h_c08d886a405493 10,15-18,25-31,35-36
+docs/spec/design/command-palette/README.md
+  h_c08d886a405493 41-45,66-67,74-75
+docs/spec/design/operational-notebook/scratchpad-capture.md
+  h_c08d886a405493 54-62,115-121
+docs/spec/design/operational-notebook/sealed-strings.md
+  h_c08d886a405493 503-507,527-529,544
+shell/Sources/CompanionKit/Editor/InkEditorCoordinator.swift
+  h_c08d886a405493 330-399,512-513
+shell/Sources/CompanionKit/Editor/InkTextView.swift
+  h_c08d886a405493 302
+shell/Sources/CompanionKit/OutlineStore.swift
+  h_c08d886a405493 7-18,26-43
+shell/Sources/CompanionKit/OutlineView.swift
+  h_c08d886a405493 277-278,290,292,296,300-305,310-311,315,317,326
+shell/Sources/CompanionKit/PageModel.swift
+  h_c08d886a405493 5287-5342,7670-7694
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  h_c08d886a405493 332,357,1158-1165,1170-1216,1342,1525-1534
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  h_c08d886a405493 326,1885-1901
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  h_c08d886a405493 326,1887-1903
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  h_c08d886a405493 326,1887-1903
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  h_c08d886a405493 326,1887-1903
+shell/Sources/CompanionKit/ScratchpadRowDrop.swift
+  h_c08d886a405493 1-64
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  h_c08d886a405493 72-76,115,958-976,1047,1049-1051,1404-1405,1409-1412,1414-1415,1427,1439-1440,1461
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  h_c08d886a405493 141-396
+shell/Tests/CompanionKitTests/ScratchpadLongPageTests.swift
+  h_c08d886a405493 308-378,1047-1075
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  h_c08d886a405493 428,485-495,508-563,3918-3922,3926-3928
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5722a490dea12f77de33cb9e22cde550319fcd19",
+  "prompts": {},
+  "humans": {
+    "h_c08d886a405493": {
+      "author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
