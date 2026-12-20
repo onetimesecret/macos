@@ -1,0 +1,37 @@
+crates/core/src/references/tests.rs
+  s_12a3dc9c33c879::t_ed13d67ce4857d 72
+  s_12a3dc9c33c879::t_adeb24df96c661 73-97
+  s_12a3dc9c33c879::t_45774952409962 98-99
+crates/core/src/store.rs
+  s_12a3dc9c33c879::t_adeb24df96c661 1974-1977
+shell/Sources/CompanionKit/KindDetails.swift
+  s_12a3dc9c33c879::t_adeb24df96c661 111-113
+crates/ffi/src/notebook_save.rs
+  s_12a3dc9c33c879::t_adeb24df96c661 281,284,289-292,302
+crates/core/src/workbook_reference.rs
+  s_12a3dc9c33c879::t_adeb24df96c661 8
+shell/Sources/CompanionKit/Preview/DocumentPreviewView.swift
+  s_12a3dc9c33c879::t_adeb24df96c661 786,788
+shell/Tests/CompanionKitTests/ScratchpadLongPageTests.swift
+  s_12a3dc9c33c879::t_adeb24df96c661 890-921
+shell/Sources/CompanionKit/Editor/InkEditorCoordinator.swift
+  s_12a3dc9c33c879::t_adeb24df96c661 1103-1106
+docs/spec/design/operational-notebook/sealed-strings.md
+  s_12a3dc9c33c879::t_adeb24df96c661 418-428
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4162eade098a4f0ac2ea792c3e100337ca5fe091",
+  "prompts": {},
+  "sessions": {
+    "s_12a3dc9c33c879": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28fce-12c4-71b2-a6ea-3a9bccffd755",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
