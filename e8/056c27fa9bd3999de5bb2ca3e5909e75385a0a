@@ -1,0 +1,21 @@
+shell/Sources/CompanionKit/PageModel+Outline.swift
+  s_0a576043a6e5a0::t_08037fcdec00d2 50,53
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_0a576043a6e5a0::t_08037fcdec00d2 169,184,187-194
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e8056c27fa9bd3999de5bb2ca3e5909e75385a0a",
+  "prompts": {},
+  "sessions": {
+    "s_0a576043a6e5a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29277-3701-7131-9183-ff67611f0160",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
