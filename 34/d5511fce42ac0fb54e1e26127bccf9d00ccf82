@@ -1,0 +1,25 @@
+docs/spec/design/operational-notebook/sealed-strings.md
+  s_4ff21a2a74117f::t_af3c39c6e2dcfc 425-427,442
+shell/Tests/CompanionKitTests/ScratchpadLongPageTests.swift
+  s_4ff21a2a74117f::t_af3c39c6e2dcfc 859-887
+shell/Sources/CompanionKit/OutlineStore.swift
+  s_4ff21a2a74117f::t_af3c39c6e2dcfc 7-18,26-43
+shell/Sources/CompanionKit/OutlineView.swift
+  s_4ff21a2a74117f::t_af3c39c6e2dcfc 277-278,290,292,296,300-305,310-311,315,317,323
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "34d5511fce42ac0fb54e1e26127bccf9d00ccf82",
+  "prompts": {},
+  "sessions": {
+    "s_4ff21a2a74117f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a293c1-c9e8-7261-bb69-38d5d050916b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
