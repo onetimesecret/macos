@@ -1,0 +1,39 @@
+docs/spec/feature/document-window/README.md
+  s_0a576043a6e5a0::t_08037fcdec00d2 16
+shell/Tests/CompanionKitTests/ScratchpadLongPageTests.swift
+  s_0a576043a6e5a0::t_08037fcdec00d2 612,624-658
+  s_0a576043a6e5a0::t_c39f12f5827c56 659-660
+shell/Sources/CompanionKit/OutlineView.swift
+  s_0a576043a6e5a0::t_08037fcdec00d2 130
+shell/Sources/CompanionKit/ScratchpadSurface.swift
+  s_0a576043a6e5a0::t_08037fcdec00d2 4-9,24
+shell/Sources/OnetimePad/MainMenuController.swift
+  s_0a576043a6e5a0::t_08037fcdec00d2 312
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_0a576043a6e5a0::t_08037fcdec00d2 1441
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_0a576043a6e5a0::t_08037fcdec00d2 1441
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_0a576043a6e5a0::t_08037fcdec00d2 1439
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_0a576043a6e5a0::t_08037fcdec00d2 1441
+shell/Sources/CompanionKit/PageModel.swift
+  s_0a576043a6e5a0::t_08037fcdec00d2 2420,2427-2436
+  s_0a576043a6e5a0::t_9fc26a75d9dedc 2437-2438
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d36a57be3585c0b8fae79f3d82b21bde776a160a",
+  "prompts": {},
+  "sessions": {
+    "s_0a576043a6e5a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29277-3701-7131-9183-ff67611f0160",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
