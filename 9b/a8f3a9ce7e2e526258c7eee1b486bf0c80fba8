@@ -1,0 +1,26 @@
+crates/core/src/references/tests.rs
+  s_4ff21a2a74117f::t_41406a372780ef 253-257,259-262,264-271,274-279,281-284,286-289
+  s_4ff21a2a74117f::t_da6eed8e0b49c4 186-187,252,258,263,272-273,280,285
+crates/core/src/files.rs
+  s_4ff21a2a74117f::t_8f4ceb79cdaa7a 7,9,338-351,361,509-514,553,583,611,618,623,632,719,766,1268,1782
+crates/core/src/references.rs
+  s_4ff21a2a74117f::t_a654f00ad26007 174,178-181,183-194,221,232-235,345
+docs/spec/design/operational-notebook/sealed-strings.md
+  s_4ff21a2a74117f::t_17d4e50ebc1432 401-405
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9ba8f3a9ce7e2e526258c7eee1b486bf0c80fba8",
+  "prompts": {},
+  "sessions": {
+    "s_4ff21a2a74117f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a293c1-c9e8-7261-bb69-38d5d050916b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
