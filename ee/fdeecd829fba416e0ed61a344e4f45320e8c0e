@@ -1,0 +1,36 @@
+tools/content-tagging/Sources/ContentTagging/LogComparison.swift
+  s_e62bc54c425ea0::t_c6a8789ab7c7d4 48,190,194-200,204-206,208,210-212,236-238,240,243,245,251-253,258-265
+  s_e62bc54c425ea0::t_463056e91358c4 274
+  s_e62bc54c425ea0::t_71f207b48a5f00 270-273,275,279-282,286-287,291-312,315-320,322-326,328-331
+  s_e62bc54c425ea0::t_f19d4cdc18cebf 14,45-46,49,67-77,79-99,101-113,126-128,132-134,150,155-162,166,174-187,189
+  s_e62bc54c425ea0::t_c4613a2fd26640 131,135-139,188,207,257
+  s_e62bc54c425ea0::t_fdcb5c14e16518 313-314,321
+  s_14420dc5fd991d::t_81f269264f0c16 191
+tools/content-tagging/Tests/ContentTaggingTests/LogComparisonTests.swift
+  s_e62bc54c425ea0::t_1b77cc8b32ea53 54-108
+  s_e62bc54c425ea0::t_9a4820f3103df8 109-117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "eefdeecd829fba416e0ed61a344e4f45320e8c0e",
+  "prompts": {},
+  "sessions": {
+    "s_14420dc5fd991d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2923e-d340-7c81-9c56-42e1072820ca",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_e62bc54c425ea0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28fb3-61f5-7743-86bc-26a540cb784e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
