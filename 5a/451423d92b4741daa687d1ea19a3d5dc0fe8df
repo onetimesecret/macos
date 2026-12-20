@@ -1,0 +1,23 @@
+docs/spec/design/operational-notebook/sidebar-information-architecture.md
+  s_8a7972d9f2f6bb::t_d88f137b23374d 168-171
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_8a7972d9f2f6bb::t_15c9aed5610e70 5-6,343,428,430,432-441,474,1928
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_8a7972d9f2f6bb::t_6f02930d4d26b3 3856-3869,3891,3893,3896
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5a451423d92b4741daa687d1ea19a3d5dc0fe8df",
+  "prompts": {},
+  "sessions": {
+    "s_8a7972d9f2f6bb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a292e6-0413-70f2-9148-287375299212",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
