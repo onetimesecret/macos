@@ -1,0 +1,37 @@
+crates/ffi/src/workbook_header_tests.rs
+  s_12a3dc9c33c879::t_e3683ede3baf6b 53-57,59-66
+crates/ffi/src/vault_catalog.rs
+  s_12a3dc9c33c879::t_5f19303955870f 3,97-98,105-106,112-113,117-119,208,373,376,383,392,405,411,437-447,487
+  s_12a3dc9c33c879::t_3da5b32ce15128 114-116,425-427
+crates/ffi/src/workbook_header.rs
+  s_12a3dc9c33c879::t_bd0f03019848ab 116
+crates/ffi/src/notebook_save.rs
+  s_12a3dc9c33c879::t_3da5b32ce15128 105-107,136-137,302-309,320-328
+  s_12a3dc9c33c879::t_5f19303955870f 88,135,138,207,259,316,319,413-426,445
+crates/ffi/src/vault_organization.rs
+  s_12a3dc9c33c879::t_3da5b32ce15128 38-40
+  s_12a3dc9c33c879::t_5f19303955870f 358,364,514,520
+crates/ffi/include/companion_ffi.h
+  s_12a3dc9c33c879::t_a1a2babf8f7ab8 304-308
+  s_12a3dc9c33c879::t_5f19303955870f 317
+crates/ffi/src/scratch_references.rs
+  s_12a3dc9c33c879::t_a1a2babf8f7ab8 131-147,149-161,174-184,193-194,201,209-212
+  s_12a3dc9c33c879::t_3da5b32ce15128 162-173,185-192,195-200,202-208
+  s_12a3dc9c33c879::t_bd0f03019848ab 148
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "16be335fa413d6405b555dc9989f54173287aece",
+  "prompts": {},
+  "sessions": {
+    "s_12a3dc9c33c879": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28fce-12c4-71b2-a6ea-3a9bccffd755",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
