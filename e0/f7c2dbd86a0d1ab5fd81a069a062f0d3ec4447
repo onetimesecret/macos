@@ -1,0 +1,32 @@
+docs/plans/notebook-ux.md
+  h_c08d886a405493 10,23,25-26
+docs/spec/design/operational-notebook/scratchpad-capture.md
+  h_c08d886a405493 109-115
+shell/Sources/CompanionKit/Editor/InkEditorCoordinator.swift
+  h_c08d886a405493 330-399,512-513
+shell/Sources/CompanionKit/Editor/InkTextView.swift
+  h_c08d886a405493 302
+shell/Sources/CompanionKit/PageModel.swift
+  h_c08d886a405493 5233-5288
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  h_c08d886a405493 1887-1895
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  h_c08d886a405493 1889-1897
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  h_c08d886a405493 1889-1897
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  h_c08d886a405493 1889-1897
+shell/Tests/CompanionKitTests/ScratchpadLongPageTests.swift
+  h_c08d886a405493 308-378
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e0f7c2dbd86a0d1ab5fd81a069a062f0d3ec4447",
+  "prompts": {},
+  "humans": {
+    "h_c08d886a405493": {
+      "author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
