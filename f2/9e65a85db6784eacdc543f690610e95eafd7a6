@@ -1,0 +1,19 @@
+shell/Sources/CompanionKit/Editor/InkTextView.swift
+  s_96ff2077807d7c::t_5fc94ca92c9978 1345,1353,1357,1385-1386,1391-1393,1472-1473
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f29e65a85db6784eacdc543f690610e95eafd7a6",
+  "prompts": {},
+  "sessions": {
+    "s_96ff2077807d7c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29544-3523-7661-b4b7-d8244407575b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
