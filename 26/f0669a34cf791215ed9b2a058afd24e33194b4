@@ -1,0 +1,21 @@
+crates/ffi/src/vault_organization.rs
+  s_12a3dc9c33c879::t_fd493f221c0711 140-143
+crates/ffi/src/scratch_references.rs
+  s_12a3dc9c33c879::t_fd493f221c0711 59-70,79,81-83,93,95
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "26f0669a34cf791215ed9b2a058afd24e33194b4",
+  "prompts": {},
+  "sessions": {
+    "s_12a3dc9c33c879": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28fce-12c4-71b2-a6ea-3a9bccffd755",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
