@@ -1,0 +1,19 @@
+shell/Tests/CompanionKitTests/KeymapDispatchTests.swift
+  s_b014a597f5d561::t_2ef3f9c7b5dc33 1,22-23,30-31,48-55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d40522009a36d0a77f2de408ac163080c1cd83f3",
+  "prompts": {},
+  "sessions": {
+    "s_b014a597f5d561": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d25-b8a4-7a82-bb11-a759207ec9ed",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
