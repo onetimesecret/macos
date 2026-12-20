@@ -1,0 +1,43 @@
+docs/plans/notebook-ux.md
+  s_acaef78162592f::t_c69a32089346b1 10,21-23,31-32
+docs/spec/design/command-palette/README.md
+  s_acaef78162592f::t_b303f8605b6a32 41-45,66-67,74-75
+docs/spec/design/operational-notebook/scratchpad-capture.md
+  s_acaef78162592f::t_e14b1c5a288795 54-60
+shell/Sources/CompanionKit/PageModel.swift
+  s_acaef78162592f::t_78ee128d4da931 7544-7568
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_acaef78162592f::t_a584287825335c 332,357,1158-1165,1170-1210,1336,1519-1528
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_acaef78162592f::t_7e8bebe53206ba 326,1880-1886
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_acaef78162592f::t_a5fa03d056febb 326,1882-1888
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_acaef78162592f::t_297b32c9f64ef4 326,1882-1888
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_acaef78162592f::t_926b3e330b7693 326,1882-1888
+shell/Sources/CompanionKit/ScratchpadRowDrop.swift
+  s_acaef78162592f::t_f48a844faf8f52 1-51
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  s_acaef78162592f::t_6c488002b11675 72-76,115,961-979,1050,1052-1054,1407-1408,1412-1415,1417-1418,1430,1442-1443,1464
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_acaef78162592f::t_a8e503fa0deb1f 141-337
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_acaef78162592f::t_c232f66257cfe9 487,544-554,567-622,3977-3981,3985-3987
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "949095eb64465dae285de9a61ddaf3a501412d83",
+  "prompts": {},
+  "sessions": {
+    "s_acaef78162592f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2920a-3fe0-74d2-b549-0fe8b27187a6",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
