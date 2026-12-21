@@ -1,0 +1,25 @@
+docs/spec/design/operational-notebook/scratchpad-capture.md
+  s_f4dd491316d468::t_6f9b202d1bad01 138-142
+shell/Sources/CompanionKit/Editor/InkTextView+ClipboardAndDrags.swift
+  s_f4dd491316d468::t_5bd9a9a4c10926 150-151
+shell/Sources/CompanionKit/ScratchpadRowDrop.swift
+  s_f4dd491316d468::t_4478fd7b6c9575 34-36,38-41,44-45
+shell/Tests/CompanionKitTests/PageDropRoutingTests.swift
+  s_f4dd491316d468::t_302dea1f17e476 282-329
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b394d388d0cffeb444fa433336d5a85da6dcd0f7",
+  "prompts": {},
+  "sessions": {
+    "s_f4dd491316d468": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29658-4aaa-73d0-acf3-e984a1f925c7",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
