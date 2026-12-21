@@ -1,0 +1,21 @@
+crates/ffi/src/notebook_save.rs
+  s_12a3dc9c33c879::t_0140f4d7dc1aa7 976-977
+  s_12a3dc9c33c879::t_e00564c6b45149 8,10,167-173,220-237,241-242,258-263,267-268,305-310,318-320,326-335,339-342,505-508
+  s_12a3dc9c33c879::t_e1c45135fbe43c 989
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7148c7ab5b71f271fbabf582cac7982e35bf9110",
+  "prompts": {},
+  "sessions": {
+    "s_12a3dc9c33c879": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28fce-12c4-71b2-a6ea-3a9bccffd755",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
