@@ -1,0 +1,19 @@
+shell/Sources/CompanionKit/Resources/Acknowledgements.json
+  s_f4dd491316d468::t_a921ed1d837d9d 66-84,828-846,999-1038,3936-3949,4308,4331,4361,4364
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4ca17eb4f0129f4f1e4284a1311a6da0fdbe9443",
+  "prompts": {},
+  "sessions": {
+    "s_f4dd491316d468": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29658-4aaa-73d0-acf3-e984a1f925c7",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
