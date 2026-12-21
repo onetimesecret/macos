@@ -1,15 +1,15 @@
 docs/plans/notebook-ux.md
-  s_7b6dbbd101c9eb::t_ab2824acde399d 9,13
+  s_118e7ddd8a3109::t_2e886b40855c2f 9,13
 docs/spec/feature/document-window/README.md
-  s_7b6dbbd101c9eb::t_6db558bedca1c8 55
+  s_118e7ddd8a3109::t_987b4fa2e7811d 55
 shell/Sources/CompanionKit/Preview/DocumentPreviewView.swift
-  s_7b6dbbd101c9eb::t_b172b056b90adf 65-69,471,484-488,514-528
+  s_7b6dbbd101c9eb::t_6bcd7a4ff49067 65-69,471,484-488,514-528
 shell/Sources/CompanionKit/Preview/PagePreviewView.swift
-  s_7b6dbbd101c9eb::t_3054b74cacbd44 244-246,253,257-260
+  s_7b6dbbd101c9eb::t_74f939016bac65 244-246,253,257-260
 shell/Tests/CompanionKitTests/MarkdownDeferredRenderingTests.swift
-  s_7b6dbbd101c9eb::t_5fa6399904afcb 273-323
+  s_7b6dbbd101c9eb::t_a17eb344c6d895 273-323
 shell/Tests/CompanionKitTests/MarkdownIntegrationPerformanceTests.swift
-  s_7b6dbbd101c9eb::t_c9ab2e19310051 15-17,43-49,65-80,83-90,94-107,109-111,116,120,122-123
+  s_7b6dbbd101c9eb::t_837ed0c98d8502 15-17,43-49,65-80,83-90,94-107,109-111,116,120,122-123
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -17,11 +17,19 @@ shell/Tests/CompanionKitTests/MarkdownIntegrationPerformanceTests.swift
   "base_commit_sha": "56b1c347ef5a21b64ddf7572c6ca633e745e8c50",
   "prompts": {},
   "sessions": {
+    "s_118e7ddd8a3109": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d68-460a-7f32-8457-54bfed4b3e60",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
     "s_7b6dbbd101c9eb": {
       "agent_id": {
         "tool": "codex",
         "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
-        "model": "gpt-6.2-sol"
+        "model": "gpt-6.3-astra"
       },
       "human_author": "delano <delano@onetimesecret.com>"
     }
