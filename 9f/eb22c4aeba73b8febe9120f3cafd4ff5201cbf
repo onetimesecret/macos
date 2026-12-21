@@ -1,0 +1,21 @@
+tools/content-tagging/Tests/ContentTaggingTests/LogComparisonTests.swift
+  s_e62bc54c425ea0::t_13483dec139057 87-131
+tools/content-tagging/Sources/ContentTagging/LogComparison.swift
+  s_e62bc54c425ea0::t_89165c7b53ee80 48-50,196-200,207-209,212,286,290,292-294,331-333
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9feb22c4aeba73b8febe9120f3cafd4ff5201cbf",
+  "prompts": {},
+  "sessions": {
+    "s_e62bc54c425ea0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28fb3-61f5-7743-86bc-26a540cb784e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
