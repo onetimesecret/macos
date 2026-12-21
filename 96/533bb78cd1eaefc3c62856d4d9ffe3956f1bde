@@ -1,0 +1,22 @@
+crates/core/src/references.rs
+  s_12a3dc9c33c879::t_900cb22a397cb6 20,24-29,32-38,56-59,142,320,337-344,499-501,505,507-508,602
+crates/core/src/persist.rs
+  s_12a3dc9c33c879::t_900cb22a397cb6 19,453-454,456-468,495-496,498,504-511
+  s_12a3dc9c33c879::t_d2b43e47b387b6 497,512-513
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "96533bb78cd1eaefc3c62856d4d9ffe3956f1bde",
+  "prompts": {},
+  "sessions": {
+    "s_12a3dc9c33c879": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28fce-12c4-71b2-a6ea-3a9bccffd755",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
