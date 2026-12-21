@@ -1,11 +1,11 @@
-scripts/build-core.sh
-  s_1d29411220b911::t_6515c395344994 81-84
-  s_1d29411220b911::t_54388223fdd365 97-98
 scripts/tests/test_build_tags.py
-  s_1d29411220b911::t_fea23b44a5e054 78-80
   s_1d29411220b911::t_97abc6e3f23d41 1725-1774
+  s_1d29411220b911::t_fea23b44a5e054 78-80
   s_1d29411220b911::t_ec5c61e0be8764 8
-  s_7b6dbbd101c9eb::t_4cca290c97e731 1775-1776
+  s_7b6dbbd101c9eb::t_15abd027576e16 1775-1776
+scripts/build-core.sh
+  s_1d29411220b911::t_54388223fdd365 97-98
+  s_1d29411220b911::t_6515c395344994 81-84
 ---
 {
   "schema_version": "authorship/3.0.0",
