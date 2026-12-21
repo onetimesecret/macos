@@ -52,6 +52,14 @@ shell/Tests/OnetimePadTests/WorkspaceScenarioTests.swift
       },
       "human_author": "delano <delano@onetimesecret.com>"
     },
+    "s_90f5e62f60efbe": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28e97-84cb-7061-a8b0-cf73d77314bf",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
     "s_99d99b6206f7ec": {
       "agent_id": {
         "tool": "claude",
