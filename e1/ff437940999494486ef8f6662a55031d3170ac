@@ -1,0 +1,28 @@
+crates/core/src/persist.rs
+  s_12a3dc9c33c879::t_c023f95695d470 19,142-143,154-155,158,169,422,433-475,480-494,496
+  s_12a3dc9c33c879::t_e7b8f39bd5a9b0 156-157,476-479
+crates/core/src/references.rs
+  s_12a3dc9c33c879::t_032fb21bded8ab 19-36,42-71,131-133,145,149-153,357-362,402-423,426-442,447-449,453-458,497
+  s_12a3dc9c33c879::t_e7b8f39bd5a9b0 37-41,143-144,424-425,443-446,450-452
+  s_12a3dc9c33c879::t_4bac48cd48371d 18
+crates/core/src/store.rs
+  s_12a3dc9c33c879::t_032fb21bded8ab 242,289
+crates/core/src/sheet.rs
+  s_12a3dc9c33c879::t_032fb21bded8ab 379-384
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e1ff437940999494486ef8f6662a55031d3170ac",
+  "prompts": {},
+  "sessions": {
+    "s_12a3dc9c33c879": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28fce-12c4-71b2-a6ea-3a9bccffd755",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
