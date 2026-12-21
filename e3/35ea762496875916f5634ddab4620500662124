@@ -2,10 +2,10 @@ docs/spec/feature/dock-terminal/02-implementation-brief.md
   s_c7ed9de5848ec4::t_280974f1ba5ebe 1-87
 docs/spec/feature/dock-terminal/README.md
   s_c7ed9de5848ec4::t_d88aea86ae447e 1-15
-docs/spec/feature/dock-terminal/03-stdin-stdout.md
-  s_d10e5e241ed51b::t_9f9684ab882f99 1-74
 docs/spec/feature/dock-terminal/01-overview.md
   s_9a153467a99cc3::t_b0b5c4725d84b2 1-171
+docs/spec/feature/dock-terminal/03-stdin-stdout.md
+  s_d10e5e241ed51b::t_9f9684ab882f99 1-74
 ---
 {
   "schema_version": "authorship/3.0.0",
