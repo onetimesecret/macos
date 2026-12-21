@@ -1,0 +1,97 @@
+Cargo.lock
+  s_12a3dc9c33c879::t_455b30296af96b 256,260
+crates/core/Cargo.toml
+  s_12a3dc9c33c879::t_28a5130dfc2daa 20,26
+crates/core/src/files.rs
+  s_12a3dc9c33c879::t_ee19efbf80e545 7,9,338-351,361,505-516,553,583,611,618,623,632,719,766,1268,1782
+crates/core/src/kind_detection.rs
+  s_12a3dc9c33c879::t_9dbfd0ec5193dc 1-466
+crates/core/src/lib.rs
+  s_12a3dc9c33c879::t_4923b0e932e6bf 18,27,32
+crates/core/src/persist.rs
+  s_12a3dc9c33c879::t_ec13368909f37f 598-608,1182-1207,2601-2610
+crates/core/src/references.rs
+  s_12a3dc9c33c879::t_477313ca848eb9 1-518
+crates/core/src/references/tests.rs
+  s_12a3dc9c33c879::t_a4d74e5419723f 1-394
+crates/core/src/sheet.rs
+  s_12a3dc9c33c879::t_a6703054eef7b0 314,373
+crates/core/src/store.rs
+  s_12a3dc9c33c879::t_596d47580f1ab7 2160-2171
+crates/core/src/suggestable.rs
+  s_12a3dc9c33c879::t_863916fc3024d8 1-178
+crates/ffi/include/companion_ffi.h
+  s_12a3dc9c33c879::t_ad12c9ab9bf79a 887-898
+crates/ffi/src/files.rs
+  s_12a3dc9c33c879::t_488f7e87bb870a 1694
+crates/ffi/src/lib.rs
+  s_0761919dae43bb::t_cf5f8a648a6e8b 19,207,749,2719-2724,3851-3853,3866,3869,3872,3993-3994,4113-4135,4156,5067,8779-8867,8893
+crates/ffi/src/scratch_references.rs
+  s_0761919dae43bb::t_741c9831f1bdb6 1-322
+crates/ffi/src/sync_driver.rs
+  s_0761919dae43bb::t_e868c3354bb74c 2725
+docs/plans/notebook-ux.md
+  s_0761919dae43bb::t_3788b75893316f 10,14-32,40-43,45
+docs/spec/design/operational-notebook/README.md
+  s_0761919dae43bb::t_2fda3b25d9efd9 12-16
+docs/spec/design/operational-notebook/conceptual-model.md
+  s_0761919dae43bb::t_dd293bcb96724f 50-54,58-61
+docs/spec/design/operational-notebook/scratchpad-capture.md
+  s_0761919dae43bb::t_6e356b7088cdcc 72-77,131-132
+docs/spec/design/operational-notebook/sealed-strings.md
+  s_0761919dae43bb::t_edfdc132176d29 1-460
+docs/spec/design/operational-notebook/sidebar-information-architecture.md
+  s_0761919dae43bb::t_b50a058e7cbd30 189-200
+docs/spec/feature/document-window/README.md
+  s_0761919dae43bb::t_4f95c105c8dd6b 36-44
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_0761919dae43bb::t_e44fb32f3acaa9 1616-1654,2588-2591
+shell/Sources/CompanionKit/Editor/EditorSealedObjects.swift
+  s_0761919dae43bb::t_d6cbf081be5998 72-76,79,100-102,159,164-165
+shell/Sources/CompanionKit/OutlineStore.swift
+  s_0761919dae43bb::t_ee7e5b6a178378 7-18,24,26-43,175,193-194
+shell/Sources/CompanionKit/OutlineView.swift
+  s_0761919dae43bb::t_87406fd73dfeec 249-250,274-281,288-335
+shell/Sources/CompanionKit/PageModel.swift
+  s_0761919dae43bb::t_7e43b38e20d8d5 1003,1091-1093,2438-2463,2697-2699,3135-3139,4221,4686,5259-5260,5573,5742,5971,5981-5985,6000-6009,6013,6016,7104,7114-7116,7531,7622,7703,7751,9779,9793-9794
+shell/Sources/CompanionKit/ProjectExplorer.swift
+  s_0761919dae43bb::t_334b45df60a1b2 841,851
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_0761919dae43bb::t_421ef836c7aa89 1865-1869
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_0761919dae43bb::t_3708fb4ae936b0 1867-1871
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_0761919dae43bb::t_7dd8dcc9490739 1867-1871
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_0761919dae43bb::t_33ff463c2b2326 1867-1871
+shell/Sources/CompanionKit/WorkbookReference.swift
+  s_0761919dae43bb::t_94a2b58d3d3c46 5-15,102,145-155,166,172,236,247,249-253
+shell/Tests/CompanionKitTests/FileDocumentTests.swift
+  s_0761919dae43bb::t_f940902914703d 27,40
+shell/Tests/CompanionKitTests/ScratchpadLongPageTests.swift
+  s_0761919dae43bb::t_855de201b8613f 792-1463
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2770a23df551bacf7c1b399227491ea8368a6534",
+  "prompts": {},
+  "sessions": {
+    "s_0761919dae43bb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a296aa-f327-7152-bfe9-feac18667fb4",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_12a3dc9c33c879": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28fce-12c4-71b2-a6ea-3a9bccffd755",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
