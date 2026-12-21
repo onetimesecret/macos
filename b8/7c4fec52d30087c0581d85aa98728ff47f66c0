@@ -1,31 +1,31 @@
-CHANGELOG.md
-  s_8f1fb808c57ac4::t_979c8fa5616cb9 826-830
-  s_8f1fb808c57ac4::t_9a642af9d2a42f 24-29
 shell/Tests/CompanionKitTests/EditorCalculationTests.swift
   s_6335ceae7bc0f6::t_ca99553801a7ee 489-501
-  s_6335ceae7bc0f6::t_81a495b8f89757 535-572
+  s_6335ceae7bc0f6::t_80f41bfec2ebdb 535-572
+CHANGELOG.md
+  s_8f1fb808c57ac4::t_979c8fa5616cb9 826-830
+  s_8f1fb808c57ac4::t_b0ffdcfc572d5c 24-29
 shell/Sources/CompanionKit/CommandPalette.swift
-  s_8f1fb808c57ac4::t_149cc637e4f22c 59,136-137
+  s_7b6dbbd101c9eb::t_35c88bb5483030 59,136-137
 shell/Sources/CompanionKit/Keymap/CommandID.swift
-  s_8f1fb808c57ac4::t_cbeb31afc734a2 100-101,161
+  s_7b6dbbd101c9eb::t_dc57ad44468644 100-101,161
 shell/Sources/CompanionKit/Keymap/KeymapRegistry.swift
-  s_8f1fb808c57ac4::t_dacfcfe2de8d0e 122
+  s_7b6dbbd101c9eb::t_f7617081f5c26b 122
 shell/Sources/CompanionKit/PageModel.swift
-  s_7b6dbbd101c9eb::t_803f7be0ef8812 877-885,1902
+  s_118e7ddd8a3109::t_ed85cf6caf8111 877-885,1902
 shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
-  s_7b6dbbd101c9eb::t_b6cb3d17f94eb9 706,1444
+  s_118e7ddd8a3109::t_cb43e6dd716f20 706,1444
 shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
-  s_7b6dbbd101c9eb::t_fe5db9c085349f 704,1446
+  s_118e7ddd8a3109::t_162b7bf819f5d0 704,1446
 shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
-  s_7b6dbbd101c9eb::t_9981863cf6dce9 704,1446
+  s_118e7ddd8a3109::t_1de1239820c404 704,1446
 shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
-  s_7b6dbbd101c9eb::t_c38b584da25a54 704,1446
+  s_118e7ddd8a3109::t_a2779cdc4bf089 704,1446
 shell/Sources/CompanionKit/ScratchpadSurface.swift
-  s_12247f0fcbae58::t_00ae317c9d4452 79,102
+  s_12247f0fcbae58::t_656fc7e9170b58 79,102
 shell/Sources/CompanionKit/SettingsSections.swift
-  s_12247f0fcbae58::t_06a2ceaaed85b0 423-430
+  s_12247f0fcbae58::t_c5e54e519d7f43 423-430
 shell/Tests/CompanionKitTests/CommandPaletteTests.swift
-  s_8f1fb808c57ac4::t_3b4232d86e9813 38
+  s_7b6dbbd101c9eb::t_0ccf94add2cffd 38
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -33,6 +33,14 @@ shell/Tests/CompanionKitTests/CommandPaletteTests.swift
   "base_commit_sha": "b87c4fec52d30087c0581d85aa98728ff47f66c0",
   "prompts": {},
   "sessions": {
+    "s_118e7ddd8a3109": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d68-460a-7f32-8457-54bfed4b3e60",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
     "s_12247f0fcbae58": {
       "agent_id": {
         "tool": "claude",
@@ -53,7 +61,7 @@ shell/Tests/CompanionKitTests/CommandPaletteTests.swift
       "agent_id": {
         "tool": "codex",
         "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
-        "model": "gpt-6.2-sol"
+        "model": "gpt-6.3-astra"
       },
       "human_author": "delano <delano@onetimesecret.com>"
     },
