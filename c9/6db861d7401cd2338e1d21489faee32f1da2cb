@@ -1,0 +1,53 @@
+shell/Tests/LayoutHarnessTests/RecoveryDiscardTests.swift
+  s_1b89529441c568::t_9214c47dbcd008 168,189
+shell/Sources/CompanionKit/PageModel.swift
+  s_1b89529441c568::t_9214c47dbcd008 811-812,815-816,818,2600-2601,2724-2727,2729-2730,2733,2744-2756,6813-6816
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_1b89529441c568::t_9214c47dbcd008 660,662,673-679,683-686,690-696,2440,2443-2454
+crates/core/src/persist.rs
+  s_1b89529441c568::t_bc64bff97913e2 196,202-269,279,288,305,309-316,319-333,335-336,338-339,341,343-348,720-721,2186,2197-2203,2206-2220
+CHANGELOG.md
+  s_1b89529441c568::t_9214c47dbcd008 196-202
+shell/Sources/CompanionKit/PageRefusalBanner.swift
+  s_1b89529441c568::t_9214c47dbcd008 186
+crates/ffi/include/companion_ffi.h
+  s_1b89529441c568::t_6bb0949bf94b33 1341-1344,1347-1361,1365-1373
+crates/ffi/src/lib.rs
+  s_1b89529441c568::t_312f781feed1be 10428
+docs/spec/feature/file-editing/README.md
+  s_1b89529441c568::t_9214c47dbcd008 457-468
+shell/Sources/CompanionKit/LedgerView.swift
+  s_1b89529441c568::t_9214c47dbcd008 6,26-29,32-38,41,43,104-112,115,119,124-130,132-140
+crates/ffi/src/history.rs
+  s_1b89529441c568::t_6bb0949bf94b33 10,16,30-31,35,40-48,56,69-106,117,137,139-144,147,153,158,166,176-178,184-187,205,208,211,213-219,270-273,275,302,338-356,425-427,476,482-499,506-517,519,528,530-531,534,536,541,549-550,555,567,569-576,580,588-589,607,618,628,633
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_1b89529441c568::t_9214c47dbcd008 705,713-722
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_1b89529441c568::t_9214c47dbcd008 703,711-720
+docs/qa/verification-procedures/locked-keychain.md
+  s_1b89529441c568::t_9214c47dbcd008 101-102
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_1b89529441c568::t_9214c47dbcd008 703,711-720
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_1b89529441c568::t_9214c47dbcd008 703,711-720
+shell/Tests/CompanionKitTests/FileDocumentTests.swift
+  s_1b89529441c568::t_9214c47dbcd008 2870
+shell/Tests/CompanionKitTests/RestoreFailureTests.swift
+  s_1b89529441c568::t_9214c47dbcd008 165,175-181,183-187,194,197,214-215
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c96db861d7401cd2338e1d21489faee32f1da2cb",
+  "prompts": {},
+  "sessions": {
+    "s_1b89529441c568": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6a5c12de-f167-4f84-a3e4-88a1218aa740",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
