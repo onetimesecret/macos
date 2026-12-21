@@ -1,23 +1,23 @@
-shell/Sources/CompanionKit/Editor/InkEditorCoordinator.swift
-  s_89a0fab4e857c2::t_f9ee46f37524ac 220-231,235-237,1786-1788,1797-1803,1807
+CHANGELOG.md
+  s_89a0fab4e857c2::t_e5d22e1a1e44c8 40-44
+  s_89a0fab4e857c2::t_61f0475998b9cd 12-16,45-48
 shell/Tests/CompanionKitTests/ScratchpadHeaderRoomTests.swift
   s_89a0fab4e857c2::t_ee6ec4a5a4e1d8 1-92
-CHANGELOG.md
-  s_89a0fab4e857c2::t_61f0475998b9cd 12-16,45-48
-  s_89a0fab4e857c2::t_e5d22e1a1e44c8 40-44
-shell/Sources/CompanionKit/ScratchpadSurface.swift
-  s_89a0fab4e857c2::t_c85d21e8a77dc5 148-151,173-174,258,263,271-276,307-308,310-311,319-321,330-334,339-346,352-354
-  s_89a0fab4e857c2::t_ae14df33d98437 355
-  s_89a0fab4e857c2::t_61f0475998b9cd 99,135-137,185-190,259-262,264-270,309,322-329,335-338,347-351
 shell/Sources/CompanionKit/EditorCalculations.swift
   s_89a0fab4e857c2::t_11042da3434131 133-135,151,218,228,235,239-241,336,343-355,357-362,368,370-390,400,604-614,619-621
-  s_89a0fab4e857c2::t_971ffd386beaf3 356,363-367,369
   s_89a0fab4e857c2::t_61f0475998b9cd 115-116,187,308-310,435-436
+  s_89a0fab4e857c2::t_971ffd386beaf3 356,363-367,369
+shell/Sources/CompanionKit/Editor/InkEditorCoordinator.swift
+  s_89a0fab4e857c2::t_f9ee46f37524ac 220-231,235-237,1786-1788,1797-1803,1807
+shell/Sources/CompanionKit/ScratchpadSurface.swift
+  s_89a0fab4e857c2::t_ae14df33d98437 355
+  s_89a0fab4e857c2::t_61f0475998b9cd 99,135-137,185-190,259-262,264-270,309,322-329,335-338,347-351
+  s_89a0fab4e857c2::t_c85d21e8a77dc5 148-151,173-174,258,263,271-276,307-308,310-311,319-321,330-334,339-346,352-354
 shell/Tests/CompanionKitTests/EditorCalculationTests.swift
+  s_89a0fab4e857c2::t_d9e3e9b680afca 369
+  s_89a0fab4e857c2::t_971ffd386beaf3 380-395
   s_89a0fab4e857c2::t_235c3d1f444914 367
   s_89a0fab4e857c2::t_c51c586c876742 21-25,149-150,295,299-300,303-308,311-366,368,372,374-379,396-408,559,605
-  s_89a0fab4e857c2::t_971ffd386beaf3 380-395
-  s_89a0fab4e857c2::t_d9e3e9b680afca 369
   s_89a0fab4e857c2::t_aab2e82335bf72 370-371
 ---
 {
