@@ -8,6 +8,14 @@ shell/Sources/CompanionKit/ProjectExplorerView.swift
   s_1f593ecfeefdf5::t_58469b7836a30b 596
   s_42ca2b29aa0efc::t_67af6667dedcf2 597-598
   s_1f593ecfeefdf5::t_77b6764982acd2 597-598
+shell/Sources/CompanionKit/WorkbookReferenceControls.swift
+  s_0bb841341afc6a::t_edc33e22cbcb45 131-132
+.github/workflows/gitlab-macos.yml
+  s_41f726c225e92b::t_36e20739615b3c 98
+shell/Tests/CompanionKitTests/DocumentOpsTests.swift
+  s_41f726c225e92b::t_f068cda96e180d 377
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_41f726c225e92b::t_1f8e7169b3bd38 98
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -60,6 +68,14 @@ shell/Sources/CompanionKit/ProjectExplorerView.swift
         "tool": "claude",
         "id": "e196a135-9f72-427e-b776-eecc8350800a",
         "model": "claude-opus-5-5"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_41f726c225e92b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26c47-40fc-7e42-a94f-0afa8b08efa8",
+        "model": "gpt-6.3-astra"
       },
       "human_author": "delano <delano@onetimesecret.com>"
     },
