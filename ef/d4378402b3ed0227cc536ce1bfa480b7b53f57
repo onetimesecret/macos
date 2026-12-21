@@ -1,0 +1,21 @@
+crates/core/src/persist.rs
+  s_1b89529441c568::t_5a0b0faae91288 2172-2183
+  s_1b89529441c568::t_4f579653cdc3f3 196,202-203,206-226,234,243,263-381,751-752,754-756,1384-1385,2168,2213-2226,2228-2245
+  s_1b89529441c568::t_76fe3bc92c54ec 2169-2171,2184-2212,2227,2246-2247
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "efd4378402b3ed0227cc536ce1bfa480b7b53f57",
+  "prompts": {},
+  "sessions": {
+    "s_1b89529441c568": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6a5c12de-f167-4f84-a3e4-88a1218aa740",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
