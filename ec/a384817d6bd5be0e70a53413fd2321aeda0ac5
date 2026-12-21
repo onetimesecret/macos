@@ -16,6 +16,7 @@ shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
   s_14764818c16ebb::t_15c57ca4eeb313 206-236
 shell/Tests/OnetimePadTests/PrimaryEditorWindowControllerTests.swift
   s_14764818c16ebb::t_45bf9663fdbf4b 53,56,58,62-64,71,74-83,92,95-99,101-103
+  s_14764818c16ebb::t_8ef0e698376b17 104-105
 shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
   s_14764818c16ebb::t_6e6d357d8eedca 154-155,157-158,174-177,227-230
   s_14764818c16ebb::t_54e13dd0631628 292
@@ -115,7 +116,7 @@ shell/Sources/CompanionKit/Keymap/Keymap.swift
   s_14764818c16ebb::t_3084d2791ed611 60,86-87,233-236,497-505,534
 crates/core/src/scratchpad.rs
   s_14764818c16ebb::t_159120b1d8537d 44,79,87-90,93,95,99-100,186,196,200
-  s_14764818c16ebb::t_bd674e13174557 103-112
+  s_14764818c16ebb::t_bd674e13174557 94,96-97,103-112
   s_14764818c16ebb::t_e450b096a5e131 113-114,118-121,123
   s_14764818c16ebb::t_11f45092bf9c5f 234
   s_14764818c16ebb::t_ac19ce6508c3ab 101,262,297-347,443

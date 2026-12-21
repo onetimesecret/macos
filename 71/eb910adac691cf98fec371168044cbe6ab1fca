@@ -5,6 +5,14 @@
   "base_commit_sha": "71eb910adac691cf98fec371168044cbe6ab1fca",
   "prompts": {},
   "sessions": {
+    "s_1df9a85188e1f7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a73-eac3-7301-a291-91c4f5d6943d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
     "s_6f4a09f0169cac": {
       "agent_id": {
         "tool": "codex",
