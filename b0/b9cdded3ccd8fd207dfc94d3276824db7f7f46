@@ -1,11 +1,11 @@
 docs/spec/feature/dock-terminal/evidence/2026-11-22/README.md
-  s_a9133cb90d7958::t_327ca9caab9a58 10
+  s_a9133cb90d7958::t_8302a204f7e72c 10
 docs/spec/feature/dock-terminal/probe/README.md
-  s_9a153467a99cc3::t_86bf3558c7d94d 19-20
+  s_9a153467a99cc3::t_4a83c1668f846e 19-20
 docs/spec/feature/dock-terminal/probe/Sources/Probe/main.swift
-  s_d10e5e241ed51b::t_0e8c3341cbf461 10,18,22,36-41,67,119,123-124,129-133,224-225,228-229
+  s_d10e5e241ed51b::t_016b74abf953d6 10,18,22,36-41,67,119,123-124,129-133,224-225,228-229
 docs/spec/feature/dock-terminal/probe/run.py
-  s_d10e5e241ed51b::t_b1f94c55e07bf8 60,68-71,95-99,107-108,120
+  s_d10e5e241ed51b::t_3d423bd2bcd5c1 60,68-71,95-99,107-108,120
 ---
 {
   "schema_version": "authorship/3.0.0",
