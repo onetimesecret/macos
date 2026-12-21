@@ -1,0 +1,22 @@
+crates/core/src/references.rs
+  s_14420dc5fd991d::t_38caef1fe9fc15 308-309,318-322,353
+shell/Tests/CompanionKitTests/ScratchpadLongPageTests.swift
+  s_14420dc5fd991d::t_72b4da4f4c32e6 1262-1263,1265-1267,1269,1271-1274,1277-1278,1290-1332,1334-1378,1382,1390,1392-1400
+  s_14420dc5fd991d::t_831d253306f6a6 1275,1283-1287,1289,1333,1379-1381,1383-1389,1391
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "570fbacb42e757386b1733c32451d5fb29133e67",
+  "prompts": {},
+  "sessions": {
+    "s_14420dc5fd991d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2923e-d340-7c81-9c56-42e1072820ca",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
