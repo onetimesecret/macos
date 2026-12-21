@@ -1,0 +1,66 @@
+docs/plans/notebook-ux.md
+  s_b014a597f5d561::t_3cf58d17bce471 42
+  s_b014a597f5d561::t_7416b5b3397077 22,25,40-41
+shell/Sources/CompanionKit/Editor/EditorSealedObjects.swift
+  s_b014a597f5d561::t_3cf58d17bce471 70-151
+crates/ffi/src/lib.rs
+  s_b014a597f5d561::t_3cf58d17bce471 1040,1049,1053-1062,6855,6878-6885
+docs/spec/design/command-palette/README.md
+  s_b014a597f5d561::t_3cf58d17bce471 63-71
+shell/Sources/CompanionKit/Editor/InkTextView+ClipboardAndDrags.swift
+  s_b014a597f5d561::t_3cf58d17bce471 6-8,10-11,19-52,87,93
+shell/Sources/CompanionKit/PageModel.swift
+  s_b014a597f5d561::t_3cf58d17bce471 7748-7767,8343
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_b014a597f5d561::t_3cf58d17bce471 283-290
+shell/Sources/CompanionKit/Editor/EditorDocumentAddress.swift
+  s_b014a597f5d561::t_3cf58d17bce471 321,324
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_b014a597f5d561::t_3cf58d17bce471 283-290
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  s_b014a597f5d561::t_3cf58d17bce471 1427,1448-1449,1461-1462,1474-1475
+  s_b014a597f5d561::t_0ac7f08529f486 1476
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_b014a597f5d561::t_3cf58d17bce471 4,75-92,296-404,439-441,458-461
+shell/Sources/CompanionKit/Editor/InkTextView.swift
+  s_b014a597f5d561::t_3cf58d17bce471 724,905,908,912-916,929
+shell/Sources/CompanionKit/Editor/InkEditorCoordinator.swift
+  s_b014a597f5d561::t_3cf58d17bce471 94-96,1039,1042,1230,1241
+shell/Tests/CompanionKitTests/ScratchpadClipboardTests.swift
+  s_b014a597f5d561::t_3cf58d17bce471 146-336,339-341,345
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_b014a597f5d561::t_3cf58d17bce471 533-642
+docs/spec/design/operational-notebook/scratchpad-capture.md
+  s_b014a597f5d561::t_3cf58d17bce471 113-125
+crates/ffi/include/companion_ffi.h
+  s_b014a597f5d561::t_3cf58d17bce471 576,580
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_b014a597f5d561::t_3cf58d17bce471 1181,1184
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_b014a597f5d561::t_3cf58d17bce471 283-290
+shell/Sources/CompanionKit/ContinuousPadDocument.swift
+  s_b014a597f5d561::t_3cf58d17bce471 401,418-423,425
+shell/Sources/CompanionKit/ScratchpadClipboard.swift
+  s_b014a597f5d561::t_3cf58d17bce471 28-41,76-104
+  s_b014a597f5d561::t_62f97c6511356d 105
+shell/Sources/CompanionKit/Editor/EditorLanguageActions.swift
+  s_b014a597f5d561::t_3cf58d17bce471 104,111
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_b014a597f5d561::t_3cf58d17bce471 283-290
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9ef9d7d607e3fc89b484c8066da6d44948c94060",
+  "prompts": {},
+  "sessions": {
+    "s_b014a597f5d561": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d25-b8a4-7a82-bb11-a759207ec9ed",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
