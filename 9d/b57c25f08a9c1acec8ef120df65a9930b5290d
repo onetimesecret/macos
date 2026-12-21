@@ -1,0 +1,57 @@
+docs/spec/feature/primary-editor/README.md
+  s_a79b265a9e192b::t_fb9db5951179b1 104-114
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_acaef78162592f::t_28ba3f0d5170bb 1141
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_118e7ddd8a3109::t_35f276ecb09fc9 517-519
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_118e7ddd8a3109::t_8ffad641d75ea0 515-517
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_118e7ddd8a3109::t_4219a3d325e7ec 515-517
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_118e7ddd8a3109::t_dfaa10db56ee1d 515-517
+shell/Sources/CompanionKit/VaultSidebar.swift
+  s_381deb3a87c3d2::t_fd050f4ae2a203 60-65,99,101,105-115,124-130,134-137,139-142,145-217,329,331-346,382-397,400-403
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_acaef78162592f::t_e0956cea540617 1108-1279
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9db57c25f08a9c1acec8ef120df65a9930b5290d",
+  "prompts": {},
+  "sessions": {
+    "s_118e7ddd8a3109": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d68-460a-7f32-8457-54bfed4b3e60",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_381deb3a87c3d2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d88-953f-7dd0-8554-1013310117d9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_a79b265a9e192b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29130-c6bd-77d3-a181-b04756e73897",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_acaef78162592f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2920a-3fe0-74d2-b549-0fe8b27187a6",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
