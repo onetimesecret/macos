@@ -1,0 +1,24 @@
+crates/ffi/src/notebook_save.rs
+  s_12a3dc9c33c879::t_421d713a960245 980,1012-1016,1022-1058,1064-1071,1075-1088,1094-1098,1101-1104,1114-1121
+  s_12a3dc9c33c879::t_c0a585579d0e11 983-987,1017-1021,1059-1063,1072-1074,1099-1100,1105-1113
+  s_12a3dc9c33c879::t_3a992232d5d799 1089-1093
+  s_12a3dc9c33c879::t_c597143b86a0e5 1122
+shell/Tests/CompanionKitTests/FileDocumentTests.swift
+  s_12a3dc9c33c879::t_618644cf3b2c43 1032-1127,1141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1705e7635710ff36658a2d610993487fcd3bdc5c",
+  "prompts": {},
+  "sessions": {
+    "s_12a3dc9c33c879": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28fce-12c4-71b2-a6ea-3a9bccffd755",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
