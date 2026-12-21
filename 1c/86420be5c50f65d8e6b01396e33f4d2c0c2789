@@ -1,0 +1,179 @@
+shell/Sources/CompanionKit/OutlineView.swift
+  s_b014a597f5d561::t_8ce6fa5d711ad8 18,26,58,62-63,68,80,88-89,129-143,149-150,153-155,169-170,182-185,195,197-199,202,207-213,274-275,299-306,313-359
+  s_b014a597f5d561::t_42391640555642 360
+tools/content-tagging/Tests/Probes/LogParsing/test_score.py
+  s_b014a597f5d561::t_8ce6fa5d711ad8 15-19
+tools/content-tagging/Fixtures/logs/fresh/nginx-access.log
+  s_b014a597f5d561::t_8ce6fa5d711ad8 1-18
+shell/Tests/CompanionKitTests/OutlineTests.swift
+  s_b014a597f5d561::t_8ce6fa5d711ad8 344-440
+shell/Sources/CompanionKit/Keymap/KeymapRegistry.swift
+  s_b014a597f5d561::t_8ce6fa5d711ad8 1,140-145
+shell/Sources/OnetimePad/PrimaryEditorWindowController.swift
+  s_b014a597f5d561::t_8ce6fa5d711ad8 754-755,930,935-943,972-973,1015-1024,1069-1072
+  s_b014a597f5d561::t_349bf151b15eea 1073
+shell/Tests/CompanionKitTests/ScratchpadClipboardTests.swift
+  s_b014a597f5d561::t_8ce6fa5d711ad8 176-179,181-188,288,293,414-432
+  s_b014a597f5d561::t_2a32cbcf5eff15 433-434
+tools/content-tagging/Tests/ContentTaggingTests/LogComparisonTests.swift
+  s_b014a597f5d561::t_8ce6fa5d711ad8 54-162
+shell/Tests/CompanionKitTests/FileDocumentTests.swift
+  s_b014a597f5d561::t_8ce6fa5d711ad8 27,40
+shell/Tests/CompanionKitTests/ProjectWorkspaceTests.swift
+  s_b014a597f5d561::t_8ce6fa5d711ad8 311,315,319,324
+tools/content-tagging/Sources/ContentTagging/LogComparison.swift
+  s_b014a597f5d561::t_8ce6fa5d711ad8 14,45-46,48-50,68-78,80-100,102-114,127-129,132-140,151,156-163,167,175-192,195-209,211-215,217-219,243-245,247,250,252,258-260,264-272,277-282,286-295,299-336,338-341
+shell/Tests/CompanionKitTests/CommandPaletteTests.swift
+  s_b014a597f5d561::t_8ce6fa5d711ad8 33
+tools/content-tagging/Fixtures/logs/fresh/apache-access.log
+  s_b014a597f5d561::t_8ce6fa5d711ad8 1-18
+shell/Sources/CompanionKit/PageModel.swift
+  s_b014a597f5d561::t_8ce6fa5d711ad8 702,1013,1101-1103,1492-1493,2438,2445-2456,2468-2493,2727-2729,3166-3170,4252,4717,5290-5291,5604,5773,6002,6012-6016,6031-6040,6044,6047,7060,7135,7145-7147,7563,7655,7760,7829,7877,9570,9909,9923-9924
+crates/ffi/include/companion_ffi.h
+  s_b014a597f5d561::t_8ce6fa5d711ad8 905-916
+shell/Sources/CompanionKit/ProjectWorkspaceView.swift
+  s_b014a597f5d561::t_8ce6fa5d711ad8 5-9,17-18,21-26,73-77,80-83,109,127,129-130,138-149,178-180,187
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_b014a597f5d561::t_8ce6fa5d711ad8 1462,1472,1890-1894
+shell/Sources/CompanionKit/OnetimePadAccessibilityID.swift
+  s_b014a597f5d561::t_8ce6fa5d711ad8 15
+shell/Tests/OnetimePadTests/ApplicationLifecycleTests.swift
+  s_b014a597f5d561::t_8ce6fa5d711ad8 665-719
+shell/Tests/OnetimePadTests/CommandPaletteControllerTests.swift
+  s_b014a597f5d561::t_8ce6fa5d711ad8 131-232,533-641
+  s_b014a597f5d561::t_c50c043114f079 642
+docs/spec/design/operational-notebook/conceptual-model.md
+  s_b014a597f5d561::t_8ce6fa5d711ad8 50-54,58-61
+crates/core/src/references.rs
+  s_b014a597f5d561::t_8ce6fa5d711ad8 1-524
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_b014a597f5d561::t_8ce6fa5d711ad8 5-12,116-117,138-140,174,176-177,182-194,362,369-370,455-522,546-561,563-572,1180-1181,1190,1196,1201,1204,1233-1236,1790-1791,1813-1814,1819-1820,1832-1833,1941-1942,2047,2066-2077,2079-2105,2162-2163,2226,2258,2266-2269
+shell/Tests/CompanionKitTests/ScratchpadLongPageTests.swift
+  s_b014a597f5d561::t_8ce6fa5d711ad8 669-731,855-1647
+  s_b014a597f5d561::t_ac979341be3d93 1648
+tools/content-tagging/Fixtures/logs/README.md
+  s_b014a597f5d561::t_8ce6fa5d711ad8 10-13,39-41
+shell/Sources/CompanionKit/WorkbookReference.swift
+  s_b014a597f5d561::t_8ce6fa5d711ad8 5-15,102,145-155,166,172,236,247,249-253
+crates/core/src/store.rs
+  s_b014a597f5d561::t_8ce6fa5d711ad8 2160-2171
+docs/spec/design/command-palette/README.md
+  s_b014a597f5d561::t_8ce6fa5d711ad8 63-71
+shell/Sources/CompanionKit/ContinuousPadDocument.swift
+  s_b014a597f5d561::t_8ce6fa5d711ad8 88,124
+crates/core/src/references/tests.rs
+  s_b014a597f5d561::t_8ce6fa5d711ad8 1-394
+docs/plans/notebook-ux.md
+  s_b014a597f5d561::t_8ce6fa5d711ad8 10,14-17,20-24,26-28,36-38,41
+  s_b014a597f5d561::t_0a796d5575927c 18-19,25
+docs/spec/design/operational-notebook/README.md
+  s_b014a597f5d561::t_8ce6fa5d711ad8 12-16
+shell/Sources/CompanionKit/CommandPalette.swift
+  s_b014a597f5d561::t_8ce6fa5d711ad8 54,106
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_b014a597f5d561::t_8ce6fa5d711ad8 1460,1470,1888-1892
+crates/ffi/src/sync_driver.rs
+  s_b014a597f5d561::t_8ce6fa5d711ad8 2725
+tools/content-tagging/Fixtures/logs/fresh/application-json.log
+  s_b014a597f5d561::t_8ce6fa5d711ad8 1-18
+shell/Sources/OnetimePad/MainMenuController.swift
+  s_b014a597f5d561::t_8ce6fa5d711ad8 322
+crates/ffi/src/lib.rs
+  s_b014a597f5d561::t_8ce6fa5d711ad8 19,207,749,2859-2864,3991-3993,4006,4009,4012,4133-4134,4253-4275,4296,5207,9012-9100,9126
+tools/content-tagging/Fixtures/logs/fresh/postgresql.log
+  s_b014a597f5d561::t_8ce6fa5d711ad8 1-18
+shell/Sources/CompanionKit/ProjectExplorer.swift
+  s_b014a597f5d561::t_8ce6fa5d711ad8 841,851
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_b014a597f5d561::t_8ce6fa5d711ad8 1634-1672,2606-2608
+  s_b014a597f5d561::t_5311d9614adc7a 2609
+tools/content-tagging/Fixtures/logs/fresh/debian-syslog.log
+  s_b014a597f5d561::t_8ce6fa5d711ad8 1-18
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_b014a597f5d561::t_8ce6fa5d711ad8 4,75-92,296-404,439-441,458-461,3931-4318,4349
+shell/Sources/CompanionKit/Keymap/CommandID.swift
+  s_b014a597f5d561::t_8ce6fa5d711ad8 86
+shell/Sources/OnetimePad/CommandPaletteController.swift
+  s_b014a597f5d561::t_8ce6fa5d711ad8 808-810,1427,1448-1449,1461-1462,1474-1476,1572-1574
+crates/core/src/kind_detection.rs
+  s_b014a597f5d561::t_8ce6fa5d711ad8 1-466
+crates/core/src/lib.rs
+  s_b014a597f5d561::t_8ce6fa5d711ad8 18,27,32
+docs/spec/design/operational-notebook/scratchpad-capture.md
+  s_b014a597f5d561::t_8ce6fa5d711ad8 82-87,113-116,127-129,183-184
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_b014a597f5d561::t_8ce6fa5d711ad8 1462,1472,1890-1894
+shell/Sources/CompanionKit/ScratchpadClipboard.swift
+  s_b014a597f5d561::t_8ce6fa5d711ad8 37
+tools/content-tagging/Fixtures/logs/regression-errors.csv
+  s_b014a597f5d561::t_8ce6fa5d711ad8 1-65
+crates/core/src/persist.rs
+  s_b014a597f5d561::t_8ce6fa5d711ad8 598-608,1182-1207,2601-2609
+  s_b014a597f5d561::t_37c17f5ade4caf 2610
+crates/core/Cargo.toml
+  s_b014a597f5d561::t_8ce6fa5d711ad8 20,26
+shell/Tests/OnetimePadTests/PrimaryEditorWindowControllerTests.swift
+  s_b014a597f5d561::t_8ce6fa5d711ad8 280-281
+tools/content-tagging/Fixtures/logs/detector-comparison.md
+  s_b014a597f5d561::t_8ce6fa5d711ad8 3-60,66-73,75,83-91,130-132,142-145,148-158
+shell/Tests/CompanionKitTests/DocumentChromeTests.swift
+  s_b014a597f5d561::t_8ce6fa5d711ad8 29-70,252-253,255-265
+crates/core/src/files.rs
+  s_b014a597f5d561::t_8ce6fa5d711ad8 7,9,338-351,361,505-516,553,583,611,618,623,632,719,766,1268,1782
+docs/development/gitlab-ci.md
+  s_b014a597f5d561::t_8ce6fa5d711ad8 7-15,34
+docs/spec/feature/document-window/README.md
+  s_b014a597f5d561::t_8ce6fa5d711ad8 16,36-44,91
+shell/Sources/CompanionKit/OutlineStore.swift
+  s_b014a597f5d561::t_8ce6fa5d711ad8 7-18,24,26-43,175,193-194
+tools/content-tagging/Tests/Probes/LogParsing/score.py
+  s_b014a597f5d561::t_8ce6fa5d711ad8 7,24-25,28-29,107-109,112,118-119,122-129
+shell/Sources/CompanionKit/DocumentMetadataView.swift
+  s_b014a597f5d561::t_8ce6fa5d711ad8 33,349-367
+  s_b014a597f5d561::t_fcc1fe53c474f6 368
+crates/ffi/src/files.rs
+  s_b014a597f5d561::t_8ce6fa5d711ad8 1694
+crates/core/src/sheet.rs
+  s_b014a597f5d561::t_8ce6fa5d711ad8 314,373
+shell/Sources/CompanionKit/ScratchpadSurface.swift
+  s_b014a597f5d561::t_8ce6fa5d711ad8 4-9,24
+tools/content-tagging/Fixtures/logs/fresh-errors.csv
+  s_b014a597f5d561::t_8ce6fa5d711ad8 1-112
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_b014a597f5d561::t_8ce6fa5d711ad8 1462,1472,1890-1894
+crates/core/src/suggestable.rs
+  s_b014a597f5d561::t_8ce6fa5d711ad8 1-178
+shell/Sources/CompanionKit/PageModel+Outline.swift
+  s_b014a597f5d561::t_8ce6fa5d711ad8 43-62,65,70-77,81-82,87
+docs/spec/design/operational-notebook/sidebar-information-architecture.md
+  s_b014a597f5d561::t_8ce6fa5d711ad8 165-181,185-195
+  s_b014a597f5d561::t_8a55a44e501e14 196
+docs/spec/design/operational-notebook/sealed-strings.md
+  s_b014a597f5d561::t_8ce6fa5d711ad8 1-460
+.gitlab-ci.yml
+  s_b014a597f5d561::t_8ce6fa5d711ad8 29-31
+crates/ffi/src/scratch_references.rs
+  s_b014a597f5d561::t_8ce6fa5d711ad8 1-322
+tools/content-tagging/Fixtures/logs/fresh/annotations.json
+  s_b014a597f5d561::t_8ce6fa5d711ad8 1-95
+shell/Sources/CompanionKit/Editor/EditorSealedObjects.swift
+  s_b014a597f5d561::t_8ce6fa5d711ad8 166-170,173,194-196,374,379-380
+Cargo.lock
+  s_b014a597f5d561::t_682d6954033b00 256,260
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1c86420be5c50f65d8e6b01396e33f4d2c0c2789",
+  "prompts": {},
+  "sessions": {
+    "s_b014a597f5d561": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d25-b8a4-7a82-bb11-a759207ec9ed",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
