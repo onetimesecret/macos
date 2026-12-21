@@ -1,0 +1,34 @@
+crates/ffi/src/vault_organization.rs
+  s_12a3dc9c33c879::t_dc670608f1442c 365,372
+crates/ffi/src/notebook_save.rs
+  s_12a3dc9c33c879::t_dc670608f1442c 334,379-381,384,406,408,535-543,553-555
+  s_12a3dc9c33c879::t_f4f86101d43ebc 335-339,382-383,544-552,556-565
+  s_12a3dc9c33c879::t_de8b4f0b39b7c2 566-567
+crates/ffi/include/companion_ffi.h
+  s_12a3dc9c33c879::t_dc670608f1442c 318,903
+crates/core/src/references.rs
+  s_12a3dc9c33c879::t_0c30f8266db66c 143-147
+crates/ffi/src/scratch_references.rs
+  s_12a3dc9c33c879::t_f4f86101d43ebc 66-73
+  s_12a3dc9c33c879::t_aa19da58d05163 37-43,78,282-303,324-328
+crates/ffi/src/vault_catalog.rs
+  s_12a3dc9c33c879::t_f4f86101d43ebc 120-125,419-429,530-534
+  s_12a3dc9c33c879::t_dc670608f1442c 45-46,98-99,108-109,118-119,126-128,150,226,470-475,528,543,550,596-598
+  s_12a3dc9c33c879::t_52d89eabaaacee 599-600
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "442e9c72d7129ddec65a53d09281bc281204caaf",
+  "prompts": {},
+  "sessions": {
+    "s_12a3dc9c33c879": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28fce-12c4-71b2-a6ea-3a9bccffd755",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
