@@ -1,0 +1,84 @@
+Cargo.lock
+  h_c08d886a405493 256,260
+crates/core/Cargo.toml
+  h_c08d886a405493 20,26
+crates/core/src/files.rs
+  h_c08d886a405493 7,9,338-351,361,505-516,553,583,611,618,623,632,719,766,1268,1782
+crates/core/src/kind_detection.rs
+  h_c08d886a405493 1-466
+crates/core/src/lib.rs
+  h_c08d886a405493 18,27,32
+crates/core/src/persist.rs
+  h_c08d886a405493 598-608,1182-1207,2601-2610
+crates/core/src/references.rs
+  h_c08d886a405493 1-518
+crates/core/src/references/tests.rs
+  h_c08d886a405493 1-394
+crates/core/src/sheet.rs
+  h_c08d886a405493 314,373
+crates/core/src/store.rs
+  h_c08d886a405493 2160-2171
+crates/core/src/suggestable.rs
+  h_c08d886a405493 1-178
+crates/ffi/include/companion_ffi.h
+  h_c08d886a405493 887-898
+crates/ffi/src/files.rs
+  h_c08d886a405493 1694
+crates/ffi/src/lib.rs
+  h_c08d886a405493 19,207,749,2719-2724,3851-3853,3866,3869,3872,3993-3994,4113-4135,4156,5067,8779-8867,8893
+crates/ffi/src/scratch_references.rs
+  h_c08d886a405493 1-322
+crates/ffi/src/sync_driver.rs
+  h_c08d886a405493 2725
+docs/plans/notebook-ux.md
+  h_c08d886a405493 10,14-32,40-43,45
+docs/spec/design/operational-notebook/README.md
+  h_c08d886a405493 12-16
+docs/spec/design/operational-notebook/conceptual-model.md
+  h_c08d886a405493 50-54,58-61
+docs/spec/design/operational-notebook/scratchpad-capture.md
+  h_c08d886a405493 72-77,131-132
+docs/spec/design/operational-notebook/sealed-strings.md
+  h_c08d886a405493 1-460
+docs/spec/design/operational-notebook/sidebar-information-architecture.md
+  h_c08d886a405493 187-198
+docs/spec/feature/document-window/README.md
+  h_c08d886a405493 36-44
+shell/Sources/CompanionKit/CompanionClient.swift
+  h_c08d886a405493 1616-1654,2588-2591
+shell/Sources/CompanionKit/Editor/EditorSealedObjects.swift
+  h_c08d886a405493 72-76,79,100-102,159,164-165
+shell/Sources/CompanionKit/OutlineStore.swift
+  h_c08d886a405493 7-18,24,26-43,175,193-194
+shell/Sources/CompanionKit/OutlineView.swift
+  h_c08d886a405493 249-250,274-281,288-335
+shell/Sources/CompanionKit/PageModel.swift
+  h_c08d886a405493 1003,1091-1093,2438-2463,2697-2699,3135-3139,4221,4686,5259-5260,5573,5742,5971,5981-5985,6000-6009,6013,6016,7104,7114-7116,7531,7622,7703,7751,9779,9793-9794
+shell/Sources/CompanionKit/ProjectExplorer.swift
+  h_c08d886a405493 841,851
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  h_c08d886a405493 1865-1869
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  h_c08d886a405493 1867-1871
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  h_c08d886a405493 1867-1871
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  h_c08d886a405493 1867-1871
+shell/Sources/CompanionKit/WorkbookReference.swift
+  h_c08d886a405493 5-15,102,145-155,166,172,236,247,249-253
+shell/Tests/CompanionKitTests/FileDocumentTests.swift
+  h_c08d886a405493 27,40
+shell/Tests/CompanionKitTests/ScratchpadLongPageTests.swift
+  h_c08d886a405493 792-1463
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "57ff2567fa110b909138ccb2a2f9638557328983",
+  "prompts": {},
+  "humans": {
+    "h_c08d886a405493": {
+      "author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
