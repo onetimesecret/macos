@@ -1,0 +1,37 @@
+shell/Sources/CompanionKit/WorkbookReference.swift
+  s_12a3dc9c33c879::t_0f8a08d7a7a100 152,257,259
+shell/Sources/CompanionKit/ItemDetails.swift
+  s_12a3dc9c33c879::t_0f8a08d7a7a100 18
+shell/Sources/CompanionKit/PageModel.swift
+  s_12a3dc9c33c879::t_0f8a08d7a7a100 2443,2450,5475-5478
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_12a3dc9c33c879::t_0f8a08d7a7a100 1552-1555,1638-1647,1702,1704-1708
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_12a3dc9c33c879::t_5d2d7610fd89b4 1869-1871
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_12a3dc9c33c879::t_5d2d7610fd89b4 1867-1869
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_12a3dc9c33c879::t_5d2d7610fd89b4 1869-1871
+shell/Sources/CompanionKit/VaultCatalog.swift
+  s_12a3dc9c33c879::t_0f8a08d7a7a100 45-50
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_12a3dc9c33c879::t_5d2d7610fd89b4 1869-1871
+shell/Sources/CompanionKit/KindDetails.swift
+  s_12a3dc9c33c879::t_0f8a08d7a7a100 100-110,112-122,144,172
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ca62d6275798b865dd880f07f3d0622a12254a3f",
+  "prompts": {},
+  "sessions": {
+    "s_12a3dc9c33c879": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28fce-12c4-71b2-a6ea-3a9bccffd755",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
