@@ -1,33 +1,33 @@
 CHANGELOG.md
-  s_8f1fb808c57ac4::t_d407c5cdf03f5b 18
+  s_8f1fb808c57ac4::t_ff1919c0fa0005 18
 docs/spec/feature/document-window/README.md
-  s_7b6dbbd101c9eb::t_355c80f2a12a26 49-51
+  s_118e7ddd8a3109::t_1fda2a79fe9d1b 49-51
 shell/Sources/CompanionKit/DocumentOutline.swift
-  s_8f1fb808c57ac4::t_2821ce7d1908fe 5,16-37,42-44,48-77,83-89,93-95,100-102,107,111-113,115-124,127-128
+  s_8f1fb808c57ac4::t_de738d3000452c 5,16-37,42-44,48-77,83-89,93-95,100-102,107,111-113,115-124,127-128
 shell/Sources/CompanionKit/LedgerView.swift
-  s_8f1fb808c57ac4::t_6bd31d0082f9b9 115-122
+  s_8f1fb808c57ac4::t_7d39e3e7165b97 115-122
 shell/Sources/CompanionKit/OutlineStore.swift
-  s_8f1fb808c57ac4::t_1c3ee2eb0a5e23 22,30,34-36,43-45,60,71,76,81-103,110-112,115,141-142,145
+  s_118e7ddd8a3109::t_5053d077eb8b2e 22,30,34-36,43-45,60,71,76,81-103,110-112,115,141-142,145
 shell/Sources/CompanionKit/OutlineView.swift
-  s_7b6dbbd101c9eb::t_1e9632ae77172b 26,54,56,85-91,99-101,103-104,107-108,110,112-120,142,158,164-167,176-179,182,207,220,261
+  s_118e7ddd8a3109::t_6a7060ed9d98ee 26,54,56,85-91,99-101,103-104,107-108,110,112-120,142,158,164-167,176-179,182,207,220,261
 shell/Sources/CompanionKit/PageModel+Outline.swift
-  s_8f1fb808c57ac4::t_b15e9738c813e9 23-25,28
+  s_a79b265a9e192b::t_5e0d6115d73593 23-25,28
 shell/Sources/CompanionKit/ProjectWorkspaceView.swift
-  s_7b6dbbd101c9eb::t_dcafa71f8f1cd9 151-156
+  s_a79b265a9e192b::t_b01bf3cb04fa9b 151-156
 shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
-  s_7b6dbbd101c9eb::t_401e6d72bcb906 1806-1810
+  s_118e7ddd8a3109::t_35ef45337c7866 1806-1810
 shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
-  s_7b6dbbd101c9eb::t_dca2a6daf20fbe 1808-1812
+  s_118e7ddd8a3109::t_c46c5bddeda084 1808-1812
 shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
-  s_7b6dbbd101c9eb::t_78d26906cfd3e1 1808-1812
+  s_118e7ddd8a3109::t_3744380ca6cb6f 1808-1812
 shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
-  s_7b6dbbd101c9eb::t_bad57ba9806aab 1808-1812
+  s_118e7ddd8a3109::t_3cbf1d83d2bba2 1808-1812
 shell/Sources/OnetimePad/CommandPaletteController.swift
-  s_7b6dbbd101c9eb::t_307a97627dbdb5 1338
+  s_acaef78162592f::t_3c81791150c93a 1338
 shell/Sources/OnetimePad/MainMenuController.swift
-  s_8f1fb808c57ac4::t_10c9edbea7ba7b 248-249
+  s_7b6dbbd101c9eb::t_32a58473a07647 248-249
 shell/Tests/CompanionKitTests/OutlineTests.swift
-  s_8f1fb808c57ac4::t_4e04a81f204352 83-111,173,193-201,204-216,249,252-253,256,270,276-299,305
+  s_a79b265a9e192b::t_b907f009af3b34 83-111,173,193-201,204-216,249,252-253,256,270,276-299,305
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -35,11 +35,19 @@ shell/Tests/CompanionKitTests/OutlineTests.swift
   "base_commit_sha": "df205bd836881cdefefc8652205f1bf324d1a066",
   "prompts": {},
   "sessions": {
+    "s_118e7ddd8a3109": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d68-460a-7f32-8457-54bfed4b3e60",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
     "s_7b6dbbd101c9eb": {
       "agent_id": {
         "tool": "codex",
         "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
-        "model": "gpt-6.2-sol"
+        "model": "gpt-6.3-astra"
       },
       "human_author": "delano <delano@onetimesecret.com>"
     },
@@ -47,6 +55,22 @@ shell/Tests/CompanionKitTests/OutlineTests.swift
       "agent_id": {
         "tool": "codex",
         "id": "01a27ae5-bc58-7022-a1c6-77d2bb7023f5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_a79b265a9e192b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29130-c6bd-77d3-a181-b04756e73897",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_acaef78162592f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2920a-3fe0-74d2-b549-0fe8b27187a6",
         "model": "gpt-6.2-sol"
       },
       "human_author": "delano <delano@onetimesecret.com>"
