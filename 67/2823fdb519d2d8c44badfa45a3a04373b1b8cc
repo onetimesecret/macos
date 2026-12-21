@@ -1,41 +1,41 @@
 CHANGELOG.md
-  s_8f1fb808c57ac4::t_28a174f054631d 17-23
+  s_8f1fb808c57ac4::t_af43cdde8a76a2 17-23
 scripts/acknowledgements.py
-  s_bc4901dd49a7dc::t_facc3cc4efaf19 1-123
+  s_bc4901dd49a7dc::t_ae56b10f48648c 1-123
 scripts/package-app.sh
-  s_555e9e680dc5be::t_d9ec688336ba63 743-744
+  s_555e9e680dc5be::t_3933a5e0275138 743-744
 scripts/tests/test_acknowledgements.py
-  s_bc4901dd49a7dc::t_e6e61e094997ca 1-20
+  s_bc4901dd49a7dc::t_1d049069d160e7 1-20
 shell/Sources/CompanionKit/Acknowledgements.swift
-  s_12247f0fcbae58::t_3c91b4feea1cc7 1-298
+  s_12247f0fcbae58::t_a6f61b3113feef 1-298
 shell/Sources/CompanionKit/CommandPalette.swift
-  s_8f1fb808c57ac4::t_3ac1ab187409d1 53,112
+  s_7b6dbbd101c9eb::t_24db30b8f8c18c 53,112
 shell/Sources/CompanionKit/Keymap/CommandID.swift
-  s_8f1fb808c57ac4::t_dbc756196cf0e2 121-122,161
+  s_7b6dbbd101c9eb::t_c23586467c8b0e 121-122,161
 shell/Sources/CompanionKit/Keymap/KeymapRegistry.swift
-  s_8f1fb808c57ac4::t_f6113bf7b7adc6 137-139
+  s_7b6dbbd101c9eb::t_9a26f8b4c256cf 137-139
 shell/Sources/CompanionKit/Resources/Acknowledgements.json
-  s_555e9e680dc5be::t_7e1c59a84c9066 1-3394
+  s_555e9e680dc5be::t_51c98968b13c30 1-3394
 shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
-  s_7b6dbbd101c9eb::t_52066b23129f87 1416-1442
+  s_118e7ddd8a3109::t_873ee7c4e64fdf 1416-1442
 shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
-  s_7b6dbbd101c9eb::t_3642911c23e9a8 1418-1444
+  s_118e7ddd8a3109::t_9e5662762a5658 1418-1444
 shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
-  s_7b6dbbd101c9eb::t_302502fc3b86da 1418-1444
+  s_118e7ddd8a3109::t_a8a2778c393335 1418-1444
 shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
-  s_7b6dbbd101c9eb::t_11e4bb5145b43a 1418-1444
+  s_118e7ddd8a3109::t_10edcf14bf7dc2 1418-1444
 shell/Sources/OnetimePad/AcknowledgementsWindow.swift
-  s_12247f0fcbae58::t_e1871c36366398 1-55
+  s_12247f0fcbae58::t_5c927f2005250f 1-55
 shell/Sources/OnetimePad/BackdropApp.swift
-  s_7b6dbbd101c9eb::t_108c199aca69f8 127,155-156,172,177,183,185,951-960,1042-1046,1066-1067
+  s_7b6dbbd101c9eb::t_a49757c0416d1e 127,155-156,172,177,183,185,951-960,1042-1046,1066-1067
 shell/Sources/OnetimePad/MainMenuController.swift
-  s_8f1fb808c57ac4::t_80d1e95955e024 47,299-300
+  s_7b6dbbd101c9eb::t_107f077a98ee57 47,299-300
 shell/Tests/CompanionKitTests/AcknowledgementTests.swift
-  s_bc4901dd49a7dc::t_be90e0faf0dabe 1-55
+  s_bc4901dd49a7dc::t_9f9317a25b1cb4 1-55
 shell/Tests/CompanionKitTests/CommandPaletteTests.swift
-  s_8f1fb808c57ac4::t_8a5852ade97cb4 32
+  s_7b6dbbd101c9eb::t_5d8c3dd8794d07 32
 shell/Tests/OnetimePadTests/AcknowledgementsMenuTests.swift
-  s_555e9e680dc5be::t_a7ed812adff877 1-74
+  s_555e9e680dc5be::t_98b0c2220c6978 1-74
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -43,6 +43,14 @@ shell/Tests/OnetimePadTests/AcknowledgementsMenuTests.swift
   "base_commit_sha": "672823fdb519d2d8c44badfa45a3a04373b1b8cc",
   "prompts": {},
   "sessions": {
+    "s_118e7ddd8a3109": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d68-460a-7f32-8457-54bfed4b3e60",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
     "s_12247f0fcbae58": {
       "agent_id": {
         "tool": "claude",
@@ -63,7 +71,7 @@ shell/Tests/OnetimePadTests/AcknowledgementsMenuTests.swift
       "agent_id": {
         "tool": "codex",
         "id": "01a2786f-beef-7a12-88bc-2f9b154cb5ae",
-        "model": "gpt-6.2-sol"
+        "model": "gpt-6.3-astra"
       },
       "human_author": "delano <delano@onetimesecret.com>"
     },
