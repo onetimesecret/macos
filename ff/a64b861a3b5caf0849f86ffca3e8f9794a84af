@@ -1,0 +1,92 @@
+crates/core/Cargo.toml
+  s_b014a597f5d561::t_810cb5dec2192d 20,26
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_b014a597f5d561::t_810cb5dec2192d 1867-1871
+crates/ffi/src/files.rs
+  s_b014a597f5d561::t_810cb5dec2192d 1694
+crates/core/src/kind_detection.rs
+  s_b014a597f5d561::t_810cb5dec2192d 1-466
+docs/plans/notebook-ux.md
+  s_b014a597f5d561::t_810cb5dec2192d 10,14-21,31,34
+shell/Sources/CompanionKit/PageModel.swift
+  s_b014a597f5d561::t_810cb5dec2192d 1003,1091-1093,2438-2463,2697-2699,3135-3139,4221,4686,5259-5260,5573,5742,5971,5981-5985,6000-6009,6013,6016,7104,7114-7116,7531,7622,7703,7751,9779,9793-9794
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_b014a597f5d561::t_810cb5dec2192d 1867-1871
+shell/Sources/CompanionKit/Editor/EditorSealedObjects.swift
+  s_b014a597f5d561::t_810cb5dec2192d 72-76,79,100-102,159,164-165
+crates/core/src/suggestable.rs
+  s_b014a597f5d561::t_810cb5dec2192d 1-178
+docs/spec/design/operational-notebook/conceptual-model.md
+  s_b014a597f5d561::t_810cb5dec2192d 50-54,58-61
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_b014a597f5d561::t_810cb5dec2192d 1616-1654,2588-2590
+  s_b014a597f5d561::t_16f9a76db419c4 2591
+shell/Tests/CompanionKitTests/FileDocumentTests.swift
+  s_b014a597f5d561::t_810cb5dec2192d 27,40
+crates/ffi/src/sync_driver.rs
+  s_b014a597f5d561::t_810cb5dec2192d 2725
+docs/spec/feature/document-window/README.md
+  s_b014a597f5d561::t_810cb5dec2192d 36-44
+crates/core/src/references.rs
+  s_b014a597f5d561::t_810cb5dec2192d 1-518
+crates/ffi/include/companion_ffi.h
+  s_b014a597f5d561::t_810cb5dec2192d 887-898
+crates/ffi/src/lib.rs
+  s_b014a597f5d561::t_810cb5dec2192d 19,207,749,2719-2724,3851-3853,3866,3869,3872,3993-3994,4113-4135,4156,5067,8779-8867,8893
+shell/Sources/CompanionKit/ProjectExplorer.swift
+  s_b014a597f5d561::t_810cb5dec2192d 841,851
+shell/Tests/CompanionKitTests/ScratchpadLongPageTests.swift
+  s_b014a597f5d561::t_810cb5dec2192d 792-1463
+shell/Sources/CompanionKit/OutlineView.swift
+  s_b014a597f5d561::t_810cb5dec2192d 249-250,274-281,288-334
+  s_b014a597f5d561::t_b6c0ca24a2e37a 335
+crates/core/src/store.rs
+  s_b014a597f5d561::t_810cb5dec2192d 2160-2171
+crates/ffi/src/scratch_references.rs
+  s_b014a597f5d561::t_810cb5dec2192d 1-322
+crates/core/src/references/tests.rs
+  s_b014a597f5d561::t_810cb5dec2192d 1-394
+crates/core/src/files.rs
+  s_b014a597f5d561::t_810cb5dec2192d 7,9,338-351,361,505-516,553,583,611,618,623,632,719,766,1268,1782
+crates/core/src/sheet.rs
+  s_b014a597f5d561::t_810cb5dec2192d 314,373
+docs/spec/design/operational-notebook/README.md
+  s_b014a597f5d561::t_810cb5dec2192d 12-16
+docs/spec/design/operational-notebook/sidebar-information-architecture.md
+  s_b014a597f5d561::t_810cb5dec2192d 180-191
+shell/Sources/CompanionKit/OutlineStore.swift
+  s_b014a597f5d561::t_810cb5dec2192d 7-18,24,26-43,175,193-194
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_b014a597f5d561::t_810cb5dec2192d 1865-1869
+shell/Sources/CompanionKit/WorkbookReference.swift
+  s_b014a597f5d561::t_810cb5dec2192d 5-15,102,145-155,166,172,236,247,249-253
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_b014a597f5d561::t_810cb5dec2192d 1867-1871
+crates/core/src/persist.rs
+  s_b014a597f5d561::t_810cb5dec2192d 598-608,1182-1207,2601-2609
+  s_b014a597f5d561::t_6bab9696e68f37 2610
+docs/spec/design/operational-notebook/scratchpad-capture.md
+  s_b014a597f5d561::t_810cb5dec2192d 72-77,131-132
+crates/core/src/lib.rs
+  s_b014a597f5d561::t_810cb5dec2192d 18,27,32
+docs/spec/design/operational-notebook/sealed-strings.md
+  s_b014a597f5d561::t_810cb5dec2192d 1-460
+Cargo.lock
+  s_b014a597f5d561::t_03111e68149af0 256,260
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ffa64b861a3b5caf0849f86ffca3e8f9794a84af",
+  "prompts": {},
+  "sessions": {
+    "s_b014a597f5d561": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d25-b8a4-7a82-bb11-a759207ec9ed",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
