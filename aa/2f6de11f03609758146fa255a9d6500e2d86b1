@@ -8,6 +8,11 @@ shell/Tests/CompanionKitTests/NotebookP3Tests.swift
   "git_ai_version": "1.7.6",
   "base_commit_sha": "aa2f6de11f03609758146fa255a9d6500e2d86b1",
   "prompts": {},
+  "humans": {
+    "h_c08d886a405493": {
+      "author": "delano <delano@onetimesecret.com>"
+    }
+  },
   "sessions": {
     "s_2145957d45f70b": {
       "agent_id": {
