@@ -1,0 +1,19 @@
+docs/spec/design/operational-notebook/sealed-strings.md
+  s_12a3dc9c33c879::t_afe2513687d2b5 797-803
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "05995dc740ae22f34156fabab326943dec46fed4",
+  "prompts": {},
+  "sessions": {
+    "s_12a3dc9c33c879": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28fce-12c4-71b2-a6ea-3a9bccffd755",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
