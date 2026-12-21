@@ -1,0 +1,23 @@
+shell/Sources/CompanionKit/ScratchpadClipboard.swift
+  s_b014a597f5d561::t_30bcb44caf720c 35
+docs/spec/design/operational-notebook/scratchpad-capture.md
+  s_b014a597f5d561::t_30bcb44caf720c 117-119
+shell/Tests/CompanionKitTests/ScratchpadClipboardTests.swift
+  s_b014a597f5d561::t_30bcb44caf720c 176-179,181-188,288,293
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d867ab1c3205183a72cc3d6c704e95abcaf9feaf",
+  "prompts": {},
+  "sessions": {
+    "s_b014a597f5d561": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d25-b8a4-7a82-bb11-a759207ec9ed",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
