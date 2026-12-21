@@ -1,0 +1,21 @@
+docs/development/gitlab-ci.md
+  s_e62bc54c425ea0::t_d38053b7cfc54d 7-15,34
+.gitlab-ci.yml
+  s_e62bc54c425ea0::t_d38053b7cfc54d 29-31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3861a6d063c64ca1926a59f55e2233fac983328c",
+  "prompts": {},
+  "sessions": {
+    "s_e62bc54c425ea0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28fb3-61f5-7743-86bc-26a540cb784e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
