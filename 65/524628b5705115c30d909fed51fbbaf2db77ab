@@ -1,0 +1,67 @@
+.gitleaksignore
+  s_5fdb272b47e2c9::t_1e24ff0f376293 223-244
+tools/content-tagging/Fixtures/logs/README.md
+  s_51a30d888ae021::t_38aafedb1e290c 1-51
+tools/content-tagging/Fixtures/logs/annotations.json
+  s_5fdb272b47e2c9::t_ad6c06e7cf8c3f 1-293
+tools/content-tagging/Fixtures/logs/apache-access.log
+  s_5fdb272b47e2c9::t_646387bdd0926e 1-4
+tools/content-tagging/Fixtures/logs/application-json.log
+  s_5fdb272b47e2c9::t_bf719584956b31 1-6
+tools/content-tagging/Fixtures/logs/debian-syslog.log
+  s_5fdb272b47e2c9::t_8c164d1cc18728 1-6
+tools/content-tagging/Fixtures/logs/expanded/annotations.json
+  s_5fdb272b47e2c9::t_0d8a3efe6b372f 1-1669
+tools/content-tagging/Fixtures/logs/expanded/apache-access.log
+  s_5fdb272b47e2c9::t_0130edc10145fa 1-288
+tools/content-tagging/Fixtures/logs/expanded/application-json.log
+  s_5fdb272b47e2c9::t_805381af22949b 1-384
+tools/content-tagging/Fixtures/logs/expanded/debian-syslog.log
+  s_5fdb272b47e2c9::t_3d7fc85fb02ce8 1-320
+tools/content-tagging/Fixtures/logs/expanded/nginx-access.log
+  s_5fdb272b47e2c9::t_e255a5085da6da 1-288
+tools/content-tagging/Fixtures/logs/expanded/postgresql.log
+  s_5fdb272b47e2c9::t_b1110282f598a0 1-384
+tools/content-tagging/Fixtures/logs/generate.py
+  s_5fdb272b47e2c9::t_d010e8f9d29d9b 1-182
+tools/content-tagging/Fixtures/logs/holdout/annotations.json
+  s_5fdb272b47e2c9::t_5197f63896b329 1-64
+tools/content-tagging/Fixtures/logs/holdout/apache-access.log
+  s_5fdb272b47e2c9::t_a52acc940998e3 1-10
+tools/content-tagging/Fixtures/logs/holdout/application-json.log
+  s_5fdb272b47e2c9::t_8a4af09374f094 1-13
+tools/content-tagging/Fixtures/logs/holdout/debian-syslog.log
+  s_5fdb272b47e2c9::t_3ca2347bf89e95 1-11
+tools/content-tagging/Fixtures/logs/holdout/nginx-access.log
+  s_5fdb272b47e2c9::t_d7780ee36f5643 1-11
+tools/content-tagging/Fixtures/logs/holdout/postgresql.log
+  s_5fdb272b47e2c9::t_69a33f79ff2c89 1-14
+tools/content-tagging/Fixtures/logs/nginx-access.log
+  s_5fdb272b47e2c9::t_ad8e2067d4cedb 1-6
+tools/content-tagging/Fixtures/logs/postgresql.log
+  s_5fdb272b47e2c9::t_ac791620d6e1e3 1-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "65524628b5705115c30d909fed51fbbaf2db77ab",
+  "prompts": {},
+  "sessions": {
+    "s_51a30d888ae021": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28c89-8be0-7741-9b32-20a213a8d0ed",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_5fdb272b47e2c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29054-16f1-75f0-9ad3-9afd6542f5de",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
