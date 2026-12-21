@@ -1,7 +1,7 @@
 CHANGELOG.md
-  s_8f1fb808c57ac4::t_c22869f9962345 12-18
+  s_8f1fb808c57ac4::t_6dc8ecda0872b1 12-18
 shell/Sources/TerminalPTY/TerminalPTY.c
-  s_2b0b29804041a4::t_f40883397e1278 219-222
+  s_2b0b29804041a4::t_a6af43b3dbca09 219-222
 ---
 {
   "schema_version": "authorship/3.0.0",
