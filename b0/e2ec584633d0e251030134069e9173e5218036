@@ -1,0 +1,23 @@
+shell/Sources/CompanionKit/PageModel.swift
+  s_b014a597f5d561::t_49f613ba86d432 7759
+shell/Tests/CompanionKitTests/ScratchpadClipboardTests.swift
+  s_b014a597f5d561::t_4096fd8631f0dc 287-306
+docs/spec/design/operational-notebook/scratchpad-capture.md
+  s_b014a597f5d561::t_4096fd8631f0dc 113-116
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b0e2ec584633d0e251030134069e9173e5218036",
+  "prompts": {},
+  "sessions": {
+    "s_b014a597f5d561": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28d25-b8a4-7a82-bb11-a759207ec9ed",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
