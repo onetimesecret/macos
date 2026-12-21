@@ -1,9 +1,9 @@
 docs/adr/0081-a-sandboxed-egress-service-is-the-only-process-with-network-client.md
-  s_28bfd4fb8b61b1::t_25e3cc916224e9 165-169,174-175
+  s_28bfd4fb8b61b1::t_8e756fbce2f75c 165-169,174-175
 scripts/sandbox-network-probe.sh
-  s_313c4d381e3c8d::t_151403348b6d49 181-184
+  s_313c4d381e3c8d::t_a80718ef10eeb0 181-184
 scripts/sandbox-network-probe.swift
-  s_313c4d381e3c8d::t_d931bc19534181 145-147,155,161-164,166-168,188-189,204,211,215,217-218,220-227
+  s_313c4d381e3c8d::t_b7fd9f39fce161 145-147,155,161-164,166-168,188-189,204,211,215,217-218,220-227
 ---
 {
   "schema_version": "authorship/3.0.0",
