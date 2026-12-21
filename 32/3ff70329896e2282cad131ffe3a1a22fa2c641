@@ -1,0 +1,41 @@
+crates/ffi/include/companion_ffi.h
+  s_12a3dc9c33c879::t_81ee6899a2ffc6 906
+crates/core/src/references.rs
+  s_12a3dc9c33c879::t_3367eca3cc17e3 390,422,424,495,512,569
+  s_12a3dc9c33c879::t_81ee6899a2ffc6 179-180,184-205,352-357,375-389,391-406,414,417-418,431,433,460-464,588,614
+crates/ffi/src/scratch_references.rs
+  s_12a3dc9c33c879::t_81ee6899a2ffc6 3,275-340
+  s_12a3dc9c33c879::t_3a6874b98c6546 341
+crates/core/src/references/tests.rs
+  s_12a3dc9c33c879::t_81ee6899a2ffc6 574-600
+  s_12a3dc9c33c879::t_4f7e27b2c97350 573
+docs/plans/notebook-ux.md
+  s_12a3dc9c33c879::t_81ee6899a2ffc6 28
+shell/Sources/CompanionKit/PageModel.swift
+  s_12a3dc9c33c879::t_81ee6899a2ffc6 6137,6139-6144
+shell/Tests/CompanionKitTests/ScratchpadLongPageTests.swift
+  s_12a3dc9c33c879::t_81ee6899a2ffc6 1395-1446
+  s_12a3dc9c33c879::t_454f30411a7c60 1447-1448
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_12a3dc9c33c879::t_81ee6899a2ffc6 1713-1716
+docs/spec/design/operational-notebook/sealed-strings.md
+  s_12a3dc9c33c879::t_81ee6899a2ffc6 483-488
+shell/Sources/CompanionKit/ProjectExplorer.swift
+  s_12a3dc9c33c879::t_81ee6899a2ffc6 841,851
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "323ff70329896e2282cad131ffe3a1a22fa2c641",
+  "prompts": {},
+  "sessions": {
+    "s_12a3dc9c33c879": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28fce-12c4-71b2-a6ea-3a9bccffd755",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
