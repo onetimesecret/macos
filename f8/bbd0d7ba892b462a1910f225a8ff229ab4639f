@@ -1,0 +1,19 @@
+shell/Tests/CompanionKitTests/ScratchpadClipboardTests.swift
+  s_4f96f95c626f7d::t_9e0fd4ffc3d288 319,329,334-338,340
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f8bbd0d7ba892b462a1910f225a8ff229ab4639f",
+  "prompts": {},
+  "sessions": {
+    "s_4f96f95c626f7d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2942b-8e2c-7b22-97a6-0b1ec09dd589",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
