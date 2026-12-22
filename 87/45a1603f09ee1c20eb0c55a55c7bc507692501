@@ -1,0 +1,171 @@
+shell/Tests/CompanionKitTests/NotebookP3Harness.swift
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 66-67,95,144-146
+shell/Sources/CompanionKit/Preview/DocumentPreviewView.swift
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 31,456-459,462-464,474,481-482,485,492,578-580,662,798-801
+crates/core/src/lib.rs
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 35,69-71
+shell/Tests/CompanionKitTests/NotebookP3Tests.swift
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 10-71,74-179,188-189,281,289-290,295,323,326,328,351,370,396,405,411,432,786,822,845,897,924,952,983-984,994-995,1034,1064
+shell/Sources/CompanionKit/WorkbookHeader.swift
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 1-106
+shell/Tests/CompanionKitTests/ProjectWorkspaceTests.swift
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 111,121,171,182,207,213,237,245,267,290,303,711,720
+shell/Sources/CompanionKit/Editor/InkTextView+ClipboardAndDrags.swift
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 146-147,150-152
+crates/core/src/files.rs
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 341,349,511-516,1304-1308
+crates/core/src/store.rs
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 242,289,1976-1979
+crates/core/Cargo.toml
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 19
+crates/ffi/src/workbook_header.rs
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 1-70
+docs/plans/notebook-ux.md
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 10,14-20,26-27
+shell/Tests/CompanionKitTests/PageDropRoutingTests.swift
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 226-615,735
+shell/Tests/CompanionKitTests/PreviewProviderTests.swift
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 314-326,335,379
+shell/Sources/CompanionKit/VaultCatalog.swift
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 44-50
+shell/Tests/CompanionKitTests/ScratchpadLongPageTests.swift
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 899-1070,1194-1213,1501-1618,1673-1717,1959-1973
+shell/Sources/CompanionKit/OutlineView.swift
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 314,343-345
+crates/ffi/include/companion_ffi.h
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 303-308,317-323,927,931-937,1356-1396
+CHANGELOG.md
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 191-203
+crates/core/src/sheet.rs
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 310-354,359-360,379-384,387-389,428-429,469,471,478-480,485-509
+  s_4f96f95c626f7d::t_9d481f8a4ff3ab 510
+shell/Sources/OnetimePad/BackdropApp.swift
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 595
+crates/ffi/src/scratch_references.rs
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 30,37-43,66-72,74,78,83-228,349-370,391-395,446-461
+  s_4f96f95c626f7d::t_6f6cff5679f500 462
+crates/ffi/src/vault_catalog.rs
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 2-3,44-46,56,95-114,118-153,226-228,275,388-486,488-526,531,533-538,541,546-548,553-555,569-571,581-676
+shell/Sources/OnetimePad/BackdropWindowController.swift
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 235-239
+shell/Sources/CompanionKit/WorkbookReferenceControls.swift
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 399-406
+shell/Tests/CompanionKitTests/ModalSessionTests.swift
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 117-119
+crates/ffi/src/history.rs
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 1-662
+shell/Tests/CompanionKitTests/RestoreFailureTests.swift
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 160-254
+shell/Sources/CompanionKit/VaultWorkspaceContentView.swift
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 241-247
+crates/core/src/workbook_reference.rs
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 8
+shell/Tests/CompanionKitTests/VaultWorkspaceNavigationTests.swift
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 8,136,162,195,216,231,243
+shell/Sources/CompanionKit/WorkbookReference.swift
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 109,114-121,155,172-176,178,213,260,262
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 703,705-722,796,1910-1912,1951-1999
+shell/Sources/CompanionKit/FileCoordinator.swift
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 6-9,22,24-26,39-40,42-44,46-48,494-519,571-593,598-601,611-624
+  s_4f96f95c626f7d::t_a4fc5afab557c7 625
+crates/core/src/references.rs
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 19-79,139-142,152-161,248-259,320,329,335,342-355,359,413,444-450,494-552,591-592,613,677,683-738
+  s_4f96f95c626f7d::t_730f965c7e6514 18,739
+docs/spec/design/operational-notebook/sealed-strings.md
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 321-433,563-973
+  s_4f96f95c626f7d::t_0158c571bf399f 974
+crates/core/src/suggestable.rs
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 3-4,6-7,16,25,36-37,44,85-86,106-107,118-274
+  s_4f96f95c626f7d::t_3e67af4dbd5420 275
+shell/Tests/CompanionKitTests/FileDocumentTests.swift
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 13-24,150-166,808-826,916-1263,1309-1337,1342-1348
+shell/Sources/CompanionKit/PageRefusalBanner.swift
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 108,184,186-187
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 660-698,1597,1609-1612,1617,1619-1633,1692,1706-1715,1722-1765,1774,1776-1780,2516-2517,2519-2536
+shell/Sources/CompanionKit/ScratchpadRowDrop.swift
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 32,35-50,53-54,58,62,64-65,69-75
+shell/Sources/CompanionKit/PageModel.swift
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 811-812,815-819,1636-1639,2475,2482,2489-2519,2636-2637,2710,2759-2797,4748-4753,5403,5409,5412-5438,5463-5469,5475,5479-5485,5487-5488,5490-5505,5507-5512,5515-5520,5522-5524,5532-5570,5574-5594,5596-5598,5626,5632-5634,6846,6939-6940,6951-6958,6962-6964
+shell/Sources/CompanionKit/KindDetails.swift
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 1-188
+shell/Sources/CompanionKit/ProjectSwitcherView.swift
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 247-249,252
+crates/core/src/workbook_header.rs
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 1-124
+crates/ffi/src/workbook_links.rs
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 37-43,49-59
+crates/core/src/persist.rs
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 19,142-143,154-158,169,317-358,464,475-553,555-558,741-751,824-826,1353-1373,1475-1476,1600-1653,2313-2397
+  s_4f96f95c626f7d::t_4caf739eebacf5 2398
+shell/Sources/CompanionKit/Editor/EditorSealedObjects.swift
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 29-33,40-47,54,247
+shell/Sources/CompanionKit/Resources/Acknowledgements.json
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 66-84,828-846,999-1038,3936-3949,4308,4331,4361,4364
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 705,707-724,798,1908-1910,1949-1997
+shell/Sources/CompanionKit/LedgerView.swift
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 6,26-47,103-143
+  s_4f96f95c626f7d::t_13efbd6672dcc4 144
+crates/ffi/src/vault_organization.rs
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 38-40,102-108,149-152,365-367,372-374,512-632,1033-1038,1040,1045-1047,1050-1052,1059-1062,1068-1070,1093-1096,1102-1104
+crates/ffi/src/workbook_header_tests.rs
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 1-94
+docs/spec/design/operational-notebook/sidebar-information-architecture.md
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 184-191
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 703,705-722,796,1910-1912,1951-1999
+docs/spec/feature/file-editing/README.md
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 457-469
+shell/Sources/CompanionKit/VaultsView.swift
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 6,8-9,27-29,39,67,87-88,102,115,151,164-168,172,174,198-199
+docs/spec/design/operational-notebook/scratchpad-capture.md
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 149-174
+shell/Tests/CompanionKitTests/VaultItemWorkspaceTests.swift
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 49,53,86,91,121,127
+crates/ffi/src/notebook_save.rs
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 8,10,89,106-108,136-139,167-173,175-182,223,228-245,249-250,254,267-272,276-277,281,305,311-319,324-326,334-336,341-346,348-357,361-364,370,373,378-392,399-417,500-513,532,535-580,584-616,722-1048,1113-1375
+  s_4f96f95c626f7d::t_1fbbadb73c52a2 1376
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 703,705-722,796,1910-1912,1951-1999
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 558-560,563,569-571,573-610,612-628
+crates/ffi/src/persist.rs
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 313-330,884
+crates/core/src/references/tests.rs
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 44-241,303-486,717-722,724-749,755-766
+shell/Tests/CompanionKitTests/WorkbookReferenceNavigationTests.swift
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 10,85-86,136-137,143,148,158,165,198,266
+shell/Sources/CompanionKit/Editor/InkEditorCoordinator.swift
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 1105-1109
+shell/Sources/CompanionKit/PageSurface.swift
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 111,113,123
+crates/ffi/src/lib.rs
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 14,25-27,2023-2030,3641,5210,5221-5227,5675,6682-6683,6692,6819-6836,6858,6898,9367,9381,9384,9595,10399,10455,10459,10462,10464,10468-10469,10486
+shell/Sources/CompanionKit/ItemDetails.swift
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 1-80
+docs/qa/verification-procedures/locked-keychain.md
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 100-102
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_4f96f95c626f7d::t_ffdb5d552df4f6 4314-4324,4361
+  s_4f96f95c626f7d::t_1c87bf77b61e3f 2580,2586,4199-4260,4269,4274,4278,4308
+Cargo.lock
+  s_4f96f95c626f7d::t_430c158f1f3760 42-47,279,592-597,726-743,1614,2491-2500
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8745a1603f09ee1c20eb0c55a55c7bc507692501",
+  "prompts": {},
+  "sessions": {
+    "s_4f96f95c626f7d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2942b-8e2c-7b22-97a6-0b1ec09dd589",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
