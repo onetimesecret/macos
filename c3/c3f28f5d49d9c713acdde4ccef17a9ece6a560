@@ -1,0 +1,19 @@
+shell/Tests/CompanionKitTests/PageDropRoutingTests.swift
+  s_a4766f308813cf::t_5bdb4b47ac3ac9 407
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c3c3f28f5d49d9c713acdde4ccef17a9ece6a560",
+  "prompts": {},
+  "sessions": {
+    "s_a4766f308813cf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2949c-a4c0-7932-b6db-98331394343e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
