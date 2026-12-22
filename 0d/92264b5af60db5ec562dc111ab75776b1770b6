@@ -1,0 +1,57 @@
+crates/core/src/persist.rs
+  s_962d3e46203cce::t_d8acf1ebad3d88 309-350,723-725,1353-1354,2137-2221
+  s_962d3e46203cce::t_5ee43fb74945b7 2222
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_962d3e46203cce::t_d8acf1ebad3d88 705,707-724,798
+crates/ffi/src/history.rs
+  s_962d3e46203cce::t_d8acf1ebad3d88 1-662
+shell/Sources/CompanionKit/LedgerView.swift
+  s_962d3e46203cce::t_d8acf1ebad3d88 6,26-47,103-143
+  s_962d3e46203cce::t_863596073817c3 144
+docs/qa/verification-procedures/locked-keychain.md
+  s_962d3e46203cce::t_d8acf1ebad3d88 100-102
+crates/ffi/src/persist.rs
+  s_962d3e46203cce::t_d8acf1ebad3d88 313-330,884
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_962d3e46203cce::t_d8acf1ebad3d88 660-698,2439-2440,2442-2459
+shell/Sources/OnetimePad/BackdropApp.swift
+  s_962d3e46203cce::t_d8acf1ebad3d88 595
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_962d3e46203cce::t_d8acf1ebad3d88 703,705-722,796
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_962d3e46203cce::t_d8acf1ebad3d88 703,705-722,796
+shell/Sources/CompanionKit/PageRefusalBanner.swift
+  s_962d3e46203cce::t_d8acf1ebad3d88 108,184,186-187
+shell/Sources/OnetimePad/BackdropWindowController.swift
+  s_962d3e46203cce::t_d8acf1ebad3d88 235-239
+shell/Tests/CompanionKitTests/RestoreFailureTests.swift
+  s_962d3e46203cce::t_d8acf1ebad3d88 160-254
+crates/ffi/include/companion_ffi.h
+  s_962d3e46203cce::t_d8acf1ebad3d88 1335-1375
+docs/spec/feature/file-editing/README.md
+  s_962d3e46203cce::t_d8acf1ebad3d88 457-469
+shell/Sources/CompanionKit/PageModel.swift
+  s_962d3e46203cce::t_d8acf1ebad3d88 811-812,815-819,2600-2601,2674,2723-2761,6709,6802-6803,6814-6821,6825-6827
+crates/ffi/src/lib.rs
+  s_962d3e46203cce::t_d8acf1ebad3d88 14,3630,5199,5210-5216,5664,9336,9350,9353,9564,10368,10424,10428,10431,10433,10437-10438,10455
+CHANGELOG.md
+  s_962d3e46203cce::t_d8acf1ebad3d88 191-203
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_962d3e46203cce::t_d8acf1ebad3d88 703,705-722,796
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0d92264b5af60db5ec562dc111ab75776b1770b6",
+  "prompts": {},
+  "sessions": {
+    "s_962d3e46203cce": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2961d-af66-7460-b39d-4f5a79cb158a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
