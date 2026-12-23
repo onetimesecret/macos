@@ -1,0 +1,61 @@
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_37d31d42e9e4a7::t_c733887db37c61 711,723-724
+  s_37d31d42e9e4a7::t_ac1ecd8a4134fd 707-709,720-721
+shell/Tests/CompanionKitTests/RestoreFailureTests.swift
+  s_37d31d42e9e4a7::t_efa9fd403c14ab 183-187,191,215-227,233-297,323
+CHANGELOG.md
+  s_37d31d42e9e4a7::t_5d5e4d42f8774e 200-205
+crates/ffi/src/files.rs
+  s_37d31d42e9e4a7::t_a5ccd51eacd0e8 110-126,201,216
+shell/Tests/CompanionKitTests/LocalizationKeyTests.swift
+  s_37d31d42e9e4a7::t_c733887db37c61 35-46
+shell/Sources/CompanionKit/LedgerView.swift
+  s_37d31d42e9e4a7::t_e1d9dfe019132f 6,30,33-43,45-47,52-53,143-144,149-163
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_37d31d42e9e4a7::t_ac1ecd8a4134fd 707-709,720-721
+  s_37d31d42e9e4a7::t_c733887db37c61 711,723-724
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_37d31d42e9e4a7::t_c733887db37c61 711,723-724
+  s_37d31d42e9e4a7::t_ac1ecd8a4134fd 707-709,720-721
+shell/Sources/CompanionKit/PageModel.swift
+  s_37d31d42e9e4a7::t_c267411ad9b627 2637,2778,2783-2791,6959-6960
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_37d31d42e9e4a7::t_ac1ecd8a4134fd 709-711,722-723
+  s_37d31d42e9e4a7::t_c733887db37c61 713,725-726
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_37d31d42e9e4a7::t_3d35ef36d27c91 669-674,682,687,694,697,704-708,2538-2541
+docs/spec/feature/file-editing/README.md
+  s_37d31d42e9e4a7::t_11aea0562d194c 463-478
+crates/ffi/src/history.rs
+  s_37d31d42e9e4a7::t_7429625a831148 10,133-139,175-177,188-189,387-390,689-694
+  s_37d31d42e9e4a7::t_d34990c878526f 173,179,190,194
+  s_37d31d42e9e4a7::t_6bcad4a7ea5d49 3,11,45,52,73,76-81,84,86,89-90,92-96,102,113,132,142,145-146,148,161,166-167,169-172,174,178,180-187,191-193,195-196,220,244-253,255,258-260,262-269,309-318
+  s_37d31d42e9e4a7::t_f6fef52160e5b4 375-386,391-392,526-527,577-578,581,619-623,688,695-786
+  s_adebe4d59a2417::t_f2fd39f64df041 787
+crates/ffi/include/companion_ffi.h
+  s_37d31d42e9e4a7::t_9d0849fbf6b901 1363-1364,1377,1382,1388-1389,1391-1392,1394
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d08943a91dcda89ace1f76af2d3519565749136d",
+  "prompts": {},
+  "sessions": {
+    "s_37d31d42e9e4a7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a0df-fad5-7293-a821-908472ae3eac",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_adebe4d59a2417": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a281dc-96b1-78d2-ba39-96a8746a263e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
