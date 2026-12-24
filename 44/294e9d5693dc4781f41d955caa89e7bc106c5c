@@ -1,0 +1,35 @@
+docs/development/document-previews.md
+  s_f30ab41c898f23::t_0524834430e7f8 108
+shell/Sources/CompanionKit/Preview/Markdown/MarkdownPreviewRenderer.swift
+  s_f30ab41c898f23::t_e8b51d6b750635 105,123-124,183,215-218,414,417,420-425,427-429,433-449
+shell/Sources/CompanionKit/Preview/PagePreviewView.swift
+  s_122c4baaa9168a::t_af698fe25a971e 393
+shell/Sources/CompanionKit/Preview/WorkbookControls.swift
+  s_122c4baaa9168a::t_1099d58ed1d00e 231-250
+shell/Tests/CompanionKitTests/HTMLPreviewSelectionTests.swift
+  s_f30ab41c898f23::t_c0b958b113bf4e 21-29,121-147
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "44294e9d5693dc4781f41d955caa89e7bc106c5c",
+  "prompts": {},
+  "sessions": {
+    "s_122c4baaa9168a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "864213e8-1ac0-4246-8a77-27f508f772eb",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_f30ab41c898f23": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "29399323-222b-4033-b66d-6df8fd9d9185",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
