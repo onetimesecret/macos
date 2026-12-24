@@ -1,0 +1,24 @@
+scripts/test-account-browser.py
+  s_695cf25b575301::t_6988ec3a59b9f5 5-9,12,166-214,231,242,247-250,252-256
+shell/Tests/CompanionKitTests/AccountBrowserRoundTripTests.swift
+  s_695cf25b575301::t_349646b7f72222 65-66
+  s_695cf25b575301::t_6988ec3a59b9f5 9,16-18,22,26-31,49-55,62-64,67-69,74
+docs/qa/verification-procedures/account-sign-in.md
+  s_695cf25b575301::t_349646b7f72222 30-61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e3771fe7dfe00bbf698d4a70565c5923b4164c44",
+  "prompts": {},
+  "sessions": {
+    "s_695cf25b575301": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d9770426-db9c-42ea-b2a6-96b4445cd8a7",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
