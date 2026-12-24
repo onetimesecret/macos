@@ -1,0 +1,25 @@
+docs/spec/design/operational-notebook/sidebar-information-architecture.md
+  s_b17d47f83707ad::t_9f3e20da34df8a 32-35
+shell/Sources/CompanionKit/SidebarSplitView.swift
+  s_b17d47f83707ad::t_ebe94d9f2f1053 5-9,21-22,49,51,54,60-61,66-68,168-173,221,232,242,264,344-346,348,442-447,507
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_b17d47f83707ad::t_3aa91a314fbd8a 32-33,52,4335-4364
+shell/Tests/CompanionKitTests/SidebarSplitViewTests.swift
+  s_b17d47f83707ad::t_2f3180a87716fb 24,32,70-71,76-77,81-83,458-522
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c597b704b7dda0ae6b23ce37ea27edf40a1c19f3",
+  "prompts": {},
+  "sessions": {
+    "s_b17d47f83707ad": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1d481ad4-c8ee-4d01-a034-5705a091e03a",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
