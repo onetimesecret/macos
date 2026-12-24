@@ -1,0 +1,27 @@
+shell/Sources/CompanionKit/PageModel.swift
+  s_122c4baaa9168a::t_1f40434a9fb420 2551
+shell/Tests/CompanionKitTests/ScratchpadClipboardTests.swift
+  s_122c4baaa9168a::t_1f40434a9fb420 772-786
+shell/Sources/CompanionKit/ContinuousPadDocument.swift
+  s_122c4baaa9168a::t_1f40434a9fb420 338-339
+shell/Tests/OnetimePadTests/ApplicationLifecycleTests.swift
+  s_122c4baaa9168a::t_1f40434a9fb420 117-119
+shell/Sources/OnetimePad/BackdropApp.swift
+  s_122c4baaa9168a::t_1f40434a9fb420 592-593
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "56a6ef3f93811f763b5e9de3fa9e6077986c92d4",
+  "prompts": {},
+  "sessions": {
+    "s_122c4baaa9168a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "864213e8-1ac0-4246-8a77-27f508f772eb",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
