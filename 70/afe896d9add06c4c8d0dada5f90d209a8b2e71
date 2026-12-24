@@ -1,0 +1,28 @@
+scripts/ci/check-egress-symbols.py
+  s_e7efb729e8e9c9::t_4b3f5617c5088c 80,123,125-127
+  s_e7efb729e8e9c9::t_1c620b14bf43ac 19,23,36,54-55,79,81,92-98,100,108-117,121-122,124,128-135,137,139
+scripts/tests/test_check_egress_symbols.py
+  s_e7efb729e8e9c9::t_4b3f5617c5088c 101-105
+  s_e7efb729e8e9c9::t_da4f8cbb9ea676 2,4-5,59,61-100
+  s_e7efb729e8e9c9::t_0c1039346fcd9a 8,48-58,60,106-120
+scripts/ci/check-bundle.sh
+  s_e7efb729e8e9c9::t_4b3f5617c5088c 40-42,44-47
+  s_e7efb729e8e9c9::t_5f034aeb7b6b1c 33-35,37,43,48-54
+  s_e7efb729e8e9c9::t_ce353612ce6ee6 55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "70afe896d9add06c4c8d0dada5f90d209a8b2e71",
+  "prompts": {},
+  "sessions": {
+    "s_e7efb729e8e9c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a48a-d2b4-7010-883e-7557e278ee40",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
