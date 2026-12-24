@@ -1,0 +1,19 @@
+shell/Tests/CompanionKitTests/ScratchpadClipboardTests.swift
+  s_122c4baaa9168a::t_bc4041dabd288e 909-941
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "02952250190c1d9e37328e33c3f84b733b84c3fa",
+  "prompts": {},
+  "sessions": {
+    "s_122c4baaa9168a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "864213e8-1ac0-4246-8a77-27f508f772eb",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
