@@ -1,0 +1,97 @@
+CHANGELOG.md
+  s_7e0ebca714dbd1::t_82dd37f28675dd 84-93
+docs/spec/design/operational-notebook/sealed-strings.md
+  s_7e0ebca714dbd1::t_92ef5c7a1c656f 21-22,346,354
+shell/Sources/CompanionKit/ContinuousPadDocument.swift
+  s_7e0ebca714dbd1::t_25b91988e30712 66
+shell/Sources/CompanionKit/DocumentOutline.swift
+  s_7e0ebca714dbd1::t_f4907020cc352e 14-15
+shell/Sources/CompanionKit/Editor/ChipAttachment.swift
+  s_7e0ebca714dbd1::t_9948cfbc76cdb6 10,12-17,19,21,37,40-43,52,54-55,60-65,68,70,77-93,95-97,101-103,106,110,113-114,117-119,122-136,138-144,165-167,190,192-195,243-245,249,265-272,274-275,278,281,283-301,304-319
+shell/Sources/CompanionKit/Editor/EditorSealedObjects.swift
+  s_7e0ebca714dbd1::t_6957acc7c0a5f0 401,405-406,423-424,426
+shell/Sources/CompanionKit/Editor/InkEditorCoordinator.swift
+  s_7e0ebca714dbd1::t_b7ec9cf50f2ab2 525-527,1083,1085,1098,1103-1104,1130,1144-1153,1162,1533-1550
+shell/Sources/CompanionKit/Editor/InkTextView+SealedControls.swift
+  s_7e0ebca714dbd1::t_4d4385b5906fa0 3-4,12-13,29-31,33-35,43,68,113-114,123,136-140,145,147-148,151-153,155,157-167,169-179,181-182,202-203,210,224-225,229-230,232-237,240,242-243
+shell/Sources/CompanionKit/Editor/InkTextView.swift
+  s_7e0ebca714dbd1::t_de57afceda13b9 74
+shell/Sources/CompanionKit/Editor/SealedObjectMenu.swift
+  s_7e0ebca714dbd1::t_0109465c306945 8-10,14,26-28,32,45-46,50-54
+shell/Sources/CompanionKit/KindDetails.swift
+  s_7e0ebca714dbd1::t_1490b392ea5eb2 133-137,139-140
+shell/Sources/CompanionKit/OutlineStore.swift
+  s_7e0ebca714dbd1::t_ffff5acd1e6785 65,144-165,202-204,206,209
+shell/Sources/CompanionKit/OutlineView.swift
+  s_7e0ebca714dbd1::t_f5dcd3f3f08098 375-379,381,388
+shell/Sources/CompanionKit/PageModel.swift
+  s_7e0ebca714dbd1::t_b3591aa9c94075 2516,4532,4594,4654-4666,9036
+shell/Sources/CompanionKit/Preview/DocumentPreviewView.swift
+  s_7e0ebca714dbd1::t_f51135f5e65533 200,240,508,525,647-656,658-660,663-666,694-697,716,720,722,731-738,743-756,759-762,776-784
+shell/Sources/CompanionKit/Preview/WorkbookControls.swift
+  s_7e0ebca714dbd1::t_096fab79632341 100,106,110-113,118-121
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_7e0ebca714dbd1::t_434ebb2ae25a10 433-441
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_7e0ebca714dbd1::t_b357d7ea6f38c6 431-439
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_7e0ebca714dbd1::t_37d5183092b49e 431-439
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_7e0ebca714dbd1::t_25c09704520d16 431-439
+shell/Sources/CompanionKit/SealedBlockLayout.swift
+  s_7e0ebca714dbd1::t_e55f46107d52e6 3
+shell/Sources/CompanionKit/SealedLabel.swift
+  s_7e0ebca714dbd1::t_d95e0a45504358 1-118
+shell/Sources/CompanionKit/SealedNameField.swift
+  s_7e0ebca714dbd1::t_8bbd056123cdb3 184,473,475-479,564-565,570
+shell/Sources/CompanionKit/SealedNotePopover.swift
+  s_7e0ebca714dbd1::t_6bd861fc05bad7 6-7,26-27,34-35
+shell/Tests/CompanionKitTests/DocumentOpsTests.swift
+  s_7e0ebca714dbd1::t_cf4f608086144a 961,965-966,972-973,987-988,1008,1014,1019
+shell/Tests/CompanionKitTests/LocalizationKeyTests.swift
+  s_7e0ebca714dbd1::t_a9023112189730 104,111
+shell/Tests/CompanionKitTests/MarkdownPreviewRenderingTests.swift
+  s_7e0ebca714dbd1::t_7c9b7224d6d268 1036,1038,1042,1069,1074
+shell/Tests/CompanionKitTests/PageMarkdownPreviewTests.swift
+  s_7e0ebca714dbd1::t_decff05ce49db6 382-387,392,400,403-404,422-426,429,431,441,465
+shell/Tests/CompanionKitTests/ScratchpadLongPageTests.swift
+  s_7e0ebca714dbd1::t_ebc66d5b2535eb 916,968,971,978,981,991,1011-1012,1015
+shell/Tests/CompanionKitTests/SealedBlockTests.swift
+  s_7e0ebca714dbd1::t_bd09eec080c25c 13,18-19,24-25,28,30-44,49-53,56-67,71-76,165
+shell/Tests/CompanionKitTests/SealedCapsuleTests.swift
+  s_7e0ebca714dbd1::t_0a56677df527ac 34,42,81-82,86-88,91,248-249,276,390-391,412,430-431,445-446,467,525
+shell/Tests/CompanionKitTests/SealedChipControlTests.swift
+  s_7e0ebca714dbd1::t_98f3516c93877f 6,8,33-44,107,109,112-114,118,122,153,181,184,188,216-218,221-236,239,242-249,252,254-258,261,264-298,370-371,430-432,466,470-472,477,479-480,487,490,502-503,510-511,514,517,522,526-527,530
+shell/Tests/CompanionKitTests/SealedChipPictureTests.swift
+  s_7e0ebca714dbd1::t_e62a86e9e708bb 1-218
+shell/Tests/CompanionKitTests/SealedDecryptedDragTests.swift
+  s_7e0ebca714dbd1::t_f7b446fb8b9f02 6-7,145,149-150,317-319,343,349,355,360,362-364,412
+shell/Tests/CompanionKitTests/SealedDragTests.swift
+  s_7e0ebca714dbd1::t_e49d95149d9508 253,255,258
+shell/Tests/CompanionKitTests/SealedNameFieldTests.swift
+  s_7e0ebca714dbd1::t_19405289d50a71 77-80,333,335-336
+shell/Tests/CompanionKitTests/SealedNoteTests.swift
+  s_7e0ebca714dbd1::t_f0c8fa8f03f7f5 132-133,135-147,282
+shell/Tests/CompanionKitTests/SealedUXIntegrationTests.swift
+  s_7e0ebca714dbd1::t_eaf413b067ecdd 60,64,69-70,101,103-105,108-110,112,115,120-151
+shell/Tests/CompanionKitTests/ThemeContrastTests.swift
+  s_7e0ebca714dbd1::t_7b980434fec176 310-311,313-320
+shell/Tests/CompanionKitTests/WrappingGeometryTests.swift
+  s_7e0ebca714dbd1::t_4a6d33fa441070 109-110,112-114,125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e347650897169e25c8ca0f66a77c6db0919ee63f",
+  "prompts": {},
+  "sessions": {
+    "s_7e0ebca714dbd1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b2b1ea5b-8ee9-45bf-aaeb-25d323d8d198",
+        "model": "unknown"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
