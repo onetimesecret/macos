@@ -1,0 +1,19 @@
+shell/Tests/CompanionKitTests/AccountBrowserRoundTripTests.swift
+  s_695cf25b575301::t_74d83c6324daa7 48-54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9f601dbc1d89e25ee6a47ef6d2e9bd586d13cd19",
+  "prompts": {},
+  "sessions": {
+    "s_695cf25b575301": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d9770426-db9c-42ea-b2a6-96b4445cd8a7",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
