@@ -1,0 +1,45 @@
+shell/Sources/CompanionKit/Preview/Markdown/HTMLEntities.swift
+  s_122c4baaa9168a::t_60ffe3a325a46f 14-16,25-31
+  s_122c4baaa9168a::t_a763242c2918b6 32-33
+shell/Sources/CompanionKit/Preview/Markdown/MarkdownDocument.swift
+  s_122c4baaa9168a::t_60ffe3a325a46f 10-11,20-30
+docs/development/document-previews.md
+  s_122c4baaa9168a::t_60ffe3a325a46f 105-108
+CHANGELOG.md
+  s_122c4baaa9168a::t_60ffe3a325a46f 209-211
+  s_122c4baaa9168a::t_2495c07d102cad 212
+shell/Sources/CompanionKit/ProjectExplorerView.swift
+  s_122c4baaa9168a::t_60ffe3a325a46f 7-15,374,466-473,483,494,506,511-516,566,638,668-669,1888,1911,1917,1930-1932,2040,2173-2174,2181-2189,2200,2207,2364
+docs/spec/design/operational-notebook/sidebar-information-architecture.md
+  s_122c4baaa9168a::t_60ffe3a325a46f 168-177
+shell/Sources/CompanionKit/Preview/Markdown/MarkdownPreviewRenderer.swift
+  s_122c4baaa9168a::t_60ffe3a325a46f 105,122-124,183,191,215-218,365-369,386-387,389-391,394-397,406,413-449,508,514,528-538,583-584,623-631,665,731-732,741,748-750,772,794,799-805,835,843
+shell/Sources/CompanionKit/Preview/HTML/HTMLDocumentParser.swift
+  s_122c4baaa9168a::t_60ffe3a325a46f 62,73,75-92,94-97,99-153,177-178,221-222,234-238,240-241,389,392,394-395,410-411,425,427,429,435-437,439-444,447,450-453,575-576,797-798,819-833,844-846,868-871,873-883,888,899,923,942,962,969-971,973-978,984-985
+shell/Sources/CompanionKit/Preview/PagePreviewView.swift
+  s_122c4baaa9168a::t_60ffe3a325a46f 393
+shell/Sources/CompanionKit/Preview/WorkbookControls.swift
+  s_122c4baaa9168a::t_60ffe3a325a46f 231-250
+shell/Tests/CompanionKitTests/HTMLDocumentParserTests.swift
+  s_122c4baaa9168a::t_19d0859713a84c 162-171
+shell/Tests/CompanionKitTests/HTMLPreviewSelectionTests.swift
+  s_122c4baaa9168a::t_8c203711059b63 1-148
+shell/Tests/CompanionKitTests/ProjectExplorerViewTests.swift
+  s_122c4baaa9168a::t_ad6d6e6e67b594 1562-1569,4345-4388,4403-4404,4407,4409,4413,4423-4425,4428-4467,4470-4475
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "97e0ddbd8a585c164c63c13cc6d1a5a6ff62e811",
+  "prompts": {},
+  "sessions": {
+    "s_122c4baaa9168a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "864213e8-1ac0-4246-8a77-27f508f772eb",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
