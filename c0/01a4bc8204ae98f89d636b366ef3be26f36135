@@ -1,0 +1,47 @@
+crates/core/src/persist.rs
+  s_7e0ebca714dbd1::t_4a7e1ca7fa48da 703
+crates/core/src/references.rs
+  s_7e0ebca714dbd1::t_7f6039e1cd3f18 720
+crates/core/src/store.rs
+  s_7e0ebca714dbd1::t_09d5b193c1f8b7 1336,1370,1382-1383,1389,2108,6420-6443
+crates/core/src/transfer.rs
+  s_7e0ebca714dbd1::t_a0ed1c36aa2e21 932
+crates/ffi/include/companion_ffi.h
+  s_7e0ebca714dbd1::t_915603bbf60aec 918-919
+crates/ffi/src/lib.rs
+  s_7e0ebca714dbd1::t_79d765f0dfa7a7 1974-1996
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_7e0ebca714dbd1::t_bea1f9e7aff279 1710-1713
+shell/Sources/CompanionKit/PageModel.swift
+  s_7e0ebca714dbd1::t_b98610db309f9a 1787
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_7e0ebca714dbd1::t_98dd56af2315b0 2004
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_7e0ebca714dbd1::t_89c12be02cfebd 2006
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_7e0ebca714dbd1::t_73eb96ebf8a68b 2006
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_7e0ebca714dbd1::t_c21fd625db1c17 2006
+shell/Tests/CompanionKitTests/NotebookP3Harness.swift
+  s_7e0ebca714dbd1::t_9bb669336deb42 124,128-129
+shell/Tests/CompanionKitTests/NotebookP3Tests.swift
+  s_7e0ebca714dbd1::t_0bee77901fe5a6 945-974
+shell/Tests/CompanionKitTests/ScratchpadLongPageTests.swift
+  s_7e0ebca714dbd1::t_a7a8bde216a0ec 946-978
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c001a4bc8204ae98f89d636b366ef3be26f36135",
+  "prompts": {},
+  "sessions": {
+    "s_7e0ebca714dbd1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b2b1ea5b-8ee9-45bf-aaeb-25d323d8d198",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
