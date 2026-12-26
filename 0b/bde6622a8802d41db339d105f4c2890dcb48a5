@@ -1,0 +1,26 @@
+docs/development/gitlab-ci.md
+  s_e7efb729e8e9c9::t_d81c332d5e9714 51,60-64
+.gitlab/ci/build.yml
+  s_e7efb729e8e9c9::t_5fc428515ba4f4 164
+scripts/ci/test-macos-desktop.py
+  s_e7efb729e8e9c9::t_0ea5488b185fa8 25-30,34
+  s_e7efb729e8e9c9::t_5fc428515ba4f4 1-24,31-33,35-43
+scripts/tests/test_macos_desktop.py
+  s_e7efb729e8e9c9::t_dc77bad77a814e 1-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0bbde6622a8802d41db339d105f4c2890dcb48a5",
+  "prompts": {},
+  "sessions": {
+    "s_e7efb729e8e9c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a48a-d2b4-7010-883e-7557e278ee40",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
