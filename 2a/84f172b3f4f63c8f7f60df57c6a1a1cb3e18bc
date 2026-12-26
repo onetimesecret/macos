@@ -1,0 +1,19 @@
+shell/Tests/CompanionKitTests/NotebookP3Tests.swift
+  s_538c37f710e200::t_832ef6ff567da3 1063,1071-1073
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2a84f172b3f4f63c8f7f60df57c6a1a1cb3e18bc",
+  "prompts": {},
+  "sessions": {
+    "s_538c37f710e200": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b11e-7f4a-7650-b7db-584feadd1562",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
