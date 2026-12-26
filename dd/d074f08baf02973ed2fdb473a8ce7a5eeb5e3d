@@ -1,0 +1,37 @@
+shell/Tests/CompanionKitTests/OutlineTests.swift
+  s_7082013fb79f09::t_bf1fd3d5db393f 285
+shell/Sources/CompanionKit/Preview/PagePreviewView.swift
+  s_7082013fb79f09::t_bf1fd3d5db393f 308
+shell/Tests/CompanionKitTests/NotebookP3Tests.swift
+  s_7082013fb79f09::t_bf1fd3d5db393f 1088-1121
+shell/Sources/CompanionKit/Editor/EditorSealedObjects.swift
+  s_7082013fb79f09::t_bf1fd3d5db393f 426
+shell/Sources/CompanionKit/OutlineStore.swift
+  s_7082013fb79f09::t_bf1fd3d5db393f 65,148,151-152,156,202
+shell/Sources/CompanionKit/PageModel.swift
+  s_7082013fb79f09::t_bf1fd3d5db393f 2504-2506,2513-2522,4405,4564,4626,4686-4691,4693-4695,8127,8774,9071,9233,9580,9594
+shell/Sources/CompanionKit/SealedLabel.swift
+  s_7082013fb79f09::t_bf1fd3d5db393f 40-57,68-71,73,79-80,99-110
+shell/Sources/CompanionKit/ContinuousPadDocument.swift
+  s_7082013fb79f09::t_bf1fd3d5db393f 103-106,249-254
+shell/Sources/CompanionKit/Preview/DocumentPreviewView.swift
+  s_7082013fb79f09::t_bf1fd3d5db393f 178-192
+shell/Tests/CompanionKitTests/ScratchpadLongPageTests.swift
+  s_7082013fb79f09::t_bf1fd3d5db393f 858-863,1017-1051,1125-1127
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ddd074f08baf02973ed2fdb473a8ce7a5eeb5e3d",
+  "prompts": {},
+  "sessions": {
+    "s_7082013fb79f09": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b125-d7c3-7311-a4df-926048812b67",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
