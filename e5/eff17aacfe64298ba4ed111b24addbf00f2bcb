@@ -1,0 +1,21 @@
+shell/Tests/CompanionKitTests/SealedBlockTests.swift
+  s_538c37f710e200::t_7e1ba3ed31006e 32,41-42,45
+shell/Sources/CompanionKit/Editor/ChipAttachment.swift
+  s_538c37f710e200::t_1098a45856b4f7 125-128,130-131,134,138-139,142-145
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e5eff17aacfe64298ba4ed111b24addbf00f2bcb",
+  "prompts": {},
+  "sessions": {
+    "s_538c37f710e200": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b11e-7f4a-7650-b7db-584feadd1562",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
