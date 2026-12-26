@@ -1,0 +1,42 @@
+shell/Sources/CompanionKit/ContinuousPadDocument.swift
+  s_538c37f710e200::t_8baacd2a0a81bc 104,249-253
+  s_538c37f710e200::t_7da2c3f3974d71 103,105-106,254
+shell/Sources/CompanionKit/Editor/EditorSealedObjects.swift
+  s_538c37f710e200::t_8baacd2a0a81bc 426
+shell/Sources/CompanionKit/OutlineStore.swift
+  s_538c37f710e200::t_7da2c3f3974d71 148,151-152,202
+shell/Tests/CompanionKitTests/ScratchpadLongPageTests.swift
+  s_538c37f710e200::t_832ef6ff567da3 858-863,905-937
+  s_538c37f710e200::t_8baacd2a0a81bc 1013-1015
+  s_c0d8ab6eca28de::t_45ee6b6f5d2fee 938-939
+shell/Sources/CompanionKit/PageModel.swift
+  s_538c37f710e200::t_8baacd2a0a81bc 2505-2506,2516-2517,4385,4544,4606,4669,4675,8754,9051,9560,9574
+  s_538c37f710e200::t_7da2c3f3974d71 2504,2513-2515,2518-2522,4666-4668,4670-4671,4673-4674,8107,9213
+shell/Sources/CompanionKit/SealedLabel.swift
+  s_538c37f710e200::t_7da2c3f3974d71 45,49,51,68-71,79-80
+  s_538c37f710e200::t_8baacd2a0a81bc 99-110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c2c78ecc60996f9bcddff6b70ea23474da512e33",
+  "prompts": {},
+  "sessions": {
+    "s_538c37f710e200": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b11e-7f4a-7650-b7db-584feadd1562",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_c0d8ab6eca28de": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b0fc-5abf-7ab2-be1e-38d309e68cd8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
