@@ -1,0 +1,21 @@
+shell/Tests/LayoutHarnessTests/LayoutSnapshotTests.swift
+  s_a12a444a58dcac::t_1b1d7761dc142f 136-137
+shell/Tests/LayoutHarnessTests/LayoutHarness.swift
+  s_a12a444a58dcac::t_1b1d7761dc142f 30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e40abbb5901cf87d2f89499d29b2780f22ba7d84",
+  "prompts": {},
+  "sessions": {
+    "s_a12a444a58dcac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2abf6-fc11-7283-b3d1-c91f229297f4",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
