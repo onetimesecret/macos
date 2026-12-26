@@ -1,0 +1,89 @@
+CHANGELOG.md
+  s_7e0ebca714dbd1::t_e5a05b1dba770b 82-89
+crates/core/src/metadata.rs
+  s_7e0ebca714dbd1::t_5c7fae96ee8094 129
+crates/core/src/persist.rs
+  s_7e0ebca714dbd1::t_7777600a0fdfe9 703-704,1181,1251,1327,1364-1366
+crates/core/src/references.rs
+  s_7e0ebca714dbd1::t_43f4a3b699a27b 11,130-151,497,561,617,622,654,662-663,680,683-687,690-705,708-717,720-722
+crates/core/src/references/tests.rs
+  s_7e0ebca714dbd1::t_688ccc5f8be48a 93,821-940
+crates/core/src/sheet.rs
+  s_7e0ebca714dbd1::t_b4c3bd188deba3 308-310,428-432,513,516-529,536,544,598
+crates/core/src/store.rs
+  s_7e0ebca714dbd1::t_01e8808ed589c0 81-82,97,1970,1979-1983,1997,2069,2218,2221-2223,2494,2501
+crates/core/src/suggestable.rs
+  s_7e0ebca714dbd1::t_0df68166ee5c52 201-206
+crates/core/src/transfer.rs
+  s_7e0ebca714dbd1::t_2e5431ab61c7de 860-866
+crates/core/src/workbook_reference.rs
+  s_7e0ebca714dbd1::t_4a7b7a19cc6c86 11-12
+crates/ffi/include/companion_ffi.h
+  s_7e0ebca714dbd1::t_f4548115d53d81 931-933
+crates/ffi/src/content_json.rs
+  s_7e0ebca714dbd1::t_0a585d5e46caf0 152-153,166,180,412,423,448-449
+crates/ffi/src/lib.rs
+  s_789c270c9041ad::t_8d825a6b079f38 3953-3955,4978,9014-9021,9063-9067
+crates/ffi/src/notebook_save.rs
+  s_7e0ebca714dbd1::t_51f1a51f676daa 370-371,485
+crates/ffi/src/scratch_references.rs
+  s_7e0ebca714dbd1::t_668dc23b971522 29-31,110-112,417,420-454,457,460,472-475
+docs/spec/design/operational-notebook/sealed-strings.md
+  s_7e0ebca714dbd1::t_a77b3fac316c66 441-463
+shell/Sources/CompanionKit/CompanionClient.swift
+  s_7e0ebca714dbd1::t_b3b35f37639bea 506-507,510,518,528,541,1720-1728,1817-1821,2297-2300
+shell/Sources/CompanionKit/Editor/ChipAttachment.swift
+  s_7e0ebca714dbd1::t_ad6bc95e4f3062 65-69,107,198,303
+shell/Sources/CompanionKit/Editor/InkEditorCoordinator.swift
+  s_7e0ebca714dbd1::t_fc2598f3bbcbf2 534,1112-1113,1136-1137,1186-1189,1546-1557
+shell/Sources/CompanionKit/Editor/SealedObjectMenu.swift
+  s_7e0ebca714dbd1::t_2e8363e1396835 21-22,42-43,52,59-60
+shell/Sources/CompanionKit/KindDetails.swift
+  s_7e0ebca714dbd1::t_6cb7f8cd22332b 134
+shell/Sources/CompanionKit/OutlineView.swift
+  s_7e0ebca714dbd1::t_08cab84a46dd0c 322-325,335-337,345-348,361-367
+shell/Sources/CompanionKit/PageModel.swift
+  s_7e0ebca714dbd1::t_711771c31d35ff 2552-2568,2570-2572,2574-2580,10004
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_7e0ebca714dbd1::t_625f0008b396a6 1997-2009
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_7e0ebca714dbd1::t_a75be2474b751c 1999-2011
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_7e0ebca714dbd1::t_e282e49a8f8d6d 1999-2011
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_7e0ebca714dbd1::t_e94c6610673dd2 1999-2011
+shell/Sources/CompanionKit/SealedValueActions.swift
+  s_7e0ebca714dbd1::t_02f375374b5ab6 1-46
+shell/Tests/CompanionKitTests/CompanionClientTests.swift
+  s_7e0ebca714dbd1::t_eb9f701a02a46d 165-166,181
+shell/Tests/CompanionKitTests/ScratchpadLongPageTests.swift
+  s_7e0ebca714dbd1::t_c28535f1a834f9 899-977
+shell/Tests/CompanionKitTests/SealedBlockTests.swift
+  s_7e0ebca714dbd1::t_81d69c934bd679 103,113-114
+shell/Tests/CompanionKitTests/SealedChipPictureTests.swift
+  s_7e0ebca714dbd1::t_cdd7062a116cf9 187-208
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9df39cf44a48497379248f2093d53410269f0aa5",
+  "prompts": {},
+  "sessions": {
+    "s_789c270c9041ad": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b3f275d1-3ac9-44f6-8cf4-69b25855a5e7",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_7e0ebca714dbd1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b2b1ea5b-8ee9-45bf-aaeb-25d323d8d198",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
