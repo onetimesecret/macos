@@ -1,0 +1,37 @@
+shell/Tests/OnetimePadTests/WorkspaceScenarioTests.swift
+  s_1c259bfd16efa2::t_bbf3d5fc48c5b1 540-543,563,566-567,581-584,614-615
+shell/Sources/CompanionKit/WorkspaceNotices.swift
+  s_1c259bfd16efa2::t_7b10a14eb1c742 82-83,98,101
+  s_1c259bfd16efa2::t_4ce1a1605f476c 24-25,54
+  s_1c259bfd16efa2::t_bbf3d5fc48c5b1 103
+  s_1c259bfd16efa2::t_a886bc69defcd3 1-23,26-46,48-53,55-81,84-89,91-97,99-100,102,104-105
+  s_1c259bfd16efa2::t_8dc613e9b87fd8 47,90
+shell/Sources/CompanionKit/ProjectWorkspaceView.swift
+  s_1c259bfd16efa2::t_a886bc69defcd3 102,169,173-175
+docs/spec/design/operational-notebook/status-feedback/index.html
+  s_1c259bfd16efa2::t_8dffc5488a62cd 28-29
+  s_1c259bfd16efa2::t_bbab2edfe7d79e 15
+shell/Sources/CompanionKit/PageSurface.swift
+  s_1c259bfd16efa2::t_a886bc69defcd3 246
+shell/Tests/CompanionKitTests/WorkspaceNoticeTests.swift
+  s_1c259bfd16efa2::t_4ce1a1605f476c 1-67,69-74,77-86,91-94,98-101
+  s_1c259bfd16efa2::t_8dc613e9b87fd8 68,75-76,87-90,95-97
+shell/Sources/CompanionKit/DocumentMetadataView.swift
+  s_1c259bfd16efa2::t_a886bc69defcd3 92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9b260d2c209ba3e4677db7e3874bd772ca81db23",
+  "prompts": {},
+  "sessions": {
+    "s_1c259bfd16efa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b558-9512-7d53-9fc9-8b5f3c39029d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
