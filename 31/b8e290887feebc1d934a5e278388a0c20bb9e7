@@ -1,0 +1,21 @@
+docs/spec/design/operational-notebook/status-feedback/README.md
+  s_1c259bfd16efa2::t_c63723c080767e 1-45
+docs/spec/design/operational-notebook/status-feedback/index.html
+  s_1c259bfd16efa2::t_c63723c080767e 1-103
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "31b8e290887feebc1d934a5e278388a0c20bb9e7",
+  "prompts": {},
+  "sessions": {
+    "s_1c259bfd16efa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b558-9512-7d53-9fc9-8b5f3c39029d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
