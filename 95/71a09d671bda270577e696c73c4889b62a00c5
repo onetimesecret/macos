@@ -1,0 +1,26 @@
+docs/mockups/dock-terminal/terminal-history.html
+  s_ad5c4074759b19::t_53eaf6cd8010e5 483-507,512-555,557-587,589-636,638-646,648,650-665,675-695,697-716,718-733
+  s_ad5c4074759b19::t_82b051468952b7 94,151-152,161,222,224-226,359,377,382,386,409,412-418,425,556,588,649,696
+  s_ad5c4074759b19::t_e728435c83dfa7 1-33,35-93,95-102,118-150,153-160,162-221,227-239
+  s_ad5c4074759b19::t_ec7e4214a32a88 34
+  s_ad5c4074759b19::t_9119448cbae878 240-279,281-338,341-358,360-376,378-381,383-385,387-408,410-411,419-424,426-482
+  s_ad5c4074759b19::t_c979b3ce906df7 103-117,223,280,339-340,508-511,637,647,666-674,717
+docs/research/terminal-history-ux-review.md
+  s_ad5c4074759b19::t_250b6dfaaca932 1-216
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9571a09d671bda270577e696c73c4889b62a00c5",
+  "prompts": {},
+  "sessions": {
+    "s_ad5c4074759b19": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b54a-36b0-73d1-8e0c-e71f7519975f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
