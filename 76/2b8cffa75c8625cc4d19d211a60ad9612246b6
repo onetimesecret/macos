@@ -1,0 +1,29 @@
+.github/workflows/gitlab-macos.yml
+  s_e7efb729e8e9c9::t_e216f5b6b40206 40,114
+.github/workflows/gitlab-macos-controller.yml
+  s_e7efb729e8e9c9::t_e216f5b6b40206 22
+.gitlab/ci/build.yml
+  s_e7efb729e8e9c9::t_e216f5b6b40206 52,126
+rust-toolchain.toml
+  s_e7efb729e8e9c9::t_e216f5b6b40206 3
+.gitlab/ci/claude.yml
+  s_e7efb729e8e9c9::t_e216f5b6b40206 13
+docs/development/gitlab-ci.md
+  s_e7efb729e8e9c9::t_e216f5b6b40206 34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "762b8cffa75c8625cc4d19d211a60ad9612246b6",
+  "prompts": {},
+  "sessions": {
+    "s_e7efb729e8e9c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a48a-d2b4-7010-883e-7557e278ee40",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
