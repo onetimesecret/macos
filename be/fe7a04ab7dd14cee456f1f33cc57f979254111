@@ -1,0 +1,30 @@
+shell/Tests/LayoutHarnessTests/LayoutSnapshotTests.swift
+  s_a12a444a58dcac::t_2e407b70bc77e6 131,134-137,230-236
+  s_6dd7c12eaf2a71::t_16482d40d57bde 237
+shell/Tests/LayoutHarnessTests/LayoutFixture.swift
+  s_a12a444a58dcac::t_2e407b70bc77e6 9,32-34,36-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "befe7a04ab7dd14cee456f1f33cc57f979254111",
+  "prompts": {},
+  "sessions": {
+    "s_6dd7c12eaf2a71": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a423-643d-7711-9901-4dca7039f01b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    },
+    "s_a12a444a58dcac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2abf6-fc11-7283-b3d1-c91f229297f4",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
