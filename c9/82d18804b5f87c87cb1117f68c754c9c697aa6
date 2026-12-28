@@ -1,0 +1,21 @@
+shell/Tests/LayoutHarnessTests/References/manifest-contrast.json
+  s_a12a444a58dcac::t_e819264d9820a9 1-6
+shell/README.md
+  s_a12a444a58dcac::t_84ee6d416672e1 99-101,105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c982d18804b5f87c87cb1117f68c754c9c697aa6",
+  "prompts": {},
+  "sessions": {
+    "s_a12a444a58dcac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2abf6-fc11-7283-b3d1-c91f229297f4",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
