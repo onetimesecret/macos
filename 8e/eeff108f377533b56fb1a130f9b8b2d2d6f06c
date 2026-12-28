@@ -1,0 +1,21 @@
+tools/content-tagging/Tests/Probes/LogParsing/rust/Cargo.toml
+  s_e7efb729e8e9c9::t_f8e91ca09d68db 11
+tools/content-tagging/Tests/Probes/LogParsing/rust/Cargo.lock
+  s_e7efb729e8e9c9::t_87009b10cafb41 28,151-152,154,156-163,167-168,170-200,247-254,256-259,272,274,343,373,375,390,395,397,399,477,498,532
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8eeeff108f377533b56fb1a130f9b8b2d2d6f06c",
+  "prompts": {},
+  "sessions": {
+    "s_e7efb729e8e9c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a48a-d2b4-7010-883e-7557e278ee40",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
