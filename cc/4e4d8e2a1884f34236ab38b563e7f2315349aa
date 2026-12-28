@@ -1,0 +1,35 @@
+shell/Tests/CompanionKitTests/WorkspaceNoticeTests.swift
+  s_1c259bfd16efa2::t_404f514468ef52 14-16
+shell/Sources/CompanionKit/Resources/es.lproj/Localizable.strings
+  s_1c259bfd16efa2::t_404f514468ef52 1138-1139
+shell/Sources/CompanionKit/SpineProbe.swift
+  s_1c259bfd16efa2::t_404f514468ef52 3,18-20,27,34-35,37-38
+shell/Sources/CompanionKit/WorkspaceNotices.swift
+  s_1c259bfd16efa2::t_404f514468ef52 7,16-22,36,74-79,94,101-102,116
+shell/Sources/CompanionKit/Resources/fr.lproj/Localizable.strings
+  s_1c259bfd16efa2::t_404f514468ef52 1138-1139
+shell/Sources/CompanionKit/PageSurface.swift
+  s_1c259bfd16efa2::t_404f514468ef52 86,106,164,168-169,177,181
+shell/Sources/CompanionKit/Resources/ja.lproj/Localizable.strings
+  s_1c259bfd16efa2::t_404f514468ef52 1138-1139
+shell/Tests/OnetimePadTests/WorkspaceScenarioTests.swift
+  s_1c259bfd16efa2::t_404f514468ef52 147-153,160,164
+shell/Sources/CompanionKit/Resources/en.lproj/Localizable.strings
+  s_1c259bfd16efa2::t_404f514468ef52 1140-1141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "cc4e4d8e2a1884f34236ab38b563e7f2315349aa",
+  "prompts": {},
+  "sessions": {
+    "s_1c259bfd16efa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b558-9512-7d53-9fc9-8b5f3c39029d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
