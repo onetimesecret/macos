@@ -1,0 +1,19 @@
+.github/workflows/contrast-capture.yml
+  s_e7efb729e8e9c9::t_8c94ce35d0d0ab 8,10,12,15-48,51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4232f524e68e74d3b5d46b5ae26bc59cd3a3cda0",
+  "prompts": {},
+  "sessions": {
+    "s_e7efb729e8e9c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a48a-d2b4-7010-883e-7557e278ee40",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
