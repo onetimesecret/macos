@@ -1,0 +1,23 @@
+rust-toolchain.toml
+  s_e7efb729e8e9c9::t_40454586f7b1d5 3
+docs/development/gitlab-ci.md
+  s_e7efb729e8e9c9::t_40454586f7b1d5 34
+.gitlab/ci/build.yml
+  s_e7efb729e8e9c9::t_40454586f7b1d5 52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "39afb28a97a0891413c62532e692516175ae6b1f",
+  "prompts": {},
+  "sessions": {
+    "s_e7efb729e8e9c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a48a-d2b4-7010-883e-7557e278ee40",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
