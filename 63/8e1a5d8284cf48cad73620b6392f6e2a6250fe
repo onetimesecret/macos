@@ -1,0 +1,19 @@
+shell/Tests/LayoutHarnessTests/LayoutFixture.swift
+  s_a12a444a58dcac::t_96767dfb4a77be 85-87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "638e1a5d8284cf48cad73620b6392f6e2a6250fe",
+  "prompts": {},
+  "sessions": {
+    "s_a12a444a58dcac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2abf6-fc11-7283-b3d1-c91f229297f4",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
