@@ -1,0 +1,28 @@
+.gitlab/ci/claude.yml
+  s_e7efb729e8e9c9::t_be5dc1e93854f6 3
+.gitlab/ci/github-macos.yml
+  s_e7efb729e8e9c9::t_be5dc1e93854f6 3
+.gitlab/ci/build.yml
+  s_e7efb729e8e9c9::t_be5dc1e93854f6 196,208-210,225
+.gitleaksignore
+  s_e7efb729e8e9c9::t_be5dc1e93854f6 8,25,236,241,244
+docs/development/gitlab-ci.md
+  s_e7efb729e8e9c9::t_be5dc1e93854f6 39
+  s_e7efb729e8e9c9::t_04d37e0ab0bc87 38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "61597d0b45c048748f089ce064c83f4e49c792c6",
+  "prompts": {},
+  "sessions": {
+    "s_e7efb729e8e9c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a48a-d2b4-7010-883e-7557e278ee40",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
