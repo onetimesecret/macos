@@ -1,0 +1,21 @@
+.github/workflows/gitlab-macos-controller.yml
+  s_e7efb729e8e9c9::t_825a1b45a5922c 22
+.github/workflows/gitlab-macos.yml
+  s_e7efb729e8e9c9::t_8dcad9a4719d29 40,114
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4e546289fdad49b9ffb7510bbc9379a1f27e1540",
+  "prompts": {},
+  "sessions": {
+    "s_e7efb729e8e9c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a48a-d2b4-7010-883e-7557e278ee40",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
