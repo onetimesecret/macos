@@ -1,0 +1,24 @@
+shell/Tests/LayoutHarnessTests/ResizeTests.swift
+  s_a12a444a58dcac::t_f47825424ee78c 201
+shell/Tests/LayoutHarnessTests/LayoutHarness.swift
+  s_a12a444a58dcac::t_f47825424ee78c 79-80,100-109
+  s_a12a444a58dcac::t_3c6bed20f70a3d 5-6,110
+shell/Tests/LayoutHarnessTests/LayoutSnapshotTests.swift
+  s_a12a444a58dcac::t_f47825424ee78c 86,122-123,239-240
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "256d6373c5813a04b27595746aceb4ec8df52ed2",
+  "prompts": {},
+  "sessions": {
+    "s_a12a444a58dcac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2abf6-fc11-7283-b3d1-c91f229297f4",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
