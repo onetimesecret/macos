@@ -37,7 +37,7 @@ jobs:
     outputs:
       sha: ${{ steps.validate.outputs.sha }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.sha }}
           persist-credentials: false
@@ -111,7 +111,7 @@ jobs:
     timeout-minutes: 5
     environment: gitlab-status
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.sha }}
           persist-credentials: false
