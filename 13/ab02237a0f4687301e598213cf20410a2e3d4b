@@ -1,0 +1,16 @@
+shell/Tests/LayoutHarnessTests/LayoutHarness.swift
+  h_c08d886a405493 71,75,112-115,117
+shell/Tests/LayoutHarnessTests/LayoutSnapshotTests.swift
+  h_c08d886a405493 158,161-162
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "13ab02237a0f4687301e598213cf20410a2e3d4b",
+  "prompts": {},
+  "humans": {
+    "h_c08d886a405493": {
+      "author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
